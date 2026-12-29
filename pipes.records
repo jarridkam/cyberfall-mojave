@@ -1,0 +1,253 @@
+part pipework
+    surface       : finish
+    square        : boolean = false
+    heading "Joints"
+    joint         : finish
+    joint_every   : number  = 3 m
+    joint_size    : number  = 1.3
+    heading "Brackets"
+    bracket       : finish
+    bracket_every : number  = 2.4 m
+    girder        : number  = 0 m
+    heading "Light"
+    lit           : finish
+    lit_every     : number  = 2.5 m
+    lit_length    : number  = 1.2 m
+    bulb          : finish
+    bulb_every    : number  = 2 m
+    bulb_size     : number  = 0.07 m
+    heading "Things on it"
+    hung          : prototype
+    hung_every    : number  = 3 m
+
+finish cyberfall:pipe_steel
+    texture   = "terrain_rock"
+    tiling    = 1.4
+    red       = 0.62
+    green     = 0.64
+    blue      = 0.66
+    metalness = 1
+    roughness = 0.62
+
+finish cyberfall:pipe_galvanised
+    texture   = "terrain_rock"
+    tiling    = 2.2
+    red       = 0.95
+    green     = 0.98
+    blue      = 1
+    metalness = 1
+    roughness = 0.65
+
+finish cyberfall:pipe_rust
+    texture   = "terrain_rock"
+    tiling    = 0.9
+    red       = 0.72
+    green     = 0.36
+    blue      = 0.18
+
+finish cyberfall:pipe_copper
+    red       = 0.72
+    green     = 0.36
+    blue      = 0.22
+    metalness = 1
+    roughness = 0.5
+
+finish cyberfall:pipe_paint
+    texture   = "terrain_rock"
+    tiling    = 1.8
+    red       = 0.75
+    green     = 0.55
+    blue      = 0.12
+    roughness = 0.62
+
+finish cyberfall:pipe_iron
+    red       = 0.09
+    green     = 0.09
+    blue      = 0.1
+    metalness = 1
+    roughness = 0.65
+
+finish cyberfall:cable_rubber
+    red       = 0.03
+    green     = 0.03
+    blue      = 0.035
+
+finish cyberfall:pipe_window
+    red   = 1
+    green = 0.72
+    blue  = 0.3
+    glow  = 260
+
+finish cyberfall:red_bulb
+    red   = 1
+    green = 0.1
+    blue  = 0.05
+    glow  = 900
+
+finish cyberfall:warm_bulb
+    red   = 1
+    green = 0.68
+    blue  = 0.3
+    glow  = 900
+
+strand cyberfall:water_pipe
+    name  = "Water Pipe"
+    group = "Pipes"
+    pipework
+        surface = cyberfall:pipe_galvanised
+        joint   = cyberfall:pipe_steel
+        bracket = cyberfall:pipe_iron
+
+strand cyberfall:drain_pipe
+    name      = "Drain Pipe"
+    group     = "Pipes"
+    thickness = 0.13
+    bend      = 0.2
+    pipework
+        surface       = cyberfall:pipe_rust
+        joint         = cyberfall:pipe_rust
+        joint_every   = 2
+        bracket       = cyberfall:pipe_iron
+        bracket_every = 2
+
+strand cyberfall:pipe_bundle
+    name      = "Pipe Bundle"
+    group     = "Pipes"
+    thickness = 0.11
+    lines     = 5
+    apart     = 0.07
+    bend      = 0.22
+    pipework
+        surface       = cyberfall:pipe_steel
+        joint         = cyberfall:pipe_iron
+        joint_every   = 4
+        bracket       = cyberfall:pipe_iron
+        bracket_every = 1.8
+
+strand cyberfall:copper_lines
+    name      = "Copper Lines"
+    group     = "Pipes"
+    thickness = 0.04
+    lines     = 4
+    apart     = 0.05
+    gap       = 0.03
+    bend      = 0.1
+    pipework
+        surface       = cyberfall:pipe_copper
+        bracket       = cyberfall:pipe_iron
+        bracket_every = 1.2
+
+strand cyberfall:big_duct
+    name      = "Big Duct"
+    group     = "Pipes"
+    thickness = 1.1
+    lines     = 2
+    apart     = 0.12
+    gap       = 0.2
+    bend      = 1.1
+    pipework
+        surface       = cyberfall:pipe_steel
+        joint         = cyberfall:pipe_iron
+        joint_every   = 3.5
+        joint_size    = 1.08
+        bracket       = cyberfall:pipe_iron
+        bracket_every = 3.5
+        lit           = cyberfall:pipe_window
+        lit_every     = 1.75
+
+strand cyberfall:air_duct
+    name      = "Air Duct"
+    group     = "Pipes"
+    thickness = 0.55
+    gap       = 0.1
+    bend      = 0.45
+    pipework
+        square        = true
+        surface       = cyberfall:pipe_galvanised
+        joint         = cyberfall:pipe_galvanised
+        joint_every   = 1.5
+        joint_size    = 1.09
+        bracket       = cyberfall:pipe_iron
+        bracket_every = 3
+
+strand cyberfall:pipe_bridge
+    name      = "Pipe Bridge"
+    group     = "Pipes"
+    thickness = 0.45
+    lines     = 2
+    apart     = 0.12
+    bend      = 0.5
+    pipework
+        surface    = cyberfall:pipe_paint
+        joint      = cyberfall:pipe_iron
+        joint_size = 1.12
+        bracket    = cyberfall:pipe_iron
+        girder     = 0.9
+        lit        = cyberfall:red_bulb
+        lit_every  = 3
+        lit_length = 0.3
+
+strand cyberfall:cable
+    name       = "Cable"
+    group      = "Cables"
+    thickness  = 0.035
+    into_walls = false
+    slack      = 0.07
+    pipework
+        surface    = cyberfall:cable_rubber
+        joint      = cyberfall:pipe_iron
+        joint_size = 2.4
+
+strand cyberfall:cable_bundle
+    name       = "Cable Bundle"
+    group      = "Cables"
+    thickness  = 0.03
+    lines      = 5
+    apart      = 0.09
+    into_walls = false
+    slack      = 0.08
+    uneven     = 0.6
+    pipework
+        surface    = cyberfall:cable_rubber
+        joint      = cyberfall:pipe_iron
+        joint_size = 2.2
+
+strand cyberfall:red_lamp_cable
+    name       = "Cable with Red Lamps"
+    group      = "Cables"
+    thickness  = 0.03
+    into_walls = false
+    slack      = 0.08
+    pipework
+        surface    = cyberfall:cable_rubber
+        joint      = cyberfall:pipe_iron
+        joint_size = 2.4
+        bulb       = cyberfall:red_bulb
+        bulb_every = 2.2
+
+strand cyberfall:lamp_string
+    name       = "String of Lamps"
+    group      = "Cables"
+    thickness  = 0.02
+    into_walls = false
+    slack      = 0.1
+    pipework
+        surface    = cyberfall:cable_rubber
+        joint      = cyberfall:pipe_iron
+        joint_size = 3
+        bulb       = cyberfall:warm_bulb
+        bulb_every = 0.7
+        bulb_size  = 0.09
+
+strand cyberfall:wall_cables
+    name      = "Cables on a Wall"
+    group     = "Cables"
+    thickness = 0.025
+    lines     = 6
+    apart     = 0.015
+    gap       = 0.02
+    bend      = 0.06
+    pipework
+        surface       = cyberfall:cable_rubber
+        bracket       = cyberfall:pipe_iron
+        bracket_every = 0.9

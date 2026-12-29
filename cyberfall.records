@@ -1,0 +1,4 @@
+record cyberfall:project project
+    name         = "Cyberfall"
+    start        = cyberfall:new_town
+    texture_size = 512

@@ -1,0 +1,110 @@
+trait cyberfall:ascendants "Ascendants"
+
+trait cyberfall:benefactors "Benefactors"
+
+trait cyberfall:chromehearts "Chromehearts"
+
+trait cyberfall:hidden_faith "Hidden Faith"
+
+trait cyberfall:reclamation "Reclamation"
+
+patch cyberfall:town_life/belief
+    life_option benefactors "gives to The Benefactors"
+        likelier = "vain 0.4; money -0.3; clever -0.4; debt 0.4; lucky 0.2"
+        needs    = "not left_cult"
+        adds     = "benefactors 2; money -0.4"
+        clue "You have to give first. That is how it works."
+        clue "He looked right at me. Through the screen, but right at me."
+        clue "[rumoured] sends them money every week and is waiting for it to come back"
+            others = true
+        clue "[rumoured] has his face on the fridge"
+            others = true
+
+    life_option chromehearts "goes to meetings of the Chromehearts"
+        likelier = "machine_part 0.6; machines 0.4; vain 0.3; tough 0.2; -0.3"
+        needs    = "not left_cult"
+        adds     = "chromehearts 2"
+        clue "The first one hurts. After that you are only sorry it was one."
+        clue "Skin is what they gave us. It is not what we have to keep."
+        clue "[rumoured] calls their own arm the old one"
+            others = true
+        clue "[rumoured] was seen looking at a catalogue the way others look at a menu"
+            others = true
+
+    life_option ascendants "listens to the Ascendants"
+        likelier = "network 0.6; alone 0.4; grief 0.4; tough -0.3; -0.5"
+        needs    = "not left_cult"
+        adds     = "ascendants 2"
+        clue "It is only a body."
+        clue "In there nobody gets old. Think about that."
+        clue "[rumoured] gave away the furniture"
+            others = true
+        clue "[rumoured] has started saying goodbye as if it meant something"
+            others = true
+
+    life_option reclamation "thinks The Reclamation has a point"
+        likelier = "hotheaded 0.5; evicted 0.5; bitter 0.4; hungry 0.2; -0.4"
+        needs    = "not left_cult"
+        adds     = "reclamation 2"
+        clue "You cannot fix it. You can only let it fall the right way."
+        clue "Ask yourself who the lights are on for."
+        clue "[rumoured] smiles when the power goes"
+            others = true
+        clue "[rumoured] knows a lot about the substation for somebody who does not work there"
+            others = true
+
+    life_option christian "prays when nobody is looking"
+        likelier = "honest 0.4; loyal 0.3; from_below 0.4; from_desert 0.4; -0.9"
+        needs    = "not left_cult"
+        adds     = "hidden_faith 2; honest 0.4"
+        clue "My grandmother knew all of it by heart. She made us say it back."
+        clue "Go well. I mean that."
+        clue "[rumoured] stops for a moment before eating"
+            others = true
+        clue "[rumoured] knows long pieces of something by heart and will not say what"
+            others = true
+
+patch cyberfall:town_life/born/below/clue2
+    text = "Where I grew up you did not say mine. You said ours."
+
+patch cyberfall:town_life/born/below/clue4
+    text = "[rumoured] never locks a door from the inside"
+
+patch cyberfall:town_life/born/below
+    text     = "born in The Depths"
+
+patch cyberfall:town_life/born/far_out
+    text     = "born out in the Expanse"
+
+patch cyberfall:town_life/work/hauler
+    text     = "hauls freight for Laser Line Freight"
+
+patch cyberfall:town_life/work/digger
+    text     = "digs for Klegg's refinery"
+
+patch cyberfall:town_life/work/connected/clue2
+    text = "Good break tonight. You would not know."
+
+patch cyberfall:town_life/work/connected/clue3
+    text = "[rumoured] has a red mark at the base of the neck"
+
+patch cyberfall:town_life/work/connected
+    text     = "lives in the Grid and calls it work"
+
+patch cyberfall:town_life/turn/swapped
+    likelier = "vain 0.5; clever 0.2; honest -0.2; chromehearts 0.5"
+
+patch cyberfall:town_life/habit/cars/clue1
+    text = "Three carburettors. Three. Listen to it."
+
+patch cyberfall:town_life/habit/cars/clue3
+    text = "[rumoured] can tell an Ascetta by its idle"
+
+patch cyberfall:town_life/trouble/them_coming
+    toward   = "informer 0.5; benefactors 0.5; ascendants 0.7; chromehearts 0.5; reclamation 0.5"
+
+patch cyberfall:town_life/conscience/grave_tended
+    likelier = "grief 0.6; loyal 0.3; hidden_faith 0.4"
+
+patch cyberfall:town_life/ordinary/life_change3
+    likelier = "crooked 0.6; secretive 0.4; reclamation 0.4"

@@ -1,0 +1,188 @@
+part plated
+    second    : finish
+    trim      : finish
+    line      : finish
+    glass     : finish
+    lit_glass : finish
+    dim_glass : finish
+    storey    : number  = 3.5 m
+    bay       : number  = 6 m
+    collar    : integer = 5
+    plates    : number  = 0.3
+    works     : number  = 0.2
+    lit       : number  = 0.22
+
+finish cyberfall:hull_sand
+    texture   = "sheet_plates"
+    tiling    = 3.4
+    red       = 3.1
+    green     = 2.1
+    blue      = 1.15
+    roughness = 0.6
+    surface   = base:metal
+    paint     = true
+
+finish cyberfall:hull_clay
+    texture   = "sheet_plates"
+    tiling    = 3.4
+    red       = 2.3
+    green     = 0.72
+    blue      = 0.32
+    roughness = 0.6
+    surface   = base:metal
+    paint     = true
+
+finish cyberfall:hull_turquoise
+    texture   = "sheet_plates"
+    tiling    = 3.4
+    red       = 0.42
+    green     = 2.3
+    blue      = 2.0
+    roughness = 0.55
+    surface   = base:metal
+    paint     = true
+
+finish cyberfall:hull_bone
+    texture   = "sheet_plates"
+    tiling    = 3.4
+    red       = 2.6
+    green     = 2.35
+    blue      = 2.0
+    roughness = 0.55
+    surface   = base:metal
+    paint     = true
+
+finish cyberfall:plain_glass
+    red       = 0.02
+    green     = 0.03
+    blue      = 0.04
+    roughness = 0.08
+    surface   = base:stone
+    paint     = true
+
+finish cyberfall:plain_glass_lit
+    red       = 1
+    green     = 0.66
+    blue      = 0.34
+    glow      = 130
+    surface   = base:stone
+    paint     = true
+
+finish cyberfall:plain_glass_dim
+    red       = 0.7
+    green     = 0.8
+    blue      = 1
+    glow      = 45
+    surface   = base:stone
+    paint     = true
+
+finish cyberfall:edge_amber
+    red       = 1
+    green     = 0.42
+    blue      = 0.08
+    glow      = 160
+    surface   = base:stone
+
+finish cyberfall:edge_cyan
+    red       = 0.1
+    green     = 0.8
+    blue      = 0.9
+    glow      = 160
+    surface   = base:stone
+
+mass cyberfall:black_plate
+    name  = "Black Plate"
+    group = "Plated Metal"
+    walls = cyberfall:hull_black
+    roof  = cyberfall:hull_grey
+    under = cyberfall:hull_black
+    inner = cyberfall:hull_grey
+    plated
+        second    = cyberfall:hull_grey
+        trim      = cyberfall:hull_black
+        line      = cyberfall:edge_amber
+        glass     = cyberfall:plain_glass
+        lit_glass = cyberfall:plain_glass_lit
+        dim_glass = cyberfall:plain_glass_dim
+
+mass cyberfall:yellow_plate
+    name  = "Yellow Plate"
+    group = "Plated Metal"
+    walls = cyberfall:hull_black
+    roof  = cyberfall:hull_grey
+    under = cyberfall:hull_black
+    inner = cyberfall:hull_grey
+    plated
+        second    = cyberfall:hull_yellow
+        trim      = cyberfall:hull_black
+        glass     = cyberfall:plain_glass
+        lit_glass = cyberfall:plain_glass_lit
+        dim_glass = cyberfall:plain_glass_dim
+        plates    = 0.45
+
+mass cyberfall:teal_plate
+    name  = "Teal Plate"
+    group = "Plated Metal"
+    walls = cyberfall:hull_grey
+    roof  = cyberfall:hull_grey
+    under = cyberfall:hull_black
+    inner = cyberfall:hull_grey
+    plated
+        second    = cyberfall:hull_teal
+        trim      = cyberfall:hull_black
+        line      = cyberfall:edge_cyan
+        glass     = cyberfall:plain_glass
+        lit_glass = cyberfall:plain_glass_lit
+        dim_glass = cyberfall:plain_glass_dim
+        bay       = 5
+        plates    = 0.35
+
+mass cyberfall:red_plate
+    name  = "Red Plate"
+    group = "Plated Metal"
+    walls = cyberfall:hull_grey
+    roof  = cyberfall:hull_grey
+    under = cyberfall:hull_black
+    inner = cyberfall:hull_grey
+    plated
+        second    = cyberfall:hull_red
+        trim      = cyberfall:hull_black
+        glass     = cyberfall:plain_glass
+        lit_glass = cyberfall:plain_glass_lit
+        dim_glass = cyberfall:plain_glass_dim
+        collar    = 4
+        plates    = 0.25
+
+mass cyberfall:desert_plate
+    name  = "Desert Plate"
+    group = "Plated Metal"
+    walls = cyberfall:hull_sand
+    roof  = cyberfall:hull_grey
+    under = cyberfall:hull_black
+    inner = cyberfall:hull_grey
+    plated
+        second    = cyberfall:hull_turquoise
+        trim      = cyberfall:hull_clay
+        glass     = cyberfall:plain_glass
+        lit_glass = cyberfall:plain_glass_lit
+        dim_glass = cyberfall:plain_glass_dim
+        bay       = 7
+        plates    = 0.2
+
+mass cyberfall:clay_plate
+    name  = "Clay Plate"
+    group = "Plated Metal"
+    walls = cyberfall:hull_clay
+    roof  = cyberfall:hull_grey
+    under = cyberfall:hull_black
+    inner = cyberfall:hull_grey
+    plated
+        second    = cyberfall:hull_bone
+        trim      = cyberfall:hull_black
+        line      = cyberfall:edge_amber
+        glass     = cyberfall:plain_glass
+        lit_glass = cyberfall:plain_glass_lit
+        dim_glass = cyberfall:plain_glass_dim
+        collar    = 6
+        plates    = 0.2
+        works     = 0.3

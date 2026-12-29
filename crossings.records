@@ -56,6 +56,7 @@ finish cyberfall:hull_black
     blue      = 0.26
     roughness = 0.5
     surface   = base:metal
+    paint     = true
 
 finish cyberfall:hull_grey
     texture   = "sheet_plates"
@@ -65,6 +66,7 @@ finish cyberfall:hull_grey
     blue      = 0.6
     roughness = 0.55
     surface   = base:metal
+    paint     = true
 
 finish cyberfall:hull_yellow
     texture   = "sheet_plates"
@@ -74,6 +76,7 @@ finish cyberfall:hull_yellow
     blue      = 0.16
     roughness = 0.55
     surface   = base:metal
+    paint     = true
 
 finish cyberfall:hull_teal
     texture   = "sheet_plates"
@@ -83,6 +86,7 @@ finish cyberfall:hull_teal
     blue      = 0.95
     roughness = 0.55
     surface   = base:metal
+    paint     = true
 
 finish cyberfall:hull_red
     texture   = "sheet_plates"
@@ -92,6 +96,7 @@ finish cyberfall:hull_red
     blue      = 0.12
     roughness = 0.5
     surface   = base:metal
+    paint     = true
 
 finish cyberfall:tube_glass
     red       = 0.015

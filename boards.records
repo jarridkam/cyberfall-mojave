@@ -1,0 +1,216 @@
+part boardwork
+    frame  : finish
+    back   : finish
+    light  : finish
+    rim    : number = 0.3 m
+    lip    : number = 0.3 m
+    collar : number = 0 m
+
+strand cyberfall:running_board
+    name       = "Running Board"
+    group      = "Boards"
+    thickness  = 0.3
+    gap        = 0.1
+    bend       = 0.4
+    into_walls = false
+    tall       = 1.4
+    shows      = cyberfall:news_titan
+    boardwork
+        frame = cyberfall:hull_black
+        back  = cyberfall:hull_black
+        rim   = 0.14
+        lip   = 0.12
+
+strand cyberfall:framed_board_yellow
+    name       = "Framed Billboard, Yellow"
+    group      = "Boards"
+    thickness  = 0.7
+    gap        = 0.1
+    bend       = 0.9
+    into_walls = false
+    tall       = 6
+    shows      = cyberfall:board_titan
+    boardwork
+        frame  = cyberfall:hull_yellow
+        back   = cyberfall:hull_black
+        rim    = 0.55
+        lip    = 0.5
+        collar = 0
+
+strand cyberfall:framed_board_red
+    name       = "Framed Billboard, Red"
+    group      = "Boards"
+    thickness  = 0.7
+    gap        = 0.1
+    bend       = 0.9
+    into_walls = false
+    tall       = 6
+    shows      = cyberfall:board_slice
+    boardwork
+        frame  = cyberfall:hull_red
+        back   = cyberfall:hull_black
+        rim    = 0.55
+        lip    = 0.5
+        collar = 0
+
+strand cyberfall:framed_board_teal
+    name       = "Framed Billboard, Turquoise"
+    group      = "Boards"
+    thickness  = 0.7
+    gap        = 0.1
+    bend       = 0.9
+    into_walls = false
+    tall       = 6
+    shows      = cyberfall:board_helix
+    boardwork
+        frame  = cyberfall:hull_turquoise
+        back   = cyberfall:hull_black
+        rim    = 0.55
+        lip    = 0.5
+        collar = 0
+
+strand cyberfall:framed_board_black
+    name       = "Framed Billboard, Black"
+    group      = "Boards"
+    thickness  = 0.7
+    gap        = 0.1
+    bend       = 0.9
+    into_walls = false
+    tall       = 6
+    shows      = cyberfall:board_mirador
+    boardwork
+        frame  = cyberfall:hull_black
+        back   = cyberfall:hull_black
+        light  = cyberfall:line_amber
+        rim    = 0.4
+        lip    = 0.4
+        collar = 0
+
+strand cyberfall:light_ring_red
+    name       = "Advert Ring, Red"
+    group      = "Boards"
+    thickness  = 1.0
+    gap        = 0.1
+    bend       = 0.9
+    into_walls = false
+    tall       = 4
+    shows      = cyberfall:board_slice
+    boardwork
+        frame  = cyberfall:hull_red
+        back   = cyberfall:hull_black
+        light  = cyberfall:line_white
+        rim    = 0.6
+        lip    = 0.45
+        collar = 0.45
+
+strand cyberfall:light_ring_black
+    name       = "Advert Ring, Black"
+    group      = "Boards"
+    thickness  = 1.0
+    gap        = 0.1
+    bend       = 0.9
+    into_walls = false
+    tall       = 4
+    shows      = cyberfall:board_mimir
+    boardwork
+        frame  = cyberfall:hull_black
+        back   = cyberfall:hull_black
+        light  = cyberfall:line_cyan
+        rim    = 0.6
+        lip    = 0.45
+        collar = 0.45
+
+strand cyberfall:tall_poster
+    name       = "Tall Poster"
+    group      = "Boards"
+    thickness  = 0.35
+    gap        = 0.1
+    bend       = 0.3
+    into_walls = false
+    tall       = 4
+    shows      = cyberfall:poster_titan
+    boardwork
+        frame  = cyberfall:hull_black
+        back   = cyberfall:hull_black
+        rim    = 0.16
+        lip    = 0.12
+        collar = 0
+
+finish cyberfall:board_titan
+    texture   = "board_titan"
+    lit       = "board_titan"
+    glow      = 220
+    roughness = 0.4
+
+finish cyberfall:board_slice
+    texture   = "board_slice"
+    lit       = "board_slice"
+    glow      = 220
+    roughness = 0.4
+
+finish cyberfall:board_helix
+    texture   = "board_helix"
+    lit       = "board_helix"
+    glow      = 220
+    roughness = 0.4
+
+finish cyberfall:board_mimir
+    texture   = "board_mimir"
+    lit       = "board_mimir"
+    glow      = 220
+    roughness = 0.4
+
+finish cyberfall:board_mirador
+    texture   = "board_mirador"
+    lit       = "board_mirador"
+    glow      = 220
+    roughness = 0.4
+
+finish cyberfall:board_saguaro
+    texture   = "board_saguaro"
+    lit       = "board_saguaro"
+    glow      = 220
+    roughness = 0.4
+
+finish cyberfall:board_neon_spur
+    texture   = "board_neon_spur"
+    lit       = "board_neon_spur"
+    glow      = 220
+    roughness = 0.4
+
+finish cyberfall:board_asteroid_blues
+    texture   = "board_asteroid_blues"
+    lit       = "board_asteroid_blues"
+    glow      = 220
+    roughness = 0.4
+
+finish cyberfall:poster_titan
+    texture   = "poster_titan"
+    lit       = "poster_titan"
+    glow      = 220
+    roughness = 0.4
+
+finish cyberfall:poster_slice
+    texture   = "poster_slice"
+    lit       = "poster_slice"
+    glow      = 220
+    roughness = 0.4
+
+finish cyberfall:poster_helix
+    texture   = "poster_helix"
+    lit       = "poster_helix"
+    glow      = 220
+    roughness = 0.4
+
+finish cyberfall:poster_neon_spur
+    texture   = "poster_neon_spur"
+    lit       = "poster_neon_spur"
+    glow      = 220
+    roughness = 0.4
+
+finish cyberfall:poster_saguaro
+    texture   = "poster_saguaro"
+    lit       = "poster_saguaro"
+    glow      = 220
+    roughness = 0.4
+

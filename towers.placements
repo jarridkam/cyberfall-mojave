@@ -1,88 +1,111 @@
 scene cyberfall:downtown
-cyberfall:blue_tower split_gate around 969.0 975.0 1001.0 975.0 1001.0 1005.0 969.0 1005.0 from 0 to 96 front 0 cyberfall:grand_shops front 1 cyberfall:grand_shops front 2 cyberfall:grand_shops front 3 cyberfall:grand_shops
+cyberfall:yellow_plate split_gate around 969.0 975.0 1001.0 975.0 1001.0 1005.0 969.0 1005.0 from 0 to 96 front 0 cyberfall:grand_shops front 1 cyberfall:grand_shops front 2 cyberfall:grand_shops front 3 cyberfall:grand_shops
 cut gate_walk around 980.5 968.0 989.5 968.0 989.5 1012.0 980.5 1012.0 from -2 to 11
-cyberfall:metal_block gate_crown around 973.0 979.0 997.0 979.0 997.0 1001.0 973.0 1001.0 from 96 to 110 top 0.55
-cyberfall:dark_tower lift_base around 1057.0 981.0 1073.0 981.0 1073.0 995.0 1057.0 995.0 from 0 to 16 front 0 cyberfall:grand_shops front 1 cyberfall:grand_shops front 2 cyberfall:grand_shops front 3 cyberfall:grand_shops
-cyberfall:dark_tower lift_body around 1056.0 972.0 1074.0 972.0 1082.0 980.0 1082.0 996.0 1074.0 1004.0 1056.0 1004.0 1048.0 996.0 1048.0 980.0 from 16 to 82
-cyberfall:metal_block lift_cap around 1058.0 976.0 1072.0 976.0 1078.0 982.0 1078.0 994.0 1072.0 1000.0 1058.0 1000.0 1052.0 994.0 1052.0 982.0 from 82 to 90 top 0.7
-cyberfall:teal_tower stack_low around 968.0 1047.0 1002.0 1047.0 1002.0 1077.0 968.0 1077.0 from 0 to 34 front 0 cyberfall:grand_shops front 1 cyberfall:grand_shops front 2 cyberfall:grand_shops front 3 cyberfall:grand_shops
-cyberfall:teal_tower stack_mid around 976.0 1054.0 1004.0 1054.0 1004.0 1078.0 976.0 1078.0 from 34 to 66
-cyberfall:teal_tower stack_top around 973.0 1051.0 993.0 1051.0 993.0 1069.0 973.0 1069.0 from 66 to 104
+cyberfall:black_plate gate_crown around 973.0 979.0 997.0 979.0 997.0 1001.0 973.0 1001.0 from 96 to 110 top 0.55
+cyberfall:black_plate lift_base around 1057.0 981.0 1073.0 981.0 1073.0 995.0 1057.0 995.0 from 0 to 16 front 0 cyberfall:grand_shops front 1 cyberfall:grand_shops front 2 cyberfall:grand_shops front 3 cyberfall:grand_shops
+cyberfall:black_plate lift_body around 1056.0 972.0 1074.0 972.0 1082.0 980.0 1082.0 996.0 1074.0 1004.0 1056.0 1004.0 1048.0 996.0 1048.0 980.0 from 16 to 82
+cyberfall:red_plate lift_cap around 1058.0 976.0 1072.0 976.0 1078.0 982.0 1078.0 994.0 1072.0 1000.0 1058.0 1000.0 1052.0 994.0 1052.0 982.0 from 82 to 90 top 0.7
+cyberfall:teal_plate stack_low around 968.0 1047.0 1002.0 1047.0 1002.0 1077.0 968.0 1077.0 from 0 to 34 front 0 cyberfall:grand_shops front 1 cyberfall:grand_shops front 2 cyberfall:grand_shops front 3 cyberfall:grand_shops
+cyberfall:teal_plate stack_mid around 976.0 1054.0 1004.0 1054.0 1004.0 1078.0 976.0 1078.0 from 34 to 66
+cyberfall:teal_plate stack_top around 973.0 1051.0 993.0 1051.0 993.0 1069.0 973.0 1069.0 from 66 to 104
 cut stack_terrace around 993.0 1045.0 1005.0 1045.0 1005.0 1059.0 993.0 1059.0 from 26 to 34
-cyberfall:gold_tower needle around 1061.0 1050.0 1075.0 1050.0 1082.0 1057.0 1082.0 1071.0 1075.0 1078.0 1061.0 1078.0 1054.0 1071.0 1054.0 1057.0 from 0 to 140 top 0.35
-cyberfall:metal_block needle_skirt around 1048.0 1045.0 1088.0 1045.0 1088.0 1083.0 1048.0 1083.0 from 0 to 9
+cyberfall:clay_plate needle around 1061.0 1050.0 1075.0 1050.0 1082.0 1057.0 1082.0 1071.0 1075.0 1078.0 1061.0 1078.0 1054.0 1071.0 1054.0 1057.0 from 0 to 140 top 0.35
+cyberfall:black_plate needle_skirt around 1048.0 1045.0 1088.0 1045.0 1088.0 1083.0 1048.0 1083.0 from 0 to 9
 cut needle_arcade around 1053.0 1041.0 1083.0 1041.0 1083.0 1049.0 1053.0 1049.0 from -2 to 7
-cyberfall:dark_tower far_1 around 848.5 850.4 875.5 850.4 875.5 881.6 848.5 881.6 from 0 to 55.606 front 0 cyberfall:street_shops front 1 cyberfall:street_shops front 2 cyberfall:street_shops front 3 cyberfall:street_shops
+cyberfall:black_plate far_1 around 848.5 850.4 875.5 850.4 875.5 881.6 848.5 881.6 from 0 to 55.606 front 0 cyberfall:street_shops front 1 cyberfall:street_shops front 2 cyberfall:street_shops front 3 cyberfall:street_shops
 cyberfall:gold_tower far_2 around 847.3 896.6 876.7 896.6 876.7 923.4 847.3 923.4 from 0 to 53.605 front 0 cyberfall:street_shops front 1 cyberfall:street_shops front 2 cyberfall:street_shops front 3 cyberfall:street_shops
 cyberfall:gold_tower far_2_top around 852.4 901.3 871.6 901.3 871.6 918.7 852.4 918.7 from 53.605 to 89.3416
-cyberfall:metal_block far_3_leg around 853.9 942.6 870.1 942.6 870.1 957.4 853.9 957.4 from 0 to 8
-cyberfall:metal_block far_3 around 847.3 936.6 876.7 936.6 876.7 963.4 847.3 963.4 from 8 to 35.3959
-cyberfall:dark_tower far_4_leg around 852.8 1093.3 871.2 1093.3 871.2 1106.7 852.8 1106.7 from 0 to 8
-cyberfall:dark_tower far_4 around 845.3 1087.9 878.7 1087.9 878.7 1112.1 845.3 1112.1 from 8 to 66.2855
-cyberfall:dark_tower far_5 around 849.2 1130.6 874.8 1130.6 874.8 1157.4 849.2 1157.4 from 0 to 81.2432 top 0.7
-cyberfall:teal_tower far_6_leg around 853.6 1180.0 870.4 1180.0 870.4 1196.0 853.6 1196.0 from 0 to 8
-cyberfall:teal_tower far_6 around 846.6 1173.5 877.4 1173.5 877.4 1202.5 846.6 1202.5 from 8 to 35.7342
-cyberfall:blue_tower far_7 around 889.3 849.9 922.7 849.9 922.7 882.1 889.3 882.1 from 0 to 86.1857 front 0 cyberfall:street_shops front 1 cyberfall:street_shops front 2 cyberfall:street_shops front 3 cyberfall:street_shops
-cyberfall:metal_block far_8 around 890.5 896.4 921.5 896.4 921.5 923.6 890.5 923.6 from 0 to 74.5037 front 0 cyberfall:street_shops front 1 cyberfall:street_shops front 2 cyberfall:street_shops front 3 cyberfall:street_shops
+cyberfall:black_plate far_3_leg around 853.9 942.6 870.1 942.6 870.1 957.4 853.9 957.4 from 0 to 8
+cyberfall:black_plate far_3 around 847.3 936.6 876.7 936.6 876.7 963.4 847.3 963.4 from 8 to 35.3959
+cyberfall:clay_plate far_4_leg around 852.8 1093.3 871.2 1093.3 871.2 1106.7 852.8 1106.7 from 0 to 8
+cyberfall:clay_plate far_4 around 845.3 1087.9 878.7 1087.9 878.7 1112.1 845.3 1112.1 from 8 to 66.2855
+cyberfall:teal_plate far_5 around 849.2 1130.6 874.8 1130.6 874.8 1157.4 849.2 1157.4 from 0 to 81.2432 top 0.7
+cyberfall:desert_plate far_6_leg around 853.6 1180.0 870.4 1180.0 870.4 1196.0 853.6 1196.0 from 0 to 8
+cyberfall:desert_plate far_6 around 846.6 1173.5 877.4 1173.5 877.4 1202.5 846.6 1202.5 from 8 to 35.7342
+cyberfall:red_plate far_7 around 889.3 849.9 922.7 849.9 922.7 882.1 889.3 882.1 from 0 to 86.1857 front 0 cyberfall:street_shops front 1 cyberfall:street_shops front 2 cyberfall:street_shops front 3 cyberfall:street_shops
+cyberfall:desert_plate far_8 around 890.5 896.4 921.5 896.4 921.5 923.6 890.5 923.6 from 0 to 74.5037 front 0 cyberfall:street_shops front 1 cyberfall:street_shops front 2 cyberfall:street_shops front 3 cyberfall:street_shops
 cut far_8_hole around 899.8 895.4 912.2 895.4 912.2 924.6 899.8 924.6 from 37.2519 to 55.8778
-cyberfall:gold_tower far_9_leg around 897.8 942.2 914.2 942.2 914.2 957.8 897.8 957.8 from 0 to 8
-cyberfall:gold_tower far_9 around 891.0 935.8 921.0 935.8 921.0 964.2 891.0 964.2 from 8 to 34.6472
+cyberfall:teal_plate far_9_leg around 897.8 942.2 914.2 942.2 914.2 957.8 897.8 957.8 from 0 to 8
+cyberfall:teal_plate far_9 around 891.0 935.8 921.0 935.8 921.0 964.2 891.0 964.2 from 8 to 34.6472
 cyberfall:blue_tower far_10 around 890.0 1087.6 922.0 1087.6 922.0 1112.4 890.0 1112.4 from 0 to 54.5362 front 0 cyberfall:street_shops front 1 cyberfall:street_shops front 2 cyberfall:street_shops front 3 cyberfall:street_shops
 cut far_10_hole around 899.6 1086.6 912.4 1086.6 912.4 1113.4 899.6 1113.4 from 27.2681 to 40.9022
-cyberfall:dark_tower far_11 around 892.3 1127.0 919.7 1127.0 919.7 1161.0 892.3 1161.0 from 0 to 22.1447 front 0 cyberfall:street_shops front 1 cyberfall:street_shops front 2 cyberfall:street_shops front 3 cyberfall:street_shops
-cyberfall:dark_tower far_11_top around 897.1 1133.0 914.9 1133.0 914.9 1155.0 897.1 1155.0 from 22.1447 to 36.9079
-cyberfall:dark_tower far_12_leg around 897.7 1180.6 914.3 1180.6 914.3 1195.4 897.7 1195.4 from 0 to 8
-cyberfall:dark_tower far_12 around 896.8 1174.6 915.2 1174.6 921.2 1180.6 921.2 1195.4 915.2 1201.4 896.8 1201.4 890.8 1195.4 890.8 1180.6 from 8 to 47.4848
+cyberfall:black_plate far_11 around 892.3 1127.0 919.7 1127.0 919.7 1161.0 892.3 1161.0 from 0 to 22.1447 front 0 cyberfall:street_shops front 1 cyberfall:street_shops front 2 cyberfall:street_shops front 3 cyberfall:street_shops
+cyberfall:black_plate far_11_top around 897.1 1133.0 914.9 1133.0 914.9 1155.0 897.1 1155.0 from 22.1447 to 36.9079
+cyberfall:black_plate far_12_leg around 897.7 1180.6 914.3 1180.6 914.3 1195.4 897.7 1195.4 from 0 to 8
+cyberfall:black_plate far_12 around 896.8 1174.6 915.2 1174.6 921.2 1180.6 921.2 1195.4 915.2 1201.4 896.8 1201.4 890.8 1195.4 890.8 1180.6 from 8 to 47.4848
 cyberfall:dark_tower far_13 around 929.2 849.5 958.8 849.5 958.8 882.5 929.2 882.5 from 0 to 18.3988 front 0 cyberfall:street_shops front 1 cyberfall:street_shops front 2 cyberfall:street_shops front 3 cyberfall:street_shops
 cyberfall:dark_tower far_13_top around 934.4 855.3 953.6 855.3 953.6 876.7 934.4 876.7 from 18.3988 to 30.6646
-cyberfall:teal_tower far_14 around 928.2 894.9 959.8 894.9 959.8 925.1 928.2 925.1 from 0 to 23.8017 front 0 cyberfall:street_shops front 1 cyberfall:street_shops front 2 cyberfall:street_shops front 3 cyberfall:street_shops
-cyberfall:teal_tower far_14_top around 933.7 900.2 954.3 900.2 954.3 919.8 933.7 919.8 from 23.8017 to 39.6695
-cyberfall:teal_tower far_15_leg around 936.1 943.3 951.9 943.3 951.9 956.7 936.1 956.7 from 0 to 8
-cyberfall:teal_tower far_15 around 929.7 937.8 958.3 937.8 958.3 962.2 929.7 962.2 from 8 to 70.0213
-cyberfall:blue_tower far_16 around 930.4 1086.4 957.6 1086.4 957.6 1113.6 930.4 1113.6 from 0 to 34.092 front 0 cyberfall:street_shops front 1 cyberfall:street_shops front 2 cyberfall:street_shops front 3 cyberfall:street_shops
+cyberfall:black_plate far_14 around 928.2 894.9 959.8 894.9 959.8 925.1 928.2 925.1 from 0 to 23.8017 front 0 cyberfall:street_shops front 1 cyberfall:street_shops front 2 cyberfall:street_shops front 3 cyberfall:street_shops
+cyberfall:black_plate far_14_top around 933.7 900.2 954.3 900.2 954.3 919.8 933.7 919.8 from 23.8017 to 39.6695
+cyberfall:clay_plate far_15_leg around 936.1 943.3 951.9 943.3 951.9 956.7 936.1 956.7 from 0 to 8
+cyberfall:clay_plate far_15 around 929.7 937.8 958.3 937.8 958.3 962.2 929.7 962.2 from 8 to 70.0213
+cyberfall:teal_plate far_16 around 930.4 1086.4 957.6 1086.4 957.6 1113.6 930.4 1113.6 from 0 to 34.092 front 0 cyberfall:street_shops front 1 cyberfall:street_shops front 2 cyberfall:street_shops front 3 cyberfall:street_shops
 cut far_16_hole around 938.6 1085.4 949.4 1085.4 949.4 1114.6 938.6 1114.6 from 17.046 to 25.569
-cyberfall:blue_tower far_17 around 927.3 1128.9 960.7 1128.9 960.7 1159.1 927.3 1159.1 from 0 to 46.7899 front 0 cyberfall:street_shops front 1 cyberfall:street_shops front 2 cyberfall:street_shops front 3 cyberfall:street_shops
-cyberfall:blue_tower far_17_top around 933.1 1134.2 954.9 1134.2 954.9 1153.8 933.1 1153.8 from 46.7899 to 77.9832
-cyberfall:gold_tower far_18_leg around 936.6 1180.7 951.4 1180.7 951.4 1195.3 936.6 1195.3 from 0 to 8
-cyberfall:gold_tower far_18 around 930.5 1174.7 957.5 1174.7 957.5 1201.3 930.5 1201.3 from 8 to 63.5214
-cyberfall:metal_block far_19_leg around 1101.4 859.3 1114.6 859.3 1114.6 872.7 1101.4 872.7 from 0 to 8
-cyberfall:metal_block far_19 around 1096.0 853.8 1120.0 853.8 1120.0 878.2 1096.0 878.2 from 8 to 35.1914
-cyberfall:metal_block far_20 around 1095.5 893.1 1120.5 893.1 1120.5 926.9 1095.5 926.9 from 0 to 51.9809 front 0 cyberfall:street_shops front 1 cyberfall:street_shops front 2 cyberfall:street_shops front 3 cyberfall:street_shops
+cyberfall:desert_plate far_17 around 927.3 1128.9 960.7 1128.9 960.7 1159.1 927.3 1159.1 from 0 to 46.7899 front 0 cyberfall:street_shops front 1 cyberfall:street_shops front 2 cyberfall:street_shops front 3 cyberfall:street_shops
+cyberfall:desert_plate far_17_top around 933.1 1134.2 954.9 1134.2 954.9 1153.8 933.1 1153.8 from 46.7899 to 77.9832
+cyberfall:red_plate far_18_leg around 936.6 1180.7 951.4 1180.7 951.4 1195.3 936.6 1195.3 from 0 to 8
+cyberfall:red_plate far_18 around 930.5 1174.7 957.5 1174.7 957.5 1201.3 930.5 1201.3 from 8 to 63.5214
+cyberfall:desert_plate far_19_leg around 1101.4 859.3 1114.6 859.3 1114.6 872.7 1101.4 872.7 from 0 to 8
+cyberfall:desert_plate far_19 around 1096.0 853.8 1120.0 853.8 1120.0 878.2 1096.0 878.2 from 8 to 35.1914
+cyberfall:teal_plate far_20 around 1095.5 893.1 1120.5 893.1 1120.5 926.9 1095.5 926.9 from 0 to 51.9809 front 0 cyberfall:street_shops front 1 cyberfall:street_shops front 2 cyberfall:street_shops front 3 cyberfall:street_shops
 cyberfall:blue_tower far_21 around 1095.7 937.2 1120.3 937.2 1120.3 962.8 1095.7 962.8 from 0 to 68.6706 top 0.7
-cyberfall:gold_tower far_22_leg around 1099.8 1092.5 1116.2 1092.5 1116.2 1107.5 1099.8 1107.5 from 0 to 8
-cyberfall:gold_tower far_22 around 1099.1 1086.4 1116.9 1086.4 1122.9 1092.4 1122.9 1107.6 1116.9 1113.6 1099.1 1113.6 1093.1 1107.6 1093.1 1092.4 from 8 to 26.3479
-cyberfall:blue_tower far_23 around 1091.0 1128.7 1125.0 1128.7 1125.0 1159.3 1091.0 1159.3 from 0 to 22.3304
-cyberfall:blue_tower far_23_top around 1097.0 1134.1 1119.0 1134.1 1119.0 1153.9 1097.0 1153.9 from 22.3304 to 37.2173
-cyberfall:gold_tower far_24 around 1093.9 1175.8 1122.1 1175.8 1122.1 1200.2 1093.9 1200.2 from 0 to 51.8006
+cyberfall:black_plate far_22_leg around 1099.8 1092.5 1116.2 1092.5 1116.2 1107.5 1099.8 1107.5 from 0 to 8
+cyberfall:black_plate far_22 around 1099.1 1086.4 1116.9 1086.4 1122.9 1092.4 1122.9 1107.6 1116.9 1113.6 1099.1 1113.6 1093.1 1107.6 1093.1 1092.4 from 8 to 26.3479
+cyberfall:black_plate far_23 around 1091.0 1128.7 1125.0 1128.7 1125.0 1159.3 1091.0 1159.3 from 0 to 22.3304
+cyberfall:black_plate far_23_top around 1097.0 1134.1 1119.0 1134.1 1119.0 1153.9 1097.0 1153.9 from 22.3304 to 37.2173
+cyberfall:yellow_plate far_24 around 1093.9 1175.8 1122.1 1175.8 1122.1 1200.2 1093.9 1200.2 from 0 to 51.8006
 cut far_24_hole around 1102.4 1174.8 1113.6 1174.8 1113.6 1201.2 1102.4 1201.2 from 25.9003 to 38.8504
-cyberfall:blue_tower far_25 around 1136.9 853.1 1163.1 853.1 1163.1 878.9 1136.9 878.9 from 0 to 15.8575
-cyberfall:blue_tower far_25_top around 1141.5 857.6 1158.5 857.6 1158.5 874.4 1141.5 874.4 from 15.8575 to 26.4292
-cyberfall:metal_block far_26_leg around 1142.8 902.8 1157.2 902.8 1157.2 917.2 1142.8 917.2 from 0 to 8
-cyberfall:metal_block far_26 around 1137.0 896.8 1163.0 896.8 1163.0 923.2 1137.0 923.2 from 8 to 81.4008
-cyberfall:blue_tower far_27 around 1133.5 936.4 1166.5 936.4 1166.5 963.6 1133.5 963.6 from 0 to 31.7125
+cyberfall:black_plate far_25 around 1136.9 853.1 1163.1 853.1 1163.1 878.9 1136.9 878.9 from 0 to 15.8575
+cyberfall:black_plate far_25_top around 1141.5 857.6 1158.5 857.6 1158.5 874.4 1141.5 874.4 from 15.8575 to 26.4292
+cyberfall:clay_plate far_26_leg around 1142.8 902.8 1157.2 902.8 1157.2 917.2 1142.8 917.2 from 0 to 8
+cyberfall:clay_plate far_26 around 1137.0 896.8 1163.0 896.8 1163.0 923.2 1137.0 923.2 from 8 to 81.4008
+cyberfall:teal_plate far_27 around 1133.5 936.4 1166.5 936.4 1166.5 963.6 1133.5 963.6 from 0 to 31.7125
 cut far_27_hole around 1143.4 935.4 1156.6 935.4 1156.6 964.6 1143.4 964.6 from 15.8562 to 23.7844
 cyberfall:dark_tower far_28 around 1134.7 1084.0 1165.3 1084.0 1165.3 1116.0 1134.7 1116.0 from 0 to 73.1519
 cut far_28_hole around 1143.9 1083.0 1156.1 1083.0 1156.1 1117.0 1143.9 1117.0 from 36.576 to 54.864
-cyberfall:blue_tower far_29_leg around 1142.2 1134.8 1157.8 1134.8 1157.8 1153.2 1142.2 1153.2 from 0 to 8
-cyberfall:blue_tower far_29 around 1135.8 1127.4 1164.2 1127.4 1164.2 1160.6 1135.8 1160.6 from 8 to 61.7721
-cyberfall:teal_tower far_30 around 1134.7 1172.0 1165.3 1172.0 1165.3 1204.0 1134.7 1204.0 from 0 to 39.8428
-cyberfall:teal_tower far_30_top around 1140.1 1177.6 1159.9 1177.6 1159.9 1198.4 1140.1 1198.4 from 39.8428 to 66.4046
-cyberfall:dark_tower far_31 around 1178.0 850.0 1210.0 850.0 1210.0 882.0 1178.0 882.0 from 0 to 46.343
+cyberfall:red_plate far_29_leg around 1142.2 1134.8 1157.8 1134.8 1157.8 1153.2 1142.2 1153.2 from 0 to 8
+cyberfall:red_plate far_29 around 1135.8 1127.4 1164.2 1127.4 1164.2 1160.6 1135.8 1160.6 from 8 to 61.7721
+cyberfall:desert_plate far_30 around 1134.7 1172.0 1165.3 1172.0 1165.3 1204.0 1134.7 1204.0 from 0 to 39.8428
+cyberfall:desert_plate far_30_top around 1140.1 1177.6 1159.9 1177.6 1159.9 1198.4 1140.1 1198.4 from 39.8428 to 66.4046
+cyberfall:teal_plate far_31 around 1178.0 850.0 1210.0 850.0 1210.0 882.0 1178.0 882.0 from 0 to 46.343
 cut far_31_hole around 1187.6 849.0 1200.4 849.0 1200.4 883.0 1187.6 883.0 from 23.1715 to 34.7573
-cyberfall:blue_tower far_32 around 1177.7 896.6 1210.3 896.6 1210.3 923.4 1177.7 923.4 from 0 to 65.4388
-cyberfall:metal_block far_33 around 1181.4 933.2 1206.6 933.2 1206.6 966.8 1181.4 966.8 from 0 to 40.8207
-cyberfall:metal_block far_33_top around 1185.8 939.1 1202.2 939.1 1202.2 960.9 1185.8 960.9 from 40.8207 to 68.0345
-cyberfall:dark_tower far_34 around 1178.8 1085.2 1209.2 1085.2 1209.2 1114.8 1178.8 1114.8 from 0 to 43.9612
-cyberfall:dark_tower far_34_top around 1184.1 1090.4 1203.9 1090.4 1203.9 1109.6 1184.1 1109.6 from 43.9612 to 73.2686
-cyberfall:blue_tower far_35 around 1182.0 1127.4 1206.0 1127.4 1206.0 1160.6 1182.0 1160.6 from 0 to 24.8653
+cyberfall:black_plate far_32 around 1177.7 896.6 1210.3 896.6 1210.3 923.4 1177.7 923.4 from 0 to 65.4388
+cyberfall:black_plate far_33 around 1181.4 933.2 1206.6 933.2 1206.6 966.8 1181.4 966.8 from 0 to 40.8207
+cyberfall:black_plate far_33_top around 1185.8 939.1 1202.2 939.1 1202.2 960.9 1185.8 960.9 from 40.8207 to 68.0345
+cyberfall:black_plate far_34 around 1178.8 1085.2 1209.2 1085.2 1209.2 1114.8 1178.8 1114.8 from 0 to 43.9612
+cyberfall:black_plate far_34_top around 1184.1 1090.4 1203.9 1090.4 1203.9 1109.6 1184.1 1109.6 from 43.9612 to 73.2686
+cyberfall:yellow_plate far_35 around 1182.0 1127.4 1206.0 1127.4 1206.0 1160.6 1182.0 1160.6 from 0 to 24.8653
 cyberfall:blue_tower far_36 around 1178.2 1174.1 1209.8 1174.1 1209.8 1201.9 1178.2 1201.9 from 0 to 23.2045
 cyberfall:blue_tower far_36_top around 1183.7 1179.0 1204.3 1179.0 1204.3 1197.0 1183.7 1197.0 from 23.2045 to 38.6741
-cyberfall:teal_tower side_37 around 933.0 987.0 955.0 987.0 959.0 991.0 959.0 1009.0 955.0 1013.0 933.0 1013.0 929.0 1009.0 929.0 991.0 from 0 to 40
-cyberfall:gold_tower side_38 around 930.0 1037.0 958.0 1037.0 958.0 1067.0 930.0 1067.0 from 0 to 58
-cyberfall:metal_block side_39 around 1097.0 981.0 1119.0 981.0 1123.0 985.0 1123.0 1007.0 1119.0 1011.0 1097.0 1011.0 1093.0 1007.0 1093.0 985.0 from 0 to 66
-cyberfall:dark_tower side_40 around 1094.0 1039.0 1122.0 1039.0 1122.0 1065.0 1094.0 1065.0 from 0 to 36
-cyberfall:blue_tower side_41 around 1045.0 906.0 1067.0 906.0 1071.0 910.0 1071.0 930.0 1067.0 934.0 1045.0 934.0 1041.0 930.0 1041.0 910.0 from 0 to 72
-cyberfall:blue_tower side_42 around 1039.0 1113.0 1073.0 1113.0 1073.0 1143.0 1039.0 1143.0 from 0 to 88
+cyberfall:desert_plate side_37 around 933.0 987.0 955.0 987.0 959.0 991.0 959.0 1009.0 955.0 1013.0 933.0 1013.0 929.0 1009.0 929.0 991.0 from 0 to 40
+cyberfall:clay_plate side_38 around 930.0 1037.0 958.0 1037.0 958.0 1067.0 930.0 1067.0 from 0 to 58
+cyberfall:yellow_plate side_39 around 1097.0 981.0 1119.0 981.0 1123.0 985.0 1123.0 1007.0 1119.0 1011.0 1097.0 1011.0 1093.0 1007.0 1093.0 985.0 from 0 to 66
+cyberfall:black_plate side_40 around 1094.0 1039.0 1122.0 1039.0 1122.0 1065.0 1094.0 1065.0 from 0 to 36
+cyberfall:red_plate side_41 around 1045.0 906.0 1067.0 906.0 1071.0 910.0 1071.0 930.0 1067.0 934.0 1045.0 934.0 1041.0 930.0 1041.0 910.0 from 0 to 72
+cyberfall:desert_plate side_42 around 1039.0 1113.0 1073.0 1113.0 1073.0 1143.0 1039.0 1143.0 from 0 to 88
+cyberfall:light_ring_red lift_ring_1 along 1065 970.55 26 wall 180 1074.6 970.55 26 wall 135 1083.45 979.4 26 wall 90 1083.45 996.6 26 wall 45 1074.6 1005.45 26 wall 0 1055.4 1005.45 26 wall 315 1046.55 996.6 26 wall 270 1046.55 979.4 26 wall 225 1055.4 970.55 26 wall 180 1065 970.55 26 tall 4 shows cyberfall:board_slice
+cyberfall:light_ring_red lift_ring_2 along 1065 970.55 43 wall 180 1074.6 970.55 43 wall 135 1083.45 979.4 43 wall 90 1083.45 996.6 43 wall 45 1074.6 1005.45 43 wall 0 1055.4 1005.45 43 wall 315 1046.55 996.6 43 wall 270 1046.55 979.4 43 wall 225 1055.4 970.55 43 wall 180 1065 970.55 43 tall 4 shows cyberfall:board_helix
+cyberfall:light_ring_red lift_ring_3 along 1065 970.55 61 wall 180 1074.6 970.55 61 wall 135 1083.45 979.4 61 wall 90 1083.45 996.6 61 wall 45 1074.6 1005.45 61 wall 0 1055.4 1005.45 61 wall 315 1046.55 996.6 61 wall 270 1046.55 979.4 61 wall 225 1055.4 970.55 61 wall 180 1065 970.55 61 tall 5 shows cyberfall:board_saguaro
+cyberfall:light_ring_black side_37_ring along 944 985.55 35 wall 180 955.6 985.55 35 wall 135 960.45 990.4 35 wall 90 960.45 1009.6 35 wall 45 955.6 1014.45 35 wall 0 932.4 1014.45 35 wall 315 927.55 1009.6 35 wall 270 927.55 990.4 35 wall 225 932.4 985.55 35 wall 180 944 985.55 35 tall 4 shows cyberfall:board_mimir
+cyberfall:framed_board_yellow gate_board along 998 1006.3 40 wall 0 972 1006.3 40 tall 13 shows cyberfall:board_titan
+cyberfall:framed_board_red gate_board_east along 1002.3 979 27 wall 90 1002.3 1001 27 tall 10 shows cyberfall:board_slice
+cyberfall:tall_poster gate_poster along 1002.12 999 40 wall 90 1002.12 999 88 tall 8 shows cyberfall:poster_titan
+cyberfall:tall_poster stack_poster along 974 1045.88 9 wall 180 974 1045.88 31 tall 5.5 shows cyberfall:poster_helix
+cyberfall:framed_board_teal stack_board along 982 1052.7 52 wall 180 1001 1052.7 52 tall 9 shows cyberfall:board_helix
+cyberfall:framed_board_red stack_board_east along 1005.3 1055.5 47 wall 90 1005.3 1076.5 47 tall 13 shows cyberfall:board_slice
+cyberfall:tall_poster stack_poster_east along 1003.12 1072 9 wall 90 1003.12 1072 32 tall 7 shows cyberfall:poster_neon_spur
+cyberfall:running_board stack_words_east along 1003.1 1047.5 8.5 wall 90 1003.1 1067 8.5 tall 2 shows cyberfall:news_helix
+cyberfall:framed_board_yellow stack_board_south along 998 1078.3 20 wall 0 972 1078.3 20 tall 13 shows cyberfall:board_saguaro
+cyberfall:running_board skirt_words_west along 1046.9 1082 7.6 wall 270 1046.9 1046 7.6 tall 2.2 shows cyberfall:news_slice
+cyberfall:running_board gate_words along 1000 1006.1 13.5 wall 0 970 1006.1 13.5 tall 1.8 shows cyberfall:news_titan
+cyberfall:running_board skirt_words along 1049 1043.9 8 wall 180 1087 1043.9 8 tall 1.4 shows cyberfall:news_slice
+cyberfall:running_board stack_words along 980 1045.9 11 wall 180 1001 1045.9 11 tall 1.6 shows cyberfall:news_helix
+cyberfall:tall_poster side_39_poster along 1091.88 996 14 wall 270 1091.88 996 60 tall 9 shows cyberfall:poster_neon_spur
+cyberfall:framed_board_black side_40_board along 1092.7 1062 24 wall 270 1092.7 1042 24 tall 8 shows cyberfall:board_mirador
+cyberfall:framed_board_black side_37_board along 960.3 992 24 wall 90 960.3 1008 24 tall 7 shows cyberfall:board_asteroid_blues
+cyberfall:tall_poster side_38_poster along 959.12 1052 10 wall 90 959.12 1052 50 tall 8 shows cyberfall:poster_saguaro
+cyberfall:framed_board_red side_42_board along 1044 1111.7 34 wall 180 1068 1111.7 34 tall 11 shows cyberfall:board_neon_spur
+cyberfall:tall_poster side_41_poster along 1039.88 920 12 wall 270 1039.88 920 62 tall 9 shows cyberfall:poster_slice
 cyberfall:boulevard main_way through 760 1026 1300 1026
 cyberfall:avenue cross_way through 1026 760 1026 1300
 cyberfall:street north_way through 850 1084 1200 1084

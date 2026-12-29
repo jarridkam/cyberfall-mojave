@@ -4,7 +4,7 @@ void plan_stairs(part::stairs stairs, curve path)
     path.margin = 0;
 }
 
-void box_across(curve path, content::finish finish, float left, float right, float from, float to, float top, float bottom)
+void BoxAcross(curve path, content::finish finish, float left, float right, float from, float to, float top, float bottom)
 {
     profile block = path.profile(finish);
     float   start = path.position(from).y;
@@ -27,7 +27,7 @@ void build_stairs(part::stairs stairs, curve path)
     {
         float low  = path.position(index * going).y;
         float high = path.position((index + 1) * going).y;
-        box_across(path, stairs.step, -half, half, index * going, (index + 1) * going, math::maximum(low, high), math::minimum(low, high) - 0.3);
+        BoxAcross(path, stairs.step, -half, half, index * going, (index + 1) * going, math::maximum(low, high), math::minimum(low, high) - 0.3);
     }
     for (float side = -half; side <= half; side += stairs.width)
     {
@@ -42,7 +42,7 @@ void build_stairs(part::stairs stairs, curve path)
         for (float at = 0.2; at < path.length - 0.2; at += 1.6)
         {
             float foot = path.position(at).y;
-            box_across(path, stairs.metal, side - 0.03, side + 0.03, at, at + 0.06, foot + stairs.rail, foot - 0.1);
+            BoxAcross(path, stairs.metal, side - 0.03, side + 0.03, at, at + 0.06, foot + stairs.rail, foot - 0.1);
         }
     }
 }

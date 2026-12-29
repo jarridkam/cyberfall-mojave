@@ -29,7 +29,7 @@ void on_scene_opened()
     victim      = object();
 }
 
-void draw_crosshair(content::handling handling)
+void DrawCrosshair(content::handling handling)
 {
     float eased = player::aimed * player::aimed * (3 - 2 * player::aimed);
     float view  = player::view_angle / (1 + (handling.aim_zoom - 1) * eased);
@@ -51,7 +51,7 @@ void draw_crosshair(content::handling handling)
     }
 }
 
-void draw_marks()
+void DrawMarks()
 {
     float x = ui::width * 0.5;
     float y = ui::height * 0.5;
@@ -71,7 +71,7 @@ void draw_marks()
     }
 }
 
-void draw_ammunition(content::handling handling)
+void DrawAmmunition(content::handling handling)
 {
     part::weapon weapon = player.held.weapon;
     if (!weapon.exists)
@@ -82,7 +82,7 @@ void draw_ammunition(content::handling handling)
     {
         string rounds = (handling.magazine - weapon.spent) + " / " + player.items.count(weapon.ammunition);
         ui::font = "cyberfall:font_big";
-        glowing(ui::width * 0.98 - ui::text_width(rounds), ui::height * 0.965 - ui::line_height, rounds, weapon.spent >= handling.magazine ? pink : cactus);
+        Glowing(ui::width * 0.98 - ui::text_width(rounds), ui::height * 0.965 - ui::line_height, rounds, weapon.spent >= handling.magazine ? pink : cactus);
     }
     string worn = weapon.wear < 0.005 ? player.held.name.upper : player.held.name.upper + "  " + math::floor((1 - weapon.wear) * 100 + 0.5) + "%";
     ui::font = "cyberfall:font_page";
@@ -97,10 +97,10 @@ void on_update(float seconds)
     }
     mark_left   -= seconds;
     victim_left -= seconds;
-    draw_marks();
+    DrawMarks();
     if (player.hands.drawn && player.handling.exists && !player::vehicle.exists)
     {
-        draw_crosshair(player.handling);
-        draw_ammunition(player.handling);
+        DrawCrosshair(player.handling);
+        DrawAmmunition(player.handling);
     }
 }

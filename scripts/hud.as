@@ -72,7 +72,7 @@ void on_bounty_changed(content::faction faction, int64 change, int64 bounty)
     ui::notify(bounty == 0 ? faction.name + ": nothing against you any more" : (change > 0 ? "Wanted by " : "Still wanted by ") + faction.name + ": " + bounty + " " + trade::money.name);
 }
 
-void announce(content::location location, bool discovery)
+void Announce(content::location location, bool discovery)
 {
     if (is_discovery && announced.exists && announced != location && announced_for < 1)
     {
@@ -89,7 +89,7 @@ void on_location_discovered(content::location location)
 {
     if (location.name != "")
     {
-        announce(location, true);
+        Announce(location, true);
         sound::play("sound:discovered");
     }
 }
@@ -98,14 +98,14 @@ void on_location_entered(content::location location)
 {
     if (location.name != "" && location.kind.exists && location.kind.every_visit && !(announced.exists && is_discovery) && (location != named_last || since_named > quiet_after))
     {
-        announce(location, false);
+        Announce(location, false);
     }
 }
 
-void draw_announcement()
+void DrawAnnouncement()
 {
     float  shown  = math::minimum(math::minimum(announced_for / 0.6, (announcement - announced_for) / 1.2), 1);
-    float  u      = unit();
+    float  u      = Unit();
     float  middle = ui::width * 0.5;
     float  top    = ui::height * 0.2;
     ui::font = "cyberfall:font_name";
@@ -113,24 +113,24 @@ void draw_announcement()
     float  half  = ui::text_width(words) * 0.5 + u * 30;
     float  line  = top + ui::line_height + u * 6;
     ui::rounded(middle - half, top - u * 16, half * 2, ui::line_height + u * 32, 40, 40, ui::faded(0x00000068, shown));
-    glowing_centered(middle, top, words, ui::faded(pink, shown));
+    GlowingCentered(middle, top, words, ui::faded(pink, shown));
     ui::rectangle(middle - half * shown, line, half * shown - u * 10, 1.5, ui::faded(purple, shown * 0.8));
     ui::rectangle(middle + u * 10,       line, half * shown - u * 10, 1.5, ui::faded(purple, shown * 0.8));
     ui::picture("sunset_seal", middle - u * 7, line - u * 7, u * 14, u * 14, ui::faded(0xffffffff, shown));
     if (is_discovery)
     {
         ui::font = "cyberfall:font_page";
-        glowing_centered(middle, top - ui::line_height - u * 1.5, "YOU DISCOVERED", ui::faded(cactus, shown));
+        GlowingCentered(middle, top - ui::line_height - u * 1.5, "YOU DISCOVERED", ui::faded(cactus, shown));
     }
 }
 
-void bold(float y, string words, uint colour)
+void Bold(float y, string words, uint colour)
 {
     ui::text(ui::width * 0.5 - ui::text_width(words) * 0.5 + 2, y + 2, words, ui::faded(0x000000ff, float(colour & 255) / 255 * 0.8));
     ui::text(ui::width * 0.5 - ui::text_width(words) * 0.5, y, words, colour);
 }
 
-void draw_prompt()
+void DrawPrompt()
 {
     if (!player.hands.drawn && !player::vehicle.exists)
     {
@@ -142,56 +142,56 @@ void draw_prompt()
     }
     float y = ui::height * 0.74;
     ui::font = "cyberfall:font_mid";
-    bold(y, last_target.name.upper, last_target.is_private ? pink : aqua);
+    Bold(y, last_target.name.upper, last_target.is_private ? pink : aqua);
     for (uint index = 0; index < offer::count; index++)
     {
         y += ui::line_height * 1.15;
-        bold(y, (ui::key(offer::action(index)) + " " + offer::text(index)).upper, last_target.is_private ? pink : aqua);
+        Bold(y, (ui::key(offer::action(index)) + " " + offer::text(index)).upper, last_target.is_private ? pink : aqua);
     }
     if (player::is_watched)
     {
-        bold(y + ui::line_height * 1.15, "SOMEBODY IS WATCHING", pink_text_dim);
+        Bold(y + ui::line_height * 1.15, "SOMEBODY IS WATCHING", pink_text_dim);
     }
 }
 
-uint colour_of(string words)
+uint ColourOf(string words)
 {
     return words.contains("failed") || words.contains("Failed") || words.contains("Wanted") || words.contains("broke") || words.contains("Needs") ? pink : words.starts_with("+") || words.contains("ompleted") || words.starts_with("Done") || words.contains("is now") ? green : aqua;
 }
 
-void draw_notices()
+void DrawNotices()
 {
     ui::font = "cyberfall:font_page";
     float height = ui::line_height * 1.3;
     float y      = ui::height * 0.7 - height * ui::notice_count;
     for (uint index = 0; index < ui::notice_count; index++)
     {
-        bold(y, ui::notice(index).upper, ui::faded(colour_of(ui::notice(index)), float(math::clamped(ui::notice_seconds(index) / 0.5, 0, 1))));
+        Bold(y, ui::notice(index).upper, ui::faded(ColourOf(ui::notice(index)), float(math::clamped(ui::notice_seconds(index) / 0.5, 0, 1))));
         y += height;
     }
 }
 
-string entry_name(uint index)
+string EntryName(uint index)
 {
     return index == resume ? "CONTINUE" : index == save ? "SAVE" : index == load ? "LOAD" : index == settings ? "SETTINGS" : game::from_editor ? "BACK TO EDITOR" : "QUIT";
 }
 
-bool is_possible(uint index)
+bool IsPossible(uint index)
 {
     return index != load || game::has_save;
 }
 
-uint row_total()
+uint RowTotal()
 {
     return page == "" ? setting::page_count : setting::count(page);
 }
 
-string row_name(uint index)
+string RowName(uint index)
 {
     return page == "" ? setting::page(index).upper : setting::at(page, index).name.upper;
 }
 
-void change_row(uint index, int way)
+void ChangeRow(uint index, int way)
 {
     if (page != "")
     {
@@ -202,9 +202,9 @@ void change_row(uint index, int way)
     chosen = 0;
 }
 
-void choose_entry(uint index)
+void ChooseEntry(uint index)
 {
-    if (!is_possible(index))
+    if (!IsPossible(index))
     {
         return;
     }
@@ -240,7 +240,7 @@ void choose_entry(uint index)
     }
 }
 
-void answer_leaving(uint index)
+void AnswerLeaving(uint index)
 {
     asks_to_leave = false;
     if (index == 0)
@@ -249,17 +249,17 @@ void answer_leaving(uint index)
     }
 }
 
-uint next_entry(uint from, bool down)
+uint NextEntry(uint from, bool down)
 {
     do
     {
         from = (from + (down ? 1 : entries - 1)) % entries;
     }
-    while (!is_possible(from));
+    while (!IsPossible(from));
     return from;
 }
 
-void go_back()
+void GoBack()
 {
     if (shows_settings && page != "")
     {
@@ -276,52 +276,52 @@ void go_back()
     game::resume();
 }
 
-float list_left()
+float ListLeft()
 {
     return ui::width * 0.075;
 }
 
-float list_top()
+float ListTop()
 {
     return ui::height * 0.43;
 }
 
-float list_step()
+float ListStep()
 {
     ui::font = "cyberfall:font_menu";
     return ui::line_height * 1.45;
 }
 
-int pointed_row()
+int PointedRow()
 {
-    float row = (input::pointer_y - list_top()) / list_step() - (asks_to_leave ? 1.4 : 0);
-    return input::pointer_x < list_left() || input::pointer_x > list_left() + ui::width * 0.52 || row < 0 ? -1 : int(math::floor(row));
+    float row = (input::pointer_y - ListTop()) / ListStep() - (asks_to_leave ? 1.4 : 0);
+    return input::pointer_x < ListLeft() || input::pointer_x > ListLeft() + ui::width * 0.52 || row < 0 ? -1 : int(math::floor(row));
 }
 
-void click()
+void Click()
 {
-    int row = pointed_row();
+    int row = PointedRow();
     if (row < 0)
     {
         return;
     }
     if (asks_to_leave && row < 2)
     {
-        answer_leaving(uint(row));
+        AnswerLeaving(uint(row));
     }
-    else if (shows_settings && row < int(row_total()))
+    else if (shows_settings && row < int(RowTotal()))
     {
         chosen = uint(row);
-        change_row(chosen, input::pointer_x < list_left() + ui::width * 0.35 ? -1 : 1);
+        ChangeRow(chosen, input::pointer_x < ListLeft() + ui::width * 0.35 ? -1 : 1);
         sound::play("sound:tick");
     }
-    else if (shows_settings && row == int(row_total()))
+    else if (shows_settings && row == int(RowTotal()))
     {
-        go_back();
+        GoBack();
     }
     else if (!shows_settings && !asks_to_leave && row < int(entries))
     {
-        choose_entry(uint(row));
+        ChooseEntry(uint(row));
     }
 }
 
@@ -331,11 +331,11 @@ void on_pause_action(content::action action)
     bool sideways = action == "base:menu_left" || action == "base:menu_right";
     if (action == "base:menu_back")
     {
-        go_back();
+        GoBack();
     }
     else if (action == "base:menu_click")
     {
-        click();
+        Click();
     }
     else if (asks_to_leave && (down || sideways || action == "base:menu_up"))
     {
@@ -343,7 +343,7 @@ void on_pause_action(content::action action)
     }
     else if (asks_to_leave && action == "base:menu_select")
     {
-        answer_leaving(answer);
+        AnswerLeaving(answer);
     }
     else if (asks_to_leave)
     {
@@ -351,32 +351,32 @@ void on_pause_action(content::action action)
     }
     else if (shows_settings && (down || action == "base:menu_up"))
     {
-        chosen = (chosen + (down ? 1 : row_total())) % (row_total() + 1);
+        chosen = (chosen + (down ? 1 : RowTotal())) % (RowTotal() + 1);
         sound::play("sound:tick");
     }
-    else if (shows_settings && chosen == row_total() && action == "base:menu_select")
+    else if (shows_settings && chosen == RowTotal() && action == "base:menu_select")
     {
-        go_back();
+        GoBack();
     }
-    else if (shows_settings && chosen < row_total() && (sideways && page != "" || action == "base:menu_select"))
+    else if (shows_settings && chosen < RowTotal() && (sideways && page != "" || action == "base:menu_select"))
     {
-        change_row(chosen, action == "base:menu_left" ? -1 : 1);
+        ChangeRow(chosen, action == "base:menu_left" ? -1 : 1);
         sound::play("sound:tick");
     }
     else if (!shows_settings && (down || action == "base:menu_up"))
     {
-        entry = next_entry(entry, down);
+        entry = NextEntry(entry, down);
         sound::play("sound:tick");
     }
     else if (!shows_settings && action == "base:menu_select")
     {
-        choose_entry(entry);
+        ChooseEntry(entry);
     }
 }
 
-void draw_title(float x, float y)
+void DrawTitle(float x, float y)
 {
-    float  u     = unit();
+    float  u     = Unit();
     string words = "C Y B E R F A L L";
     ui::font = "cyberfall:font_title";
     float  width  = ui::text_width(words);
@@ -401,18 +401,18 @@ void draw_title(float x, float y)
     ui::picture("sunset_seal", middle - u * 13, line - u * 13, u * 26, u * 26);
 }
 
-void draw_entry(float y, string words, string beside, bool possible, bool live)
+void DrawEntry(float y, string words, string beside, bool possible, bool live)
 {
-    float u    = unit();
-    float x    = list_left();
-    float step = list_step();
+    float u    = Unit();
+    float x    = ListLeft();
+    float step = ListStep();
     float text = y + (step - ui::line_height) * 0.5;
     if (live)
     {
         ui::rectangle(x + u * 13, y + step * 0.12, ui::width * 0.3, step * 0.76, 0x14330f59);
         ui::rectangle(x + u * 13, y + step * 0.12, 2, step * 0.76, cactus);
-        chevrons(x, y + step * 0.3, u * 10, step * 0.4, true);
-        glowing(x + u * 16, text, words, cactus);
+        Chevrons(x, y + step * 0.3, u * 10, step * 0.4, true);
+        Glowing(x + u * 16, text, words, cactus);
     }
     else
     {
@@ -426,17 +426,17 @@ void draw_entry(float y, string words, string beside, bool possible, bool live)
     }
 }
 
-void draw_setting(uint index, float y, bool live)
+void DrawSetting(uint index, float y, bool live)
 {
-    draw_entry(y, row_name(index), "", true, live);
+    DrawEntry(y, RowName(index), "", true, live);
     if (page == "")
     {
         return;
     }
     content::setting shown = setting::at(page, index);
-    float u      = unit();
-    float step   = list_step();
-    float x      = list_left() + ui::width * 0.3;
+    float u      = Unit();
+    float step   = ListStep();
+    float x      = ListLeft() + ui::width * 0.3;
     float width  = ui::width * 0.24;
     float middle = y + step * 0.5;
     float tall   = step * 0.18;
@@ -449,26 +449,26 @@ void draw_setting(uint index, float y, bool live)
     ui::line(x + width, middle, x + width - u * 4, middle + tall, 2, arrow);
     for (uint light = 0; light < 12 && shown.on == ""; light++)
     {
-        ui::rectangle(x + u * 9 + light * piece, middle - tall, piece - u * 1.2, tall * 2, light < lights ? ui::faded(neon(light / 11.0), live ? 1 : 0.7) : ui::faded(purple_dim, 0.05));
+        ui::rectangle(x + u * 9 + light * piece, middle - tall, piece - u * 1.2, tall * 2, light < lights ? ui::faded(Neon(light / 11.0), live ? 1 : 0.7) : ui::faded(purple_dim, 0.05));
     }
     ui::font = "cyberfall:font_page";
-    text_right(x + width - u * 9, middle - ui::line_height * 0.5, setting::shown(shown).upper, live ? pink_pale : pink_text_dim);
+    TextRight(x + width - u * 9, middle - ui::line_height * 0.5, setting::shown(shown).upper, live ? pink_pale : pink_text_dim);
 }
 
-void draw_small_heading(string words)
+void DrawSmallHeading(string words)
 {
     ui::font = "cyberfall:font_page";
-    glowing(list_left(), list_top() - ui::line_height * 1.6, words, purple);
+    Glowing(ListLeft(), ListTop() - ui::line_height * 1.6, words, purple);
 }
 
-void draw_pause()
+void DrawPause()
 {
     float  bar  = ui::height * 0.075;
-    float  step = list_step();
-    float  top  = list_top();
-    string help = shows_settings ? keys_of("base:menu_up", "base:menu_down") + " SELECT   " + keys_of("base:menu_left", "base:menu_right") + " CHANGE   " + keys_of("base:menu_back") + " BACK"
-                                 : keys_of("base:menu_up", "base:menu_down") + " SELECT   " + keys_of("base:menu_select") + " CONFIRM   " + keys_of("base:menu_back") + (asks_to_leave ? " BACK" : " CONTINUE");
-    veil(0.35);
+    float  step = ListStep();
+    float  top  = ListTop();
+    string help = shows_settings ? KeysOf("base:menu_up", "base:menu_down") + " SELECT   " + KeysOf("base:menu_left", "base:menu_right") + " CHANGE   " + KeysOf("base:menu_back") + " BACK"
+                                 : KeysOf("base:menu_up", "base:menu_down") + " SELECT   " + KeysOf("base:menu_select") + " CONFIRM   " + KeysOf("base:menu_back") + (asks_to_leave ? " BACK" : " CONTINUE");
+    Veil(0.35);
     ui::picture("edge_shade", 0, 0, ui::width, ui::height);
     for (uint slice = 0; slice < 32; slice++)
     {
@@ -479,37 +479,37 @@ void draw_pause()
     ui::rectangle(0, ui::height - bar, ui::width, bar, 0x000000ff);
     ui::rectangle(0, bar, ui::width, 1, ui::faded(purple, 0.35));
     ui::rectangle(0, ui::height - bar - 1, ui::width, 1, ui::faded(purple, 0.35));
-    draw_title(list_left(), ui::height * 0.17);
+    DrawTitle(ListLeft(), ui::height * 0.17);
     if (shows_settings)
     {
-        draw_small_heading(page == "" ? "SETTINGS" : page.upper);
-        for (uint index = 0; index < row_total(); index++)
+        DrawSmallHeading(page == "" ? "SETTINGS" : page.upper);
+        for (uint index = 0; index < RowTotal(); index++)
         {
-            draw_setting(index, top + index * step, index == chosen);
+            DrawSetting(index, top + index * step, index == chosen);
         }
-        draw_entry(top + row_total() * step, "BACK", "", true, chosen == row_total());
+        DrawEntry(top + RowTotal() * step, "BACK", "", true, chosen == RowTotal());
     }
     else if (asks_to_leave)
     {
-        draw_small_heading("QUIT");
+        DrawSmallHeading("QUIT");
         ui::font = "cyberfall:font_menu";
-        ui::text(list_left() + unit() * 16, top, "LEAVE THE DESERT?", pink_pale);
-        draw_entry(top + step * 1.4, "YES", "", true, answer == 0);
-        draw_entry(top + step * 2.4, "NO", "", true, answer == 1);
+        ui::text(ListLeft() + Unit() * 16, top, "LEAVE THE DESERT?", pink_pale);
+        DrawEntry(top + step * 1.4, "YES", "", true, answer == 0);
+        DrawEntry(top + step * 2.4, "NO", "", true, answer == 1);
     }
     else
     {
         for (uint index = 0; index < entries; index++)
         {
-            draw_entry(top + index * step, entry_name(index), index == load && !game::has_save ? "NO SAVES" : "", is_possible(index), index == entry);
+            DrawEntry(top + index * step, EntryName(index), index == load && !game::has_save ? "NO SAVES" : "", IsPossible(index), index == entry);
         }
     }
     ui::font = "cyberfall:font_page";
-    ui::text(list_left(), ui::height - bar * 0.5 - ui::line_height * 0.5, world::scene.name.upper + "   DAY " + (world::day + 1), purple_dim);
-    text_right(ui::width - list_left(), ui::height - bar * 0.5 - ui::line_height * 0.5, help, pink_text_dim);
+    ui::text(ListLeft(), ui::height - bar * 0.5 - ui::line_height * 0.5, world::scene.name.upper + "   DAY " + (world::day + 1), purple_dim);
+    TextRight(ui::width - ListLeft(), ui::height - bar * 0.5 - ui::line_height * 0.5, help, pink_text_dim);
 }
 
-void follow_pointer()
+void FollowPointer()
 {
     if (input::pointer_x == last_x && input::pointer_y == last_y)
     {
@@ -517,7 +517,7 @@ void follow_pointer()
     }
     last_x = input::pointer_x;
     last_y = input::pointer_y;
-    int row = pointed_row();
+    int row = PointedRow();
     if (row < 0)
     {
         return;
@@ -526,11 +526,11 @@ void follow_pointer()
     {
         answer = uint(row);
     }
-    else if (shows_settings && row <= int(row_total()))
+    else if (shows_settings && row <= int(RowTotal()))
     {
         chosen = uint(row);
     }
-    else if (!shows_settings && !asks_to_leave && row < int(entries) && is_possible(uint(row)))
+    else if (!shows_settings && !asks_to_leave && row < int(entries) && IsPossible(uint(row)))
     {
         entry = uint(row);
     }
@@ -550,9 +550,9 @@ void on_update(float seconds)
     was_paused = input::is_paused;
     if (was_paused)
     {
-        follow_pointer();
-        draw_pause();
-        draw_notices();
+        FollowPointer();
+        DrawPause();
+        DrawNotices();
         return;
     }
     since_named += seconds;
@@ -565,12 +565,12 @@ void on_update(float seconds)
         }
         else if (!input::menu_open && !dialogue::is_active && !player.is_down)
         {
-            draw_announcement();
+            DrawAnnouncement();
         }
     }
     if (!player.is_down && !input::menu_open && !dialogue::is_active)
     {
-        draw_prompt();
+        DrawPrompt();
     }
-    draw_notices();
+    DrawNotices();
 }

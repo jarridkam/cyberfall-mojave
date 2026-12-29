@@ -12,7 +12,7 @@ float   edge_left  = 0;
 float   wedge_left = 0;
 vector3 blow_from;
 
-vector3 seen_from_player(vector3 way)
+vector3 SeenFromPlayer(vector3 way)
 {
     return way.level.length < 0.001 ? vector3(0, 0, 1) : math::heading(player.yaw - way.yaw);
 }
@@ -35,7 +35,7 @@ void on_scene_opened()
     wedge_left = 0;
 }
 
-void draw_edges(float strength)
+void DrawEdges(float strength)
 {
     for (int ring = 0; ring < 6; ring++)
     {
@@ -48,9 +48,9 @@ void draw_edges(float strength)
     }
 }
 
-void draw_wedge()
+void DrawWedge()
 {
-    vector3 way  = seen_from_player(blow_from - player.position);
+    vector3 way  = SeenFromPlayer(blow_from - player.position);
     uint    tint = ui::faded(0xd8402ce0, wedge_left / wedge_seconds);
     float   x    = ui::width * 0.5 + way.x * 90;
     float   y    = ui::height * 0.5 - way.z * 90;
@@ -58,31 +58,31 @@ void draw_wedge()
     ui::line(x, y, x + way.z * 26 - way.x * 8, y + way.x * 26 + way.z * 8, 6, tint);
 }
 
-double share_left()
+double ShareLeft()
 {
     return 1 - player.health.lost / (player.health.most + player.health.bonus);
 }
 
-void draw_health()
+void DrawHealth()
 {
-    float share = math::clamped(share_left(), 0, 1);
+    float share = math::clamped(ShareLeft(), 0, 1);
     float width = ui::width * 0.16;
     float tall  = ui::height * 0.012;
     float x     = ui::width * 0.02;
     float y     = ui::height * 0.95;
     ui::font = "cyberfall:font_page";
     ui::rectangle(x - 2, y - 2, width + 4, tall + 4, 0x0000008c);
-    ui::rectangle(x, y, width * share, tall, mixed(0xe61a33ff, 0x40f2ffff, share));
+    ui::rectangle(x, y, width * share, tall, Mixed(0xe61a33ff, 0x40f2ffff, share));
     ui::shadowed(x, y - ui::line_height - 4, ("LV " + player::level + "   HP " + math::round((player.health.most + player.health.bonus) * share) + "/" + math::round(player.health.most + player.health.bonus)), 0xccf2ffd9);
 }
 
-void draw_death()
+void DrawDeath()
 {
     ui::rectangle(0, 0, ui::width, ui::height, ui::faded(0x000000e0, player::down_seconds / rules.dark_seconds));
     if (player::down_seconds >= rules.dark_seconds)
     {
         ui::font = "cyberfall:font_title";
-        glowing_centered(ui::width * 0.5, ui::height * 0.36, "YOU DIED", 0xe61a33f2);
+        GlowingCentered(ui::width * 0.5, ui::height * 0.36, "YOU DIED", 0xe61a33f2);
         ui::font = "cyberfall:font_mid";
         ui::centered(ui::width * 0.5, ui::height * 0.55, ui::key("base:interact") + (game::has_save ? " LOAD THE LAST SAVE" : " START THIS PLACE AGAIN"), pink_pale);
     }
@@ -96,23 +96,23 @@ void on_update(float seconds)
     }
     if (player.is_down)
     {
-        draw_death();
+        DrawDeath();
         return;
     }
-    bar_left    = share_left() < 1 ? bar_seconds : bar_left - seconds;
+    bar_left    = ShareLeft() < 1 ? bar_seconds : bar_left - seconds;
     edge_left  -= seconds;
     wedge_left -= seconds;
-    float edges = math::maximum(edge_left > 0 ? edge_left / edge_seconds * (1.3 - share_left()) : 0, share_left() < faint_share ? 0.35 : 0);
+    float edges = math::maximum(edge_left > 0 ? edge_left / edge_seconds * (1.3 - ShareLeft()) : 0, ShareLeft() < faint_share ? 0.35 : 0);
     if (edges > 0)
     {
-        draw_edges(edges);
+        DrawEdges(edges);
     }
     if (wedge_left > 0)
     {
-        draw_wedge();
+        DrawWedge();
     }
     if (bar_left > 0 || (player.hands.exists && player.hands.drawn))
     {
-        draw_health();
+        DrawHealth();
     }
 }

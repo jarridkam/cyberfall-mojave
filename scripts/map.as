@@ -20,42 +20,42 @@ float   pointer_x = 0;
 float   pointer_y = 0;
 float   dragged   = 0;
 
-float box_width()
+float BoxWidth()
 {
     return ui::width - margin * 2;
 }
 
-float box_height()
+float BoxHeight()
 {
     return ui::height - head - foot;
 }
 
-float metres_per_pixel()
+float MetresPerPixel()
 {
-    return span / box_width();
+    return span / BoxWidth();
 }
 
-float across(vector3 place)
+float Across(vector3 place)
 {
-    return margin + box_width() * 0.5 + (place.x - middle.x) / metres_per_pixel();
+    return margin + BoxWidth() * 0.5 + (place.x - middle.x) / MetresPerPixel();
 }
 
-float down(vector3 place)
+float Down(vector3 place)
 {
-    return head + box_height() * 0.5 + (place.z - middle.z) / metres_per_pixel();
+    return head + BoxHeight() * 0.5 + (place.z - middle.z) / MetresPerPixel();
 }
 
-vector3 place_at(float x, float y)
+vector3 PlaceAt(float x, float y)
 {
-    return vector3(middle.x + (x - margin - box_width() * 0.5) * metres_per_pixel(), 0, middle.z + (y - head - box_height() * 0.5) * metres_per_pixel());
+    return vector3(middle.x + (x - margin - BoxWidth() * 0.5) * MetresPerPixel(), 0, middle.z + (y - head - BoxHeight() * 0.5) * MetresPerPixel());
 }
 
-void show_player()
+void ShowPlayer()
 {
     middle = map::player;
 }
 
-void set_map(bool open)
+void SetMap(bool open)
 {
     is_open          = open;
     is_held          = false;
@@ -63,42 +63,42 @@ void set_map(bool open)
     input::menu_open = open;
 }
 
-float pixels_to(map::mark mark)
+float PixelsTo(map::mark mark)
 {
-    return vector3(across(mark.position) - pointer_x, 0, down(mark.position) - pointer_y).length;
+    return vector3(Across(mark.position) - pointer_x, 0, Down(mark.position) - pointer_y).length;
 }
 
-void mark_place()
+void MarkPlace()
 {
     foreach (map::mark mark : map::marks)
     {
-        if (mark.is_waypoint && pixels_to(mark) < touch)
+        if (mark.is_waypoint && PixelsTo(mark) < touch)
         {
             map::clear_waypoint();
             return;
         }
     }
-    map::set_waypoint(place_at(pointer_x, pointer_y));
+    map::set_waypoint(PlaceAt(pointer_x, pointer_y));
 }
 
 void on_action_pressed(content::action action)
 {
     if (is_open && (action == "base:map" || action == "base:menu_back"))
     {
-        set_map(false);
+        SetMap(false);
     }
     else if (action == "base:map" && !input::menu_open && !dialogue::is_active && !player.is_down)
     {
-        set_map(true);
+        SetMap(true);
     }
-    else if (is_open && action == "base:menu_click" && is_in_box(input::pointer_x, input::pointer_y))
+    else if (is_open && action == "base:menu_click" && IsInBox(input::pointer_x, input::pointer_y))
     {
         is_held = true;
         dragged = 0;
     }
     else if (is_open && action == "base:menu_select")
     {
-        show_player();
+        ShowPlayer();
     }
 }
 
@@ -109,72 +109,72 @@ void on_action_released(content::action action)
         is_held = false;
         if (dragged < still)
         {
-            mark_place();
+            MarkPlace();
         }
     }
 }
 
-void move_view(float seconds)
+void MoveView(float seconds)
 {
-    float   slide = box_width() * metres_per_pixel() * slide_speed * seconds;
-    vector3 under = place_at(input::pointer_x, input::pointer_y);
+    float   slide = BoxWidth() * MetresPerPixel() * slide_speed * seconds;
+    vector3 under = PlaceAt(input::pointer_x, input::pointer_y);
     vector3 moved = vector3(input::pointer_x - pointer_x, 0, input::pointer_y - pointer_y);
     dragged  += moved.length;
     pointer_x = input::pointer_x;
     pointer_y = input::pointer_y;
     if (is_held && dragged >= still)
     {
-        middle -= moved * metres_per_pixel();
+        middle -= moved * MetresPerPixel();
     }
     if (input::wheel != 0)
     {
         span    = math::clamped(span * math::power(0.85, input::wheel), closest, math::maximum(map::size * 1.4, closest));
-        middle += (under - place_at(pointer_x, pointer_y));
+        middle += (under - PlaceAt(pointer_x, pointer_y));
     }
     middle += vector3((input::is_down("base:menu_right") ? slide : 0) - (input::is_down("base:menu_left") ? slide : 0), 0, (input::is_down("base:menu_down") ? slide : 0) - (input::is_down("base:menu_up") ? slide : 0));
     middle  = vector3(math::clamped(middle.x, 0, map::size), 0, math::clamped(middle.z, 0, map::size));
 }
 
-bool is_followed(map::mark mark)
+bool IsFollowed(map::mark mark)
 {
     return mark.is_quest || mark.is_waypoint;
 }
 
-bool is_in_box(float x, float y)
+bool IsInBox(float x, float y)
 {
-    return x >= margin && x <= margin + box_width() && y >= head && y <= head + box_height();
+    return x >= margin && x <= margin + BoxWidth() && y >= head && y <= head + BoxHeight();
 }
 
-void draw_label(float x, float y, string words, uint colour)
+void DrawLabel(float x, float y, string words, uint colour)
 {
     float width = ui::text_width(words) + 16;
-    float left  = math::clamped(x - width * 0.5, margin, margin + box_width() - width);
+    float left  = math::clamped(x - width * 0.5, margin, margin + BoxWidth() - width);
     ui::rounded(left, y, width, ui::line_height + 6, 4, 1, label);
     ui::text(left + 8, y + 3, words, colour);
 }
 
-void draw_area(map::mark mark)
+void DrawArea(map::mark mark)
 {
-    float x     = across(mark.position);
-    float y     = down(mark.position);
-    float reach = mark.radius / metres_per_pixel();
-    if (reach > touch && is_in_box(x - reach, y - reach) && is_in_box(x + reach, y + reach))
+    float x     = Across(mark.position);
+    float y     = Down(mark.position);
+    float reach = mark.radius / MetresPerPixel();
+    if (reach > touch && IsInBox(x - reach, y - reach) && IsInBox(x + reach, y + reach))
     {
         ui::rounded(x - reach, y - reach, reach * 2, reach * 2, reach, 1, ui::faded(pink, 0.14));
     }
 }
 
-void draw_mark(map::mark mark)
+void DrawMark(map::mark mark)
 {
-    float x      = across(mark.position);
-    float y      = down(mark.position);
-    float held_x = math::clamped(x, margin + touch, margin + box_width() - touch);
-    float held_y = math::clamped(y, head + touch, head + box_height() - touch);
+    float x      = Across(mark.position);
+    float y      = Down(mark.position);
+    float held_x = math::clamped(x, margin + touch, margin + BoxWidth() - touch);
+    float held_y = math::clamped(y, head + touch, head + BoxHeight() - touch);
     uint  colour = mark.is_waypoint ? cactus : mark.is_quest ? pink : ui::faded(sand, mark.is_discovered ? 1 : 0.5);
-    float size   = is_followed(mark) ? 30 : 26;
-    if (!is_in_box(x, y))
+    float size   = IsFollowed(mark) ? 30 : 26;
+    if (!IsInBox(x, y))
     {
-        if (is_followed(mark))
+        if (IsFollowed(mark))
         {
             ui::picture("map_arrow", held_x - 11, held_y - 11, 22, 22, colour, vector3(x - held_x, 0, y - held_y).yaw * -1 + 90);
         }
@@ -184,88 +184,88 @@ void draw_mark(map::mark mark)
     ui::picture(mark.icon, x - size * 0.5, y - (mark.is_waypoint ? size * 0.88 : size * 0.5), size, size, colour);
     if (mark.is_place && mark.is_discovered && mark.location.kind.exists && mark.location.kind.every_visit)
     {
-        draw_label(x, y + size * 0.5 + 2, mark.title.upper, sand);
+        DrawLabel(x, y + size * 0.5 + 2, mark.title.upper, sand);
     }
 }
 
-void draw_player()
+void DrawPlayer()
 {
-    float x = across(map::player);
-    float y = down(map::player);
-    if (is_in_box(x, y))
+    float x = Across(map::player);
+    float y = Down(map::player);
+    if (IsInBox(x, y))
     {
         ui::picture(map::player_icon, x - 15, y - 15, 32, 32, 0x000000c0, map::is_elsewhere ? 0 : map::heading);
         ui::picture(map::player_icon, x - 15, y - 15, 30, 30, 0xffffffff, map::is_elsewhere ? 0 : map::heading);
     }
 }
 
-void draw_pointed()
+void DrawPointed()
 {
     map::mark pointed;
     float     nearest = touch;
     foreach (map::mark mark : map::marks)
     {
-        if (pixels_to(mark) <= nearest)
+        if (PixelsTo(mark) <= nearest)
         {
-            nearest = pixels_to(mark);
+            nearest = PixelsTo(mark);
             pointed = mark;
         }
     }
-    if (pointed.is_place || is_followed(pointed) || pointed.is_note)
+    if (pointed.is_place || IsFollowed(pointed) || pointed.is_note)
     {
-        draw_label(pointer_x, pointer_y + 24, (pointed.is_waypoint ? "Your mark" : pointed.is_discovered ? pointed.title : "Undiscovered") + "   " + math::round(pointed.distance) + " m", pointed.is_waypoint ? cactus : is_followed(pointed) ? pink : sand);
+        DrawLabel(pointer_x, pointer_y + 24, (pointed.is_waypoint ? "Your mark" : pointed.is_discovered ? pointed.title : "Undiscovered") + "   " + math::round(pointed.distance) + " m", pointed.is_waypoint ? cactus : IsFollowed(pointed) ? pink : sand);
     }
 }
 
-void draw_scale()
+void DrawScale()
 {
     float metres = 10;
-    while (metres / metres_per_pixel() < 70)
+    while (metres / MetresPerPixel() < 70)
     {
-        metres *= metres / metres_per_pixel() * 2 >= 70 ? 2 : metres / metres_per_pixel() * 5 >= 70 ? 5 : 10;
+        metres *= metres / MetresPerPixel() * 2 >= 70 ? 2 : metres / MetresPerPixel() * 5 >= 70 ? 5 : 10;
     }
-    float length = metres / metres_per_pixel();
-    float left   = margin + box_width() - length - 20;
-    float bottom = head + box_height() - 18;
+    float length = metres / MetresPerPixel();
+    float left   = margin + BoxWidth() - length - 20;
+    float bottom = head + BoxHeight() - 18;
     ui::rounded(left - 12, bottom - ui::line_height - 10, length + 24, ui::line_height + 20, 4, 1, label);
     ui::text(left + (length - ui::text_width("" + math::round(metres) + " m")) * 0.5, bottom - ui::line_height - 5, "" + math::round(metres) + " m", sand);
     ui::rectangle(left, bottom, length, 2, pink);
 }
 
-void draw_map()
+void DrawMap()
 {
-    string help = "DRAG TO MOVE   WHEEL TO ZOOM   CLICK TO SET OR CLEAR YOUR MARK   " + keys_of("base:menu_select") + " FIND YOURSELF   " + keys_of("base:map") + " CLOSE";
+    string help = "DRAG TO MOVE   WHEEL TO ZOOM   CLICK TO SET OR CLEAR YOUR MARK   " + KeysOf("base:menu_select") + " FIND YOURSELF   " + KeysOf("base:map") + " CLOSE";
     ui::rectangle(0, 0, ui::width, ui::height, behind);
-    panel(margin - 14, head - 48, box_width() + 28, box_height() + 48 + foot - 6, 10);
-    glowing_centered(ui::width * 0.5, head - ui::line_height - 8, map::scene.name.upper, pink_text);
+    Panel(margin - 14, head - 48, BoxWidth() + 28, BoxHeight() + 48 + foot - 6, 10);
+    GlowingCentered(ui::width * 0.5, head - ui::line_height - 8, map::scene.name.upper, pink_text);
     if (quest::followed.exists)
     {
-        text_right(margin + box_width() - 8, head - ui::line_height - 8, quest::followed.name.upper, cactus);
+        TextRight(margin + BoxWidth() - 8, head - ui::line_height - 8, quest::followed.name.upper, cactus);
     }
-    map::draw(margin, head, box_width(), box_height(), middle, span);
+    map::draw(margin, head, BoxWidth(), BoxHeight(), middle, span);
     foreach (map::mark mark : map::marks)
     {
         if (mark.is_quest)
         {
-            draw_area(mark);
+            DrawArea(mark);
         }
     }
     foreach (map::mark mark : map::marks)
     {
-        draw_mark(mark);
+        DrawMark(mark);
     }
-    draw_player();
-    draw_scale();
-    draw_pointed();
+    DrawPlayer();
+    DrawScale();
+    DrawPointed();
     ui::font = "cyberfall:font_page";
-    ui::help((ui::width - ui::text_width(help)) * 0.5, head + box_height() + 14, help, pink_text_dim, cactus);
+    ui::help((ui::width - ui::text_width(help)) * 0.5, head + BoxHeight() + 14, help, pink_text_dim, cactus);
 }
 
 void on_update(float seconds)
 {
     if (is_open && player.is_down)
     {
-        set_map(false);
+        SetMap(false);
     }
     if (!is_open || input::is_paused)
     {
@@ -275,8 +275,8 @@ void on_update(float seconds)
     {
         is_placed = true;
         span      = math::minimum(span, math::maximum(map::size * 1.4, closest));
-        show_player();
+        ShowPlayer();
     }
-    move_view(seconds);
-    draw_map();
+    MoveView(seconds);
+    DrawMap();
 }

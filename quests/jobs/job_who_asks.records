@@ -1,0 +1,111 @@
+quest cyberfall:job_who_asks "Who Is Asking"
+    job             = true
+    copies          = 1
+    pay             = 40
+    pay_most        = 80
+    again           = 72
+    stays           = 36
+    hours           = 48
+    late            = "add_liking giver -10; fail_quest"
+    journal_start   = "Somebody is asking questions about [giver]. [witness] may know who."
+    journal_success = "[giver] has an answer. Whether it was the right one is another matter."
+    journal_failure = "[giver] never found out who was asking."
+
+    role giver
+        faction   = cyberfall:residents
+        condition = "liking >= -20"
+
+    role witness
+        faction = cyberfall:residents
+        nearest = 5
+
+    role snoop
+        faction = cyberfall:residents
+        nearest = 5
+
+    objective learn "Ask [witness] ([witness.work])"
+        target = "witness"
+        done   = "open face"
+
+    objective face "Talk to [snoop]"
+        waits  = true
+        target = "snoop"
+        done   = "open answer"
+
+    objective answer "Decide what [giver] gets to hear"
+        waits  = true
+        target = "giver"
+        done   = "succeed"
+
+    trigger accepted
+        effect = "start"
+
+    trigger refused
+        effect = "withdraw"
+
+    trigger pointed_out
+        effect = "complete learn"
+
+    trigger heard_out
+        effect = "complete face"
+
+    trigger bribed
+        effect = "give base:coin 70; mark snoop paid_player; complete face"
+
+    trigger named
+        effect = "mark snoop exposed; add_liking snoop -40; add_liking giver 15; complete answer"
+
+    trigger covered
+        effect = "mark giver lied_to; add_liking snoop 20; complete answer"
+
+    trigger brought_together
+        effect = "mark giver found_somebody; mark snoop found_somebody; add_liking snoop 30; add_liking giver 25; add_standing giver 2; complete answer"
+
+    topic offer
+        role      = giver
+        text      = "[You are jumpy today. | Who are you looking for? | Something behind me?]"
+        condition = "quest cyberfall:job_who_asks is unstarted"
+        line "[Somebody has been asking about me. Where I live, when I leave. | Two people told me the same thing today: there was somebody, and they knew my name. | They ask very politely. That is what I do not like.] [witness] was there when it happened, and will not talk to me about it. [pay] credits if you bring me a name."
+            choice "I will ask around."
+                trigger = accepted
+                line "Do not say that it is for me."
+            choice "Leave me out of it."
+                trigger = refused
+                line "That is what everybody says. That is how it works."
+
+    topic ask_witness
+        role       = witness
+        text       = "Somebody has been asking about [giver]."
+        importance = 10
+        condition  = "objective learn is open"
+        line "[People ask things. | You are the second one today. | And you are asking for whom?] It was [snoop]. [snoop.work], most days. I did not say that."
+            trigger = pointed_out
+
+    topic ask_snoop
+        role       = snoop
+        text       = "Why are you asking about [giver]?"
+        importance = 10
+        condition  = "objective face is open"
+        line "[I am not good at this, am I. | So it got around. | Not so loud.] We knew each other, a long time ago. I wanted to be sure before I said anything. It may be the wrong person."
+            choice "And if it is the right one?"
+                trigger = heard_out
+                line "Then I have been rude for twenty years. I would rather say that myself."
+            choice "What is it worth to you that I heard nothing?"
+                trigger = bribed
+                line "Seventy. That is what I have. You are a hard one."
+
+    topic tell
+        role       = giver
+        text       = "I know who it was."
+        importance = 10
+        condition  = "objective answer is open"
+        line "[Tell me. | Wait. Close the door. | Is it bad?]"
+            choice "It was [snoop]."
+                trigger = named
+                line "That name. All right. I will take care of it."
+            choice "Nobody. A mix-up."
+                trigger = covered
+                line "A mix-up. You looked at the floor when you said that."
+            choice "Somebody who missed you. Go and talk to [snoop]."
+                trigger = brought_together
+                line "Missed me. Nobody has said that in a long time. Is my shirt all right?"

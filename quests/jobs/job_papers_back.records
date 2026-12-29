@@ -1,0 +1,96 @@
+quest cyberfall:job_papers_back "The Papers of [giver]"
+    job             = true
+    copies          = 1
+    pay             = 70
+    pay_most        = 130
+    again           = 96
+    stays           = 48
+    hours           = 72
+    late            = "mark giver let_down; add_liking giver -10; fail_quest"
+    journal_start   = "[giver] signed something once and wants it back. It lies in a locker at Mirador."
+    journal_success = "The papers are out of that locker for good."
+    journal_failure = "[giver] stopped waiting for the papers."
+
+    role giver
+        faction   = cyberfall:residents
+        condition = "liking >= -20"
+
+    role clerk
+        among = "cyberfall:new_town/mirador_clerk"
+
+    role locker
+        kind   = "thing"
+        among  = "cyberfall:new_town/mirador/vault_1 cyberfall:new_town/mirador/vault_2 cyberfall:new_town/mirador/vault_4 cyberfall:new_town/mirador/vault_5"
+
+    role papers
+        kind    = "item"
+        among   = "cyberfall:job_papers"
+        held_by = "locker"
+
+    objective fetch "Get the papers of [giver] from Mirador"
+        target = "locker"
+        done   = "open hand_over"
+
+    objective hand_over "Decide who gets the papers"
+        waits  = true
+        target = "giver"
+
+    trigger accepted
+        effect = "start"
+
+    trigger refused
+        effect = "withdraw"
+
+    trigger taken
+        when   = "carrying papers"
+        effect = "complete fetch"
+
+    trigger returned
+        condition = "carrying papers"
+        effect    = "take papers; add_liking giver 25; add_standing giver 2; mark giver helped; complete hand_over; succeed"
+
+    trigger returned_free
+        condition = "carrying papers"
+        effect    = "take papers; add_liking giver 45; add_standing giver 4; mark giver owes_favour; complete hand_over; succeed"
+
+    trigger sold_out
+        condition = "carrying papers"
+        effect    = "take papers; give base:coin 220; mark giver betrayed; add_liking giver -60; add_standing giver -6; add_liking clerk 15; fail_quest"
+
+    topic offer
+        role      = giver
+        text      = "[You look worried. | Anything I can do? | Something wrong?]"
+        condition = "quest cyberfall:job_papers_back is unstarted"
+        line "[I put my name on something, years ago. They still have the paper. | There is a paper with my name on it, and I never read it. Nobody reads them. | It was one signature. I was twenty and I needed the room.] It is in a locker at Mirador. I have [pay] credits. I do not care how it gets out of there."
+            choice "I will get it."
+                trigger = accepted
+                line "Do not read it. Please."
+            choice "Not my kind of trouble."
+                trigger = refused
+                line "No. It never is."
+
+    topic given_back
+        role       = giver
+        text       = "I have your papers."
+        importance = 10
+        condition  = "objective hand_over is open and carrying papers"
+        line "[You did not read it? | That is it. That is the one. | It looked bigger, back then.]"
+            choice "Here. [pay] credits, as agreed."
+                trigger = returned
+                line "Worth it. Every one of them."
+            choice "Keep your money."
+                trigger = returned_free
+                line "I will not forget that. I mean it, I forget very little."
+            choice "Not yet."
+                line "Then why do you tell me?"
+
+    topic sell
+        role       = clerk
+        text       = "I found something that belongs to you."
+        condition  = "objective hand_over is open and carrying papers"
+        line "That was in a locked cabinet. We could talk about how you found it, or we could talk about 220 credits."
+            choice "Credits."
+                trigger = sold_out
+                line "A pleasure. I will let [giver] know that everything is in order."
+            choice "On second thought, no."
+                line "The offer stands. So does the camera."

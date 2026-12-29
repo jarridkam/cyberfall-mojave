@@ -1,0 +1,9 @@
+scene cyberfall:new_town
+cyberfall:hidden_box hidden_box_1 at 1236 884 yaw 20
+cyberfall:hidden_box hidden_box_2 at 1302 1048 yaw 75
+cyberfall:hidden_box hidden_box_3 at 1218 1246 yaw 140
+cyberfall:hidden_box hidden_box_4 at 972 1338 yaw 210
+cyberfall:hidden_box hidden_box_5 at 818 1262 yaw 300
+cyberfall:hidden_box hidden_box_6 at 742 1066 yaw 35
+cyberfall:hidden_box hidden_box_7 at 806 862 yaw 95
+cyberfall:hidden_box hidden_box_8 at 1072 744 yaw 160

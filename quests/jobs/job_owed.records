@@ -1,0 +1,95 @@
+quest cyberfall:job_owed "What [debtor] Owes"
+    job             = true
+    copies          = 2
+    pay             = 25
+    pay_most        = 45
+    again           = 48
+    stays           = 36
+    hours           = 48
+    late            = "add_liking giver -8; fail_quest"
+    journal_start   = "[debtor] owes [giver] 60 credits and has run out of excuses."
+    journal_success = "[giver] has the 60 credits."
+    journal_failure = "[giver] will not see those 60 credits again."
+
+    role giver
+        faction   = cyberfall:residents
+        condition = "liking >= -20"
+
+    role debtor
+        faction = cyberfall:residents
+        nearest = 5
+
+    objective ask "Ask [debtor] for the 60 credits"
+        target = "debtor"
+        done   = "open bring"
+
+    objective bring "Go back to [giver]"
+        waits  = true
+        target = "giver"
+
+    trigger accepted
+        effect = "start"
+
+    trigger refused
+        effect = "withdraw"
+
+    trigger paid
+        effect = "give base:coin 60; mark debtor paid_up; add_liking debtor -5; complete ask"
+
+    trigger scared
+        effect = "give base:coin 60; mark debtor threatened; add_liking debtor -35; complete ask"
+
+    trigger let_go
+        effect = "mark debtor let_off; add_liking debtor 30; complete ask"
+
+    trigger handed_over
+        condition = "money >= 60"
+        effect    = "take base:coin 60; add_liking giver 12; add_standing giver 1; complete bring; succeed"
+
+    trigger lied
+        effect = "add_liking giver -10; mark giver lied_to; fail_quest"
+
+    topic offer
+        role      = giver
+        text      = "[Do you need something done? | Got any work? | You are counting again.]"
+        condition = "quest cyberfall:job_owed is unstarted"
+        line "[Sixty credits, that is what [debtor] has of mine. It is not about the money. Fine. It is about the money. | I lent [debtor] sixty. That was three paydays ago. | [debtor] owes me sixty credits. I am too tired to run after them, and too poor not to.]"
+            choice "I will talk to [debtor]."
+                trigger = accepted
+                line "[debtor.work], most days. Bring the sixty and [pay] of my own money are yours."
+            choice "Let it go."
+                trigger = refused
+                line "Easy to say with full pockets."
+
+    topic demand
+        role       = debtor
+        text       = "You owe [giver] sixty credits."
+        importance = 10
+        condition  = "objective ask is open"
+        line "[I know what I owe. | Already? | I had it on Tuesday. I swear I had it on Tuesday.] If I pay today, I do not eat until Friday."
+            choice "Sixty. Now."
+                line "All right. All right. Count it, it is all there."
+                    trigger = paid
+            choice "[Streetwise 25] Do you know what happens to people who owe, in this part of town?"
+                check   = "skill cyberfall:streetwise >= 25"
+                trigger = scared
+                line "Take it. Take it and stay away from my door."
+                fail line "From you? I have been threatened by better. Sixty, and that is for [giver], not for you."
+                    trigger = paid
+            choice "Forget it. I will think of something."
+                trigger = let_go
+                line "You would do that? You do not even know me."
+
+    topic settle_up
+        role       = giver
+        text       = "About those sixty credits."
+        importance = 10
+        condition  = "objective bring is open"
+        line "[Do you have it? | Let me guess. Friday. | Well?]"
+            choice "Here. All sixty."
+                condition = "money >= 60"
+                trigger   = handed_over
+                line "Well, look at that. I had already buried it."
+            choice "There is nothing to get there."
+                trigger = lied
+                line "Strange. I saw [debtor] buy a round last night. But thank you for trying."

@@ -1,0 +1,96 @@
+quest cyberfall:job_message "Word for Word"
+    job             = true
+    copies          = 2
+    pay             = 15
+    pay_most        = 35
+    again           = 36
+    stays           = 24
+    hours           = 24
+    late            = "add_liking giver -5; fail_quest"
+    journal_start   = "[giver] wants [neighbour] to hear something, word for word."
+    journal_success = "[neighbour] has heard it."
+    journal_failure = "[neighbour] never heard what [giver] had to say."
+
+    role giver
+        faction   = cyberfall:residents
+        condition = "liking >= -30"
+
+    role neighbour
+        faction = cyberfall:residents
+        nearest = 5
+
+    objective say_it "Speak to [neighbour] ([neighbour.work])"
+        target = "neighbour"
+        done   = "open answer"
+
+    objective answer "Tell [giver] how it went"
+        waits  = true
+        target = "giver"
+        done   = "succeed"
+
+    trigger accepted
+        effect = "start"
+
+    trigger refused
+        effect = "withdraw"
+
+    trigger word_for_word
+        effect = "add_liking neighbour -12; mark neighbour insulted; complete say_it"
+
+    trigger softened
+        effect = "add_liking neighbour 8; mark neighbour made_peace; complete say_it"
+
+    trigger told_on
+        effect = "add_liking neighbour 12; add_liking giver -15; mark giver told_on; complete say_it"
+
+    trigger reported
+        effect = "add_liking giver 8; complete answer"
+
+    trigger reported_truth
+        effect = "add_liking giver -4; mark giver knows_truth; complete answer"
+
+    topic offer
+        role      = giver
+        text      = "[You are in a mood. | Who has done it this time? | Out with it.]"
+        condition = "quest cyberfall:job_message is unstarted"
+        line "[neighbour]. [Every single night. | Smiled at me. In that way. | Owes me an apology since spring and says good morning like nothing was.] I want somebody to say it to their face: you are the reason people move away. Exactly like that. [pay] credits."
+            choice "I will tell them."
+                trigger = accepted
+                line "Word for word. I will know if you did not."
+            choice "Tell them yourself."
+                trigger = refused
+                line "If I go myself it does not end with words."
+
+    topic deliver
+        role       = neighbour
+        text       = "I have a message from [giver]."
+        importance = 10
+        condition  = "objective say_it is open"
+        line "[Do you. | This should be good. | From that one? Go on.]"
+            choice "You are the reason people move away."
+                trigger = word_for_word
+                line "And they needed to send somebody for that. Get out of my sight."
+            choice "[Streetwise 20] They miss the way it used to be. They will not say it like that, but they do."
+                check   = "skill cyberfall:streetwise >= 20"
+                trigger = softened
+                line "Huh. We did have some good evenings. Tell them the door is open."
+                fail line "That does not sound like [giver] at all. What did they really say?"
+                    choice "That you are the reason people move away."
+                        trigger = word_for_word
+                        line "There it is."
+            choice "They pay people to insult you. I thought you should know."
+                trigger = told_on
+                line "Pays for it! That is the saddest thing I have heard all week. Thank you."
+
+    topic report
+        role       = giver
+        text       = "I have spoken to [neighbour]."
+        importance = 10
+        condition  = "objective answer is open"
+        line "And? What kind of face?"
+            choice "The one you hoped for."
+                trigger = reported
+                line "Good. Good. I thought I would feel better."
+            choice "I did not say it the way you wanted."
+                trigger = reported_truth
+                line "Then what am I paying for? Here. Take it and go."

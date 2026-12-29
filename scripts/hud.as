@@ -48,14 +48,14 @@ void on_aimed(object target)
 
 void on_quest_changed(content::quest quest, quest::progress progress)
 {
-    ui::notify((progress == quest::progress::active ? "Quest started: " : progress == quest::progress::succeeded ? "Quest completed: " : "Quest failed: ") + quest.name);
+    ui::notify((progress == quest::progress::active ? "Quest started: " : progress == quest::progress::succeeded ? "Quest completed: " : "Quest failed: ") + quest::title(quest));
 }
 
 void on_objective_changed(content::objective objective, quest::progress progress)
 {
-    if (progress != quest::progress::unstarted && objective.text != "")
+    if (progress != quest::progress::unstarted && quest::words(objective) != "")
     {
-        ui::notify((progress == quest::progress::active ? "New objective: " : progress == quest::progress::succeeded ? "Done: " : "Failed: ") + objective.text);
+        ui::notify((progress == quest::progress::active ? "New objective: " : progress == quest::progress::succeeded ? "Done: " : "Failed: ") + quest::words(objective));
     }
 }
 

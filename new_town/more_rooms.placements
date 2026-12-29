@@ -1126,7 +1126,7 @@ inside cyberfall:new_town/clinic anew
         cyberfall:desk_monitor at -1.90 7.42 yaw 180 above 0.74
         cyberfall:tower_computer at -2.65 7.38 yaw 180 above 0.74
         cyberfall:motel_basin at -7.38 3.20 yaw 90
-        cyberfall:staff_lockers at -7.50 4.60 yaw 90
+        cyberfall:staff_lockers ward_locker at -7.50 4.60 yaw 90
         cyberfall:staff_lockers safe at -7.50 5.34 yaw 90 lock.level 35 lock.locked true
         cyberfall:motel_dresser at -2.40 1.50 yaw 0
         cyberfall:bar_poster at -0.6 1.21 yaw 0 above 1.55
@@ -1157,8 +1157,8 @@ inside cyberfall:new_town/clinic anew
         cyberfall:store_rack at -7.52 -2.60 yaw 90
         cyberfall:store_rack at -7.52 -1.70 yaw 90
         cyberfall:store_rack at -7.52 -0.80 yaw 90
-        cyberfall:staff_lockers at -3.62 -5.60 yaw 270
-        cyberfall:staff_lockers at -3.62 -4.86 yaw 270
+        cyberfall:staff_lockers back_locker_1 at -3.62 -5.60 yaw 270
+        cyberfall:staff_lockers back_locker_2 at -3.62 -4.86 yaw 270
         cyberfall:blue_crate at -3.75 0.60 yaw 6
         cyberfall:office_lamp at -5.4 -1.2 above 4.07
         cyberfall:office_lamp at -5.4 -5.6 above 4.07

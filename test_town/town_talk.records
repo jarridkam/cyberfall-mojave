@@ -16,19 +16,23 @@ patch cyberfall:walker_woman
 
 patch cyberfall:tailor
     talk
-        job = "tailor"
+        job   = "tailor"
+        names = cyberfall:men
 
 patch cyberfall:gun_dealer
     talk
-        job = "gun dealer"
+        job   = "gun dealer"
+        names = cyberfall:men
 
 patch cyberfall:shopkeeper_woman
     talk
-        job = "shopkeeper"
+        job   = "shopkeeper"
+        names = cyberfall:women
 
 patch cyberfall:fence
     talk
-        job = "pawnbroker"
+        job   = "pawnbroker"
+        names = cyberfall:men
 
 patch cyberfall:officer
     talk

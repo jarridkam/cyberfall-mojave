@@ -1,0 +1,112 @@
+quest cyberfall:job_hidden_box "Out Past [landmark]"
+    job             = true
+    copies          = 1
+    pay             = 60
+    pay_most        = 110
+    again           = 72
+    stays           = 48
+    hours           = 96
+    late            = "add_liking giver -10; fail_quest"
+    journal_start   = "[giver] left a box outside town: [cache.metres] metres [cache.direction] of [landmark]."
+    journal_success = "[giver] has the bundle back."
+    journal_failure = "[giver] no longer talks about the box."
+
+    role giver
+        faction   = cyberfall:residents
+        condition = "liking >= -10"
+
+    role landmark
+        kind  = "place"
+        among = "cyberfall:new_water cyberfall:new_power cyberfall:new_motel cyberfall:new_copper cyberfall:new_clinic"
+
+    role cache
+        kind    = "thing"
+        among   = "cyberfall:hidden_box"
+        nearest = 60
+        from    = "landmark"
+
+    role bundle
+        kind    = "item"
+        among   = "cyberfall:job_keepsake"
+        held_by = "cache"
+
+    role gift_a
+        kind  = "item"
+        among = "base:spare_parts cyberfall:job_medicine base:lockpick"
+
+    role gift_b
+        kind  = "item"
+        among = "cyberfall:standing_bottle cyberfall:soda_can base:bandage"
+
+    role gift_c
+        kind  = "item"
+        among = "cyberfall:agave_machete cyberfall:pit_viper cyberfall:fire_axe"
+
+    objective find "Find the box: [cache.metres] metres [cache.direction] of [landmark]"
+        target = "none"
+        done   = "open bring"
+
+    objective bring "Bring the bundle to [giver], or keep it"
+        waits  = true
+        target = "giver"
+
+    trigger accepted
+        effect = "start"
+
+    trigger refused
+        effect = "withdraw"
+
+    trigger found
+        when   = "carrying bundle"
+        effect = "complete find"
+
+    trigger back
+        condition = "carrying bundle"
+        effect    = "take bundle; add_liking giver 20; add_standing giver 2; mark giver trusts_player; complete bring"
+
+    trigger choose_a
+        effect = "give gift_a; succeed"
+
+    trigger choose_b
+        effect = "give gift_b 3; succeed"
+
+    trigger choose_c
+        effect = "give gift_c; succeed"
+
+    trigger kept
+        effect = "mark giver robbed; add_liking giver -30; fail_quest"
+
+    topic offer
+        role      = giver
+        text      = "[You keep looking out there. | Did you lose something? | What is out past [landmark]?]"
+        condition = "quest cyberfall:job_hidden_box is unstarted"
+        line "[I left something outside once. In a hurry. | There was a time when it was better to have nothing in the house. | I buried a box. Not deep. I am not as quick as I was.] From [landmark], [cache.direction], about [cache.metres] steps, if your steps are a metre. I cannot be seen going there. [pay] credits, and something on top."
+            choice "I will look for it."
+                trigger = accepted
+                line "There is no mark. If there was a mark it would be gone."
+            choice "Go yourself."
+                trigger = refused
+                line "I would, if I could be sure that nobody comes along."
+
+    topic return_it
+        role       = giver
+        text       = "I found your box."
+        importance = 10
+        condition  = "objective bring is open"
+        line "[Was it wet? | All of it? | You found it. I had started to think I dreamed it.]"
+            choice "It is all here."
+                condition = "carrying bundle"
+                trigger   = back
+                line "You did not ask what it is. I like that. Take one of these, I have no use for them."
+                    choice "The [gift_a]."
+                        trigger = choose_a
+                        line "[It is yours. | Good choice. I never learned how to use it.]"
+                    choice "[gift_b], three of them."
+                        trigger = choose_b
+                        line "Take them. They were only standing there."
+                    choice "The [gift_c]."
+                        trigger = choose_c
+                        line "I hoped you would leave that one. No, no. Take it."
+            choice "It was empty."
+                trigger = kept
+                line "Empty. [Then somebody was there before you. Or nobody was. | I see. | You are not even good at that.]"

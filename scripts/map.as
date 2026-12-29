@@ -240,7 +240,7 @@ void DrawMap()
     GlowingCentered(ui::width * 0.5, head - ui::line_height - 8, map::scene.name.upper, pink_text);
     if (quest::followed.exists)
     {
-        TextRight(margin + BoxWidth() - 8, head - ui::line_height - 8, quest::followed.name.upper, cactus);
+        TextRight(margin + BoxWidth() - 8, head - ui::line_height - 8, quest::title(quest::followed).upper, cactus);
     }
     map::draw(margin, head, BoxWidth(), BoxHeight(), middle, span);
     foreach (map::mark mark : map::marks)

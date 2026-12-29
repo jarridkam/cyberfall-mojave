@@ -1,0 +1,99 @@
+quest cyberfall:job_medicine_run "Before the Night Is Over"
+    job             = true
+    copies          = 1
+    pay             = 20
+    pay_most        = 50
+    again           = 72
+    stays           = 12
+    hours           = 14
+    late            = "mark patient got_worse; mark giver let_down; add_liking giver -25; add_liking patient -25; add_standing giver -3; fail_quest"
+    journal_start   = "[patient] is worse than anybody says, and the clinic wants money first."
+    journal_success = "[patient] will get through it."
+    journal_failure = "It took too long. [patient] is worse, and everybody in the house knows who had promised to help."
+
+    role giver
+        faction   = cyberfall:residents
+        condition = "liking >= -30"
+
+    role patient
+        faction = cyberfall:residents
+        nearest = 3
+
+    role nurse
+        among = "cyberfall:new_town/nurse_1"
+
+    role locker
+        kind   = "thing"
+        among  = "cyberfall:new_town/clinic/ward_locker cyberfall:new_town/clinic/back_locker_1 cyberfall:new_town/clinic/back_locker_2"
+
+    role dose
+        kind    = "item"
+        among   = "cyberfall:job_medicine"
+        held_by = "locker"
+
+    objective fetch "Get medicine for [patient]"
+        target = "nurse"
+        done   = "open bring"
+
+    objective bring "Bring it to [patient] within [hours_left] hours"
+        waits  = true
+        target = "patient"
+
+    trigger accepted
+        effect = "start"
+
+    trigger refused
+        effect = "withdraw; add_liking giver -5"
+
+    trigger taken
+        when   = "carrying dose"
+        effect = "complete fetch"
+
+    trigger bought
+        condition = "money >= 90"
+        effect    = "take base:coin 90; give dose; complete fetch"
+
+    trigger talked_out
+        effect = "give dose; mark nurse took_a_risk; complete fetch"
+
+    trigger delivered
+        condition = "carrying dose"
+        effect    = "take dose; mark patient saved; add_liking patient 35; add_liking giver 25; add_standing giver 4; complete bring; succeed"
+
+    topic offer
+        role      = giver
+        text      = "[What happened? | You look like you have not slept. | Who is ill?]"
+        condition = "quest cyberfall:job_medicine_run is unstarted"
+        line "[patient]. [Started with a cough. It is not a cough any more. | Burning up since yesterday and still says it is nothing. | Will not go to the clinic. Cannot pay the clinic.] It has to be tonight. I can give you [pay] credits. I know that is nothing."
+            choice "I will find some."
+                trigger = accepted
+                line "The clinic has it. They always have it. That is what makes me so angry."
+            choice "I cannot help."
+                trigger = refused
+                line "No. Go on, then."
+
+    topic ask_nurse
+        role       = nurse
+        text       = "[patient] needs medicine tonight."
+        importance = 10
+        condition  = "objective fetch is open"
+        line "I know. I saw the name on the list, and I saw what was crossed out. It is ninety credits, and it is not me who says so."
+            choice "Here are ninety."
+                condition = "money >= 90"
+                trigger   = bought
+                line "Twice a day, with water. And go now."
+            choice "[Medical 25] Then write down that one was broken."
+                check   = "skill cyberfall:medical >= 25"
+                trigger = talked_out
+                line "They do break. They break about once a month. Take it."
+                fail line "Do you know how often I hear that? They count the glass."
+            choice "I will find another way."
+                line "I did not hear that. The lockers are in the back, and I did not say that either."
+
+    topic help
+        role       = patient
+        text       = "This is for you."
+        importance = 10
+        condition  = "objective bring is open and carrying dose"
+        line "[Who told you? | I said it was nothing. | You came all the way over for that?] Thank you. Sit a moment. Nobody sits."
+            trigger = delivered

@@ -1,0 +1,48 @@
+patch base:jobs
+    offers = 6
+    every  = 3
+
+record cyberfall:job_papers prototype
+    name          = "Signed Papers"
+    mesh          = "old_papers"
+    layer         = 1
+    scatter       = 0
+    collision     = "none"
+    draw_distance = 4
+
+    item
+        value  = 4
+        weight = 0.2
+
+record cyberfall:job_medicine prototype
+    name          = "Clinic Medicine"
+    mesh          = "bandage"
+    layer         = 1
+    scatter       = 0
+    collision     = "none"
+    draw_distance = 4
+
+    item
+        value  = 45
+        weight = 0.2
+
+record cyberfall:job_keepsake prototype
+    name          = "Wrapped Bundle"
+    mesh          = "old_papers"
+    layer         = 1
+    scatter       = 0
+    collision     = "none"
+    draw_distance = 4
+
+    item
+        value  = 160
+        weight = 1
+
+record cyberfall:hidden_box prototype
+    name      = "Hidden Box"
+    mesh      = "ammo_box"
+    layer     = 1
+    scatter   = 0
+    collision = "box"
+
+    container

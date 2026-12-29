@@ -675,9 +675,9 @@ void DrawObjectives(content::quest quest, float x, float y, float width, float b
         content::objective objective = quest::objective(quest, index);
         quest::progress    progress  = quest::progress_of(objective);
         content::group     group     = quest::heading(objective);
-        string             words     = objective.text + (objective.optional ? " (optional)" : "");
+        string             words     = quest::words(objective) + (objective.optional ? " (optional)" : "");
         float              indent    = size + Unit() * 5;
-        if (progress == quest::progress::unstarted || objective.text == "")
+        if (progress == quest::progress::unstarted || quest::words(objective) == "")
         {
             continue;
         }
@@ -715,14 +715,14 @@ void DrawQuests(float x, float y, float width, float height)
     {
         content::quest  shown    = quest::known(index);
         quest::progress progress = quest::progress_of(shown);
-        if (ListRow(x, top, column, shown.name.upper, shown == quest::followed ? "FOLLOWED" : progress == quest::progress::succeeded ? "DONE" : progress == quest::progress::failed ? "FAILED" : "", index == quest_at, progress == quest::progress::active ? pink_pale : pink_text_dim))
+        if (ListRow(x, top, column, quest::title(shown).upper, shown == quest::followed ? "FOLLOWED" : progress == quest::progress::succeeded ? "DONE" : progress == quest::progress::failed ? "FAILED" : "", index == quest_at, progress == quest::progress::active ? pink_pale : pink_text_dim))
         {
             quest_at = index;
         }
         top += RowHeight();
     }
     content::quest shown = quest::known(quest_at);
-    top = Heading(other, y, wide, shown.name);
+    top = Heading(other, y, wide, quest::title(shown));
     if (quest::story(shown) != "")
     {
         top = Note(other, top, wide, quest::story(shown)) + u * 6;

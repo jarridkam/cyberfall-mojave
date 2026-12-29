@@ -1,9 +1,9 @@
 quest cyberfall:job_who_asks "Who Is Asking"
     job             = true
-    copies          = 1
+    copies          = 2
     pay             = 40
     pay_most        = 80
-    again           = 72
+    again           = 24
     stays           = 36
     hours           = 48
     late            = "add_liking giver -10; fail_quest"
@@ -14,14 +14,18 @@ quest cyberfall:job_who_asks "Who Is Asking"
     role giver
         faction   = cyberfall:residents
         condition = "liking >= -20"
+        wants     = "fear"
+        likelier  = "secretive 0.5; watchful 0.4; passing 0.4"
 
     role witness
-        faction = cyberfall:residents
-        nearest = 5
+        faction  = cyberfall:residents
+        nearest  = 5
+        likelier = "overhears 0.7; watchful 0.5; known 0.4"
 
     role snoop
-        faction = cyberfall:residents
-        nearest = 5
+        faction  = cyberfall:residents
+        nearest  = 5
+        likelier = "alone 0.4; letters 0.5; loyal 0.4; secretive 0.3"
 
     objective learn "Ask [witness] ([witness.work])"
         target = "witness"
@@ -50,16 +54,16 @@ quest cyberfall:job_who_asks "Who Is Asking"
         effect = "complete face"
 
     trigger bribed
-        effect = "give base:coin 70; mark snoop paid_player; complete face"
+        effect = "give base:coin 70; mark snoop paid_player; add_drive money_worry 0.4 to snoop; complete face"
 
     trigger named
-        effect = "mark snoop exposed; add_liking snoop -40; add_liking giver 15; complete answer"
+        effect = "mark snoop exposed; add_drive fear 0.4 to snoop; add_liking snoop -40; add_liking giver 15; complete answer"
 
     trigger covered
         effect = "mark giver lied_to; add_liking snoop 20; complete answer"
 
     trigger brought_together
-        effect = "mark giver found_somebody; mark snoop found_somebody; add_liking snoop 30; add_liking giver 25; add_standing giver 2; complete answer"
+        effect = "mark giver found_somebody; mark snoop found_somebody; settle loneliness of snoop; settle loneliness of giver; add_liking snoop 30; add_liking giver 25; add_standing giver 2; complete answer"
 
     topic offer
         role      = giver

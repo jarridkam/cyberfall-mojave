@@ -1,0 +1,187 @@
+patch cyberfall:town_barkeep
+    life
+        plan  = cyberfall:town_life
+        age   = 54
+        shows = "machine_part"
+        fixed = "barkeep"
+        stays = true
+
+patch cyberfall:town_matt
+    life
+        plan  = cyberfall:town_life
+        age   = 47
+        fixed = "barkeep"
+        stays = true
+
+patch cyberfall:town_cactus_keeper
+    life
+        plan  = cyberfall:town_life
+        age   = 63
+        shows = "machine_part"
+        fixed = "barkeep"
+        stays = true
+
+patch cyberfall:town_spur_keeper
+    life
+        plan  = cyberfall:town_life
+        age   = 41
+        fixed = "barkeep"
+        stays = true
+
+patch cyberfall:town_innkeeper
+    life
+        plan  = cyberfall:town_life
+        age   = 60
+        fixed = "rents_beds"
+        stays = true
+
+patch cyberfall:town_motel_clerk
+    life
+        plan  = cyberfall:town_life
+        age   = 31
+        shows = "machine_part"
+        fixed = "rents_beds"
+        stays = true
+
+patch cyberfall:shopkeeper_woman
+    life
+        plan  = cyberfall:town_life
+        age   = 54
+        shows = "machine_part"
+        fixed = "counter"
+        stays = true
+
+patch cyberfall:market_clerk
+    life
+        plan  = cyberfall:town_life
+        age   = 38
+        fixed = "counter"
+        stays = true
+
+patch cyberfall:gun_dealer
+    life
+        plan  = cyberfall:town_life
+        age   = 57
+        fixed = "counter"
+        stays = true
+
+patch cyberfall:tailor
+    life
+        plan  = cyberfall:town_life
+        age   = 57
+        fixed = "counter"
+        stays = true
+
+patch cyberfall:fence
+    life
+        plan  = cyberfall:town_life
+        age   = 67
+        fixed = "fence"
+        stays = true
+
+patch cyberfall:nurse
+    life
+        plan  = cyberfall:town_life
+        age   = 44
+        fixed = "carer"
+        stays = true
+
+patch cyberfall:town_doctor
+    life
+        plan  = cyberfall:town_life
+        age   = 57
+        fixed = "sells_parts"
+        stays = true
+
+patch cyberfall:town_office_man
+    life
+        plan  = cyberfall:town_life
+        age   = 44
+        fixed = "sells_parts"
+        stays = true
+
+patch cyberfall:town_office_woman
+    life
+        plan  = cyberfall:town_life
+        age   = 41
+        fixed = "contracts"
+        stays = true
+
+patch cyberfall:town_engineer
+    life
+        plan  = cyberfall:town_life
+        age   = 41
+        fixed = "deck_mender"
+        stays = true
+
+patch cyberfall:town_tinkerer
+    life
+        plan  = cyberfall:town_life
+        age   = 31
+        shows = "machine_part"
+        fixed = "deck_mender"
+        stays = true
+
+patch cyberfall:town_dreamer
+    life
+        plan  = cyberfall:town_life
+        age   = 24
+        fixed = "connected"
+        stays = true
+
+patch cyberfall:town_musician
+    life
+        plan  = cyberfall:town_life
+        age   = 38
+        fixed = "musician"
+
+patch cyberfall:town_singer
+    life
+        plan  = cyberfall:town_life
+        age   = 34
+        fixed = "musician"
+
+patch cyberfall:town_miner
+    life
+        plan  = cyberfall:town_life
+        age   = 47
+        shows = "machine_part"
+        fixed = "digger"
+
+patch cyberfall:town_driver
+    life
+        plan  = cyberfall:town_life
+        age   = 34
+        fixed = "driver"
+
+patch cyberfall:town_courier
+    life
+        plan  = cyberfall:town_life
+        age   = 31
+        fixed = "hauler"
+
+patch cyberfall:town_rancher
+    life
+        plan  = cyberfall:town_life
+        age   = 60
+        fixed = "desert_guide"
+
+patch cyberfall:town_diver
+    life
+        plan  = cyberfall:town_life
+        age   = 38
+        fixed = "connected"
+
+patch cyberfall:town_smuggler
+    life
+        plan  = cyberfall:town_life
+        age   = 41
+
+patch cyberfall:walker_woman
+    life
+        plan  = cyberfall:town_life
+        age   = 28
+
+patch cyberfall:walker_man
+    life
+        plan  = cyberfall:town_life

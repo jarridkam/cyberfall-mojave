@@ -1,10 +1,10 @@
 name_list cyberfall:men
-    given  = "Abel | Amos | Curtis | Dario | Emmett | Felix | Gus | Hector | Ike | Leon | Marlon | Nestor | Otis | Ruben | Silas | Tomas | Vernon | Wade"
-    family = "Acosta | Barlow | Castillo | Dunn | Escobar | Fuentes | Garza | Holt | Ibarra | Kessler | Lund | Mercer | Navarro | Ortega | Pruitt | Quintana | Rowe | Salas | Tate | Vance"
+    given  = "Abel | Amos | Curtis | Dario | Emmett | Felix | Gus | Hector | Ike | Leon | Marlon | Nestor | Otis | Ruben | Silas | Tomas | Vernon | Wade | Alonzo | Boone | Clyde | Cruz | Desmond | Eladio | Ezra | Fermin | Gilbert | Harlan | Isidro | Jonah | Lyle | Manny | Mateo | Moses | Orlando | Percy | Ramon | Roscoe | Santos | Virgil | Wendell"
+    family = "Acosta | Barlow | Castillo | Dunn | Escobar | Fuentes | Garza | Holt | Ibarra | Kessler | Lund | Mercer | Navarro | Ortega | Pruitt | Quintana | Rowe | Salas | Tate | Vance | Alarid | Archuleta | Baca | Begay | Bowen | Chavez | Cordova | Crowder | Delgado | Dominguez | Espinoza | Gallegos | Griego | Hobbs | Jaramillo | Kincaid | Lucero | Maddox | Maestas | Montoya | Nez | Ortiz | Padilla | Pacheco | Rael | Romero | Sandoval | Serna | Tafoya | Trujillo | Tsosie | Ulibarri | Valdez | Varela | Vigil | Whitaker | Yazzie | Zamora"
 
 name_list cyberfall:women
-    given  = "Ada | Belinda | Carmen | Delia | Esther | Flora | Gloria | Hazel | Ines | June | Lorena | Mabel | Nadia | Opal | Paloma | Rosa | Sylvia | Teresa | Vera | Wilma"
-    family = "Acosta | Barlow | Castillo | Dunn | Escobar | Fuentes | Garza | Holt | Ibarra | Kessler | Lund | Mercer | Navarro | Ortega | Pruitt | Quintana | Rowe | Salas | Tate | Vance"
+    given  = "Ada | Belinda | Carmen | Delia | Esther | Flora | Gloria | Hazel | Ines | June | Lorena | Mabel | Nadia | Opal | Paloma | Rosa | Sylvia | Teresa | Vera | Wilma | Adela | Bonnie | Cora | Consuelo | Dolores | Edna | Estela | Faye | Frida | Graciela | Hattie | Imelda | Jolene | Leona | Lupe | Marisol | Mercedes | Nell | Odessa | Pilar | Ramona | Ruth | Socorro | Thelma | Willa | Yolanda"
+    family = "Acosta | Barlow | Castillo | Dunn | Escobar | Fuentes | Garza | Holt | Ibarra | Kessler | Lund | Mercer | Navarro | Ortega | Pruitt | Quintana | Rowe | Salas | Tate | Vance | Alarid | Archuleta | Baca | Begay | Bowen | Chavez | Cordova | Crowder | Delgado | Dominguez | Espinoza | Gallegos | Griego | Hobbs | Jaramillo | Kincaid | Lucero | Maddox | Maestas | Montoya | Nez | Ortiz | Padilla | Pacheco | Rael | Romero | Sandoval | Serna | Tafoya | Trujillo | Tsosie | Ulibarri | Valdez | Varela | Vigil | Whitaker | Yazzie | Zamora"
 
 patch cyberfall:walker_man
     talk
@@ -112,6 +112,90 @@ people cyberfall:town_residents "Residents"
         condition  = not speaker has work
         line "This and that. Mostly I walk around and look for the next job."
 
+    topic self "How are you holding up?"
+        importance = 4
+        subject    = "self"
+        condition  = "speaker has clue and liking >= -10"
+        single_use = true
+        liking     = 1
+        line "[clue]"
+
+    topic self_again "And how is it going today?"
+        importance = 4
+        subject    = "self"
+        condition  = "speaker has clue and visits >= 1 and liking >= 3"
+        single_use = true
+        liking     = 1
+        line "[clue]"
+
+    topic self_known "You were going to say something last time."
+        importance = 4
+        subject    = "self"
+        condition  = "speaker has clue and visits >= 2 and liking >= 10"
+        single_use = true
+        liking     = 1
+        line "[clue]"
+
+    topic self_trusted "What is really on your mind?"
+        importance = 4
+        subject    = "self"
+        condition  = "speaker has clue and visits >= 3 and liking >= 20"
+        line "[clue]"
+
+    topic others "Heard anything about anybody?"
+        importance = 3
+        subject    = "others"
+        condition  = "speaker has rumour and liking >= 0"
+        single_use = true
+        line "[Not from me, but | You did not hear it from me: | Well.] [rumour]."
+
+    topic others_again "And what do they say now?"
+        importance = 3
+        subject    = "others"
+        condition  = "speaker has rumour and visits >= 2 and liking >= 10"
+        line "[rumour]. [Do with that what you want. | That is all I know. | Ask somebody else about the rest.]"
+
+    topic need "You look like you could use something."
+        importance = 5
+        subject    = "need"
+        condition  = "speaker has want and liking >= 0"
+        line "[Is it that obvious? | You have good eyes. | Never mind me.] What I want is [want]."
+            choice eat "Here, ten credits. Eat something."
+                condition = "wants hunger and money >= 10"
+                trigger   = fed
+                liking    = 6
+                line "You do not have to do that. [But I will take it. | Thank you.]"
+            choice sit "I have a moment. Let us talk."
+                condition = "wants loneliness"
+                trigger   = sat_down
+                liking    = 6
+                line "[Most people do not have a moment. | Then sit.] It helps already, you know."
+            choice pay "Twenty credits, if that helps."
+                condition = "wants money_worry and money >= 20"
+                trigger   = helped_out
+                liking    = 5
+                line "It helps until tomorrow. Tomorrow is a long way off."
+            choice treat "I have a bandage. Take it."
+                condition = "wants pain and carrying base:bandage"
+                trigger   = treated
+                liking    = 5
+                line "It does not fix it. It keeps it quiet. Thank you."
+            choice nothing "I hope it works out."
+                liking = 1
+                then   = topics
+
+    trigger fed
+        effect = "take base:coin 10; settle hunger of speaker"
+
+    trigger sat_down
+        effect = "settle loneliness of speaker"
+
+    trigger helped_out
+        effect = "take base:coin 20; settle money_worry of speaker"
+
+    trigger treated
+        effect = "take base:bandage 1; settle pain of speaker"
+
     topic home "Do you live around here?"
         importance = 1
         subject    = "home"
@@ -142,7 +226,7 @@ people cyberfall:town_residents "Residents"
         effect    = discover cyberfall:shop_125
 
 people cyberfall:barkeepers "Barkeepers"
-    condition = value speaker day.routine is cyberfall:barkeeper
+    condition = "value speaker day.routine is cyberfall:barkeeper and not life cyberfall:town_life/work/musician"
     within    = cyberfall:town_residents
 
     topic hello
@@ -158,6 +242,23 @@ people cyberfall:barkeepers "Barkeepers"
         importance = 6
         subject    = "news"
         line "[rain >= 2 ? The rain, mostly. : Money, mostly.] And the machine beside the shop at the crossing. Broken for a week, and the shopkeeper would pay to have it mended."
+
+    topic others "Heard anything about anybody?"
+        importance = 5
+        subject    = "others"
+        condition  = "speaker has rumour and liking >= -10"
+        single_use = true
+        line "[rumour]. [People talk here, I only pour. | And that is free, because you asked nicely.]"
+
+    topic others_paid "Here are five credits. What else?"
+        importance = 5
+        subject    = "others"
+        condition  = "speaker has rumour and money >= 5"
+        line "[rumour]."
+            trigger = tipped
+
+    trigger tipped
+        effect = "take base:coin 5"
 
 people cyberfall:town_police "Oasis PD"
     faction = cyberfall:police

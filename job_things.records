@@ -1,6 +1,6 @@
 patch base:jobs
     offers = 6
-    every  = 3
+    every  = 1
 
 record cyberfall:job_papers prototype
     name          = "Signed Papers"

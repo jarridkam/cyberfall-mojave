@@ -1,9 +1,9 @@
 quest cyberfall:job_papers_back "The Papers of [giver]"
     job             = true
-    copies          = 1
+    copies          = 2
     pay             = 70
     pay_most        = 130
-    again           = 96
+    again           = 24
     stays           = 48
     hours           = 72
     late            = "mark giver let_down; add_liking giver -10; fail_quest"
@@ -14,6 +14,8 @@ quest cyberfall:job_papers_back "The Papers of [giver]"
     role giver
         faction   = cyberfall:residents
         condition = "liking >= -20"
+        wants     = "fear conscience"
+        likelier  = "evictor 0.8; mirador 0.5; passing 0.4; guilt 0.3"
 
     role clerk
         among = "cyberfall:new_town/mirador_clerk"
@@ -55,7 +57,7 @@ quest cyberfall:job_papers_back "The Papers of [giver]"
 
     trigger sold_out
         condition = "carrying papers"
-        effect    = "take papers; give base:coin 220; mark giver betrayed; add_liking giver -60; add_standing giver -6; add_liking clerk 15; fail_quest"
+        effect    = "take papers; give base:coin 220; mark giver betrayed; add_trait bitter 0.6 to giver; add_drive fear 0.5 to giver; add_liking giver -60; add_standing giver -6; add_liking clerk 15; fail_quest"
 
     topic offer
         role      = giver

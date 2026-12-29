@@ -1,9 +1,9 @@
 quest cyberfall:job_hidden_box "Out Past [landmark]"
     job             = true
-    copies          = 1
+    copies          = 2
     pay             = 60
     pay_most        = 110
-    again           = 72
+    again           = 24
     stays           = 48
     hours           = 96
     late            = "add_liking giver -10; fail_quest"
@@ -14,6 +14,8 @@ quest cyberfall:job_hidden_box "Out Past [landmark]"
     role giver
         faction   = cyberfall:residents
         condition = "liking >= -10"
+        wants     = "money_worry"
+        likelier  = "hides 0.6; crooked 0.5; jailed 0.5; from_desert 0.4"
 
     role landmark
         kind  = "place"
@@ -74,7 +76,7 @@ quest cyberfall:job_hidden_box "Out Past [landmark]"
         effect = "give gift_c; succeed"
 
     trigger kept
-        effect = "mark giver robbed; add_liking giver -30; fail_quest"
+        effect = "mark giver robbed; add_liking giver -30; add_trait bitter 0.5 to giver; add_drive irritation 0.5 to giver; fail_quest"
 
     topic offer
         role      = giver

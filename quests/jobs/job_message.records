@@ -3,7 +3,7 @@ quest cyberfall:job_message "Word for Word"
     copies          = 2
     pay             = 15
     pay_most        = 35
-    again           = 36
+    again           = 24
     stays           = 24
     hours           = 24
     late            = "add_liking giver -5; fail_quest"
@@ -14,10 +14,13 @@ quest cyberfall:job_message "Word for Word"
     role giver
         faction   = cyberfall:residents
         condition = "liking >= -30"
+        wants     = "irritation ambition"
+        likelier  = "grudge 0.5; bitter 0.4; vain 0.3"
 
     role neighbour
-        faction = cyberfall:residents
-        nearest = 5
+        faction  = cyberfall:residents
+        nearest  = 5
+        likelier = "vain 0.6; known 0.4; bitter 0.4; feared 0.3"
 
     objective say_it "Speak to [neighbour] ([neighbour.work])"
         target = "neighbour"
@@ -35,10 +38,10 @@ quest cyberfall:job_message "Word for Word"
         effect = "withdraw"
 
     trigger word_for_word
-        effect = "add_liking neighbour -12; mark neighbour insulted; complete say_it"
+        effect = "add_liking neighbour -12; mark neighbour insulted; add_drive irritation 0.7 to neighbour; add_trait grudge 0.4 to neighbour; complete say_it"
 
     trigger softened
-        effect = "add_liking neighbour 8; mark neighbour made_peace; complete say_it"
+        effect = "add_liking neighbour 8; mark neighbour made_peace; add_drive loneliness -0.3 to neighbour; complete say_it"
 
     trigger told_on
         effect = "add_liking neighbour 12; add_liking giver -15; mark giver told_on; complete say_it"

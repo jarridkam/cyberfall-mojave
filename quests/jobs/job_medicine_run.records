@@ -1,9 +1,9 @@
 quest cyberfall:job_medicine_run "Before the Night Is Over"
     job             = true
-    copies          = 1
+    copies          = 2
     pay             = 20
     pay_most        = 50
-    again           = 72
+    again           = 24
     stays           = 12
     hours           = 14
     late            = "mark patient got_worse; mark giver let_down; add_liking giver -25; add_liking patient -25; add_standing giver -3; fail_quest"
@@ -14,10 +14,13 @@ quest cyberfall:job_medicine_run "Before the Night Is Over"
     role giver
         faction   = cyberfall:residents
         condition = "liking >= -30"
+        wants     = "pain conscience"
+        likelier  = "loyal 0.5; trusted 0.4; family 0.4"
 
     role patient
-        faction = cyberfall:residents
-        nearest = 3
+        faction  = cyberfall:residents
+        nearest  = 3
+        likelier = "hurt 0.6; old 0.5; money -0.5; tired 0.3"
 
     role nurse
         among = "cyberfall:new_town/nurse_1"
@@ -54,11 +57,11 @@ quest cyberfall:job_medicine_run "Before the Night Is Over"
         effect    = "take base:coin 90; give dose; complete fetch"
 
     trigger talked_out
-        effect = "give dose; mark nurse took_a_risk; complete fetch"
+        effect = "give dose; mark nurse took_a_risk; add_drive fear 0.4 to nurse; complete fetch"
 
     trigger delivered
         condition = "carrying dose"
-        effect    = "take dose; mark patient saved; add_liking patient 35; add_liking giver 25; add_standing giver 4; complete bring; succeed"
+        effect    = "take dose; mark patient saved; settle pain of patient; add_trait debt -0.3 to patient; add_liking patient 35; add_liking giver 25; add_standing giver 4; complete bring; succeed"
 
     topic offer
         role      = giver

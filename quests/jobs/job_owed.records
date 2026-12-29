@@ -3,7 +3,7 @@ quest cyberfall:job_owed "What [debtor] Owes"
     copies          = 2
     pay             = 25
     pay_most        = 45
-    again           = 48
+    again           = 24
     stays           = 36
     hours           = 48
     late            = "add_liking giver -8; fail_quest"
@@ -14,10 +14,13 @@ quest cyberfall:job_owed "What [debtor] Owes"
     role giver
         faction   = cyberfall:residents
         condition = "liking >= -20"
+        wants     = "money_worry"
+        likelier  = "lends 0.6; honest 0.3; hotheaded 0.2"
 
     role debtor
-        faction = cyberfall:residents
-        nearest = 5
+        faction  = cyberfall:residents
+        nearest  = 5
+        likelier = "debt 1; money -0.4; lies 0.2"
 
     objective ask "Ask [debtor] for the 60 credits"
         target = "debtor"
@@ -34,10 +37,10 @@ quest cyberfall:job_owed "What [debtor] Owes"
         effect = "withdraw"
 
     trigger paid
-        effect = "give base:coin 60; mark debtor paid_up; add_liking debtor -5; complete ask"
+        effect = "give base:coin 60; mark debtor paid_up; add_drive hunger 0.6 to debtor; add_drive money_worry 0.3 to debtor; add_liking debtor -5; complete ask"
 
     trigger scared
-        effect = "give base:coin 60; mark debtor threatened; add_liking debtor -35; complete ask"
+        effect = "give base:coin 60; mark debtor threatened; add_drive hunger 0.6 to debtor; add_drive fear 0.5 to debtor; add_liking debtor -35; complete ask"
 
     trigger let_go
         effect = "mark debtor let_off; add_liking debtor 30; complete ask"

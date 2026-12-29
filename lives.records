@@ -1,0 +1,1867 @@
+trait cyberfall:alone "Alone"
+
+trait cyberfall:bargains "Bargains"
+
+trait cyberfall:bitter "Bitter"
+
+trait cyberfall:books "Books"
+
+trait cyberfall:charming "Charming"
+    spread = 1
+
+trait cyberfall:cheerful "Cheerful"
+    spread = 1
+
+trait cyberfall:city "City"
+
+trait cyberfall:clever "Clever"
+    spread = 1
+
+trait cyberfall:climbs "Climbs"
+
+trait cyberfall:clinic "Clinic"
+
+trait cyberfall:closed "Closed"
+
+trait cyberfall:crooked "Crooked"
+
+trait cyberfall:debt "Debt"
+
+trait cyberfall:evicted "Evicted"
+
+trait cyberfall:evictor "Evictor"
+
+trait cyberfall:fallen "Fallen"
+
+trait cyberfall:family "Family"
+
+trait cyberfall:feared "Feared"
+
+trait cyberfall:fences "Fences"
+
+trait cyberfall:freight "Freight"
+
+trait cyberfall:from_below "From Below"
+
+trait cyberfall:from_blocks "From Blocks"
+
+trait cyberfall:from_desert "From Desert"
+
+trait cyberfall:from_relief "From Relief"
+
+trait cyberfall:from_staff "From Staff"
+
+trait cyberfall:from_tower "From Tower"
+
+trait cyberfall:fuel "Fuel"
+
+trait cyberfall:grief "Grief"
+
+trait cyberfall:grows "Grows"
+
+trait cyberfall:grudge "Grudge"
+
+trait cyberfall:guilt "Guilt"
+
+trait cyberfall:handy "Handy"
+
+trait cyberfall:hero "Hero"
+
+trait cyberfall:hides "Hides"
+
+trait cyberfall:honest "Honest"
+    spread = 1
+
+trait cyberfall:hotheaded "Hotheaded"
+    spread = 1
+
+trait cyberfall:hungry "Hungry"
+
+trait cyberfall:hurt "Hurt"
+
+trait cyberfall:idle "Idle"
+
+trait cyberfall:informer "Informer"
+
+trait cyberfall:insured "Insured"
+
+trait cyberfall:jailed "Jailed"
+
+trait cyberfall:known "Known"
+
+trait cyberfall:left_cult "Left Cult"
+
+trait cyberfall:lends "Lends"
+
+trait cyberfall:letters "Letters"
+
+trait cyberfall:lies "Lies"
+
+trait cyberfall:loyal "Loyal"
+    spread = 1
+
+trait cyberfall:lucky "Lucky"
+    spread = 1
+
+trait cyberfall:machine_part "Machine Part"
+
+trait cyberfall:machines "Machines"
+
+trait cyberfall:mirador "Mirador"
+
+trait cyberfall:money "Money"
+
+trait cyberfall:network "Network"
+
+trait cyberfall:nimble "Nimble"
+    spread = 1
+
+trait cyberfall:obedient "Obedient"
+
+trait cyberfall:old "Old"
+
+trait cyberfall:orders "Orders"
+
+trait cyberfall:ore "Ore"
+
+trait cyberfall:outdoors "Outdoors"
+
+trait cyberfall:overhears "Overhears"
+
+trait cyberfall:passing "Passing"
+
+trait cyberfall:promoted "Promoted"
+
+trait cyberfall:proud "Proud"
+
+trait cyberfall:quick "Quick"
+    spread = 1
+
+trait cyberfall:rank "Rank"
+
+trait cyberfall:routine "Routine"
+
+trait cyberfall:school "School"
+
+trait cyberfall:secretive "Secretive"
+
+trait cyberfall:settled "Settled"
+
+trait cyberfall:shares "Shares"
+
+trait cyberfall:sleepless "Sleepless"
+
+trait cyberfall:slice "Slice"
+
+trait cyberfall:soft "Soft"
+
+trait cyberfall:storm "Storm"
+
+trait cyberfall:street_smart "Street Smart"
+
+trait cyberfall:strong "Strong"
+    spread = 1
+
+trait cyberfall:stubborn "Stubborn"
+    spread = 1
+
+trait cyberfall:tired "Tired"
+
+trait cyberfall:titan "Titan"
+
+trait cyberfall:tough "Tough"
+    spread = 1
+
+trait cyberfall:tower_door "Tower Door"
+
+trait cyberfall:trusted "Trusted"
+
+trait cyberfall:vain "Vain"
+    spread = 1
+
+trait cyberfall:watchful "Watchful"
+
+trait cyberfall:water "Water"
+
+trait cyberfall:wheels "Wheels"
+
+life_plan cyberfall:town_life "Town Life"
+    youngest = 19
+    oldest   = 80
+    age      = cyberfall:old
+    again_days = 20
+
+    life_step born "Born"
+        life_option tower "born in the upper floors of a tower"
+            likelier = "-1.2"
+            adds     = "from_tower 2; rank 2; soft 1; school 1.2"
+            clue "I never learned to cook. There was always somebody."
+            clue "The view gets boring by the time you are six."
+            clue "[rumoured] never looks at a price"
+                others = true
+            clue "[rumoured] holds a fork like somebody is watching"
+                others = true
+
+        life_option staff "born to tower staff"
+            likelier = "-0.6"
+            adds     = "from_staff 2; rank 0.8; school 0.6; obedient 0.5"
+            clue "My mother pressed shirts for people who never knew her name."
+            clue "We had the service lift. It was faster anyway."
+            clue "[rumoured] says sir to people who are not sir"
+                others = true
+            clue "[rumoured] still walks on the side of the corridor"
+                others = true
+
+        life_option blocks "born over a workshop in the old blocks"
+            likelier = "0.3"
+            adds     = "from_blocks 2; rank -0.2; handy 0.8; city 0.5"
+            clue "I slept over a lathe until I was twelve. Quiet keeps me up."
+            clue "I grew up three streets from here. Two of them are gone."
+            clue "[rumoured] can count change without looking at it"
+                others = true
+            clue "[rumoured] knew this street when it still had trees"
+                others = true
+
+        life_option relief "born in a flat on corporate relief"
+            likelier = "0.5"
+            adds     = "from_relief 2; rank -1; hungry 0.6; city 0.6"
+            clue "You learn to stand in line before you learn to read."
+            clue "Seven of us and one window. I got the window on Sundays."
+            clue "[rumoured] saves the wrapper when the food is gone"
+                others = true
+            clue "[rumoured] will never leave a plate half full"
+                others = true
+
+        life_option below "born in a cellar under the street"
+            likelier = "-0.4"
+            adds     = "from_below 2; rank -1.8; hungry 0.8; shares 1"
+            clue "I do not like a big sky. Give me a ceiling."
+            clue "We were four in one bed, and there was one pair of boots."
+            clue "[rumoured] squints on a cloudy day"
+                others = true
+            clue "[rumoured] counts the steps down to any cellar"
+                others = true
+
+        life_option far_out "born far out in the desert"
+            likelier = "-0.3"
+            adds     = "from_desert 2; rank -0.6; outdoors 1.5; hungry 0.3"
+            clue "Our nearest neighbour was a light at night."
+            clue "You can smell rain a day ahead, if you did not grow up in this."
+            clue "[rumoured] looks at the sky before going out"
+                others = true
+            clue "[rumoured] waves at every car, out of habit"
+                others = true
+
+    life_step child "Child"
+        life_option eldest "looked after the others"
+            likelier = "loyal 0.6; rank -0.4; hungry 0.3"
+            adds     = "loyal 0.7; family 1.2"
+            clue "I was making dinner for four when I was nine."
+            clue "Somebody had to be the grown-up. I was the tallest."
+            clue "[rumoured] always sets out one plate too many"
+                others = true
+            clue "[rumoured] still sends money to three addresses"
+                others = true
+
+        life_option sickly "was sick for two years and read"
+            likelier = "tough -0.9; clever 0.4; school 0.3"
+            adds     = "books 1; school 0.7; alone 0.3"
+            clue "Two winters in bed. I read the whole shelf, then I read it again."
+            clue "I missed the years where you learn to throw a ball."
+            clue "[rumoured] turns a page like it could break"
+                others = true
+            clue "[rumoured] knows a long word for everything"
+                others = true
+
+        life_option gang "ran with children who stole to order"
+            likelier = "quick 0.4; nimble 0.4; rank -0.6; honest -0.5"
+            needs    = "not from_tower"
+            adds     = "crooked 1; street_smart 1"
+            clue "They sent the small ones through the window. I was very small."
+            clue "I could open a car before I could see over the wheel."
+            clue "[rumoured] notices when a lock in the street is new"
+                others = true
+            clue "[rumoured] never sits with their back to a door"
+                others = true
+
+        life_option pride "was the pride of the family"
+            likelier = "charming 0.5; rank 0.4; lucky 0.3"
+            adds     = "vain 0.8; school 0.4"
+            clue "There was a wall with my certificates. A whole wall."
+            clue "Everybody was so sure about me."
+            clue "[rumoured] waits to be noticed before saying hello"
+                others = true
+            clue "[rumoured] still talks about a prize from school"
+                others = true
+
+        life_option wanderer "walked further than anybody allowed"
+            likelier = "tough 0.6; outdoors 0.8; stubborn 0.3"
+            adds     = "outdoors 0.7; stubborn 0.3"
+            clue "They found me at the pylons once. Eleven kilometres. I was seven."
+            clue "I always wanted to know what was behind the next one."
+            clue "[rumoured] owns better boots than coats"
+                others = true
+            clue "[rumoured] walks when everybody else drives"
+                others = true
+
+        life_option tinkerer "took things apart and got beaten for it"
+            likelier = "clever 0.3; handy 0.6; nimble 0.3"
+            adds     = "handy 1; hotheaded 0.3"
+            clue "I put the radio back together. It got one more station. Did not help me."
+            clue "You can tell what a thing is for by how it breaks."
+            clue "[rumoured] brings a screwdriver to dinner"
+                others = true
+            clue "[rumoured] looks behind a machine before looking at it"
+                others = true
+
+        life_option quiet "learned to be quiet at home"
+            likelier = "cheerful -0.6; charming -0.3"
+            adds     = "alone 0.8; watchful 0.8; cheerful -0.3"
+            clue "I know every stair in that house that creaks."
+            clue "It was better if nobody remembered you were there."
+            clue "[rumoured] is in the room before you notice"
+                others = true
+            clue "[rumoured] stops talking when somebody raises a voice"
+                others = true
+
+        life_option barfly "was taken along to every bar"
+            likelier = "charming 0.4; cheerful 0.2; rank -0.3; street_smart 0.2"
+            needs    = "not from_tower"
+            adds     = "street_smart 0.8; known 0.5"
+            clue "I did my homework under a pool table."
+            clue "I knew what everybody drank before I knew my letters."
+            clue "[rumoured] gets greeted by people twice that age"
+                others = true
+            clue "[rumoured] can tell who will start a fight an hour early"
+                others = true
+
+        life_option sold_things "sold things at the roadside"
+            likelier = "charming 0.3; money -0.3; from_desert 0.4; from_relief 0.3; quick 0.2"
+            needs    = "not from_tower"
+            adds     = "charming 0.4; bargains 1.2"
+            clue "Water, batteries, one shoe. I sold one shoe."
+            clue "If they slow down you already have half the money."
+            clue "[rumoured] asks what you paid for everything"
+                others = true
+            clue "[rumoured] smiles before you have said anything"
+                others = true
+
+        life_option screen "grew up in front of a screen"
+            likelier = "alone 0.4; clever 0.3; tough -0.3; old -0.6"
+            adds     = "network 0.8; alone 0.4"
+            clue "My best friend was eight hundred kilometres away. We never met. Both of us know why."
+            clue "I saw the sea a hundred times. Never wet."
+            clue "[rumoured] hears a modem and looks up"
+                others = true
+            clue "[rumoured] knows every game in the arcade and plays none"
+                others = true
+
+    life_step work "Work"
+        life_option decider "sits on a floor where decisions are made"
+            likelier = "rank 1.5; charming 0.3; school 0.6; clever 0.2; -1.2"
+            adds     = "rank 0.6; money 1.6; orders 1.2"
+            clue "I sign things. People do not like it when I say it like that."
+            clue "I have eleven minutes."
+            clue "[rumoured] has no dust on their shoes, in this town"
+                others = true
+            clue "[rumoured] never carries anything"
+                others = true
+
+        life_option contracts "reads contracts for Mirador"
+            likelier = "clever 0.4; school 0.8; rank 0.6; -0.4"
+            needs    = "school"
+            adds     = "rank 0.2; money 0.7; mirador 2; guilt 0.5"
+            clue "It is all in there. Page forty. Nobody reads page forty."
+            clue "I do not write them. I only read them."
+            clue "[rumoured] reads a menu to the end"
+                others = true
+            clue "[rumoured] reads what you hand over twice"
+                others = true
+
+        life_option sells_parts "sells cyberware on commission"
+            likelier = "charming 0.7; vain 0.4; school 0.2; rank 0.3; bargains 0.4; -0.2"
+            adds     = "money 0.3; titan 2"
+            clue "You are favouring that shoulder. I only mention it."
+            clue "There is a payment plan for every body."
+            clue "[rumoured] looks at your hands before your face"
+                others = true
+            clue "[rumoured] knows what everybody in town had done, and where"
+                others = true
+
+        life_option doorguard "guards a door for a tower"
+            likelier = "strong 0.6; obedient 0.7; tough 0.3; rank 0.1"
+            adds     = "obedient 0.3; watchful 0.7; tower_door 1.5"
+            clue "Twelve hours. Some days the door opens four times."
+            clue "I know them all by their shoes."
+            clue "[rumoured] stands with their back to a wall, also at home"
+                others = true
+            clue "[rumoured] knows who went in and never says who came out"
+                others = true
+
+        life_option driver "drives for people who do not look up"
+            likelier = "nimble 0.3; obedient 0.4; city 0.4"
+            adds     = "overhears 1.6; wheels 1"
+            clue "They forget there is somebody in the front."
+            clue "I have heard three divorces and one bankruptcy this month."
+            clue "[rumoured] knows things you can only know from a front seat"
+                others = true
+            clue "[rumoured] keeps the car cleaner than the flat"
+                others = true
+
+        life_option hauler "hauls freight at night"
+            likelier = "strong 0.5; tough 0.5; school -0.4; rank -0.2"
+            adds     = "tired 0.7; freight 2; money -0.2"
+            clue "I have slept in every lay-by between here and the border."
+            clue "The clock on the dash is the boss. The boss is only his friend."
+            clue "[rumoured] sleeps in snatches, anywhere"
+                others = true
+            clue "[rumoured] talks about roads like other people talk about family"
+                others = true
+
+        life_option digger "digs ore for a refinery"
+            likelier = "strong 0.7; tough 0.5; school -0.6; rank -0.4"
+            adds     = "tired 0.9; hurt 0.8; ore 2; money -0.4"
+            clue "They weigh the ore. Nobody weighs us."
+            clue "It gets in the bread. You stop minding."
+            clue "[rumoured] has grey under the nails that never leaves"
+                others = true
+            clue "[rumoured] coughs before every sentence"
+                others = true
+
+        life_option canner "cans leftovers for Slice Foods"
+            likelier = "rank -0.6; school -0.4; hungry 0.4"
+            adds     = "tired 0.9; slice 2; money -0.7"
+            clue "Do not ask me what is in it. Ask me what is not."
+            clue "Fourteen thousand a shift. I hear them when I sleep."
+            clue "[rumoured] will not eat out of a can"
+                others = true
+            clue "[rumoured] washes their hands like a surgeon"
+                others = true
+
+        life_option deck_mender "mends decks and terminals"
+            likelier = "handy 0.7; clever 0.5; school 0.2; charming -0.2"
+            adds     = "machines 1.2; overhears 0.5"
+            clue "You would not believe what people leave on a drive."
+            clue "Nine times out of ten it is dust. The tenth time it is somebody."
+            clue "[rumoured] leaves small screws wherever they sit"
+                others = true
+            clue "[rumoured] never asks what is on it, which means they looked"
+                others = true
+
+        life_option mechanic "keeps old engines running"
+            likelier = "handy 0.9; strong 0.2; rank -0.2; from_blocks 0.2"
+            adds     = "machines 1.2; fuel 1"
+            clue "Turn it over. No. Again. Valve."
+            clue "They do not make them any more, so I do."
+            clue "[rumoured] hums along with an engine and then names the fault"
+                others = true
+            clue "[rumoured] smells of petrol and is proud of it"
+                others = true
+
+        life_option desert_guide "guides people across the desert"
+            likelier = "outdoors 1.1; tough 0.6; charming -0.2; rank -0.2"
+            needs    = "outdoors"
+            adds     = "outdoors 0.6; trusted 0.6; money -0.2"
+            clue "Two litres. No, each."
+            clue "They pay me to turn around in time."
+            clue "[rumoured] drinks before getting thirsty"
+                others = true
+            clue "[rumoured] will not start a walk after nine"
+                others = true
+
+        life_option carer "nurses the ones who pay late"
+            likelier = "loyal 0.4; honest 0.4; school 0.3; stubborn 0.3"
+            adds     = "trusted 0.9; tired 0.6; clinic 2; money -0.2"
+            clue "Sit. The form can wait, your arm cannot."
+            clue "I count beds in my sleep. There is always one too few."
+            clue "[rumoured] looks at how you stand before asking how you are"
+                others = true
+            clue "[rumoured] gives away more than the clinic knows"
+                others = true
+
+        life_option barkeep "pours drinks and forgets nothing"
+            likelier = "charming 0.7; street_smart 0.5; known 0.5"
+            adds     = "known 1; overhears 1.2"
+            clue "You had the same last time. You left half."
+            clue "People tell me things. I have never once asked."
+            clue "[rumoured] has your drink ready the second time"
+                others = true
+            clue "[rumoured] has thrown out bigger ones than you"
+                others = true
+
+        life_option lender "lends small sums at large rates"
+            likelier = "clever 0.2; honest -0.6; crooked 0.6; hotheaded 0.2; street_smart 0.3"
+            adds     = "lends 2.5; feared 0.8; money 0.6"
+            clue "I am the only bank that knows your name."
+            clue "It is not a threat. It is a date."
+            clue "[rumoured] never writes anything down in front of you"
+                others = true
+            clue "[rumoured] is always very polite, that is the bad part"
+                others = true
+
+        life_option fence "sells what fell off a truck"
+            likelier = "crooked 0.9; street_smart 0.6; honest -0.4; bargains 0.4"
+            needs    = "crooked"
+            adds     = "crooked 0.5; money 0.1; fences 2"
+            clue "It is not stolen. It is early."
+            clue "If you need a receipt, you need a different shop."
+            clue "[rumoured] asks what you need and never where you live"
+                others = true
+            clue "[rumoured] had a crate of left shoes last spring"
+                others = true
+
+        life_option teacher "teaches children for whatever they bring"
+            likelier = "honest 0.4; school 0.5; books 0.6; loyal 0.2"
+            needs    = "school"
+            adds     = "trusted 0.8; books 0.5; money -0.8"
+            clue "One of them paid me with a carburettor. It was a good carburettor."
+            clue "They can all read. That is more than the relief office manages."
+            clue "[rumoured] corrects your grammar, kindly"
+                others = true
+            clue "[rumoured] knows the name of every child for six blocks"
+                others = true
+
+        life_option connected "sells things over the network"
+            likelier = "alone 0.7; clever 0.4; tough -0.4; old -0.5; network 0.8"
+            adds     = "network 1.5; alone 0.5; money -0.2"
+            clue "I was away. No, not away away."
+            clue "Is it Thursday? It was Tuesday."
+            clue "[rumoured] has not seen daylight this week"
+                others = true
+            clue "[rumoured] forgets that doors have handles"
+                others = true
+
+        life_option scrapper "collects scrap"
+            likelier = "hungry 0.4; school -0.4; from_below 0.3; rank -0.4"
+            adds     = "money -0.9; machines 0.3; watchful 0.4"
+            clue "Copper is up. Everything else is down."
+            clue "People throw away the good half."
+            clue "[rumoured] looks at the building and sees the pipes"
+                others = true
+            clue "[rumoured] knows what is in every bin on the street"
+                others = true
+
+        life_option musician "plays wherever there is a socket"
+            likelier = "charming 0.4; vain 0.4; cheerful 0.2; obedient -0.5"
+            adds     = "known 0.8; money -0.5; overhears 0.4"
+            clue "They clap harder when they are drunk, so I play late."
+            clue "I had a song on the radio. Once. At four in the morning."
+            clue "[rumoured] taps on every table"
+                others = true
+            clue "[rumoured] owes a drink in every bar and is owed one in the next"
+                others = true
+
+        life_option cleaner "cleans offices at night"
+            likelier = "obedient 0.4; rank -0.6; alone 0.3; hungry 0.2"
+            adds     = "tired 0.7; money -0.6; overhears 0.8; tower_door 1"
+            clue "You see what people are when you empty their bins."
+            clue "Forty floors. I know who cries on which one."
+            clue "[rumoured] has keys to more doors than the owner"
+                others = true
+            clue "[rumoured] is asleep when the rest of us are up"
+                others = true
+
+        life_option water_worker "keeps the water running for Saguaro"
+            likelier = "handy 0.4; outdoors 0.3; honest 0.2; tough 0.2"
+            adds     = "water 2; watchful 0.3"
+            clue "It is always the same valve. I have a name for it."
+            clue "I know which houses use too much. I know why, too."
+            clue "[rumoured] listens at pipes"
+                others = true
+            clue "[rumoured] knows before anybody when a tap will run dry"
+                others = true
+
+        life_option idle_rich "has no work and does not need it"
+            likelier = "rank 1.1; soft 1; tough -0.2; stubborn -0.4; old 0.3; -0.6"
+            needs    = "from_tower or from_staff"
+            adds     = "money 0.9; idle 1.8"
+            clue "Is it Thursday?"
+            clue "I did think about working once. It passed."
+            clue "[rumoured] asks what day it is and means it"
+                others = true
+            clue "[rumoured] has the paper brought up and never opens it"
+                others = true
+
+        life_option counter "stands behind a counter all day"
+            likelier = "charming 0.5; honest 0.3; bargains 0.8"
+            adds     = "known 0.8; watchful 0.5; overhears 0.4"
+            clue "I can tell who pays before the door is shut."
+            clue "The price is the price. Fine, half of the time."
+            clue "My feet know what day it is."
+            clue "I sell it. I do not ask what it is for."
+            clue "You touch it, you buy it. That was a joke. Mostly."
+            clue "[rumoured] counts the change twice, and slowly"
+                others = true
+            clue "[rumoured] remembers what everybody owes, down to the credit"
+                others = true
+            clue "[rumoured] smiles until the door is shut"
+                others = true
+            clue "[rumoured] looks at your hands and never at your face"
+                others = true
+            clue "[rumoured] has a second price for people from the towers"
+                others = true
+
+        life_option rents_beds "rents out beds by the night"
+            likelier = "old 0.4; watchful 0.5; stubborn 0.3; settled 0.3"
+            adds     = "known 0.6; watchful 0.8; overhears 0.9"
+            clue "No names. Just do not be sick on the sheets."
+            clue "The walls are thin. I know who prays and who counts."
+            clue "Someone always leaves one shoe. Never two."
+            clue "[rumoured] knows who slept where, and will not say"
+                others = true
+            clue "[rumoured] keeps a box of things that guests left behind"
+                others = true
+            clue "[rumoured] never rents out the room at the end"
+                others = true
+
+    life_step turn "Turn"
+        life_option widowed "lost a partner and lives off the insurance"
+            likelier = "idle 0.7; old 0.8; money 0.3; -0.3"
+            adds     = "alone 1.2; cheerful -0.6; insured 2.2; money 0.3"
+            clue "We were going to see the ocean. The money came instead."
+            clue "I still buy for two. It is a habit."
+            clue "[rumoured] wears a ring on a chain"
+                others = true
+            clue "[rumoured] was told to stay away from the funeral by the sister"
+                others = true
+
+        life_option lost_hand "lost a hand at work and wears a cheap Titan Tech one"
+            likelier = "hurt 0.8; tired 0.3; machines 0.2; rank -0.4; titan -0.5"
+            adds     = "machine_part 2.2; money -0.4; cheerful -0.2"
+            clue "It is fine. It does that when it is cold."
+            clue "Second quality. It says so on the inside."
+            clue "[rumoured] holds the cup with the other hand"
+                others = true
+            clue "[rumoured] was back at work after nine days"
+                others = true
+
+        life_option evicted "was put out of the family home by Mirador"
+            likelier = "money -0.6; rank -0.2; 0.2"
+            needs    = "not mirador"
+            adds     = "evicted 2.2; money -0.4; hotheaded 0.4"
+            clue "Forty years, and they gave us a trolley."
+            clue "I had a door once. Green. I painted it myself."
+            clue "[rumoured] walks a long way round one street"
+                others = true
+            clue "[rumoured] still has the key"
+                others = true
+
+        life_option evictor "signed a paper that emptied a building"
+            likelier = "mirador 1.1; orders 0.7; -0.4"
+            needs    = "mirador or orders"
+            adds     = "evictor 2.4; guilt 1.4"
+            clue "It was one signature. There were two hundred that day."
+            clue "I did not know anybody lived there. Nobody told me anybody lived there."
+            clue "[rumoured] will not use the lift in old buildings"
+                others = true
+            clue "[rumoured] left the room when that building came up"
+                others = true
+
+        life_option took_blame "took the blame for somebody and did time"
+            likelier = "loyal 0.7; crooked 0.4; rank -0.3"
+            adds     = "loyal 0.4; jailed 2; street_smart 0.4"
+            clue "Three years. Somebody had to, and I had nobody waiting."
+            clue "I said it was me. I say a lot of things."
+            clue "[rumoured] eats fast, with an arm around the plate"
+                others = true
+            clue "[rumoured] did three years and everybody knows for whom, except the police"
+                others = true
+
+        life_option storm "walked out of a dust storm after four days"
+            likelier = "outdoors 0.9; tough 0.5; stubborn 0.3"
+            needs    = "outdoors"
+            adds     = "proud 1.2; storm 2; cheerful 0.3"
+            clue "You stop hearing it on the second day. That is when you start talking to it."
+            clue "I keep water in every room. You can laugh."
+            clue "[rumoured] walked in after four days and asked for the time"
+                others = true
+            clue "[rumoured] cannot stand the sound of sand on glass"
+                others = true
+
+        life_option promoted "was promoted over a friend"
+            likelier = "rank 0.4; obedient 0.5; charming 0.2; money 0.3"
+            adds     = "rank 0.6; money 0.5; guilt 0.6; promoted 1.6"
+            clue "We started the same day. I do not know what he does now."
+            clue "They asked me what I thought of somebody. So I told them."
+            clue "[rumoured] lowers their voice at one name"
+                others = true
+            clue "[rumoured] moved desk so as not to face the door"
+                others = true
+
+        life_option gambler "won big once and has chased it since"
+            likelier = "lucky 0.5; stubborn -0.5; clever -0.2"
+            adds     = "debt 2; money -0.8"
+            clue "Eleven thousand. One night. I still have the shirt."
+            clue "It turns. It always turns."
+            clue "[rumoured] touches wood before every small thing"
+                others = true
+            clue "[rumoured] sold the car, then bet on it"
+                others = true
+
+        life_option saw_it "saw something at work nobody should have"
+            likelier = "overhears 0.7; watchful 0.5"
+            adds     = "secretive 2.2; cheerful -0.3"
+            clue "I do not work late any more."
+            clue "If somebody asks, I was home by ten."
+            clue "[rumoured] sits where the door is in view"
+                others = true
+            clue "[rumoured] changed shifts overnight and will not say why"
+                others = true
+
+        life_option came_up "came up from below and never said so"
+            likelier = "rank 0.6; vain 0.3; 1.3"
+            needs    = "from_below"
+            adds     = "passing 2.4"
+            clue "Everybody gets used to daylight. I mean, after a long shift."
+            clue "My family is from the north. You would not know the town."
+            clue "[rumoured] gets one everyday word wrong"
+                others = true
+            clue "[rumoured] has never once said where home is"
+                others = true
+
+        life_option cast_out "was thrown out by a rich family"
+            likelier = "hotheaded 0.4; obedient -0.6; money -0.5; 1.6"
+            needs    = "from_tower"
+            adds     = "fallen 2.4; money -1; rank -1.4"
+            clue "I had a piano. It had a room."
+            clue "They changed the lock code to my birthday. That was the joke."
+            clue "[rumoured] has very good manners and a very old coat"
+                others = true
+            clue "[rumoured] got a car sent once, and sent it back"
+                others = true
+
+        life_option buried_child "buried a child"
+            likelier = "old 0.4; hungry 0.3; money -0.3; clinic 0.2; -0.6"
+            adds     = "cheerful -0.9; grief 2; alone 0.4"
+            clue "There were two beds in that room."
+            clue "She would be your age."
+            clue "[rumoured] crosses the street at the school"
+                others = true
+            clue "[rumoured] keeps one room shut"
+                others = true
+
+        life_option uneventful "never had anything much happen"
+            likelier = "lucky 0.3; stubborn -0.3; cheerful 0.3; -0.2"
+            adds     = "settled 1.6"
+            clue "Oh, you know. Same as ever."
+            clue "I was nearly in the paper once. It was somebody with my name."
+            clue "[rumoured] tells a story you feel you have heard"
+                others = true
+            clue "[rumoured] has had the same table since the place opened"
+                others = true
+
+        life_option bad_implant "paid for a designer implant that did not take"
+            likelier = "vain 0.6; money 0.6; rank 0.2; -0.5"
+            adds     = "machine_part 1.6; debt 0.8; vain -0.4"
+            clue "It was the good clinic. That is what I do not understand."
+            clue "The light bothers me. That is all it is."
+            clue "[rumoured] turns the good side to you"
+                others = true
+            clue "[rumoured] went away for a week and came back wearing scarves"
+                others = true
+
+        life_option informer "told the police about somebody"
+            likelier = "honest 0.3; obedient 0.4; loyal -0.6; watchful 0.3; -0.4"
+            adds     = "informer 2; secretive 0.6; guilt 0.3"
+            clue "Somebody must have said something. People talk."
+            clue "They were going to find out anyway."
+            clue "[rumoured] goes quiet when the patrol car stops"
+                others = true
+            clue "[rumoured] got a fine cancelled that nobody else could"
+                others = true
+
+        life_option saved_someone "pulled somebody out of a burning car"
+            likelier = "strong 0.3; quick 0.4; honest 0.3; loyal 0.3; -0.3"
+            adds     = "hero 1.8; known 0.7; hurt 0.4"
+            clue "Anybody would have. Nobody did, but anybody would have."
+            clue "I did not even know his name until the paper."
+            clue "[rumoured] has a burn on one arm and changes the subject"
+                others = true
+            clue "[rumoured] has not paid for a drink in that bar since"
+                others = true
+
+        life_option left_faith "walked out of a cult one night"
+            likelier = "stubborn 0.4; clever 0.2; alone 0.3; -0.5"
+            adds     = "left_cult 2; secretive 0.7"
+            clue "I gave them everything. It was not much, but it was everything."
+            clue "They call it leaving. I climbed out of a window."
+            clue "[rumoured] will not have a picture taken"
+                others = true
+            clue "[rumoured] crosses the road when they hand out leaflets"
+                others = true
+
+        life_option swapped "had a healthy arm taken off for a better one"
+            likelier = "vain 0.5; clever 0.2; honest -0.2"
+            adds     = "machine_part 1.2; vain 0.4; proud 0.4; money -0.3"
+            clue "Nothing was wrong with the old one. That is what my mother keeps asking."
+            clue "Best thing I ever bought. I still reach for things with the other one."
+            clue "They ask if you want to keep it. The old one. I did not know what to say."
+            clue "[rumoured] opens every bottle with the new hand, and waits until somebody looks"
+                others = true
+            clue "[rumoured] polishes the arm before going out"
+                others = true
+            clue "[rumoured] was seen crying in front of a shop window with gloves in it"
+                others = true
+
+        life_option night_road "went off the road at night and woke up with a new leg"
+            likelier = "wheels 0.6; hotheaded 0.5; quick 0.3; clever -0.2"
+            adds     = "machine_part 1.2; hurt 0.7; lucky 0.3; fuel 0.3"
+            clue "I remember the headlights. They were mine."
+            clue "It clicks when it is cold. You will hear me coming."
+            clue "Eleven days. Somebody paid for them, and nobody will tell me who."
+            clue "[rumoured] crosses that road only by day"
+                others = true
+            clue "[rumoured] was in the clinic for eleven days, and somebody else paid"
+                others = true
+            clue "[rumoured] still keeps the car key, and there is no car"
+                others = true
+
+    life_step habit "Habit"
+        life_option complains "complains to the whole street from one window"
+            likelier = "cheerful -0.7; idle 0.6; old 0.4; alone 0.3"
+            adds     = "watchful 1; bitter 1.6; known 0.3"
+            clue "And another thing."
+            clue "I have written to them. Four times. I keep copies."
+            clue "[rumoured] can be heard before being seen"
+                others = true
+            clue "[rumoured] knows who parks where, and since when"
+                others = true
+
+        life_option climbs "climbs the rocks above town before sunrise"
+            likelier = "tough 0.5; outdoors 0.8; cheerful 0.3; old -0.3"
+            adds     = "climbs 1.5"
+            clue "You see the lights go off from up there. All of them, one by one."
+            clue "Come along some morning. Nobody ever does."
+            clue "[rumoured] leaves red dust on the stairs every morning"
+                others = true
+            clue "[rumoured] is up before the street lamps are off"
+                others = true
+
+        life_option reads "reads anything on real paper"
+            likelier = "books 0.9; clever 0.3"
+            adds     = "books 0.7"
+            clue "It does not need charging. That is most of it."
+            clue "I am on page ninety. Do not tell me."
+            clue "[rumoured] pockets the leaflets others drop"
+                others = true
+            clue "[rumoured] reads the back of the packet aloud"
+                others = true
+
+        life_option treats "buys drinks for strangers"
+            likelier = "charming 0.4; money 0.4; cheerful 0.3; guilt 0.4"
+            adds     = "known 0.6"
+            clue "Put that away. Your money is no good here."
+            clue "Everybody should get one good evening a week."
+            clue "[rumoured] will not let you pay and will not say why"
+                others = true
+            clue "[rumoured] knows everybody and is known by nobody"
+                others = true
+
+        life_option cards "plays cards for more than the pocket holds"
+            likelier = "debt 0.8; lucky 0.3; honest -0.2"
+            adds     = "debt 0.7"
+            clue "One more. Then I go."
+            clue "I never bluff. You can believe that or not."
+            clue "[rumoured] counts cards out loud when drunk"
+                others = true
+            clue "[rumoured] leaves the table grey in the face and comes back on Friday"
+                others = true
+
+        life_option feeds "feeds half the stairwell"
+            likelier = "loyal 0.5; shares 0.6; family 0.4; trusted 0.3"
+            adds     = "trusted 0.6; money -0.2"
+            clue "There is enough. There is always enough if you add water."
+            clue "You are thin. Sit."
+            clue "[rumoured] owns more bowls than chairs"
+                others = true
+            clue "[rumoured] cooks for eleven and lives alone"
+                others = true
+
+        life_option keeps_list "keeps a list of everybody who cheated them"
+            likelier = "hotheaded 0.6; evicted 0.5; bitter 0.4; school 0.2"
+            adds     = "grudge 1.4"
+            clue "How do you spell that?"
+            clue "I do not forgive. I file."
+            clue "[rumoured] writes your name down"
+                others = true
+            clue "[rumoured] has crossed out two names, and nobody asks how"
+                others = true
+
+        life_option light_on "sleeps with the light on"
+            likelier = "grief 0.5; jailed 0.5; secretive 0.5"
+            adds     = "sleepless 1.2"
+            clue "I do not sleep much. I rest my eyes."
+            clue "The dark is fine. It is the quiet."
+            clue "[rumoured] has a window that is lit at four in the morning"
+                others = true
+            clue "[rumoured] buys more bulbs than anybody"
+                others = true
+
+        life_option irons "irons a shirt that nobody will look at"
+            likelier = "fallen 0.8; passing 0.7; vain 0.3; obedient 0.3"
+            adds     = "proud 0.7"
+            clue "You can be poor. You do not have to look it."
+            clue "It takes four minutes."
+            clue "[rumoured] has creases you could cut with"
+                others = true
+            clue "[rumoured] polishes shoes on the fire stairs"
+                others = true
+
+        life_option same_walk "walks the same way every evening"
+            likelier = "settled 0.7; alone 0.3"
+            adds     = "routine 1.2"
+            clue "Down to the substation, round the plaza, home."
+            clue "I missed it once. The whole week was wrong."
+            clue "[rumoured] could be used to set a clock"
+                others = true
+            clue "[rumoured] stops at the same window every evening and nobody lives there"
+                others = true
+
+        life_option mends "mends things for neighbours and takes no money"
+            likelier = "handy 0.6; honest 0.3; machines 0.4"
+            adds     = "trusted 0.7"
+            clue "Leave it there. Tuesday."
+            clue "It only needed asking nicely."
+            clue "[rumoured] has other people's chairs in the hall"
+                others = true
+            clue "[rumoured] fixed the lift without telling anybody"
+                others = true
+
+        life_option cars "goes to look at cars that cost more than the house"
+            likelier = "fuel 0.6; vain 0.3; cheerful 0.2; machines 0.2; wheels 0.5"
+            adds     = "fuel 0.8"
+            clue "Listen. That is not noise, that is a voice."
+            clue "One day. I have a jar."
+            clue "[rumoured] knows who is coming by the sound of the engine"
+                others = true
+            clue "[rumoured] stood in the rain for an hour because somebody parked one"
+                others = true
+
+        life_option writes_letters "writes letters and does not send them"
+            likelier = "alone 0.5; school 0.3; guilt 0.4; grief 0.3"
+            adds     = "letters 1.5"
+            clue "I write it down, then it is out of my head."
+            clue "I have the address. It is not about the address."
+            clue "[rumoured] buys stamps and never posts anything"
+                others = true
+            clue "[rumoured] has a drawer that does not close any more"
+                others = true
+
+        life_option keeps_plants "grows things in buckets on the roof"
+            likelier = "outdoors 0.4; honest 0.2; cheerful 0.3; from_desert 0.3; soft -0.2"
+            adds     = "grows 1.4"
+            clue "Tomatoes. Real ones. Do not tell anybody."
+            clue "It wants talking to. I do not care how that sounds."
+            clue "[rumoured] carries water up six floors"
+                others = true
+            clue "[rumoured] paid the rent in peppers once"
+                others = true
+
+    life_step belief "Belief"
+        life_option nothing "believes in nothing much"
+            likelier = "3.1"
+            clue "You get up, you go to work, you stop."
+            clue "Ask me after a drink."
+            clue "[rumoured] laughs at anybody who is sure of something"
+                others = true
+            clue "[rumoured] has no picture on any wall"
+                others = true
+
+        life_option candle "lights a candle for the dead"
+            likelier = "grief 0.6; loyal 0.3; old 0.3; -0.2"
+            adds     = "loyal 0.4"
+            clue "One for each. It gets bright in here in winter."
+            clue "They do not mind that I am late."
+            clue "[rumoured] buys more candles than the power cuts explain"
+                others = true
+            clue "[rumoured] talks to a photograph while cooking"
+                others = true
+
+        life_option luck "believes in luck"
+            likelier = "lucky 0.5; debt 0.4; school -0.3"
+            adds     = "lucky 0.3"
+            clue "It turns. It always turns. You have to be there when it does."
+            clue "I do not count it. Counting scares it off."
+            clue "[rumoured] will not step on a certain stair"
+                others = true
+            clue "[rumoured] turns the glass round before drinking"
+                others = true
+
+        life_option next_door "believes in the people next door"
+            likelier = "honest 0.4; loyal 0.4; cheerful 0.3; 0.2"
+            adds     = "loyal 0.4; cheerful 0.2"
+            clue "Who carried the fridge up? Not the company. Them."
+            clue "Knock. That is all. Most people never knock."
+            clue "[rumoured] has a key to half the doors in the house"
+                others = true
+            clue "[rumoured] cooks for one more, in case"
+                others = true
+
+    life_step front "Front"
+        life_option richer "pretends to have more"
+            likelier = "vain 0.6; money -0.5; fallen 0.7; passing 0.5; debt 0.3"
+            adds     = "lies 1"
+            clue "I am between places."
+            clue "I would show you, but it is being cleaned."
+            clue "[rumoured] keeps an empty box from an expensive shop"
+                others = true
+            clue "[rumoured] borrowed that jacket, and not from a friend"
+                others = true
+
+        life_option poorer "pretends to have less"
+            likelier = "money 0.6; honest 0.1; secretive 0.4; lends 0.6"
+            needs    = "money"
+            adds     = "hides 1"
+            clue "Me? I get by."
+            clue "Who can afford that?"
+            clue "[rumoured] has a poor coat and a good watch"
+                others = true
+            clue "[rumoured] pays with small notes from a thick roll"
+                others = true
+
+        life_option born_with_it "says the hand was always like that"
+            likelier = "rank 0.2; 0.6"
+            needs    = "machine_part"
+            adds     = "lies 0.7"
+            clue "I was born with it."
+            clue "It was a dog. No, a door."
+            clue "[rumoured] tells it differently every time"
+                others = true
+            clue "[rumoured] hides it when somebody from work comes in"
+                others = true
+
+        life_option away "says the partner is away for work"
+            likelier = "grief 0.2; vain 0.2; 0.4"
+            needs    = "insured"
+            adds     = "lies 0.8"
+            clue "Back any day now. It is a long contract."
+            clue "We talk every night."
+            clue "[rumoured] uses two cups and washes one"
+                others = true
+            clue "[rumoured] signs for post in two names"
+                others = true
+
+        life_option loud "is loud so that nobody asks"
+            likelier = "cheerful 0.2; charming 0.4; guilt 0.4; grief 0.4"
+            adds     = "known 0.3; hides 0.4"
+            clue "Ha. Next question."
+            clue "You should hear the one about the lift and the lawyer."
+            clue "[rumoured] laughs a moment too early"
+                others = true
+            clue "[rumoured] is the last to leave every time, and you wonder why"
+                others = true
+
+        life_option silent "says nothing at all"
+            likelier = "alone 0.6; secretive 0.5; charming -0.4; jailed 0.3"
+            adds     = "closed 1"
+            clue "Mm."
+            clue "Could be."
+            clue "[rumoured] answers with a shrug"
+                others = true
+            clue "[rumoured] said four words last year, two of them to the dog"
+                others = true
+
+        life_option honest "is what they seem"
+            likelier = "honest 0.6; settled 0.7"
+            adds     = "settled 0.4"
+            clue "What you see."
+            clue "Ask me anything. It will be dull."
+            clue "[rumoured] has nothing to hide, and nobody believes it"
+                others = true
+            clue "[rumoured] told the truth once and got into trouble for it"
+                others = true
+
+        life_option harmless "plays the fool"
+            likelier = "clever 0.5; watchful 0.5; crooked 0.3; vain -0.4"
+            adds     = "lies 0.6; hides 0.5"
+            clue "Do not ask me, I only work here."
+            clue "Is that bad? It sounds bad."
+            clue "[rumoured] asks stupid questions and remembers the answers"
+                others = true
+            clue "[rumoured] loses at cards to exactly the right people"
+                others = true
+
+    life_step trouble "Trouble"
+        life_option better_part "needs a hand that does not shake"
+            likelier = "0.8"
+            needs    = "machine_part"
+            toward   = "titan 1"
+            alone    = true
+            clue "I dropped a glass on Monday. And one today."
+            clue "They say the warranty ended. It ended the day it broke."
+            clue "[tied] knows people who fit hands. I have not found the words yet."
+            clue "[rumoured] spilled a whole tray and blamed the floor"
+                others = true
+            clue "[rumoured] has been writing to Titan Tech for a year"
+                others = true
+            clue "[rumoured] stares at the hands of [tied]"
+                others = true
+
+        life_option deed "wants papers that prove the home was taken unfairly"
+            likelier = "grudge 0.3; 0.8"
+            needs    = "evicted"
+            toward   = "evictor 1; mirador 0.3"
+            alone    = true
+            clue "There was a paper. I never signed that paper."
+            clue "Somebody put my name on it. It is not even spelled right."
+            clue "[tied] signed things in those days. I only want to see one of them."
+            clue "[rumoured] goes to the Mirador desk on the first of every month"
+                others = true
+            clue "[rumoured] asks everybody who works in an office if they can get into a file"
+                others = true
+            clue "[rumoured] has asked where [tied] worked before"
+                others = true
+
+        life_option repay "wants to pay back the people from that building, unseen"
+            likelier = "guilt 0.4; money 0.2; 0.6"
+            needs    = "evictor"
+            toward   = "evicted 1"
+            alone    = true
+            clue "Do you know where they all went? No reason."
+            clue "If somebody found an envelope, they would keep it. Would they not?"
+            clue "Do not tell [tied] that I asked how they are. Please."
+            clue "[rumoured] asked for a list of old tenants and then said it was nothing"
+                others = true
+            clue "[rumoured] leaves envelopes in letter boxes and runs, at that age"
+                others = true
+            clue "[rumoured] leaves groceries at the door of [tied] and walks off fast"
+                others = true
+
+        life_option missing_walker "wants somebody found who went out and did not come back"
+            likelier = "climbs 0.6; storm 0.7; outdoors 0.3"
+            needs    = "outdoors"
+            toward   = "outdoors 1; from_desert 0.4"
+            alone    = true
+            clue "Water for three days. That was five days ago."
+            clue "Nobody goes out there in a red coat and just vanishes."
+            clue "[tied] knows that road. If anybody would go and look, it is [tied]."
+            clue "[rumoured] sits on the roof with field glasses"
+                others = true
+            clue "[rumoured] went out twice at night with a lamp"
+                others = true
+            clue "[rumoured] has begged [tied] twice to go out and look"
+                others = true
+
+        life_option insurers "wants the insurance people to stop asking"
+            likelier = "lies 0.4; honest -0.2; 0.7"
+            needs    = "insured"
+            toward   = "watchful 1"
+            alone    = true
+            clue "He came again. With a different tie."
+            clue "They want to know what we had for dinner that evening. Who remembers that?"
+            clue "[tied] sees everything from that window. Everything. That is my problem."
+            clue "[rumoured] does not open the door to a briefcase"
+                others = true
+            clue "[rumoured] has told that evening three ways now"
+                others = true
+            clue "[rumoured] waits until [tied] is asleep before carrying anything out"
+                others = true
+
+        life_option debt_due "wants a debt gone before anybody comes for it"
+            likelier = "money -0.4; 0.7"
+            needs    = "debt"
+            toward   = "lends 1"
+            alone    = true
+            clue "It was four hundred. I do not know what it is now."
+            clue "Friday. He was so friendly about it."
+            clue "I pay [tied] on Fridays. Some Fridays."
+            clue "[rumoured] has started using the back stairs"
+                others = true
+            clue "[rumoured] sold the bed and says the floor is good for the back"
+                others = true
+            clue "[rumoured] crosses the street when [tied] comes"
+                others = true
+
+        life_option file_out "wants a file carried out before it is missed"
+            likelier = "mirador 0.2; overhears 0.2; 0.7"
+            needs    = "secretive"
+            toward   = "orders 1; tower_door 0.4"
+            alone    = true
+            clue "If you had something, and it was not yours, and it mattered. What would you do?"
+            clue "They count the folders on the thirtieth."
+            clue "[tied] still has a key card. I am not saying what for."
+            clue "[rumoured] bought a bag with a second bottom"
+                others = true
+            clue "[rumoured] jumps when the telephone rings"
+                others = true
+            clue "[rumoured] bought [tied] lunch three times in one week"
+                others = true
+
+        life_option lost_book "wants a book that should not exist any more"
+            likelier = "0.5"
+            needs    = "books"
+            toward   = "fences 1"
+            alone    = true
+            clue "There is a last chapter. I have only ever met one person who read it."
+            clue "They pulped them all. Nearly all."
+            clue "[tied] finds things. I asked for one thing, and [tied] stopped smiling."
+            clue "[rumoured] pays for paper what others pay for meat"
+                others = true
+            clue "[rumoured] asked the pawnbroker for the same thing six times"
+                others = true
+            clue "[rumoured] gave [tied] a title on a slip of paper, and [tied] burned it"
+                others = true
+
+        life_option noise "wants the neighbour's noise to end"
+            likelier = "watchful 0.2; 0.6"
+            needs    = "bitter"
+            toward   = "machines 1"
+            alone    = true
+            clue "It starts at two. Every night. Like somebody dragging a car."
+            clue "I have been patient. Ask anybody."
+            clue "Can you hear that? That is [tied]. That is always [tied]."
+            clue "[rumoured] bangs on the wall with a shoe"
+                others = true
+            clue "[rumoured] has a notebook full of times"
+                others = true
+            clue "[rumoured] bangs on the wall whenever [tied] picks up a tool"
+                others = true
+
+        life_option keep_secret "wants one person never to say where they were born"
+            likelier = "0.9"
+            needs    = "passing"
+            toward   = "from_below 1"
+            alone    = true
+            clue "There was somebody in the street. We do not know each other."
+            clue "People get things mixed up. Faces, mostly."
+            clue "[tied] looked at me once as if we had met. We have never met."
+            clue "[rumoured] left by the kitchen when somebody waved"
+                others = true
+            clue "[rumoured] paid a stranger to leave town, and he came back"
+                others = true
+            clue "[rumoured] goes pale when [tied] walks in"
+                others = true
+
+        life_option way_back "wants to be let back in, or to take what is theirs"
+            likelier = "0.9"
+            needs    = "fallen"
+            toward   = "orders 1; tower_door 0.5"
+            alone    = true
+            clue "There is a box with my name on it, on the forty-first floor."
+            clue "My sister writes. They do not know she writes."
+            clue "[tied] could open one door for me. One. It would cost nothing."
+            clue "[rumoured] stands across from that tower on birthdays"
+                others = true
+            clue "[rumoured] still knows the code to a door they changed"
+                others = true
+            clue "[rumoured] waits outside where [tied] works, dressed up"
+                others = true
+
+        life_option medicine "wants medicine for somebody who cannot pay"
+            likelier = "trusted 0.4; family 0.4; clinic 0.4; loyal 0.2; hero 0.4; -0.4"
+            toward   = "fences 1; clinic 0.6"
+            alone    = true
+            clue "There is a boy on the third floor. That is all I am saying."
+            clue "It costs four to make. I have seen the paper."
+            clue "[tied] can get it, I know that. I also know what [tied] wants for it."
+            clue "[rumoured] counts pills out in halves"
+                others = true
+            clue "[rumoured] asked the clinic for a favour once too often"
+                others = true
+            clue "[rumoured] was seen begging, and it was [tied] who shook their head"
+                others = true
+
+        life_option real_culprit "wants the one who really did it to say so"
+            likelier = "0.9"
+            needs    = "jailed"
+            toward   = "crooked 1"
+            alone    = true
+            clue "He sends a bottle every year. No card."
+            clue "I do not want money. I want him to say it, once, out loud."
+            clue "Ask [tied] where they were that night. Just ask, and watch the face."
+            clue "[rumoured] leaves when a certain person comes in"
+                others = true
+            clue "[rumoured] has never said the name, not once, not even drunk"
+                others = true
+            clue "[rumoured] has not said a word to [tied] since coming back"
+                others = true
+
+        life_option old_friend "wants an old friend to talk to them again"
+            likelier = "guilt 0.2; 0.9"
+            needs    = "promoted"
+            toward   = "grudge 1; bitter 0.4"
+            alone    = true
+            clue "We had a table. It is still there. I sit somewhere else."
+            clue "I practised what I would say. In the lift. Like an idiot."
+            clue "[tied] and I used to share one coat. You would not think so now."
+            clue "[rumoured] orders two and drinks one"
+                others = true
+            clue "[rumoured] asked how somebody was and did not listen to the answer"
+                others = true
+            clue "[rumoured] keeps a seat free, and [tied] never takes it"
+                others = true
+
+        life_option last_drive "wants parts and fuel for one last long drive"
+            likelier = "settled 0.2; cheerful 0.1; 0.4"
+            needs    = "fuel"
+            toward   = "freight 1; machines 0.5"
+            alone    = true
+            clue "To the coast. She would make it. I would make it. It is the petrol."
+            clue "Forty litres. That is all that stands between me and the sea."
+            clue "[tied] has the part I need. I have looked at it more often than I should."
+            clue "[rumoured] has a car under a sheet and a map on the wall"
+                others = true
+            clue "[rumoured] siphons a cup at a time"
+                others = true
+            clue "[rumoured] asks [tied] about fuel, and never about anything else"
+                others = true
+
+        life_option who_lies "wants to know who is lying to them"
+            likelier = "watchful 0.4; hotheaded 0.2; alone 0.2"
+            needs    = "watchful"
+            toward   = "lies 1; hides 0.8"
+            alone    = true
+            clue "Two people told me the same thing in the same words. Nobody does that."
+            clue "I will find out. I always do. That is my trouble."
+            clue "Three people told me three things, and [tied] told me two of them."
+            clue "[rumoured] asks you the same question twice, a week apart"
+                others = true
+            clue "[rumoured] follows somebody home on Thursdays"
+                others = true
+            clue "[rumoured] writes down what [tied] says, with the time"
+                others = true
+
+        life_option who_to_blame "wants to know who is to blame"
+            likelier = "0.8"
+            needs    = "grief"
+            toward   = "clinic 1"
+            alone    = true
+            clue "They said nobody was at fault. They said it very fast."
+            clue "I only want to see what was written down that night."
+            clue "[tied] was on duty. I have the date. I have the hour."
+            clue "[rumoured] sits in the clinic without being ill"
+                others = true
+            clue "[rumoured] asks every nurse what shift they work"
+                others = true
+            clue "[rumoured] sits across from the clinic until [tied] goes home"
+                others = true
+
+        life_option anything "wants something, anything, to happen"
+            likelier = "settled 0.8; idle 0.4"
+            needs    = "settled or idle"
+            toward   = "known 1"
+            alone    = true
+            clue "You look like somebody who has been somewhere."
+            clue "Take me along. Wherever it is. I can carry things."
+            clue "[tied] has done things. I ask, and I get half a story."
+            clue "[rumoured] reads the timetable and never buys a ticket"
+                others = true
+            clue "[rumoured] asked the freight people if they need somebody, anybody"
+                others = true
+            clue "[rumoured] follows [tied] around like a dog"
+                others = true
+
+        life_option them_coming "wants to be somewhere else when they come"
+            likelier = "0.7"
+            needs    = "left_cult"
+            toward   = "informer 0.5"
+            alone    = true
+            clue "They know my name. The new one."
+            clue "There was a leaflet under my door. Only mine."
+            clue "If [tied] asks where I am, you have not seen me."
+            clue "[rumoured] sleeps at a different place every third night"
+                others = true
+            clue "[rumoured] asked how much it costs to not be found"
+                others = true
+            clue "[rumoured] leaves by the back when [tied] comes in by the front"
+                others = true
+
+        life_option who_talked "wants to know if anybody found out who talked"
+            likelier = "0.7"
+            needs    = "informer"
+            toward   = "jailed 1"
+            alone    = true
+            clue "What do people say about it? In general."
+            clue "He gets out this spring. Good for him. I am glad."
+            clue "Did [tied] say anything about me? No reason. No reason at all."
+            clue "[rumoured] asks after somebody who is in prison, a little too often"
+                others = true
+            clue "[rumoured] bought a second lock the day the sentence was read"
+                others = true
+            clue "[rumoured] sends money to [tied] without a name on it"
+                others = true
+
+        life_option dust_lungs "wants it in writing that the dust did it"
+            likelier = "hurt 0.3; 1.1"
+            needs    = "ore"
+            toward   = "clinic 1"
+            alone    = true
+            clue "The doctor at the works says it is smoking. I never smoked."
+            clue "Four of us started that spring. Ask me how many are left."
+            clue "[tied] has seen the picture of my chest. [tied] will not write it down."
+            clue "[rumoured] spits into a cloth and looks at it"
+                others = true
+            clue "[rumoured] keeps the masks they were given, all with holes"
+                others = true
+            clue "[rumoured] asks [tied] for the same paper every month"
+                others = true
+
+        life_option bad_load "wants somebody to know what went into one load"
+            likelier = "honest 0.3; guilt 0.3; 1.1"
+            needs    = "slice"
+            toward   = "freight 1; overhears 0.3"
+            alone    = true
+            clue "Line nine. If you ever see a nine on the lid, put it back."
+            clue "I wrote the number down. I do not know who to give it to."
+            clue "[tied] was there when we loaded it. We have not talked about it since."
+            clue "[rumoured] goes through other people's cupboards and reads the lids"
+                others = true
+            clue "[rumoured] threw a full crate in the canal"
+                others = true
+            clue "[rumoured] stopped eating at the same table as [tied]"
+                others = true
+
+        life_option who_drains "wants to know who takes water at night"
+            likelier = "watchful 0.3; 1.1"
+            needs    = "water"
+            toward   = "hides 0.7; crooked 0.5; grows 0.6"
+            alone    = true
+            clue "Nine hundred litres, between two and four. No tap is open."
+            clue "If I report it they shut off the whole block. So I have not reported it."
+            clue "I followed the pipe as far as [tied]. Then I went home again."
+            clue "[rumoured] walks the pipes at three in the morning with a wrench"
+                others = true
+            clue "[rumoured] counts on their fingers and looks at your roof"
+                others = true
+            clue "[rumoured] asks how the plants of [tied] stay so green"
+                others = true
+
+    drive hunger "Hunger"
+        rises    = 0.045
+        faster   = "hungry 0.3; money -0.25"
+        alone    = 0.35
+        easier   = "money 0.4"
+        share    = 0.55
+        want market_food "food from the market"
+
+        want canned_load "a load of cans that nobody will miss"
+            likelier = "crooked 0.6; shares 0.4; family 0.2"
+            toward   = "freight 1"
+            alone    = true
+
+        want credit_at_shop "somebody to talk the shop into credit"
+            likelier = "money -0.4; vain -0.2"
+
+        want fresh_things "something that once grew in the ground"
+            likelier = "rank 0.3; from_desert 0.4"
+            toward   = "grows 1"
+            alone    = true
+
+    drive tiredness "Tiredness"
+        rises    = 0.045
+        faster   = "tired 0.35; sleepless 0.5"
+        alone    = 0.3
+        share    = 0.55
+        want shift_taken "somebody to take a shift"
+            likelier = "tired 0.4"
+            needs    = "not idle"
+
+        want stay_awake "something to stay awake"
+            likelier = "tired 0.3; crooked 0.2"
+            toward   = "fences 1"
+            alone    = true
+
+        want quiet_night "quiet, for one night"
+            likelier = "sleepless 0.4; hotheaded 0.3"
+            toward   = "machines 0.6; bitter 0.4"
+            alone    = true
+
+    drive money_worry "Money Worry"
+        rises    = 0.012
+        faster   = "money -0.5; debt 0.6; idle -0.2"
+        alone    = 0.1
+        easier   = "charming 0.2"
+        share    = 1
+        want collect_owed "what somebody owes them"
+            likelier = "honest 0.2; hotheaded 0.2"
+            toward   = "debt 1"
+            alone    = true
+
+        want quiet_sale "a thing sold without questions"
+            likelier = "crooked 0.5; fallen 0.4"
+            toward   = "fences 1"
+            alone    = true
+
+        want lender_talk "more time from the lender"
+            likelier = "debt 0.7"
+            needs    = "debt"
+            toward   = "lends 1"
+            alone    = true
+
+        want paid_work "work that pays by the day"
+            likelier = "money -0.3; honest 0.2"
+            needs    = "not rank"
+            toward   = "known 1"
+            alone    = true
+
+        want thing_back "a thing back that was pawned"
+            likelier = "grief 0.3; fallen 0.3; vain 0.2"
+            toward   = "fences 1"
+            alone    = true
+
+    drive irritation "Irritation"
+        rises    = 0.01
+        faster   = "hotheaded 0.4; bitter 0.6; grudge 0.5; cheerful -0.3"
+        alone    = 0.1
+        share    = 1
+        want shut_up "somebody to be quiet for once"
+            likelier = "bitter 0.4"
+            toward   = "known 0.6; bitter 0.5"
+            alone    = true
+
+        want insult_passed "a message passed on, word for word"
+            likelier = "grudge 0.4; school 0.2"
+            toward   = "grudge 0.6; vain 0.6"
+            alone    = true
+
+        want break_theirs "something of theirs broken"
+            likelier = "hotheaded 0.5; honest -0.4"
+            toward   = "vain 0.7; money 0.4"
+            alone    = true
+
+        want apology "an apology"
+            likelier = "proud 0.4; vain 0.3; honest 0.2"
+            toward   = "hotheaded 0.7; feared 0.6"
+            alone    = true
+
+        want proof_against "proof that it was them"
+            likelier = "clever 0.3; watchful 0.4; grudge 0.4"
+            toward   = "lies 1"
+            alone    = true
+
+    drive loneliness "Loneliness"
+        rises    = 0.008
+        faster   = "alone 0.5; charming -0.2; grief 0.4; closed 0.3"
+        alone    = 0.07
+        easier   = "charming 0.4; known 0.4"
+        share    = 1
+        want letter_carried "a letter carried"
+            likelier = "letters 0.9; school 0.2"
+
+        want friend_found "an old friend found"
+            likelier = "loyal 0.4; settled -0.2"
+
+        want just_talk "somebody to sit with for a while"
+            likelier = "0.3; old 0.3"
+
+        want brought_along "somebody brought along to the bar"
+            likelier = "charming -0.3; vain 0.2"
+            toward   = "known 0.6; cheerful 0.5"
+            alone    = true
+
+    drive fear "Fear"
+        rises    = 0.004
+        faster   = "secretive 0.6; debt 0.4; passing 0.5; lies 0.3; evictor 0.3"
+        alone    = 0.04
+        easier   = "stubborn 0.3"
+        share    = 1
+        want who_asks "to know who has been asking questions"
+            likelier = "watchful 0.4; secretive 0.4"
+            toward   = "informer 0.6; known 0.5"
+            alone    = true
+
+        want walked_home "somebody to walk home with"
+            likelier = "old 0.3; tough -0.3; strong -0.3"
+
+        want weapon "something to put under the pillow"
+            likelier = "hotheaded 0.3; jailed 0.3; crooked 0.3"
+            toward   = "fences 1"
+            alone    = true
+
+        want file_gone "a file that is not there any more"
+            likelier = "secretive 0.4; passing 0.5; evictor 0.4; informer 0.4"
+            toward   = "tower_door 0.6; mirador 0.6"
+            alone    = true
+
+        want other_bed "another place to sleep for a week"
+            likelier = "left_cult 0.7; debt 0.4"
+            toward   = "trusted 0.8"
+            alone    = true
+
+    drive pain "Pain"
+        rises    = 0.005
+        faster   = "hurt 0.6; machine_part 0.6; old 0.3; tough -0.3"
+        alone    = 0.05
+        easier   = "money 0.5"
+        share    = 1
+        want medicine_got "medicine without the paper for it"
+            likelier = "crooked 0.3; money -0.3"
+            toward   = "clinic 0.8; fences 0.4"
+            alone    = true
+
+        want part_adjusted "somebody who can set a part right"
+            likelier = "0.6"
+            needs    = "machine_part"
+            toward   = "machines 1"
+            alone    = true
+
+        want clinic_place "a place at the clinic before spring"
+            likelier = "honest 0.3; money -0.2"
+            toward   = "clinic 1"
+            alone    = true
+
+        want strong_stuff "something stronger"
+            likelier = "tired 0.3; grief 0.4; honest -0.3"
+            toward   = "crooked 1"
+            alone    = true
+
+    drive boredom "Boredom"
+        rises    = 0.01
+        faster   = "settled 0.6; idle 0.6; cheerful 0.1; routine 0.4; known -0.1"
+        alone    = 0.12
+        easier   = "charming 0.2"
+        share    = 1
+        want real_book "a real book"
+            likelier = "books 0.8; idle 0.2"
+
+        want race "somebody to race"
+            likelier = "fuel 0.7; hotheaded 0.3; wheels 0.4"
+            toward   = "fuel 0.8; wheels 0.5"
+            alone    = true
+
+        want unseen_thing "a thing nobody here has seen"
+            likelier = "from_tower 0.3; clever 0.2; vain 0.2"
+
+        want bet_won "a bet won back"
+            likelier = "debt 0.5; lucky 0.3"
+            toward   = "lucky 0.6; debt 0.4"
+            alone    = true
+
+        want new_tape "a tape they have not played to death"
+            likelier = "network 0.6; known 0.1"
+            toward   = "network 1"
+            alone    = true
+
+    drive ambition "Ambition"
+        rises    = 0.006
+        faster   = "vain 0.4; rank 0.2; stubborn 0.3; promoted 0.3"
+        alone    = 0.05
+        easier   = "charming 0.3"
+        share    = 1
+        want rival_shamed "somebody made to look small"
+            likelier = "vain 0.3; honest -0.5; grudge 0.3"
+            toward   = "vain 0.7; rank 0.4"
+            alone    = true
+
+        want invitation "an invitation to a certain table"
+            likelier = "rank 0.4; vain 0.4; passing 0.4"
+            toward   = "orders 1; rank 0.4"
+            alone    = true
+
+        want design_taken "a design from somebody else's desk"
+            likelier = "clever 0.3; honest -0.5; machines 0.3"
+            toward   = "tower_door 0.8; machines 0.4"
+            alone    = true
+
+        want good_word "a good word in the right place"
+            likelier = "charming 0.2; honest 0.3"
+            toward   = "orders 1; known 0.4"
+            alone    = true
+
+    drive conscience "Conscience"
+        rises    = 0.003
+        faster   = "guilt 0.7; evictor 0.4; honest 0.2"
+        alone    = 0.03
+        share    = 1
+        want money_unseen "money given back without a name on it"
+            likelier = "guilt 0.5; money 0.3"
+            toward   = "evicted 0.8"
+            alone    = true
+
+        want truth_told "somebody to be told the truth"
+            likelier = "honest 0.4; lies 0.3; informer 0.5"
+            toward   = "jailed 0.6; grudge 0.4"
+            alone    = true
+
+        want grave_tended "a grave looked after"
+            likelier = "grief 0.6; loyal 0.3"
+
+    life_state ordinary "ordinary"
+        life_change
+            to       = in_debt
+            chance   = 0.005
+            likelier = "money -0.5; debt 0.8; stubborn -0.3"
+        life_change
+            to       = in_love
+            chance   = 0.003
+            likelier = "cheerful 0.3; charming 0.3"
+        life_change
+            to       = watched
+            chance   = 0.002
+            likelier = "crooked 0.6; secretive 0.4"
+        life_change
+            to       = ill
+            chance   = 0.003
+            likelier = "tough -0.5; old 0.4; hurt 0.3"
+        life_change
+            to       = rising
+            chance   = 0.002
+            likelier = "charming 0.4; rank 0.3; lucky 0.3"
+
+    life_state in_debt "in debt"
+        adds     = "debt 0.8; money -0.3"
+        pushes   = "money_worry 2.5; fear 2"
+        life_change
+            to       = ordinary
+            chance   = 0.03
+            likelier = "money 0.5; lucky 0.4"
+        life_change
+            to       = threatened
+            chance   = 0.03
+            likelier = "debt 0.4"
+        life_change
+            to       = gone
+            chance   = 0.002
+            likelier = "alone 0.4; settled -0.3"
+
+    life_state threatened "threatened"
+        adds     = "secretive 0.6"
+        pushes   = "fear 5; irritation 1.5"
+        life_change
+            to       = ordinary
+            chance   = 0.04
+            likelier = "stubborn 0.4; lucky 0.3"
+        life_change
+            to       = gone
+            chance   = 0.006
+            likelier = "alone 0.3; loyal -0.2"
+        life_change
+            to       = violent
+            chance   = 0.015
+            likelier = "hotheaded 0.6"
+
+    life_state violent "out for blood"
+        adds     = "hotheaded 0.8"
+        pushes   = "irritation 3; conscience 2"
+        life_change
+            to       = watched
+            chance   = 0.12
+            likelier = "lucky -0.3"
+        life_change
+            to       = ordinary
+            chance   = 0.06
+            likelier = "loyal 0.3"
+
+    life_state watched "watched by the police"
+        adds     = "secretive 0.8"
+        pushes   = "fear 4"
+        life_change
+            to       = ordinary
+            chance   = 0.05
+            likelier = "lucky 0.4; clever 0.3"
+        life_change
+            to       = locked_up
+            chance   = 0.02
+            likelier = "crooked 0.5"
+
+    life_state locked_up "locked up"
+        pushes   = "loneliness 3"
+        away     = true
+        silent   = true
+        life_change
+            to       = ordinary
+            chance   = 0.06
+
+    life_state in_love "in love"
+        adds     = "cheerful 0.8"
+        pushes   = "ambition 2; money_worry 1.4; loneliness 0.3"
+        life_change
+            to       = ordinary
+            chance   = 0.02
+            likelier = "settled 0.2"
+        life_change
+            to       = heartbroken
+            chance   = 0.02
+            likelier = "lucky -0.4; lies 0.3"
+        life_change
+            to       = in_debt
+            chance   = 0.006
+            likelier = "vain 0.4"
+
+    life_state heartbroken "heartbroken"
+        adds     = "cheerful -0.8; alone 0.5"
+        pushes   = "loneliness 4; irritation 2"
+        life_change
+            to       = ordinary
+            chance   = 0.04
+            likelier = "cheerful 0.4"
+        life_change
+            to       = in_debt
+            chance   = 0.01
+            likelier = "stubborn -0.4"
+        life_change
+            to       = violent
+            chance   = 0.005
+            likelier = "hotheaded 0.7"
+
+    life_state ill "ill"
+        adds     = "tired 0.6"
+        pushes   = "pain 6; tiredness 1.5"
+        life_change
+            to       = ordinary
+            chance   = 0.08
+            likelier = "money 0.3; tough 0.4"
+        life_change
+            to       = in_debt
+            chance   = 0.02
+            likelier = "money -0.5"
+        life_change
+            to       = gone
+            chance   = 0.001
+            likelier = "old 0.5"
+
+    life_state rising "doing well"
+        adds     = "rank 0.3; vain 0.3"
+        pushes   = "ambition 3"
+        life_change
+            to       = ordinary
+            chance   = 0.03
+        life_change
+            to       = envied
+            chance   = 0.03
+            likelier = "vain 0.3"
+        life_change
+            to       = watched
+            chance   = 0.006
+            likelier = "crooked 0.5"
+
+    life_state envied "envied"
+        pushes   = "irritation 2; fear 1.5"
+        life_change
+            to       = ordinary
+            chance   = 0.05
+        life_change
+            to       = threatened
+            chance   = 0.012
+            likelier = "lucky -0.3"
+
+    life_state gone "gone"
+        away     = true
+        silent   = true
+
+    life_effect
+        event    = base:died
+        on_tied  = true
+        drives   = "loneliness 0.6; irritation 0.3"
+        adds     = "grief 0.6; bitter 0.3"
+
+    life_effect
+        event    = base:stolen
+        drives   = "irritation 0.4; money_worry 0.4; fear 0.2"
+        adds     = "watchful 0.4; bitter 0.2"
+
+    life_effect
+        event    = base:stolen
+        on_tied  = true
+        drives   = "fear 0.2"
+
+    life_effect
+        event    = base:hurt
+        drives   = "pain 0.2; fear 0.2"
+
+    life_effect
+        event    = base:left_town
+        on_tied  = true
+        drives   = "loneliness 0.6; fear 0.2"
+        adds     = "grief 0.3"
+

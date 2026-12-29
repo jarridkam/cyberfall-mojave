@@ -27,6 +27,7 @@ font cyberfall:font_name
     bold  = true
 
 patch base:talk
+    most_shared = 6
     letters      = 70
     close_height = 0.76
     face_at      = 0.25

@@ -1,0 +1,293 @@
+scene cyberfall:new_town
+    name                = "New Town"
+    scatter             = 0
+    size                = 2048
+    biome               = "desert"
+    base_height         = 40
+    relief              = 12
+    wavelength          = 420
+    mountain_height     = 320
+    mountain_wavelength = 760
+    valley_radius       = 420
+    spawn_x             = 1035.6
+    spawn_z             = 1035.4
+    spawn_yaw           = 140
+    hour                = 10
+    day_minutes         = 48
+
+patch cyberfall:yellow_cantina
+    collision = "mesh"
+    group     = "Houses"
+
+patch cyberfall:terracotta_house
+    collision = "mesh"
+    group     = "Houses"
+
+patch cyberfall:brick_lofts
+    collision = "mesh"
+    group     = "Houses"
+
+patch cyberfall:adobe_inn
+    collision = "mesh"
+    group     = "Houses"
+
+patch cyberfall:ochre_flats
+    collision = "mesh"
+    group     = "Houses"
+
+patch cyberfall:blue_motel
+    collision = "mesh"
+    group     = "Houses"
+
+patch cyberfall:house_leaf_green
+    name  = "Door"
+    layer = 0
+    shade = 0
+    group = "Doors"
+
+    door
+
+    sound_of_event opening
+        event = base:opened
+        sound = sound:door_opens
+
+    sound_of_event closing
+        event = base:closed
+        sound = sound:door_shuts
+
+patch cyberfall:house_leaf_red
+    name  = "Door"
+    layer = 0
+    shade = 0
+    group = "Doors"
+
+    door
+
+    sound_of_event opening
+        event = base:opened
+        sound = sound:door_opens
+
+    sound_of_event closing
+        event = base:closed
+        sound = sound:door_shuts
+
+patch cyberfall:motel_leaf
+    name  = "Door"
+    layer = 0
+    shade = 0
+    group = "Doors"
+
+    door
+
+    sound_of_event opening
+        event = base:opened
+        sound = sound:door_opens
+
+    sound_of_event closing
+        event = base:closed
+        sound = sound:door_shuts
+
+patch cyberfall:shop_leaf_wide
+    name  = "Glass Door"
+    layer = 0
+    shade = 0
+    group = "Doors"
+
+    door
+
+    sound_of_event opening
+        event = base:opened
+        sound = sound:door_opens
+
+    sound_of_event closing
+        event = base:closed
+        sound = sound:door_shuts
+
+patch cyberfall:shop_leaf_narrow
+    name  = "Glass Door"
+    layer = 0
+    shade = 0
+    group = "Doors"
+
+    door
+
+    sound_of_event opening
+        event = base:opened
+        sound = sound:door_opens
+
+    sound_of_event closing
+        event = base:closed
+        sound = sound:door_shuts
+
+patch cyberfall:cantina_lamp/light
+    candela = 80
+    reach   = 8
+
+patch cyberfall:plain_lamp/light
+    candela = 70
+    reach   = 9
+
+patch cyberfall:gun_case/light
+    reach = 2.5
+
+patch cyberfall:gun_counter/light
+    reach = 2.5
+
+patch cyberfall:cantina_back_bar/light
+    reach = 2.5
+
+patch cyberfall:house_altar/light
+    reach = 2.5
+
+patch cyberfall:ranch_fan/light
+    offset_x = 0
+    offset_z = 0
+    candela  = 30
+    reach    = 8
+
+remove cyberfall:ranch_fan/light_2
+
+remove cyberfall:ranch_fan/light_3
+
+remove cyberfall:house_altar/light_2
+
+remove cyberfall:house_altar/light_3
+
+remove cyberfall:house_altar/light_4
+
+patch cyberfall:asteroid_blues_sign
+    mount = "wall"
+    group = "Signs"
+
+patch cyberfall:a_spec_sign
+    mount = "wall"
+    group = "Signs"
+
+patch cyberfall:shop_shelves
+    container
+        contents = cyberfall:shelf_goods
+
+patch cyberfall:snack_machine
+    name = "Vending Machine"
+
+    container
+
+    trade
+        stock = cyberfall:machine_goods
+        money = 0
+        buys  = "none"
+
+patch cyberfall:cold_drink_machine
+    name = "Drinks Machine"
+
+    container
+
+    trade
+        stock = cyberfall:machine_goods
+        money = 0
+        buys  = "none"
+
+patch cyberfall:small_computer
+    name = "Computer"
+
+    computer
+        files = cyberfall:street_mail
+        level = 15
+
+patch cyberfall:cream_terminal
+    name = "Terminal"
+
+    computer
+        files = cyberfall:street_mail
+        level = 30
+
+patch cyberfall:teal_terminal
+    name = "Terminal"
+
+    computer
+        files = cyberfall:street_mail
+        level = 25
+
+mass cyberfall:town_paving
+    name  = "Paving"
+    walls = cyberfall:kerb_stone
+    roof  = cyberfall:paving
+    under = cyberfall:concrete
+    inner = cyberfall:concrete
+
+mass cyberfall:town_lot
+    name  = "Parking Lot"
+    walls = cyberfall:kerb_stone
+    roof  = cyberfall:old_asphalt
+    under = cyberfall:concrete
+    inner = cyberfall:concrete
+
+location cyberfall:new_cantina "Asteroid Blues"
+    kind   = cyberfall:bars
+    at     = cyberfall:new_town/cantina
+    radius = 0
+    owner  = cyberfall:new_town/keeper
+
+location cyberfall:new_flat_1
+    within = cyberfall:new_cantina
+    hidden = true
+    owner  = cyberfall:new_town/keeper
+
+location cyberfall:new_flat_2
+    within = cyberfall:new_cantina
+    hidden = true
+    owner  = cyberfall:new_town/gun_seller
+
+location cyberfall:new_flat_3
+    within = cyberfall:new_cantina
+    hidden = true
+    owner  = cyberfall:new_town/grocer
+
+location cyberfall:new_flat_4
+    within = cyberfall:new_cantina
+    hidden = true
+    owner  = cyberfall:new_town/regular
+
+location cyberfall:new_gun_shop "A-Spec Arms"
+    kind   = cyberfall:shops
+    at     = cyberfall:new_town/a_spec
+    radius = 0
+    owner  = cyberfall:new_town/gun_seller
+
+location cyberfall:new_lofts "The Lofts"
+    kind   = cyberfall:homes
+    at     = cyberfall:new_town/lofts
+    radius = 0
+
+location cyberfall:new_grocery "Corner Goods"
+    kind   = cyberfall:shops
+    within = cyberfall:new_lofts
+    owner  = cyberfall:new_town/grocer
+
+location cyberfall:new_inn "Adobe Inn"
+    kind   = cyberfall:bars
+    at     = cyberfall:new_town/inn
+    radius = 0
+    owner  = cyberfall:new_town/innkeeper
+
+location cyberfall:new_ochre "Ochre Flats"
+    kind   = cyberfall:homes
+    at     = cyberfall:new_town/ochre
+    radius = 0
+
+location cyberfall:new_workshop "Deck Repair"
+    kind   = cyberfall:shops
+    within = cyberfall:new_ochre
+    owner  = cyberfall:new_town/tinkerer
+
+location cyberfall:new_headtrip "Headtrip"
+    kind   = cyberfall:shops
+    at     = cyberfall:new_town/headtrip
+    radius = 0
+    owner  = cyberfall:new_town/dreamer
+
+location cyberfall:new_motel "Blue Motel"
+    kind   = cyberfall:homes
+    at     = cyberfall:new_town/motel
+    radius = 0
+    owner  = cyberfall:new_town/clerk

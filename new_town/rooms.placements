@@ -1,0 +1,559 @@
+scene cyberfall:new_town
+
+inside cyberfall:yellow_cantina
+    storey ground level 0.140 height 4.20 floor cyberfall:room_floor_boards walls cyberfall:room_brick ceiling cyberfall:room_dark_ceiling
+        cyberfall:house_leaf_red front_door at 1.465 5.971 yaw 0
+        cyberfall:house_leaf_red side_door at 7.971 0.535 yaw 90
+        cyberfall:house_leaf_green stair_door at -6.535 5.971 yaw 0
+        cyberfall:house_leaf_green yard_door at -5.465 -5.971 yaw 180
+        cyberfall:house_leaf_green kitchen_door at 6.535 -5.971 yaw 180
+        room bar -3.85 -1.95 7.749 -1.95 7.749 5.749 -3.85 5.749
+        room kitchen -3.85 -5.749 7.749 -5.749 7.749 -2.1 -3.85 -2.1 floor cyberfall:room_floor_tiles walls cyberfall:room_stucco ceiling cyberfall:room_stucco
+        room stairs -7.749 -5.749 -4.0 -5.749 -4.0 5.749 -7.749 5.749 floor cyberfall:room_floor_tiles walls cyberfall:room_plaster ceiling cyberfall:room_stucco
+        opening at -3.925 3.9
+        opening at 6.6 -2.025
+        cyberfall:eighties_bar counter_1 at -1.05 0.35 yaw 0
+        cyberfall:eighties_bar counter_2 at 1.40 0.35 yaw 0
+        cyberfall:eighties_bar counter_3 at 3.85 0.35 yaw 0
+        cyberfall:cantina_back_bar shelf_1 at -2.05 -1.66 yaw 0
+        cyberfall:cantina_back_bar shelf_2 at -1.00 -1.66 yaw 0
+        cyberfall:cantina_back_bar shelf_3 at 0.05 -1.66 yaw 0
+        cyberfall:cantina_back_bar shelf_4 at 1.10 -1.66 yaw 0
+        cyberfall:cantina_back_bar shelf_5 at 2.15 -1.66 yaw 0
+        cyberfall:cantina_back_bar shelf_6 at 3.20 -1.66 yaw 0
+        marker behind_bar at 1.40 -0.55 yaw 180
+        cyberfall:cantina_bar_stool drink_1 at -1.75 1.25 yaw 180
+        cyberfall:cantina_bar_stool drink_2 at -0.80 1.25 yaw 180
+        cyberfall:cantina_bar_stool drink_3 at 0.70 1.25 yaw 180
+        cyberfall:cantina_bar_stool drink_4 at 1.65 1.25 yaw 180
+        cyberfall:cantina_bar_stool drink_5 at 3.15 1.25 yaw 180
+        cyberfall:cantina_bar_stool drink_6 at 4.10 1.25 yaw 180
+        cyberfall:cantina_pool_table pool at -1.35 3.75 yaw 0
+        cyberfall:cantina_booth booth_1 at 4.70 5.40 yaw 180
+        cyberfall:cantina_booth booth_2 at 4.70 3.30 yaw 0
+        cyberfall:ranch_table table_1 at 4.70 4.35 yaw 0
+        cyberfall:nineties_stereo music at 7.35 -1.40 yaw 270 above 0.76
+        cyberfall:nineties_desk at 7.35 -1.20 yaw 270
+        cyberfall:bar_poster at -3.84 1.60 yaw 90 above 1.55
+        cyberfall:bar_poster at 7.74 2.40 yaw 270 above 1.55
+        cyberfall:standing_bottle at -0.55 0.42 above 1.07
+        cyberfall:coffee_cup at 2.10 0.45 above 1.07
+        cyberfall:standing_bottle at 4.55 4.45 above 0.76
+        cyberfall:smokes at 4.95 4.20 yaw 40 above 0.76
+        cyberfall:cantina_lamp at -1.35 3.75 above 3.35
+        cyberfall:cantina_lamp at 0.2 0.9 above 3.35
+        cyberfall:cantina_lamp at 3.0 0.9 above 3.35
+        cyberfall:cantina_lamp at 4.7 4.35 above 3.35
+        cyberfall:cantina_lamp at 1.4 -0.8 above 3.35
+        cyberfall:cantina_lamp at 6.7 1.0 above 3.35
+        cyberfall:ranch_stove stove at -0.80 -5.38 yaw 0
+        cyberfall:flat_kitchen at 0.00 -5.42 yaw 0
+        cyberfall:flat_kitchen at 0.46 -5.42 yaw 0
+        cyberfall:flat_kitchen at 0.92 -5.42 yaw 0
+        cyberfall:nineties_fridge kitchen_fridge at -1.80 -5.36 yaw 0
+        cyberfall:store_rack kitchen_rack at -3.58 -4.20 yaw 90
+        cyberfall:red_crate at -3.40 -2.70 yaw 12
+        cyberfall:blue_crate at -2.70 -2.55 yaw -20
+        cyberfall:plain_lamp at -1.0 -3.9 above 4.07
+        cyberfall:plain_lamp at 4.5 -3.9 above 4.07
+        cyberfall:steel_stairs_1 at -7.09 0.90
+        hatch at -7.07 -2.80 width 1.3 depth 3.38
+        cyberfall:plain_lamp at -5.2 2.6 above 4.07
+        cyberfall:plain_lamp at -5.2 -3.2 above 4.07
+    storey floor_1 level 4.652 height 2.69 floor cyberfall:room_floor_boards walls cyberfall:room_stucco ceiling cyberfall:room_stucco
+        room landing_1 -7.749 -5.749 -4.0 -5.749 -4.0 5.749 -7.749 5.749 floor cyberfall:room_floor_tiles
+        room flat_1 -3.85 0.075 7.749 0.075 7.749 5.749 -3.85 5.749 walls cyberfall:room_blue_walls
+        room flat_2 -3.85 -5.749 7.749 -5.749 7.749 -0.075 -3.85 -0.075 walls cyberfall:room_plaster
+        opening at -3.925 1.00 width 1.08 height 1.97
+        opening at -3.925 -1.00 width 1.08 height 1.97
+        cyberfall:house_leaf_green flat_door_1 at -3.945 1.535 yaw 90
+        cyberfall:house_leaf_green flat_door_2 at -3.945 -0.465 yaw 90
+        cyberfall:motel_bed bed_1 at 6.75 4.63 yaw 180
+        cyberfall:motel_wardrobe at 4.85 5.43 yaw 180
+        cyberfall:velvet_sofa at 2.55 5.19 yaw 180
+        cyberfall:glass_coffee_table at 2.55 4.15
+        cyberfall:ranch_table at -0.95 2.91
+        cyberfall:ranch_chair at -0.95 3.63 yaw 180
+        cyberfall:ranch_stove at -3.23 5.37 yaw 180
+        cyberfall:flat_kitchen at -2.49 5.43 yaw 180
+        cyberfall:flat_kitchen at -2.03 5.43 yaw 180
+        cyberfall:nineties_fridge at -1.39 5.37 yaw 180
+        cyberfall:cantina_lamp at -0.85 2.91 above 1.84
+        cyberfall:cantina_lamp at 4.55 2.91 above 1.84
+        cyberfall:ranch_bed bed_2 at 6.70 -4.60 yaw 0
+        cyberfall:ranch_bookshelf at 5.35 -5.55 yaw 0
+        cyberfall:ranch_armchair at 3.65 -5.00 yaw 0
+        cyberfall:ranch_table at -0.85 -2.91
+        cyberfall:ranch_chair at -0.85 -3.63 yaw 0
+        cyberfall:ranch_chair at -0.85 -2.19 yaw 180
+        cyberfall:house_altar at 2.15 -5.51 yaw 0
+        cyberfall:ranch_stove at -3.23 -5.37 yaw 0
+        cyberfall:flat_kitchen at -2.49 -5.43 yaw 0
+        cyberfall:flat_kitchen at -2.03 -5.43 yaw 0
+        cyberfall:nineties_fridge at -1.39 -5.37 yaw 0
+        cyberfall:cantina_lamp at -0.85 -2.91 above 1.84
+        cyberfall:cantina_lamp at 4.55 -2.91 above 1.84
+        cyberfall:plain_lamp at -5.2 -2.0 above 2.57
+        cyberfall:plain_lamp at -5.2 3.0 above 2.57
+        cyberfall:steel_stairs_2 at -7.09 4.75
+        hatch at -7.07 2.50 width 1.3 depth 3.70
+    storey floor_2 level 7.652 height 2.69 floor cyberfall:room_floor_boards walls cyberfall:room_stucco ceiling cyberfall:room_stucco
+        room landing_2 -7.749 -5.749 -4.0 -5.749 -4.0 5.749 -7.749 5.749 floor cyberfall:room_floor_tiles
+        room flat_3 -3.85 0.075 7.749 0.075 7.749 5.749 -3.85 5.749 walls cyberfall:room_plaster
+        room flat_4 -3.85 -5.749 7.749 -5.749 7.749 -0.075 -3.85 -0.075 walls cyberfall:room_red_walls
+        opening at -3.925 1.00 width 1.08 height 1.97
+        opening at -3.925 -1.00 width 1.08 height 1.97
+        cyberfall:house_leaf_green flat_door_3 at -3.945 1.535 yaw 90
+        cyberfall:house_leaf_green flat_door_4 at -3.945 -0.465 yaw 90
+        cyberfall:motel_bed bed_3 at 6.75 4.63 yaw 180
+        cyberfall:tech_desk at 4.65 5.33 yaw 180
+        cyberfall:tech_chair at 4.65 4.60 yaw 360
+        cyberfall:desk_monitor at 4.65 5.41 yaw 180 above 0.74
+        cyberfall:velvet_sofa at 2.15 5.19 yaw 180
+        cyberfall:eighties_television at -1.25 2.91 yaw 90
+        cyberfall:ranch_stove at -3.23 5.37 yaw 180
+        cyberfall:flat_kitchen at -2.49 5.43 yaw 180
+        cyberfall:flat_kitchen at -2.03 5.43 yaw 180
+        cyberfall:nineties_fridge at -1.39 5.37 yaw 180
+        cyberfall:cantina_lamp at -0.85 2.91 above 1.84
+        cyberfall:cantina_lamp at 4.55 2.91 above 1.84
+        cyberfall:ranch_bed bed_4 at 6.70 -4.60 yaw 0
+        cyberfall:ranch_bookshelf at 5.35 -5.55 yaw 0
+        cyberfall:ranch_armchair at 3.65 -5.00 yaw 0
+        cyberfall:ranch_table at -0.85 -2.91
+        cyberfall:ranch_chair at -0.85 -3.63 yaw 0
+        cyberfall:ranch_chair at -0.85 -2.19 yaw 180
+        cyberfall:house_altar at 2.15 -5.51 yaw 0
+        cyberfall:ranch_stove at -3.23 -5.37 yaw 0
+        cyberfall:flat_kitchen at -2.49 -5.43 yaw 0
+        cyberfall:flat_kitchen at -2.03 -5.43 yaw 0
+        cyberfall:nineties_fridge at -1.39 -5.37 yaw 0
+        cyberfall:cantina_lamp at -0.85 -2.91 above 1.84
+        cyberfall:cantina_lamp at 4.55 -2.91 above 1.84
+        cyberfall:plain_lamp at -5.2 -2.0 above 2.57
+        cyberfall:plain_lamp at -5.2 3.0 above 2.57
+
+inside cyberfall:terracotta_house
+    storey ground level 0.140 height 4.20 floor cyberfall:room_floor_boards walls cyberfall:room_concrete ceiling cyberfall:room_stucco
+        cyberfall:house_leaf_red front_door at -0.535 5.971 yaw 0
+        cyberfall:house_leaf_green yard_door at 4.535 -5.971 yaw 180
+        room shop -5.749 -1.95 5.749 -1.95 5.749 5.749 -5.749 5.749
+        room store -5.749 -5.749 5.749 -5.749 5.749 -2.1 -5.749 -2.1 floor cyberfall:room_floor_tiles
+        opening at 3.90 -2.025
+        cyberfall:gun_counter till at -3.60 0.60 yaw 0
+        cyberfall:gun_case at -2.55 0.60 yaw 0
+        cyberfall:gun_case at -1.62 0.60 yaw 0
+        cyberfall:gun_case at -0.69 0.60 yaw 0
+        marker counter at -2.60 -0.70 yaw 180
+        cyberfall:staff_lockers safe at -5.20 -1.66 yaw 0
+        cyberfall:bottle_shelf at -3.20 -1.94 yaw 0 above 1.50
+        cyberfall:bottle_shelf at -2.00 -1.94 yaw 0 above 1.50
+        cyberfall:shop_shelves shelf_1 at 5.52 2.20 yaw 270
+        cyberfall:shop_shelves shelf_2 at 5.52 3.48 yaw 270
+        cyberfall:shop_shelves shelf_3 at 5.52 4.76 yaw 270
+        cyberfall:store_rack at -5.54 3.20 yaw 90
+        cyberfall:store_rack at -5.54 4.10 yaw 90
+        cyberfall:ammo_box at -5.50 1.80 yaw 90
+        cyberfall:bar_poster at -5.74 2.30 yaw 90 above 1.55
+        cyberfall:eighties_phone at -4.00 0.60 yaw 10 above 0.97
+        cyberfall:gun_case island_1 at 1.55 2.05 yaw 270
+        cyberfall:gun_case island_2 at 1.55 2.99 yaw 270
+        cyberfall:gun_case island_3 at 2.09 2.05 yaw 90
+        cyberfall:gun_case island_4 at 2.09 2.99 yaw 90
+        cyberfall:border_carbine at 1.62 1.90 yaw 8 above 1.015
+        cyberfall:gila_shotgun at 1.60 2.85 yaw -6 above 1.015
+        cyberfall:coral_smg at 2.06 1.85 yaw 20 above 1.015
+        cyberfall:salt_flat_rifle at 2.04 2.95 yaw 4 above 1.015
+        cyberfall:saguaro_magnum at -2.60 0.62 yaw 60 above 1.015
+        cyberfall:mesa_snub at -1.60 0.60 yaw 110 above 1.015
+        cyberfall:slab_pistol at -0.70 0.62 yaw 80 above 1.015
+        cyberfall:ranch_armchair at -4.90 5.10 yaw 150
+        cyberfall:mesa_news_box at -3.70 5.45 yaw 180
+        cyberfall:bar_poster at 2.60 -1.94 yaw 0 above 1.55
+        cyberfall:bar_poster at 1.90 -1.94 yaw 0 above 1.55
+        cyberfall:bar_poster at 1.20 -1.94 yaw 0 above 1.55
+        cyberfall:bar_poster at 5.74 0.90 yaw 270 above 1.55
+        cyberfall:bar_poster at -5.74 0.40 yaw 90 above 1.55
+        cyberfall:server_rack at 5.10 -1.56 yaw 0
+        cyberfall:plain_lamp at -2.6 -0.2 above 4.07
+        cyberfall:plain_lamp at -2.6 3.0 above 4.07
+        cyberfall:plain_lamp at 2.6 3.0 above 4.07
+        cyberfall:store_rack at -5.54 -4.80 yaw 90
+        cyberfall:store_rack at -4.60 -5.53 yaw 0
+        cyberfall:store_rack at -3.70 -5.53 yaw 0
+        cyberfall:blue_crate at -2.40 -5.30 yaw 8
+        cyberfall:red_crate at -1.60 -5.10 yaw -14
+        cyberfall:nineties_desk at 0.60 -5.38 yaw 0
+        cyberfall:clerk_chair at 0.60 -4.55 yaw 190
+        cyberfall:plain_lamp at -1.0 -3.9 above 4.07
+
+inside cyberfall:new_town/headtrip anew
+    storey ground level 0.140 height 4.20 floor cyberfall:room_floor_tiles walls cyberfall:room_red_walls ceiling cyberfall:room_dark_ceiling
+        cyberfall:house_leaf_green front_door at -0.535 5.971 yaw 0
+        cyberfall:house_leaf_green yard_door at 4.535 -5.971 yaw 180
+        room lounge -5.749 -1.95 5.749 -1.95 5.749 5.749 -5.749 5.749
+        room machines -5.749 -5.749 5.749 -5.749 5.749 -2.1 -5.749 -2.1 floor cyberfall:room_concrete walls cyberfall:room_concrete
+        opening at 3.90 -2.025
+        cyberfall:nineties_desk till at -3.80 0.70 yaw 0
+        cyberfall:small_computer at -4.05 0.62 yaw 180 above 0.73
+        marker counter at -3.80 -0.55 yaw 180
+        cyberfall:velvet_sofa dream_1 at -4.95 3.30 yaw 90
+        cyberfall:velvet_sofa dream_2 at 5.20 3.90 yaw 270
+        cyberfall:velvet_sofa dream_3 at 5.20 1.20 yaw 270
+        cyberfall:glass_coffee_table at -3.90 3.30 yaw 90
+        cyberfall:glass_coffee_table at 4.15 3.90 yaw 90
+        cyberfall:teal_deck at 4.15 3.75 yaw 250 above 0.41
+        cyberfall:coal_deck at -3.90 3.45 yaw 70 above 0.41
+        cyberfall:nineties_desk at 5.38 -0.90 yaw 270
+        cyberfall:eighties_television at 5.42 -0.90 yaw 270 above 0.73
+        cyberfall:ranch_armchair dream_4 at -1.60 4.45 yaw 90
+        cyberfall:ranch_armchair dream_5 at 1.60 4.45 yaw 270
+        cyberfall:nineties_desk at 0.00 4.45 yaw 90
+        cyberfall:teal_terminal at 0.00 4.72 yaw 270 above 0.73
+        cyberfall:coal_deck at 0.00 4.20 yaw 90 above 0.73
+        cyberfall:ranch_armchair dream_6 at -1.60 2.75 yaw 90
+        cyberfall:ranch_armchair dream_7 at 1.60 2.75 yaw 270
+        cyberfall:nineties_desk at 0.00 2.75 yaw 90
+        cyberfall:cream_terminal at 0.00 3.02 yaw 270 above 0.73
+        cyberfall:teal_deck at 0.00 2.50 yaw 90 above 0.73
+        cyberfall:snack_machine snacks at -1.30 -1.60 yaw 0
+        cyberfall:cold_drink_machine drinks at -0.10 -1.60 yaw 0
+        cyberfall:bar_poster at 1.30 -1.94 yaw 0 above 1.55
+        cyberfall:bar_poster at 2.10 -1.94 yaw 0 above 1.55
+        cyberfall:bar_poster at -5.74 1.80 yaw 90 above 1.55
+        cyberfall:bar_poster at 5.74 2.55 yaw 270 above 1.55
+        cyberfall:server_rack at 0.80 -5.35 yaw 0
+        cyberfall:server_rack at 1.50 -5.35 yaw 0
+        cyberfall:store_rack at -5.54 -3.00 yaw 90
+        cyberfall:eighties_lamp at -5.35 5.35
+        cyberfall:eighties_lamp at 5.35 5.35
+        cyberfall:eighties_lamp at -5.35 -1.55
+        cyberfall:potted_plant at 4.15 4.25 above 0.41
+        cyberfall:cantina_lamp at -3.8 1.1 above 3.35
+        cyberfall:cantina_lamp at 0.6 2.4 above 3.35
+        cyberfall:server_rack at -5.00 -5.35 yaw 0
+        cyberfall:server_rack at -4.30 -5.35 yaw 0
+        cyberfall:server_rack at -3.60 -5.35 yaw 0
+        cyberfall:tech_desk at -1.60 -5.35 yaw 0
+        cyberfall:tech_chair at -1.60 -4.60 yaw 180
+        cyberfall:tower_computer at -1.10 -5.35 above 0.74
+        cyberfall:desk_monitor at -1.70 -5.40 above 0.74
+        cyberfall:plain_lamp at -3.0 -3.8 above 4.07
+
+inside cyberfall:brick_lofts
+    storey ground level 0.140 height 4.20 floor cyberfall:room_floor_tiles walls cyberfall:room_plaster ceiling cyberfall:room_stucco
+        cyberfall:house_leaf_green front_door at -4.535 7.971 yaw 0
+        cyberfall:shop_leaf_wide shop_door at 8.295 7.961 yaw 0
+        cyberfall:house_leaf_green yard_door at -3.465 -7.971 yaw 180
+        cyberfall:house_leaf_green store_door at 4.535 -7.971 yaw 180
+        room hall -9.749 -2.1 -1.6 -2.1 -1.6 7.749 -9.749 7.749
+        room office -9.749 -7.749 -1.6 -7.749 -1.6 -2.25 -9.749 -2.25 floor cyberfall:room_floor_boards walls cyberfall:room_stucco
+        opening at -7.40 -2.175
+        room shop -1.45 -2.95 9.749 -2.95 9.749 7.749 -1.45 7.749 walls cyberfall:room_stucco
+        room store -1.45 -7.749 9.749 -7.749 9.749 -3.1 -1.45 -3.1 floor cyberfall:room_concrete walls cyberfall:room_concrete
+        opening at 7.60 -3.025
+        cyberfall:gun_counter till at 5.60 5.90 yaw 90
+        marker counter at 4.80 5.90 yaw 90
+        cyberfall:cold_drink_machine cooler_1 at -0.80 7.45 yaw 180
+        cyberfall:shop_shelves shelf_1 at -1.22 5.00 yaw 90
+        cyberfall:shop_shelves shelf_2 at -1.22 3.72 yaw 90
+        cyberfall:shop_shelves shelf_3 at -1.22 2.44 yaw 90
+        cyberfall:shop_shelves shelf_4 at -1.22 1.16 yaw 90
+        cyberfall:shop_shelves shelf_5 at 1.20 3.40 yaw 270
+        cyberfall:shop_shelves shelf_6 at 1.20 2.12 yaw 270
+        cyberfall:shop_shelves shelf_7 at 1.20 0.84 yaw 270
+        cyberfall:shop_shelves shelf_8 at 1.66 3.40 yaw 90
+        cyberfall:shop_shelves shelf_9 at 1.66 2.12 yaw 90
+        cyberfall:shop_shelves shelf_10 at 1.66 0.84 yaw 90
+        cyberfall:nineties_fridge cold_1 at 0.60 -2.58 yaw 0
+        cyberfall:nineties_fridge cold_2 at 1.40 -2.58 yaw 0
+        cyberfall:nineties_fridge cold_3 at 2.20 -2.58 yaw 0
+        cyberfall:nineties_fridge cold_4 at 3.00 -2.58 yaw 0
+        cyberfall:shop_shelves shelf_11 at 4.60 -2.72 yaw 0
+        cyberfall:shop_shelves shelf_12 at 5.88 -2.72 yaw 0
+        cyberfall:shop_shelves shelf_13 at 3.70 3.40 yaw 270
+        cyberfall:shop_shelves shelf_14 at 3.70 2.12 yaw 270
+        cyberfall:shop_shelves shelf_15 at 3.70 0.84 yaw 270
+        cyberfall:shop_shelves shelf_16 at 4.16 3.40 yaw 90
+        cyberfall:shop_shelves shelf_17 at 4.16 2.12 yaw 90
+        cyberfall:shop_shelves shelf_18 at 4.16 0.84 yaw 90
+        cyberfall:snack_machine at 0.50 7.45 yaw 180
+        cyberfall:gun_counter at 5.60 4.70 yaw 90
+        cyberfall:red_crate at 9.30 1.90 yaw 90
+        cyberfall:blue_crate at 9.30 2.60 yaw 84
+        cyberfall:plain_lamp at 0.0 2.4 above 4.07
+        cyberfall:plain_lamp at 3.4 2.4 above 4.07
+        cyberfall:plain_lamp at 7.2 2.4 above 4.07
+        cyberfall:plain_lamp at 3.4 6.0 above 4.07
+        cyberfall:plain_lamp at 7.2 6.0 above 4.07
+        cyberfall:plain_lamp at 3.4 -1.2 above 4.07
+        cyberfall:store_rack at -1.24 -5.00 yaw 90
+        cyberfall:store_rack at -1.24 -5.95 yaw 90
+        cyberfall:store_rack at 0.30 -7.53 yaw 0
+        cyberfall:store_rack at 1.25 -7.53 yaw 0
+        cyberfall:store_rack at 2.20 -7.53 yaw 0
+        cyberfall:blue_crate at 6.40 -7.20 yaw 5
+        cyberfall:red_crate at 7.10 -7.10 yaw -9
+        cyberfall:blue_crate at 6.75 -7.15 yaw 12 above 0.32
+        cyberfall:plain_lamp at 1.4 -5.4 above 4.07
+        cyberfall:plain_lamp at 6.4 -5.4 above 4.07
+        cyberfall:staff_lockers post_1 at -2.00 5.60 yaw 270
+        cyberfall:staff_lockers post_2 at -2.00 4.86 yaw 270
+        cyberfall:staff_lockers post_3 at -2.00 4.12 yaw 270
+        cyberfall:velvet_sofa at -9.20 5.00 yaw 90
+        cyberfall:glass_coffee_table at -8.20 5.00 yaw 90
+        cyberfall:potted_plant at -8.20 5.00 above 0.41
+        cyberfall:eighties_lamp at -9.35 6.90
+        cyberfall:snack_machine snacks at -9.45 2.00 yaw 90
+        cyberfall:cold_drink_machine drinks at -9.45 0.70 yaw 90
+        cyberfall:velvet_sofa at -9.20 -0.90 yaw 90
+        cyberfall:mesa_news_box at -2.90 7.45 yaw 180
+        cyberfall:bar_poster at -9.74 3.40 yaw 90 above 1.55
+        cyberfall:bar_poster at -1.61 2.20 yaw 270 above 1.55
+        cyberfall:bar_poster at -1.61 2.90 yaw 270 above 1.55
+        cyberfall:traffic_cabinet at -2.60 -1.75 yaw 0
+        cyberfall:ranch_fan at -5.60 2.30 above 3.65
+        cyberfall:nineties_desk at -5.60 -5.00 yaw 180
+        cyberfall:nineties_desk at -4.45 -5.00 yaw 180
+        cyberfall:clerk_chair at -5.60 -5.80 yaw 0
+        cyberfall:clerk_chair at -4.45 -5.80 yaw 0
+        cyberfall:small_computer at -5.25 -5.05 yaw 0 above 0.73
+        cyberfall:desk_monitor at -5.65 -5.05 yaw 180 above 0.73
+        cyberfall:eighties_phone at -4.10 -5.00 yaw 200 above 0.73
+        cyberfall:ranch_bookshelf at -9.55 -3.40 yaw 90
+        cyberfall:ranch_bookshelf at -9.55 -4.06 yaw 90
+        cyberfall:ranch_bookshelf at -9.55 -4.72 yaw 90
+        cyberfall:staff_lockers at -1.86 -3.20 yaw 270
+        cyberfall:staff_lockers at -1.86 -3.94 yaw 270
+        cyberfall:ranch_armchair at -9.10 -6.90 yaw 60
+        cyberfall:eighties_lamp at -9.40 -7.45
+        cyberfall:pink_phone at -2.05 0.60 yaw 270
+        cyberfall:plain_lamp at -5.6 4.6 above 4.07
+        cyberfall:plain_lamp at -5.6 0.0 above 4.07
+        cyberfall:plain_lamp at -5.6 -4.8 above 4.07
+
+inside cyberfall:adobe_inn
+    storey ground level 0.140 height 4.20 floor cyberfall:room_floor_tiles walls cyberfall:room_stucco ceiling cyberfall:room_stucco
+        cyberfall:house_leaf_red front_door at 1.465 7.971 yaw 0
+        cyberfall:shop_leaf_wide tavern_door at 6.295 7.961 yaw 0
+        cyberfall:house_leaf_green yard_door at -5.465 -7.971 yaw 180
+        room lobby -7.749 -0.95 3.9 -0.95 3.9 7.749 -7.749 7.749
+        room tavern 4.05 -0.95 7.749 -0.95 7.749 7.749 4.05 7.749 floor cyberfall:room_floor_boards walls cyberfall:room_brick
+        room back -7.749 -7.749 7.749 -7.749 7.749 -1.1 -7.749 -1.1 floor cyberfall:room_floor_boards walls cyberfall:room_plaster
+        opening at 3.975 1.40 width 1.6 height 2.4
+        opening at -4.20 -1.025
+        cyberfall:eighties_bar desk at -1.40 1.30 yaw 0
+        cyberfall:eighties_phone at -2.10 1.35 above 1.07
+        cyberfall:small_computer at -0.60 1.25 yaw 180 above 1.07
+        marker counter at -1.40 0.30 yaw 180
+        cyberfall:ranch_bookshelf at -2.60 -0.76 yaw 0
+        cyberfall:ranch_bookshelf at -1.94 -0.76 yaw 0
+        cyberfall:house_altar at 0.40 -0.74 yaw 0
+        cyberfall:ranch_armchair at -7.10 5.60 yaw 100
+        cyberfall:ranch_armchair at -7.10 3.90 yaw 80
+        cyberfall:ranch_table at -5.70 4.75 yaw 0
+        cyberfall:potted_plant at -5.70 4.75 above 0.76
+        cyberfall:eighties_lamp at -7.30 7.25
+        cyberfall:nineties_desk at 3.55 5.60 yaw 270
+        cyberfall:cream_terminal at 3.55 5.60 yaw 270 above 0.73
+        cyberfall:cantina_pool_table pool at -5.30 1.60 yaw 90
+        cyberfall:ranch_armchair at -3.90 6.90 yaw 200
+        cyberfall:ranch_armchair at -2.60 6.90 yaw 160
+        cyberfall:ranch_table at -3.25 5.50 yaw 0
+        cyberfall:coffee_cup at -3.10 5.40 above 0.76
+        cyberfall:velvet_sofa at -0.80 7.20 yaw 180
+        cyberfall:eighties_lamp at 0.60 7.30
+        cyberfall:mesa_news_box at 3.55 7.10 yaw 270
+        cyberfall:nineties_desk at 2.90 -0.60 yaw 0
+        cyberfall:eighties_television at 2.90 -0.62 yaw 0 above 0.73
+        cyberfall:bar_poster at -7.74 1.60 yaw 90 above 1.55
+        cyberfall:bar_poster at -0.60 -0.94 yaw 0 above 1.55
+        cyberfall:bar_poster at 3.89 3.60 yaw 270 above 1.55
+        cyberfall:ranch_fan at 1.20 2.60 above 3.65
+        cyberfall:cantina_lamp at -1.4 1.9 above 3.35
+        cyberfall:cantina_lamp at -5.6 4.7 above 3.35
+        cyberfall:cantina_lamp at 1.6 5.2 above 3.35
+        cyberfall:cantina_booth booth_1 at 7.30 5.20 yaw 270
+        cyberfall:ranch_table table_1 at 6.30 5.20
+        cyberfall:cantina_stool at 5.35 5.20 yaw 90
+        cyberfall:cantina_booth booth_2 at 7.30 2.60 yaw 270
+        cyberfall:ranch_table table_2 at 6.30 2.60
+        cyberfall:cantina_stool at 5.35 2.60 yaw 90
+        cyberfall:ranch_table table_3 at 4.70 3.90
+        cyberfall:bar_poster at 7.74 3.90 yaw 270 above 1.55
+        cyberfall:cantina_back_bar at 5.20 -0.64 yaw 0
+        cyberfall:cantina_back_bar at 6.25 -0.64 yaw 0
+        cyberfall:coffee_cup at 6.20 5.05 above 0.76
+        cyberfall:taco_box at 6.40 2.75 yaw 20 above 0.76
+        cyberfall:cantina_lamp at 6.3 5.2 above 3.35
+        cyberfall:cantina_lamp at 6.3 2.6 above 3.35
+        cyberfall:ranch_bed bed_1 at -0.40 -6.60 yaw 0
+        cyberfall:ranch_bed bed_2 at 2.60 -6.60 yaw 0
+        cyberfall:ranch_bed bed_3 at 5.60 -6.60 yaw 0
+        cyberfall:motel_wardrobe at 1.10 -7.40 yaw 0
+        cyberfall:motel_wardrobe at 4.10 -7.40 yaw 0
+        cyberfall:ranch_stove at -7.35 -3.40 yaw 90
+        cyberfall:flat_kitchen at -7.40 -2.70 yaw 90
+        cyberfall:flat_kitchen at -7.40 -2.24 yaw 90
+        cyberfall:ranch_table at -4.60 -4.40
+        cyberfall:ranch_chair at -4.60 -5.12 yaw 0
+        cyberfall:ranch_chair at -4.60 -3.68 yaw 180
+        cyberfall:cantina_lamp at -4.6 -4.4 above 3.35
+        cyberfall:cantina_lamp at 2.6 -4.2 above 3.35
+
+inside cyberfall:ochre_flats
+    storey ground level 0.140 height 4.20 floor cyberfall:room_floor_tiles walls cyberfall:room_plaster ceiling cyberfall:room_stucco
+        cyberfall:house_leaf_green front_door at -4.535 5.971 yaw 0
+        cyberfall:shop_leaf_wide shop_door at 8.295 5.961 yaw 0
+        cyberfall:house_leaf_green yard_door at 4.535 -5.971 yaw 180
+        room hall -9.749 -0.6 -1.6 -0.6 -1.6 5.749 -9.749 5.749
+        room caretaker -9.749 -5.749 -1.6 -5.749 -1.6 -0.75 -9.749 -0.75 floor cyberfall:room_floor_boards walls cyberfall:room_blue_walls
+        opening at -7.40 -0.675
+        room workshop -1.45 -1.95 9.749 -1.95 9.749 5.749 -1.45 5.749 walls cyberfall:room_concrete
+        room store -1.45 -5.749 9.749 -5.749 9.749 -2.1 -1.45 -2.1 floor cyberfall:room_concrete walls cyberfall:room_concrete
+        opening at 7.00 -2.025
+        cyberfall:gun_counter till at 5.60 3.60 yaw 90
+        marker counter at 4.80 3.60 yaw 90
+        cyberfall:tech_desk bench_1 at 0.20 -1.55 yaw 0
+        cyberfall:tech_desk bench_2 at 1.90 -1.55 yaw 0
+        cyberfall:tech_desk bench_3 at 3.60 -1.55 yaw 0
+        cyberfall:tech_chair at 0.20 -0.80 yaw 180
+        cyberfall:tech_chair at 3.60 -0.80 yaw 180
+        cyberfall:tower_computer at 0.60 -1.55 above 0.74
+        cyberfall:small_computer at 1.60 -1.55 above 0.74
+        cyberfall:desk_monitor at 0.05 -1.60 above 0.74
+        cyberfall:desk_monitor at 3.70 -1.60 above 0.74
+        cyberfall:orange_radio at 2.30 -1.55 above 0.74
+        cyberfall:store_rack at -1.24 1.20 yaw 90
+        cyberfall:store_rack at -1.24 2.15 yaw 90
+        cyberfall:store_rack at -1.24 3.10 yaw 90
+        cyberfall:server_rack at 9.40 -1.55 yaw 0
+        cyberfall:nineties_desk at 9.38 1.20 yaw 270
+        cyberfall:eighties_television at 9.42 1.20 yaw 270 above 0.73
+        cyberfall:nineties_desk at -0.60 5.38 yaw 180
+        cyberfall:teal_terminal at -0.60 5.38 yaw 180 above 0.73
+        cyberfall:tech_desk island_1 at 1.90 2.60 yaw 270
+        cyberfall:tech_desk island_2 at 2.60 2.60 yaw 90
+        cyberfall:tower_computer at 1.90 2.20 yaw 270 above 0.74
+        cyberfall:small_computer at 1.90 2.90 yaw 270 above 0.74
+        cyberfall:olive_radio at 2.60 2.30 yaw 90 above 0.74
+        cyberfall:orange_radio at 2.60 3.00 yaw 90 above 0.74
+        cyberfall:gun_case at 5.60 2.50 yaw 90
+        cyberfall:gun_case at 5.60 1.56 yaw 90
+        cyberfall:street_kiosk at 9.40 3.00 yaw 270
+        cyberfall:server_rack at 8.60 -1.55 yaw 0
+        cyberfall:server_rack at 5.40 -1.55 yaw 0
+        cyberfall:plain_lamp at 1.6 1.4 above 4.07
+        cyberfall:plain_lamp at 6.4 1.4 above 4.07
+        cyberfall:plain_lamp at 1.6 4.2 above 4.07
+        cyberfall:plain_lamp at 7.6 4.2 above 4.07
+        cyberfall:store_rack at 0.30 -5.53 yaw 0
+        cyberfall:store_rack at 1.25 -5.53 yaw 0
+        cyberfall:blue_crate at 7.60 -5.30 yaw 5
+        cyberfall:red_crate at 8.30 -5.20 yaw -9
+        cyberfall:plain_lamp at 4.0 -3.9 above 4.07
+        cyberfall:staff_lockers post_1 at -2.00 3.90 yaw 270
+        cyberfall:staff_lockers post_2 at -2.00 3.16 yaw 270
+        cyberfall:snack_machine snacks at -9.45 2.00 yaw 90
+        cyberfall:cold_drink_machine drinks at -9.45 3.30 yaw 90
+        cyberfall:velvet_sofa at -4.20 -0.12 yaw 0
+        cyberfall:mesa_news_box at -2.90 5.45 yaw 180
+        cyberfall:bar_poster at -1.61 1.00 yaw 270 above 1.55
+        cyberfall:bar_poster at -9.74 4.60 yaw 90 above 1.55
+        cyberfall:bar_poster at -5.80 -0.59 yaw 0 above 1.55
+        cyberfall:ranch_bed bed_1 at -8.60 -4.50 yaw 0
+        cyberfall:motel_wardrobe at -6.60 -5.43 yaw 0
+        cyberfall:velvet_sofa at -2.15 -3.20 yaw 270
+        cyberfall:nineties_desk at -4.90 -5.38 yaw 0
+        cyberfall:eighties_television at -4.90 -5.40 yaw 0 above 0.73
+        cyberfall:ranch_table at -3.60 -1.70
+        cyberfall:ranch_chair at -4.32 -1.70 yaw 90
+        cyberfall:flat_kitchen at -2.40 -5.43 yaw 0
+        cyberfall:flat_kitchen at -1.94 -5.43 yaw 0
+        cyberfall:nineties_fridge at -3.10 -5.37 yaw 0
+        cyberfall:plain_lamp at -5.6 3.0 above 4.07
+        cyberfall:cantina_lamp at -5.6 -3.2 above 3.35
+
+inside cyberfall:blue_motel
+    storey ground level 0.140 height 4.20 floor cyberfall:room_floor_tiles walls cyberfall:room_blue_walls ceiling cyberfall:room_stucco
+        cyberfall:house_leaf_red front_door at -2.535 5.971 yaw 0
+        cyberfall:motel_leaf room_door_1 at -8.315 -5.961 yaw 180
+        cyberfall:motel_leaf room_door_2 at -4.315 -5.961 yaw 180
+        cyberfall:motel_leaf room_door_3 at -0.315 -5.961 yaw 180
+        cyberfall:motel_leaf room_door_4 at 3.685 -5.961 yaw 180
+        cyberfall:motel_leaf room_door_5 at 7.685 -5.961 yaw 180
+        cyberfall:motel_leaf room_door_6 at 11.685 -5.961 yaw 180
+        room reception -7.9 0.075 3.9 0.075 3.9 5.749 -7.9 5.749 walls cyberfall:room_stucco
+        cyberfall:eighties_bar desk at 0.60 1.90 yaw 0
+        marker counter at 0.60 0.90 yaw 180
+        cyberfall:eighties_phone at 0.00 1.95 above 1.07
+        cyberfall:small_computer at 1.30 1.85 yaw 180 above 1.07
+        cyberfall:velvet_sofa at -7.30 2.60 yaw 90
+        cyberfall:glass_coffee_table at -6.30 2.60 yaw 90
+        cyberfall:potted_plant at -6.30 2.60 above 0.41
+        cyberfall:eighties_lamp at -7.45 0.60
+        cyberfall:cold_drink_machine drinks at -4.60 0.40 yaw 0
+        cyberfall:snack_machine snacks at -3.30 0.40 yaw 0
+        cyberfall:staff_lockers keys at 3.45 0.60 yaw 270
+        cyberfall:plain_lamp at -5.4 3.0 above 4.07
+        cyberfall:plain_lamp at 0.6 3.4 above 4.07
+        room room_1 -11.749 -5.749 -8.075 -5.749 -8.075 -1.85 -11.749 -1.85 floor cyberfall:room_floor_boards walls cyberfall:room_red_walls
+        room bath_1 -11.749 -1.7 -8.075 -1.7 -8.075 -0.075 -11.749 -0.075 walls cyberfall:room_stucco
+        opening at -8.82 -1.775 width 0.9 height 2.0
+        cyberfall:motel_bed bed_1 at -10.70 -3.15 yaw 90
+        cyberfall:motel_dresser at -8.31 -3.55 yaw 270
+        cyberfall:motel_fridge at -11.15 -2.18 yaw 180
+        cyberfall:motel_toilet at -11.15 -0.46 yaw 180
+        cyberfall:motel_basin at -10.00 -0.36 yaw 180
+        cyberfall:cantina_lamp at -9.91 -3.90 above 3.35
+        cyberfall:plain_lamp at -9.91 -0.90 above 4.07
+        room room_2 -7.925 -5.749 -4.075 -5.749 -4.075 -1.85 -7.925 -1.85 floor cyberfall:room_floor_boards walls cyberfall:room_blue_walls
+        room bath_2 -7.925 -1.7 -4.075 -1.7 -4.075 -0.075 -7.925 -0.075 walls cyberfall:room_stucco
+        opening at -4.83 -1.775 width 0.9 height 2.0
+        cyberfall:motel_bed bed_2 at -6.88 -3.15 yaw 90
+        cyberfall:motel_dresser at -4.32 -3.55 yaw 270
+        cyberfall:motel_fridge at -7.33 -2.18 yaw 180
+        cyberfall:motel_toilet at -7.33 -0.46 yaw 180
+        cyberfall:motel_basin at -6.17 -0.36 yaw 180
+        cyberfall:cantina_lamp at -6.00 -3.90 above 3.35
+        cyberfall:plain_lamp at -6.00 -0.90 above 4.07
+        room room_3 -3.925 -5.749 -0.075 -5.749 -0.075 -1.85 -3.925 -1.85 floor cyberfall:room_floor_boards walls cyberfall:room_plaster
+        room bath_3 -3.925 -1.7 -0.075 -1.7 -0.075 -0.075 -3.925 -0.075 walls cyberfall:room_stucco
+        opening at -0.82 -1.775 width 0.9 height 2.0
+        cyberfall:motel_bed bed_3 at -2.88 -3.15 yaw 90
+        cyberfall:motel_dresser at -0.32 -3.55 yaw 270
+        cyberfall:motel_fridge at -3.32 -2.18 yaw 180
+        cyberfall:motel_toilet at -3.32 -0.46 yaw 180
+        cyberfall:motel_basin at -2.17 -0.36 yaw 180
+        cyberfall:cantina_lamp at -2.00 -3.90 above 3.35
+        cyberfall:plain_lamp at -2.00 -0.90 above 4.07
+        room room_4 0.075 -5.749 3.925 -5.749 3.925 -1.85 0.075 -1.85 floor cyberfall:room_floor_boards walls cyberfall:room_red_walls
+        room bath_4 0.075 -1.7 3.925 -1.7 3.925 -0.075 0.075 -0.075 walls cyberfall:room_stucco
+        opening at 3.17 -1.775 width 0.9 height 2.0
+        cyberfall:motel_bed bed_4 at 1.12 -3.15 yaw 90
+        cyberfall:motel_dresser at 3.68 -3.55 yaw 270
+        cyberfall:motel_fridge at 0.67 -2.18 yaw 180
+        cyberfall:motel_toilet at 0.67 -0.46 yaw 180
+        cyberfall:motel_basin at 1.82 -0.36 yaw 180
+        cyberfall:cantina_lamp at 2.00 -3.90 above 3.35
+        cyberfall:plain_lamp at 2.00 -0.90 above 4.07
+        room room_5 4.075 -5.749 7.925 -5.749 7.925 -1.85 4.075 -1.85 floor cyberfall:room_floor_boards walls cyberfall:room_blue_walls
+        room bath_5 4.075 -1.7 7.925 -1.7 7.925 -0.075 4.075 -0.075 walls cyberfall:room_stucco
+        opening at 7.17 -1.775 width 0.9 height 2.0
+        cyberfall:motel_bed bed_5 at 5.12 -3.15 yaw 90
+        cyberfall:motel_dresser at 7.68 -3.55 yaw 270
+        cyberfall:motel_fridge at 4.67 -2.18 yaw 180
+        cyberfall:motel_toilet at 4.67 -0.46 yaw 180
+        cyberfall:motel_basin at 5.83 -0.36 yaw 180
+        cyberfall:cantina_lamp at 6.00 -3.90 above 3.35
+        cyberfall:plain_lamp at 6.00 -0.90 above 4.07
+        room room_6 8.075 -5.749 11.749 -5.749 11.749 -1.85 8.075 -1.85 floor cyberfall:room_floor_boards walls cyberfall:room_plaster
+        room bath_6 8.075 -1.7 11.749 -1.7 11.749 -0.075 8.075 -0.075 walls cyberfall:room_stucco
+        opening at 11.00 -1.775 width 0.9 height 2.0
+        cyberfall:motel_bed bed_6 at 9.12 -3.15 yaw 90
+        cyberfall:motel_dresser at 11.51 -3.55 yaw 270
+        cyberfall:motel_fridge at 8.67 -2.18 yaw 180
+        cyberfall:motel_toilet at 8.67 -0.46 yaw 180
+        cyberfall:motel_basin at 9.82 -0.36 yaw 180
+        cyberfall:cantina_lamp at 9.91 -3.90 above 3.35
+        cyberfall:plain_lamp at 9.91 -0.90 above 4.07

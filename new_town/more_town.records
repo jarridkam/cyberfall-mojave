@@ -1,0 +1,428 @@
+patch cyberfall:cocktail_bar
+    collision = "mesh"
+    group     = "Houses"
+
+patch cyberfall:ribbed_offices
+    collision = "mesh"
+    group     = "Buildings"
+
+patch cyberfall:skull_tower
+    collision = "mesh"
+    group     = "Buildings"
+
+patch cyberfall:market_tower
+    collision = "mesh"
+    group     = "Buildings"
+
+patch cyberfall:copper_tower_block
+    collision = "mesh"
+    group     = "Buildings"
+
+patch cyberfall:mirror_tower
+    collision = "mesh"
+    group     = "Buildings"
+
+patch cyberfall:black_mirror_tower
+    collision = "mesh"
+    group     = "Buildings"
+
+patch cyberfall:glass_tower
+    collision = "mesh"
+    group     = "Buildings"
+
+patch cyberfall:shop_leaf_slim
+    name  = "Glass Door"
+    layer = 0
+    shade = 0
+    group = "Doors"
+
+    door
+
+    sound_of_event opening
+        event = base:opened
+        sound = sound:door_opens
+
+    sound_of_event closing
+        event = base:closed
+        sound = sound:door_shuts
+
+patch cyberfall:shop_leaf_market
+    name  = "Glass Door"
+    layer = 0
+    shade = 0
+    group = "Doors"
+
+    door
+
+    sound_of_event opening
+        event = base:opened
+        sound = sound:door_opens
+
+    sound_of_event closing
+        event = base:closed
+        sound = sound:door_shuts
+
+patch cyberfall:shop_leaf_club
+    name  = "Glass Door"
+    layer = 0
+    shade = 0
+    group = "Doors"
+
+    door
+
+    sound_of_event opening
+        event = base:opened
+        sound = sound:door_opens
+
+    sound_of_event closing
+        event = base:closed
+        sound = sound:door_shuts
+
+patch cyberfall:neon_spur_sign
+    mount = "wall"
+    group = "Signs"
+
+patch cyberfall:static_cactus_sign
+    mount = "wall"
+    group = "Signs"
+
+patch cyberfall:matts_bar_sign
+    mount = "wall"
+    group = "Signs"
+
+patch cyberfall:slice_sign
+    mount = "wall"
+    group = "Signs"
+
+patch cyberfall:titan_tech_sign
+    mount = "wall"
+    group = "Signs"
+
+patch cyberfall:mirador_sign
+    mount = "wall"
+    group = "Signs"
+
+patch cyberfall:mimir_sign
+    mount = "wall"
+    group = "Signs"
+
+patch cyberfall:saguaro_sign
+    mount = "wall"
+    group = "Signs"
+
+patch cyberfall:oasis_pd_sign
+    mount = "wall"
+    group = "Signs"
+
+patch cyberfall:tailor_sign
+    mount = "wall"
+    group = "Signs"
+
+patch cyberfall:pawn_sign
+    mount = "wall"
+    group = "Signs"
+
+patch cyberfall:headtrip_sign
+    mount = "wall"
+    group = "Signs"
+
+patch cyberfall:titan_crown
+    mount = "wall"
+    group = "Signs"
+
+patch cyberfall:mirador_crown
+    mount = "wall"
+    group = "Signs"
+
+patch cyberfall:mimir_crown
+    mount = "wall"
+    group = "Signs"
+
+finish cyberfall:club_floor
+    texture   = "glass_floor"
+    tiling    = 2
+    red       = 1
+    green     = 0.2
+    blue      = 0.7
+    surface   = base:stone
+    roughness = 0.3
+    glow      = 90
+    shader    = "plasma"
+    settings  = "colours 0.35 size 2.2 speed 0.35"
+
+finish cyberfall:club_floor_green
+    texture   = "glass_floor"
+    tiling    = 2
+    red       = 0.25
+    green     = 1
+    blue      = 0.45
+    surface   = base:stone
+    roughness = 0.3
+    glow      = 80
+    shader    = "plasma"
+    settings  = "colours 0.2 size 2.6 speed 0.3"
+
+finish cyberfall:club_walls
+    texture = "room_damaged_plaster"
+    tiling  = 2.5
+    red     = 0.3
+    green   = 0.22
+    blue    = 0.36
+    surface = base:stone
+
+finish cyberfall:corpo_floor
+    texture   = "room_cast_concrete"
+    tiling    = 4
+    red       = 0.45
+    green     = 0.45
+    blue      = 0.5
+    surface   = base:stone
+    roughness = 0.25
+
+finish cyberfall:corpo_walls
+    texture = "room_cast_concrete"
+    tiling  = 3
+    red     = 0.95
+    green   = 0.96
+    blue    = 1.0
+    surface = base:stone
+
+record cyberfall:club_lamp_pink prototype
+    name          = "Club Lamp"
+    mesh          = "cantina_lamp"
+    surface       = base:metal
+    layer         = 1
+    draw_distance = 2
+    collision     = "cylinder"
+
+    lamp light
+        offset_y      = 0
+        red           = 1
+        green         = 0.12
+        blue          = 0.5
+        candela       = 90
+        reach         = 8
+        source_radius = 0.03
+        casts         = true
+        flame         = false
+        replaces_glow = true
+
+record cyberfall:club_lamp_blue prototype
+    name          = "Club Lamp"
+    mesh          = "cantina_lamp"
+    surface       = base:metal
+    layer         = 1
+    draw_distance = 2
+    collision     = "cylinder"
+
+    lamp light
+        offset_y      = 0
+        red           = 0.2
+        green         = 0.45
+        blue          = 1
+        candela       = 90
+        reach         = 8
+        source_radius = 0.03
+        casts         = true
+        flame         = false
+        replaces_glow = true
+
+record cyberfall:office_lamp prototype
+    name          = "Office Lamp"
+    mesh          = "plain_lamp"
+    surface       = base:metal
+    layer         = 1
+    draw_distance = 2
+    collision     = "none"
+
+    lamp light
+        offset_y      = 0.0499
+        red           = 0.93
+        green         = 0.97
+        blue          = 1
+        candela       = 240
+        reach         = 10
+        source_radius = 0.01
+        casts         = true
+        flame         = false
+        replaces_glow = true
+
+patch cyberfall:staff_lockers
+    name = "Locker"
+
+    container
+
+    lock
+        level  = 0
+        locked = false
+
+patch cyberfall:house_leaf_red
+    lock
+        level  = 0
+        locked = false
+
+loot_list cyberfall:market_goods
+    name = "Food and Drink"
+
+    loot can
+        item       = cyberfall:soda_can
+        count      = 4
+        count_most = 12
+
+    loot bandage
+        item       = base:bandage
+        count      = 1
+        count_most = 3
+
+    loot smokes
+        item       = cyberfall:smokes
+        count      = 2
+        count_most = 8
+
+loot_list cyberfall:clinic_goods
+    name = "Medicine"
+
+    loot bandage
+        item       = base:bandage
+        count      = 5
+        count_most = 12
+
+character cyberfall:market_clerk
+    name       = "Market Clerk"
+    look       = human_looks:town_market_clerk
+    animations = human_sets:woman
+
+    day
+
+    talk
+        job   = "market clerk"
+        names = cyberfall:women
+
+    health
+        most = 60
+
+    hands
+        bare = base:fists
+
+    temper
+        nerve   = 0.4
+        faction = cyberfall:residents
+
+    container
+        contents = cyberfall:pocket_money
+
+    trade
+
+character cyberfall:nurse
+    name       = "Nurse"
+    look       = human_looks:town_nurse
+    animations = human_sets:woman
+
+    day
+
+    talk
+        job   = "nurse"
+        names = cyberfall:women
+
+    health
+        most = 60
+
+    hands
+        bare = base:fists
+
+    temper
+        nerve   = 0.4
+        faction = cyberfall:residents
+
+    container
+        contents = cyberfall:pocket_money
+
+    trade
+        buys = "remedy"
+
+location_kind cyberfall:offices "Offices"
+
+location cyberfall:new_police "Oasis PD"
+    kind    = cyberfall:offices
+    at      = cyberfall:new_town/oasis_pd
+    radius  = 0
+    faction = cyberfall:police
+
+location cyberfall:new_spur "Neon Spur"
+    kind   = cyberfall:bars
+    at     = cyberfall:new_town/neon_spur
+    radius = 0
+    owner  = cyberfall:new_town/spur_keeper
+
+location cyberfall:new_tailor "Tailor"
+    kind   = cyberfall:shops
+    at     = cyberfall:new_town/tailor
+    radius = 0
+    owner  = cyberfall:new_town/tailor_man
+
+location cyberfall:new_matts "Matt's Bar"
+    kind   = cyberfall:bars
+    at     = cyberfall:new_town/matts_bar
+    radius = 0
+    owner  = cyberfall:new_town/matt
+
+location cyberfall:new_cactus "Static Cactus"
+    kind   = cyberfall:bars
+    at     = cyberfall:new_town/static_cactus
+    radius = 0
+    owner  = cyberfall:new_town/cactus_keeper
+
+location cyberfall:new_market "Slice Foods Market"
+    kind   = cyberfall:shops
+    at     = cyberfall:new_town/market
+    radius = 0
+    owner  = cyberfall:new_town/market_woman
+
+location cyberfall:new_boarding "Boarding House"
+    kind   = cyberfall:homes
+    at     = cyberfall:new_town/boarding
+    radius = 0
+
+location cyberfall:new_pawn "Pawn Shop"
+    kind   = cyberfall:shops
+    at     = cyberfall:new_town/pawnbroker
+    radius = 0
+    owner  = cyberfall:new_town/pawn_man
+
+location cyberfall:new_clinic "Clinic"
+    kind   = cyberfall:shops
+    at     = cyberfall:new_town/clinic
+    radius = 0
+    owner  = cyberfall:new_town/nurse_1
+
+location cyberfall:new_copper "Copper Tower"
+    kind   = cyberfall:homes
+    at     = cyberfall:new_town/copper
+    radius = 0
+
+location cyberfall:new_mirador "Mirador Capital & Equity"
+    kind   = cyberfall:offices
+    at     = cyberfall:new_town/mirador
+    radius = 0
+    owner  = cyberfall:new_town/mirador_clerk
+
+location cyberfall:new_titan "Titan Tech"
+    kind   = cyberfall:offices
+    at     = cyberfall:new_town/titan
+    radius = 0
+    owner  = cyberfall:new_town/titan_clerk
+
+location cyberfall:new_mimir "Mimir"
+    kind   = cyberfall:offices
+    at     = cyberfall:new_town/mimir
+    radius = 0
+    owner  = cyberfall:new_town/mimir_clerk
+
+location cyberfall:new_water "Saguaro Water Yard"
+    kind = cyberfall:offices
+
+location cyberfall:new_power "Solar Flare Substation"
+    kind = cyberfall:offices
+
+location cyberfall:new_plaza "Tower Plaza"
+    kind = cyberfall:shops

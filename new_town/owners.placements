@@ -1,0 +1,17 @@
+scene cyberfall:new_town
+
+inside cyberfall:new_town/cantina
+    storey floor_1 level 4.652 height 2.69 floor cyberfall:room_floor_boards walls cyberfall:room_stucco ceiling cyberfall:room_stucco
+        cyberfall:new_flat_1 at 2.0 3.0
+        cyberfall:new_flat_2 at 2.0 -3.0
+    storey floor_2 level 7.652 height 2.69 floor cyberfall:room_floor_boards walls cyberfall:room_stucco ceiling cyberfall:room_stucco
+        cyberfall:new_flat_3 at 2.0 3.0
+        cyberfall:new_flat_4 at 2.0 -3.0
+
+inside cyberfall:new_town/lofts
+    storey ground level 0.140 height 4.20 floor cyberfall:room_floor_tiles walls cyberfall:room_plaster ceiling cyberfall:room_stucco
+        cyberfall:new_grocery at 5.0 1.0
+
+inside cyberfall:new_town/ochre
+    storey ground level 0.140 height 4.20 floor cyberfall:room_floor_tiles walls cyberfall:room_plaster ceiling cyberfall:room_stucco
+        cyberfall:new_workshop at 5.0 1.0

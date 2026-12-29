@@ -3,6 +3,8 @@ patch base:vehicles
 
 vehicle_handling cyberfall:lowrider_handling
     name       = "Lowrider"
+    engine     = base:big_eight
+    horn       = sound:horn
     mass       = 1750
     bounce     = 1.5
     damping    = 0.35
@@ -16,6 +18,8 @@ vehicle_handling cyberfall:lowrider_handling
 
 vehicle_handling cyberfall:pickup_handling
     name          = "Pickup"
+    engine        = base:big_eight
+    horn          = sound:horn
     mass          = 1800
     center_height = 0.55
     travel        = 0.28

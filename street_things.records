@@ -1,0 +1,82 @@
+# What a car knocks over, and from which speed in metres a second (gives_way). Everything else on the street stops it.
+
+patch cyberfall:tall_cone
+    gives_way = 0.5
+
+patch cyberfall:ranch_chair
+    gives_way = 0.5
+
+patch cyberfall:clerk_chair
+    gives_way = 0.5
+
+patch cyberfall:tech_chair
+    gives_way = 0.5
+
+patch cyberfall:market_bag
+    gives_way = 0.5
+
+patch cyberfall:fallen_can
+    gives_way = 0.5
+
+patch cyberfall:twin_meter
+    gives_way = 1
+
+patch cyberfall:green_bin
+    gives_way = 1
+
+patch cyberfall:bronze_bin
+    gives_way = 1
+
+patch cyberfall:mesa_news_box
+    gives_way = 1
+
+patch cyberfall:street_sign
+    gives_way = 1
+
+patch cyberfall:blue_crate
+    gives_way = 1
+
+patch cyberfall:red_crate
+    gives_way = 1
+
+patch cyberfall:ranch_table
+    gives_way = 1
+
+patch cyberfall:neon_bollard
+    gives_way = 1
+
+patch cyberfall:yellow_hydrant
+    gives_way = 2
+
+patch cyberfall:plaza_bench
+    gives_way = 2
+
+patch cyberfall:low_bench
+    gives_way = 2
+
+patch cyberfall:hooded_phone
+    gives_way = 2
+
+patch cyberfall:eighties_phone
+    gives_way = 2
+
+patch cyberfall:street_litter
+    gives_way = 2
+
+patch cyberfall:desert_post_box
+    gives_way = 3
+
+patch cyberfall:correo_box
+    gives_way = 3
+
+patch cyberfall:street_kiosk
+    gives_way = 3
+
+patch cyberfall:plaza_lamp
+    gives_way = 3
+
+patch cyberfall:ranch_road_lamp
+    gives_way = 5
+
+patch cyberfall:traffic_cabinet
+    gives_way = 5

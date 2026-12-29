@@ -1,0 +1,468 @@
+finish cyberfall:asphalt
+    texture = "road_asphalt_worn"
+    normal  = "road_asphalt_worn_normal"
+    tiling  = 4
+    red     = 0.4
+    green   = 0.42
+    blue    = 0.46
+    surface = base:stone
+
+finish cyberfall:fresh_asphalt
+    texture = "road_asphalt"
+    normal  = "road_asphalt_normal"
+    tiling  = 2.1
+    surface = base:stone
+
+finish cyberfall:white_paint
+    texture = "paint_worn"
+    normal  = "road_asphalt_normal"
+    tiling  = 2.1
+    red     = 0.8
+    green   = 0.8
+    blue    = 0.78
+    surface = base:stone
+
+finish cyberfall:yellow_paint
+    texture = "paint_worn"
+    normal  = "road_asphalt_normal"
+    tiling  = 2.1
+    red     = 0.8
+    green   = 0.46
+    blue    = 0.03
+    surface = base:stone
+
+finish cyberfall:paving
+    texture = "road_slabs"
+    normal  = "road_slabs_normal"
+    tiling  = 1.83
+    red     = 1.5
+    green   = 1.55
+    blue    = 1.7
+    surface = base:stone
+
+finish cyberfall:square_slabs
+    texture = "street_square_slabs"
+    normal  = "street_square_slabs_normal"
+    tiling  = 3
+    surface = base:stone
+
+finish cyberfall:kerb_stone
+    texture = "road_concrete"
+    normal  = "road_concrete_normal"
+    tiling  = 3
+    red     = 2.8
+    green   = 2.8
+    blue    = 2.8
+    surface = base:stone
+
+finish cyberfall:concrete
+    texture = "road_concrete"
+    normal  = "road_concrete_normal"
+    tiling  = 3
+    red     = 2.2
+    green   = 2.2
+    blue    = 2.2
+    surface = base:stone
+
+finish cyberfall:verge
+    texture = "terrain_grass"
+    tiling  = 3
+    surface = base:grass
+
+finish cyberfall:old_asphalt
+    texture = "road_asphalt_cracked"
+    normal  = "road_asphalt_cracked_normal"
+    tiling  = 3
+    surface = base:stone
+
+finish cyberfall:small_paving
+    texture = "street_small_paving"
+    normal  = "street_small_paving_normal"
+    tiling  = 1.8
+    surface = base:stone
+
+finish cyberfall:guide_dots
+    texture = "street_guide_dots"
+    normal  = "street_guide_dots_normal"
+    tiling  = 0.8
+    red     = 1.3
+    green   = 0.8
+    blue    = 0.1
+    surface = base:stone
+
+finish cyberfall:guide_bars
+    texture = "street_guide_bars"
+    normal  = "street_guide_bars_normal"
+    tiling  = 1
+    red     = 1.6
+    green   = 1
+    blue    = 0.12
+    surface = base:stone
+
+lane cyberfall:guide_strip "Guiding Slabs"
+    width  = 0.4
+    rise   = 0.15
+    finish = cyberfall:guide_dots
+    edge   = cyberfall:paving
+
+record cyberfall:street_lamp prototype
+    name             = "Street Lamp"
+    mesh             = "street_lamp"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.12
+    draw_distance    = 3
+    lamp
+        offset_y      = 7.9
+        offset_z      = 1.9
+        red           = 1
+        green         = 0.72
+        blue          = 0.42
+        candela       = 900
+        reach         = 30
+        source_radius = 0.2
+        flicker       = 0
+        flame         = false
+        replaces_glow = true
+
+curve cyberfall:alley
+    name   = "Alley"
+    corner = 2.5
+    bend   = 6
+    grade  = 0.12
+    tunnel = 4.6
+    lanes
+        ground    = cyberfall:asphalt
+        paint     = cyberfall:white_paint
+        kerb      = cyberfall:kerb_stone
+        concrete  = cyberfall:concrete
+        crossing  = cyberfall:white_paint
+        crossings = false
+        lining    = cyberfall:paving
+    lane left_walk "Pavement"
+        width  = 0.95
+        rise   = 0.08
+        finish = cyberfall:paving
+    lane left "Car Lane"
+        width    = 3
+        oncoming = true
+    lane right "Car Lane"
+        width = 3
+    lane right_walk "Pavement"
+        width  = 0.95
+        rise   = 0.08
+        finish = cyberfall:paving
+
+curve cyberfall:street
+    name      = "Street"
+    corner    = 5
+    bend      = 14
+    grade     = 0.1
+    rank      = 1
+    clearance = 4.8
+    tunnel    = 5.6
+    lanes
+        ground   = cyberfall:asphalt
+        paint    = cyberfall:white_paint
+        kerb     = cyberfall:kerb_stone
+        concrete = cyberfall:concrete
+        crossing = cyberfall:white_paint
+        lining   = cyberfall:paving
+    lane left_walk "Pavement"
+        width  = 3.75
+        rise   = 0.15
+        finish = cyberfall:paving
+        row
+            thing    = cyberfall:street_lamp
+            every    = 26
+            one_in   = 2
+            first    = 1
+            side     = 1.325
+            turn     = -90
+            headroom = 9.5
+    lane left "Car Lane"
+        width    = 4
+        oncoming = true
+        line     = cyberfall:yellow_paint
+        twice    = true
+    lane right "Car Lane"
+        width = 4
+    lane right_walk "Pavement"
+        width  = 3.75
+        rise   = 0.15
+        finish = cyberfall:paving
+        row
+            thing    = cyberfall:street_lamp
+            every    = 26
+            one_in   = 2
+            side     = -1.325
+            turn     = 90
+            headroom = 9.5
+
+curve cyberfall:avenue
+    name      = "Avenue"
+    corner    = 7
+    bend      = 24
+    grade     = 0.08
+    rank      = 2
+    clearance = 4.8
+    tunnel    = 5.6
+    lanes
+        ground   = cyberfall:asphalt
+        paint    = cyberfall:white_paint
+        kerb     = cyberfall:kerb_stone
+        concrete = cyberfall:concrete
+        crossing = cyberfall:white_paint
+        lining   = cyberfall:paving
+    lane left_walk "Pavement"
+        width  = 4.25
+        rise   = 0.15
+        finish = cyberfall:paving
+        row
+            thing    = cyberfall:street_lamp
+            every    = 26
+            side     = 1.575
+            turn     = -90
+            headroom = 9.5
+    lane left_bays "Parking"
+        width    = 2.7
+        oncoming = true
+        line     = cyberfall:white_paint
+    lane left_outer "Car Lane"
+        width    = 3.5
+        oncoming = true
+        line     = cyberfall:white_paint
+        dash     = 3
+        gap      = 6
+    lane left_inner "Car Lane"
+        width    = 3.5
+        oncoming = true
+        line     = cyberfall:yellow_paint
+        twice    = true
+    lane right_inner "Car Lane"
+        width = 3.5
+        line  = cyberfall:white_paint
+        dash  = 3
+        gap   = 6
+    lane right_outer "Car Lane"
+        width = 3.5
+        line  = cyberfall:white_paint
+    lane right_bays "Parking"
+        width = 2.7
+    lane right_walk "Pavement"
+        width  = 4.25
+        rise   = 0.15
+        finish = cyberfall:paving
+        row
+            thing    = cyberfall:street_lamp
+            every    = 26
+            side     = -1.575
+            turn     = 90
+            headroom = 9.5
+
+curve cyberfall:boulevard
+    name      = "Boulevard"
+    corner    = 8
+    bend      = 40
+    grade     = 0.07
+    rank      = 3
+    clearance = 4.8
+    tunnel    = 6
+    lanes
+        ground   = cyberfall:asphalt
+        paint    = cyberfall:white_paint
+        kerb     = cyberfall:kerb_stone
+        concrete = cyberfall:concrete
+        crossing = cyberfall:white_paint
+        lining   = cyberfall:paving
+    lane left_walk "Pavement"
+        width  = 4.75
+        rise   = 0.15
+        finish = cyberfall:paving
+        row
+            thing    = cyberfall:street_lamp
+            every    = 26
+            side     = 1.825
+            turn     = -90
+            headroom = 9.5
+    lane left_outer "Car Lane"
+        width    = 4
+        oncoming = true
+        line     = cyberfall:white_paint
+        dash     = 3
+        gap      = 6
+    lane left_middle "Car Lane"
+        width    = 3.5
+        oncoming = true
+        line     = cyberfall:white_paint
+        dash     = 3
+        gap      = 6
+    lane left_inner "Car Lane"
+        width    = 3.8
+        oncoming = true
+        stripe
+            finish = cyberfall:yellow_paint
+            side   = 1.6
+    lane island "Planted Island"
+        width  = 4.4
+        rise   = 0.15
+        finish = cyberfall:verge
+    lane right_inner "Car Lane"
+        width = 3.8
+        line  = cyberfall:white_paint
+        dash  = 3
+        gap   = 6
+        stripe
+            finish = cyberfall:yellow_paint
+            side   = -1.6
+    lane right_middle "Car Lane"
+        width = 3.5
+        line  = cyberfall:white_paint
+        dash  = 3
+        gap   = 6
+    lane right_outer "Car Lane"
+        width = 4
+    lane right_walk "Pavement"
+        width  = 4.75
+        rise   = 0.15
+        finish = cyberfall:paving
+        row
+            thing    = cyberfall:street_lamp
+            every    = 26
+            side     = -1.825
+            turn     = 90
+            headroom = 9.5
+
+curve cyberfall:freeway
+    name      = "Freeway"
+    corner    = 12
+    bend      = 80
+    grade     = 0.06
+    rank      = 4
+    clearance = 4.8
+    tunnel    = 6.2
+    lanes
+        ground    = cyberfall:asphalt
+        paint     = cyberfall:white_paint
+        kerb      = cyberfall:kerb_stone
+        concrete  = cyberfall:concrete
+        crossing  = cyberfall:white_paint
+        crossings = false
+        wall      = 0
+        lining    = cyberfall:paving
+    lane left_barrier "Barrier"
+        width  = 0.25
+        rise   = 0.95
+        lean   = 0.11
+        finish = cyberfall:concrete
+        edge   = cyberfall:concrete
+        row
+            thing    = cyberfall:street_lamp
+            every    = 34
+            one_in   = 2
+            first    = 1
+            side     = -0.255
+            turn     = -90
+            headroom = 9.5
+    lane left_shoulder "Shoulder"
+        width    = 2
+        oncoming = true
+        line     = cyberfall:white_paint
+    lane left_outer "Car Lane"
+        width    = 3.7
+        oncoming = true
+        line     = cyberfall:white_paint
+        dash     = 3
+        gap      = 6
+    lane left_inner "Car Lane"
+        width    = 4.2
+        oncoming = true
+        stripe
+            finish = cyberfall:yellow_paint
+            side   = 1.6
+    lane middle_barrier "Barrier"
+        width  = 0.6
+        rise   = 0.95
+        lean   = 0.2
+        finish = cyberfall:concrete
+        edge   = cyberfall:concrete
+    lane right_inner "Car Lane"
+        width = 4.2
+        line  = cyberfall:white_paint
+        dash  = 3
+        gap   = 6
+        stripe
+            finish = cyberfall:yellow_paint
+            side   = -1.6
+    lane right_outer "Car Lane"
+        width = 3.7
+        line  = cyberfall:white_paint
+    lane right_shoulder "Shoulder"
+        width = 2
+    lane right_barrier "Barrier"
+        width  = 0.25
+        rise   = 0.95
+        lean   = 0.11
+        finish = cyberfall:concrete
+        edge   = cyberfall:concrete
+        row
+            thing    = cyberfall:street_lamp
+            every    = 34
+            one_in   = 2
+            side     = 0.255
+            turn     = 90
+            headroom = 9.5
+
+curve cyberfall:ramp
+    name      = "Ramp"
+    corner    = 14
+    bend      = 30
+    grade     = 0.08
+    rank      = 1
+    clearance = 4.8
+    tunnel    = 5.6
+    lanes
+        ground    = cyberfall:asphalt
+        paint     = cyberfall:white_paint
+        kerb      = cyberfall:kerb_stone
+        concrete  = cyberfall:concrete
+        crossing  = cyberfall:white_paint
+        crossings = false
+        wall      = 0
+        lining    = cyberfall:paving
+    lane left_barrier "Barrier"
+        width  = 0.25
+        rise   = 0.95
+        lean   = 0.11
+        finish = cyberfall:concrete
+        edge   = cyberfall:concrete
+    lane left_shoulder "Shoulder"
+        width = 1
+        line  = cyberfall:yellow_paint
+    lane lane "Car Lane"
+        width = 4
+        line  = cyberfall:white_paint
+    lane right_shoulder "Shoulder"
+        width = 1
+    lane right_barrier "Barrier"
+        width  = 0.25
+        rise   = 0.95
+        lean   = 0.11
+        finish = cyberfall:concrete
+        edge   = cyberfall:concrete
+
+scene cyberfall:streets
+    name        = "Street Test"
+    scatter     = 0
+    size        = 2048
+    base_height = 20
+    relief      = 14
+    wavelength  = 500
+    spawn_x     = 1024
+    spawn_z     = 985
+    spawn_yaw   = 180
+    hour        = 11

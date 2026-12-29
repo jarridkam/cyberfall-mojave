@@ -1,0 +1,9 @@
+street_square_slabs   Poly Haven, large_square_pattern_01, CC0   https://polyhaven.com/a/large_square_pattern_01
+street_small_paving   Poly Haven, concrete_pavement_02, CC0     https://polyhaven.com/a/concrete_pavement_02
+street_guide_dots     ambientCG, TactilePaving002, CC0          https://ambientcg.com/a/TactilePaving002
+street_guide_bars     ambientCG, TactilePaving004, CC0          https://ambientcg.com/a/TactilePaving004
+
+interface/*.png
+    Painted with the same formulas as DialogueUI.cs and MainMenu.cs of the Unity Cyberfall, two to four times as fine.
+fonts/ShareTechMono-Regular.ttf
+    From the Unity Cyberfall, Assets/Resources/Fonts. SIL Open Font License, text beside it.

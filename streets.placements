@@ -1,0 +1,8 @@
+scene cyberfall:streets
+cyberfall:boulevard main_street   through 760 1024 1024 1024 1300 1060
+cyberfall:avenue    second_avenue through 1024 780 1024 1024 1040 1280
+cyberfall:street    north_street  through 860 1120 1032 1120 1180 1130 1290 1200
+cyberfall:street    south_street  through 850 920 1024 920 1200 900
+cyberfall:street    west_street   through 900 860 900 1024 890 1180
+cyberfall:alley     back_alley    through 960 920 960 1024
+cyberfall:freeway   skyway        through 740 960 up 9 900 975 up 9 1080 970 up 9 1300 940 up 9

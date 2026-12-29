@@ -1,0 +1,74 @@
+part stairs
+    width    : number = 3 m
+    going    : number = 0.32 m
+    rail     : number = 1 m
+    step     : finish = cyberfall:concrete
+    metal    : finish = cyberfall:steel
+
+curve cyberfall:stairs
+    name      = "Stairs"
+    grade     = 0.9
+    bank      = 0
+    clearance = 0
+    stairs
+
+curve cyberfall:walkway
+    name      = "Raised Walkway"
+    corner    = 3
+    bend      = 8
+    grade     = 0.1
+    bank      = 0
+    clearance = 3.5
+    lanes
+        ground    = cyberfall:paving
+        paint     = cyberfall:white_paint
+        kerb      = cyberfall:kerb_stone
+        concrete  = cyberfall:concrete
+        crossing  = cyberfall:white_paint
+        crossings = false
+        deck      = 0.5
+        wall      = 0
+        piers     = 16
+    lane left_barrier "Barrier"
+        width  = 0.25
+        rise   = 0.95
+        lean   = 0.11
+        finish = cyberfall:concrete
+        edge   = cyberfall:concrete
+    lane path "Footpath"
+        width  = 4.4
+        finish = cyberfall:paving
+    lane right_barrier "Barrier"
+        width  = 0.25
+        rise   = 0.95
+        lean   = 0.11
+        finish = cyberfall:concrete
+        edge   = cyberfall:concrete
+
+record cyberfall:plaza_wall mass
+    name  = "Plaza Wall"
+    walls = cyberfall:concrete
+    roof  = cyberfall:paving
+    under = cyberfall:concrete
+    inner = cyberfall:concrete
+
+record cyberfall:tram_car prototype
+    name          = "Tram Car"
+    mesh          = "tram_car"
+    texture       = "street_concrete"
+    layer         = 1
+    scatter       = 0
+    red           = 1.5
+    green         = 0.45
+    blue          = 0.35
+    collision     = "mesh"
+    draw_distance = 4
+
+record cyberfall:downtown_loop transit
+    name   = "Downtown Loop"
+    route  = "cyberfall:downtown/loop"
+    car    = cyberfall:tram_car
+    trains = 3
+    speed  = 9
+    wait   = 10
+    stops  = "1088 1034 965 1016 1025 990"

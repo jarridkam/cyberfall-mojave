@@ -1,0 +1,582 @@
+patch human_sets:body
+    lying_back  = cyberfall:down_back
+    lying_front = cyberfall:down_front
+    asleep      = cyberfall:asleep
+
+pose cyberfall:down_back
+    name = "Lying On The Back"
+
+    pose_joint head
+        joint = "head"
+        y = 25
+
+    pose_joint right_thigh
+        joint = "thigh_r"
+        x = -12
+
+    pose_joint right_calf
+        joint = "calf_r"
+        x = 28
+
+    pose_joint left_calf
+        joint = "calf_l"
+        x = 10
+
+    pose_joint left_upper_arm
+        joint = "upperarm_l"
+        z = -15
+
+    pose_joint left_forearm
+        joint = "lowerarm_l"
+        x = 52
+
+    pose_joint right_forearm
+        joint = "lowerarm_r"
+        x = 52
+
+pose cyberfall:down_front
+    name = "Lying Face Down"
+
+    pose_joint head
+        joint = "head"
+        y = 60
+
+    pose_joint right_calf
+        joint = "calf_r"
+        x = 12
+
+    pose_joint left_calf
+        joint = "calf_l"
+        x = 6
+
+    pose_joint left_upper_arm
+        joint = "upperarm_l"
+        z = -15
+
+    pose_joint left_forearm
+        joint = "lowerarm_l"
+        x = 62
+
+    pose_joint right_forearm
+        joint = "lowerarm_r"
+        x = 62
+
+pose cyberfall:asleep
+    name = "Asleep On The Back"
+
+    pose_joint head
+        joint = "head"
+        y = 12
+
+    pose_joint left_calf
+        joint = "calf_l"
+        x = 8
+
+    pose_joint right_calf
+        joint = "calf_r"
+        x = 7
+
+animation human_sets:man/explain
+    owner = human_sets:man
+    clip  = "human_man_man_explain"
+    use   = "talk"
+
+animation human_sets:man/chat
+    owner = human_sets:man
+    clip  = "human_man_man_tell"
+    use   = "talk"
+
+animation human_sets:man/work
+    owner = human_sets:man
+    clip  = "human_man_man_work"
+    use   = "gesture"
+
+animation human_sets:woman/explain
+    owner = human_sets:woman
+    clip  = "human_woman_woman_explain"
+    use   = "talk"
+
+animation human_sets:woman/chat
+    owner = human_sets:woman
+    clip  = "human_woman_woman_tell"
+    use   = "talk"
+
+animation human_sets:woman/work
+    owner = human_sets:woman
+    clip  = "human_woman_woman_work"
+    use   = "gesture"
+
+character cyberfall:town_barkeep
+    name       = "Barkeeper"
+    look       = human_looks:town_barkeep
+    animations = human_sets:man
+
+    day
+
+    talk
+        names = cyberfall:men
+
+    health
+        most = 60
+
+    hands
+        bare = base:fists
+
+    temper
+        nerve   = 0.4
+        faction = cyberfall:residents
+
+    container
+        contents = cyberfall:pocket_money
+
+character cyberfall:town_matt
+    name       = "Barkeeper"
+    look       = human_looks:town_matt
+    animations = human_sets:man
+
+    day
+
+    talk
+        names = cyberfall:men
+
+    health
+        most = 60
+
+    hands
+        bare = base:fists
+
+    temper
+        nerve   = 0.4
+        faction = cyberfall:residents
+
+    container
+        contents = cyberfall:pocket_money
+
+character cyberfall:town_cactus_keeper
+    name       = "Barkeeper"
+    look       = human_looks:town_cactus_keeper
+    animations = human_sets:man
+
+    day
+
+    talk
+        names = cyberfall:men
+
+    health
+        most = 60
+
+    hands
+        bare = base:fists
+
+    temper
+        nerve   = 0.4
+        faction = cyberfall:residents
+
+    container
+        contents = cyberfall:pocket_money
+
+character cyberfall:town_spur_keeper
+    name       = "Barkeeper"
+    look       = human_looks:town_spur_keeper
+    animations = human_sets:woman
+
+    day
+
+    talk
+        names = cyberfall:women
+
+    health
+        most = 60
+
+    hands
+        bare = base:fists
+
+    temper
+        nerve   = 0.4
+        faction = cyberfall:residents
+
+    container
+        contents = cyberfall:pocket_money
+
+character cyberfall:town_musician
+    name       = "Musician"
+    look       = human_looks:town_musician
+    animations = human_sets:man
+
+    day
+
+    talk
+        job   = "musician"
+        names = cyberfall:men
+
+    health
+        most = 60
+
+    hands
+        bare = base:fists
+
+    temper
+        nerve   = 0.4
+        faction = cyberfall:residents
+
+    container
+        contents = cyberfall:pocket_money
+
+character cyberfall:town_singer
+    name       = "Singer"
+    look       = human_looks:town_singer
+    animations = human_sets:woman
+
+    day
+
+    talk
+        job   = "singer"
+        names = cyberfall:women
+
+    health
+        most = 60
+
+    hands
+        bare = base:fists
+
+    temper
+        nerve   = 0.4
+        faction = cyberfall:residents
+
+    container
+        contents = cyberfall:pocket_money
+
+character cyberfall:town_innkeeper
+    name       = "Innkeeper"
+    look       = human_looks:town_innkeeper
+    animations = human_sets:woman
+
+    day
+
+    talk
+        job   = "innkeeper"
+        names = cyberfall:women
+
+    health
+        most = 60
+
+    hands
+        bare = base:fists
+
+    temper
+        nerve   = 0.4
+        faction = cyberfall:residents
+
+    container
+        contents = cyberfall:pocket_money
+
+character cyberfall:town_motel_clerk
+    name       = "Motel Clerk"
+    look       = human_looks:town_motel_clerk
+    animations = human_sets:man
+
+    day
+
+    talk
+        job   = "motel clerk"
+        names = cyberfall:men
+
+    health
+        most = 60
+
+    hands
+        bare = base:fists
+
+    temper
+        nerve   = 0.4
+        faction = cyberfall:residents
+
+    container
+        contents = cyberfall:pocket_money
+
+character cyberfall:town_office_man
+    name       = "Clerk"
+    look       = human_looks:town_office_man
+    animations = human_sets:man
+
+    day
+
+    talk
+        job   = "clerk"
+        names = cyberfall:men
+
+    health
+        most = 60
+
+    hands
+        bare = base:fists
+
+    temper
+        nerve   = 0.4
+        faction = cyberfall:residents
+
+    container
+        contents = cyberfall:pocket_money
+
+character cyberfall:town_office_woman
+    name       = "Clerk"
+    look       = human_looks:town_office_woman
+    animations = human_sets:woman
+
+    day
+
+    talk
+        job   = "clerk"
+        names = cyberfall:women
+
+    health
+        most = 60
+
+    hands
+        bare = base:fists
+
+    temper
+        nerve   = 0.4
+        faction = cyberfall:residents
+
+    container
+        contents = cyberfall:pocket_money
+
+character cyberfall:town_engineer
+    name       = "Engineer"
+    look       = human_looks:town_engineer
+    animations = human_sets:man
+
+    day
+
+    talk
+        job   = "engineer"
+        names = cyberfall:men
+
+    health
+        most = 60
+
+    hands
+        bare = base:fists
+
+    temper
+        nerve   = 0.4
+        faction = cyberfall:residents
+
+    container
+        contents = cyberfall:pocket_money
+
+character cyberfall:town_doctor
+    name       = "Doctor"
+    look       = human_looks:town_doctor
+    animations = human_sets:woman
+
+    day
+
+    talk
+        job   = "doctor"
+        names = cyberfall:women
+
+    health
+        most = 60
+
+    hands
+        bare = base:fists
+
+    temper
+        nerve   = 0.4
+        faction = cyberfall:residents
+
+    container
+        contents = cyberfall:pocket_money
+
+character cyberfall:town_tinkerer
+    name       = "Tinkerer"
+    look       = human_looks:town_tinkerer
+    animations = human_sets:man
+
+    day
+
+    talk
+        job   = "tinkerer"
+        names = cyberfall:men
+
+    health
+        most = 60
+
+    hands
+        bare = base:fists
+
+    temper
+        nerve   = 0.4
+        faction = cyberfall:residents
+
+    container
+        contents = cyberfall:pocket_money
+
+character cyberfall:town_dreamer
+    name       = "Dream Keeper"
+    look       = human_looks:town_dreamer
+    animations = human_sets:woman
+
+    day
+
+    talk
+        job   = "dream keeper"
+        names = cyberfall:women
+
+    health
+        most = 60
+
+    hands
+        bare = base:fists
+
+    temper
+        nerve   = 0.4
+        faction = cyberfall:residents
+
+    container
+        contents = cyberfall:pocket_money
+
+character cyberfall:town_miner
+    name       = "Miner"
+    look       = human_looks:town_miner
+    animations = human_sets:man
+
+    day
+
+    talk
+        job   = "miner"
+        names = cyberfall:men
+
+    health
+        most = 60
+
+    hands
+        bare = base:fists
+
+    temper
+        nerve   = 0.4
+        faction = cyberfall:residents
+
+    container
+        contents = cyberfall:pocket_money
+
+character cyberfall:town_rancher
+    name       = "Rancher"
+    look       = human_looks:rancher
+    animations = human_sets:man
+
+    day
+
+    talk
+        job   = "rancher"
+        names = cyberfall:men
+
+    health
+        most = 60
+
+    hands
+        bare = base:fists
+
+    temper
+        nerve   = 0.4
+        faction = cyberfall:residents
+
+    container
+        contents = cyberfall:pocket_money
+
+character cyberfall:town_diver
+    name       = "Diver"
+    look       = human_looks:diver
+    animations = human_sets:man
+
+    day
+
+    talk
+        job   = "diver"
+        names = cyberfall:men
+
+    health
+        most = 60
+
+    hands
+        bare = base:fists
+
+    temper
+        nerve   = 0.4
+        faction = cyberfall:residents
+
+    container
+        contents = cyberfall:pocket_money
+
+character cyberfall:town_driver
+    name       = "Driver"
+    look       = human_looks:town_driver
+    animations = human_sets:woman
+
+    day
+
+    talk
+        job   = "driver"
+        names = cyberfall:women
+
+    health
+        most = 60
+
+    hands
+        bare = base:fists
+
+    temper
+        nerve   = 0.4
+        faction = cyberfall:residents
+
+    container
+        contents = cyberfall:pocket_money
+
+character cyberfall:town_courier
+    name       = "Courier"
+    look       = human_looks:courier
+    animations = human_sets:woman
+
+    day
+
+    talk
+        job   = "courier"
+        names = cyberfall:women
+
+    health
+        most = 60
+
+    hands
+        bare = base:fists
+
+    temper
+        nerve   = 0.4
+        faction = cyberfall:residents
+
+    container
+        contents = cyberfall:pocket_money
+
+character cyberfall:town_smuggler
+    name       = "Passer-by"
+    look       = human_looks:smuggler
+    animations = human_sets:woman
+
+    day
+
+    talk
+        names = cyberfall:women
+
+    health
+        most = 60
+
+    hands
+        bare = base:fists
+
+    temper
+        nerve   = 0.4
+        faction = cyberfall:residents
+
+    container
+        contents = cyberfall:pocket_money

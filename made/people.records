@@ -1,0 +1,1377 @@
+# Made by the workbench. Changes here are lost.
+
+body human_sets:body
+    right_foot  = "foot_r"
+    left_foot   = "foot_l"
+    lower_spine = "spine_01"
+    upper_spine = "spine_03"
+
+    body_part head
+        name   = "Head"
+        from   = "head"
+        start  = 0.07
+        length = 0.13
+        radius = 0.1
+        factor = 2
+
+    body_part neck
+        name   = "Neck"
+        from   = "neck_01"
+        to     = "head"
+        radius = 0.07
+        factor = 1.5
+
+    body_part chest
+        name   = "Chest"
+        from   = "spine_02"
+        to     = "spine_03"
+        radius = 0.17
+        factor = 1
+
+    body_part belly
+        name   = "Belly"
+        from   = "pelvis"
+        to     = "spine_02"
+        radius = 0.17
+        factor = 1
+
+    body_part right_upper_arm
+        name   = "Right Upper Arm"
+        from   = "upperarm_r"
+        to     = "lowerarm_r"
+        radius = 0.07
+        factor = 0.7
+
+    body_part left_upper_arm
+        name   = "Left Upper Arm"
+        from   = "upperarm_l"
+        to     = "lowerarm_l"
+        radius = 0.07
+        factor = 0.7
+
+    body_part right_forearm
+        name   = "Right Forearm"
+        from   = "lowerarm_r"
+        to     = "hand_r"
+        radius = 0.05
+        factor = 0.7
+
+    body_part left_forearm
+        name   = "Left Forearm"
+        from   = "lowerarm_l"
+        to     = "hand_l"
+        radius = 0.05
+        factor = 0.7
+
+    body_part right_hand
+        name   = "Right Hand"
+        from   = "hand_r"
+        to     = "middle_01_r"
+        radius = 0.05
+        factor = 0.5
+
+    body_part left_hand
+        name   = "Left Hand"
+        from   = "hand_l"
+        to     = "middle_01_l"
+        radius = 0.05
+        factor = 0.5
+
+    body_part right_thigh
+        name   = "Right Thigh"
+        from   = "thigh_r"
+        to     = "calf_r"
+        radius = 0.11
+        factor = 0.7
+
+    body_part left_thigh
+        name   = "Left Thigh"
+        from   = "thigh_l"
+        to     = "calf_l"
+        radius = 0.11
+        factor = 0.7
+
+    body_part right_calf
+        name   = "Right Calf"
+        from   = "calf_r"
+        to     = "foot_r"
+        radius = 0.07
+        factor = 0.7
+
+    body_part left_calf
+        name   = "Left Calf"
+        from   = "calf_l"
+        to     = "foot_l"
+        radius = 0.07
+        factor = 0.7
+
+    body_part right_foot
+        name   = "Right Foot"
+        from   = "foot_r"
+        to     = "ball_r"
+        radius = 0.07
+        factor = 0.5
+
+    body_part left_foot
+        name   = "Left Foot"
+        from   = "foot_l"
+        to     = "ball_l"
+        radius = 0.07
+        factor = 0.5
+
+animation_set human_sets:man
+    neck = "neck_01"
+    head = "head"
+    left_eye  = "eye_l"
+    right_eye = "eye_r"
+    blink = base:blink
+    body = human_sets:body
+
+    animation aim
+        clip = "human_man_aim"
+        use  = "gesture"
+
+    animation crouch
+        clip = "human_man_crouch"
+        use  = "gesture"
+
+    animation crouch_walk
+        clip = "human_man_crouch_walk"
+        use  = "gesture"
+
+    animation dance
+        clip = "human_man_dance"
+        use  = "gesture"
+
+    animation drive
+        clip = "human_man_drive"
+        use  = "gesture"
+
+    animation fall
+        clip = "human_man_fall"
+        use  = "gesture"
+
+    animation hit
+        clip = "human_man_hit"
+        use  = "gesture"
+
+    animation idle
+        clip = "human_man_idle"
+        use  = "gesture"
+
+    animation interact
+        clip = "human_man_interact"
+        use  = "gesture"
+
+    animation jog
+        clip = "human_man_jog"
+        use  = "gesture"
+
+    animation kneel_work
+        clip = "human_man_kneel_work"
+        use  = "gesture"
+
+    animation man_agree
+        clip = "human_man_man_agree"
+        use  = "listen"
+
+    animation man_argue
+        clip = "human_man_man_argue"
+        use  = "talk"
+
+    animation man_explain
+        clip = "human_man_man_explain"
+        use  = "talk"
+
+    animation man_listen
+        clip = "human_man_man_listen"
+        use  = "listen"
+
+    animation man_look_around
+        clip = "human_man_man_look_around"
+        use  = "idle"
+
+    animation man_run
+        clip = "human_man_man_run"
+        use  = "run"
+
+    animation man_shift_weight
+        clip = "human_man_man_shift_weight"
+        use  = "idle"
+
+    animation man_shrug
+        clip = "human_man_man_shrug"
+        use  = "gesture"
+
+    animation man_sit_at_table
+        clip = "human_man_man_sit_at_table"
+        use  = "sit_at_table"
+
+    animation man_sit_down
+        clip = "human_man_man_sit_down"
+        use  = "sit_down"
+
+    animation man_sit_easy
+        clip = "human_man_man_sit_easy"
+        use  = "sit"
+
+    animation man_sit_looking
+        clip = "human_man_man_sit_looking"
+        use  = "sit"
+
+    animation man_stand
+        clip = "human_man_man_stand"
+        use  = "idle"
+
+    animation man_stand_up
+        clip = "human_man_man_stand_up"
+        use  = "stand_up"
+
+    animation man_stroll
+        clip = "human_man_man_stroll"
+        use  = "walk"
+
+    animation man_tell
+        clip = "human_man_man_tell"
+        use  = "talk"
+
+    animation man_wave
+        clip = "human_man_man_wave"
+        use  = "gesture"
+
+    animation man_work
+        clip = "human_man_man_work"
+        use  = "gesture"
+
+    animation punch
+        clip = "human_man_punch"
+        use  = "gesture"
+
+    animation reload
+        clip = "human_man_reload"
+        use  = "gesture"
+
+    animation shoot
+        clip = "human_man_shoot"
+        use  = "gesture"
+
+    animation sit
+        clip = "human_man_sit"
+        use  = "gesture"
+
+    animation sit_talk
+        clip = "human_man_sit_talk"
+        use  = "gesture"
+
+    animation sprint
+        clip = "human_man_sprint"
+        use  = "gesture"
+
+    animation swing
+        clip = "human_man_swing"
+        use  = "gesture"
+
+    animation talk
+        clip = "human_man_talk"
+        use  = "talk"
+
+    animation walk
+        clip = "human_man_walk"
+        use  = "gesture"
+
+    animation walk_formal
+        clip = "human_man_walk_formal"
+        use  = "gesture"
+
+animation_set human_sets:woman
+    neck = "neck_01"
+    head = "head"
+    left_eye  = "eye_l"
+    right_eye = "eye_r"
+    blink = base:blink
+    body = human_sets:body
+
+    animation aim
+        clip = "human_woman_aim"
+        use  = "gesture"
+
+    animation crouch
+        clip = "human_woman_crouch"
+        use  = "gesture"
+
+    animation crouch_walk
+        clip = "human_woman_crouch_walk"
+        use  = "gesture"
+
+    animation dance
+        clip = "human_woman_dance"
+        use  = "gesture"
+
+    animation drive
+        clip = "human_woman_drive"
+        use  = "gesture"
+
+    animation fall
+        clip = "human_woman_fall"
+        use  = "gesture"
+
+    animation hit
+        clip = "human_woman_hit"
+        use  = "gesture"
+
+    animation idle
+        clip = "human_woman_idle"
+        use  = "gesture"
+
+    animation interact
+        clip = "human_woman_interact"
+        use  = "gesture"
+
+    animation jog
+        clip = "human_woman_jog"
+        use  = "gesture"
+
+    animation kneel_work
+        clip = "human_woman_kneel_work"
+        use  = "gesture"
+
+    animation punch
+        clip = "human_woman_punch"
+        use  = "gesture"
+
+    animation reload
+        clip = "human_woman_reload"
+        use  = "gesture"
+
+    animation shoot
+        clip = "human_woman_shoot"
+        use  = "gesture"
+
+    animation sit
+        clip = "human_woman_sit"
+        use  = "gesture"
+
+    animation sit_talk
+        clip = "human_woman_sit_talk"
+        use  = "gesture"
+
+    animation sprint
+        clip = "human_woman_sprint"
+        use  = "gesture"
+
+    animation swing
+        clip = "human_woman_swing"
+        use  = "gesture"
+
+    animation talk
+        clip = "human_woman_talk"
+        use  = "talk"
+
+    animation walk
+        clip = "human_woman_walk"
+        use  = "gesture"
+
+    animation walk_formal
+        clip = "human_woman_walk_formal"
+        use  = "gesture"
+
+    animation woman_agree
+        clip = "human_woman_woman_agree"
+        use  = "listen"
+
+    animation woman_argue
+        clip = "human_woman_woman_argue"
+        use  = "talk"
+
+    animation woman_explain
+        clip = "human_woman_woman_explain"
+        use  = "talk"
+
+    animation woman_listen
+        clip = "human_woman_woman_listen"
+        use  = "listen"
+
+    animation woman_look_around
+        clip = "human_woman_woman_look_around"
+        use  = "idle"
+
+    animation woman_run
+        clip = "human_woman_woman_run"
+        use  = "run"
+
+    animation woman_shift_weight
+        clip = "human_woman_woman_shift_weight"
+        use  = "idle"
+
+    animation woman_shrug
+        clip = "human_woman_woman_shrug"
+        use  = "gesture"
+
+    animation woman_sit_at_table
+        clip = "human_woman_woman_sit_at_table"
+        use  = "sit_at_table"
+
+    animation woman_sit_down
+        clip = "human_woman_woman_sit_down"
+        use  = "sit_down"
+
+    animation woman_sit_easy
+        clip = "human_woman_woman_sit_easy"
+        use  = "sit"
+
+    animation woman_sit_looking
+        clip = "human_woman_woman_sit_looking"
+        use  = "sit"
+
+    animation woman_stand
+        clip = "human_woman_woman_stand"
+        use  = "idle"
+
+    animation woman_stand_up
+        clip = "human_woman_woman_stand_up"
+        use  = "stand_up"
+
+    animation woman_stroll
+        clip = "human_woman_woman_stroll"
+        use  = "walk"
+
+    animation woman_tell
+        clip = "human_woman_woman_tell"
+        use  = "talk"
+
+    animation woman_wave
+        clip = "human_woman_woman_wave"
+        use  = "gesture"
+
+    animation woman_work
+        clip = "human_woman_woman_work"
+        use  = "gesture"
+
+record human_looks:collector prototype
+    name             = "Collector"
+    mesh             = "human_collector"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:collector
+    name       = "Collector"
+    look       = human_looks:collector
+    animations = human_sets:man
+
+record human_looks:courier prototype
+    name             = "Courier"
+    mesh             = "human_courier"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:courier
+    name       = "Courier"
+    look       = human_looks:courier
+    animations = human_sets:woman
+
+record human_looks:diver prototype
+    name             = "Diver"
+    mesh             = "human_diver"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:diver
+    name       = "Diver"
+    look       = human_looks:diver
+    animations = human_sets:man
+
+record human_looks:driver prototype
+    name             = "Driver"
+    mesh             = "human_driver"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:driver
+    name       = "Driver"
+    look       = human_looks:driver
+    animations = human_sets:woman
+
+record human_looks:guard prototype
+    name             = "Guard"
+    mesh             = "human_guard"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:guard
+    name       = "Guard"
+    look       = human_looks:guard
+    animations = human_sets:man
+
+record human_looks:hazard prototype
+    name             = "Hazard"
+    mesh             = "human_hazard"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:hazard
+    name       = "Hazard"
+    look       = human_looks:hazard
+    animations = human_sets:man
+
+record human_looks:mechanic prototype
+    name             = "Mechanic"
+    mesh             = "human_mechanic"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:mechanic
+    name       = "Mechanic"
+    look       = human_looks:mechanic
+    animations = human_sets:man
+
+record human_looks:miner prototype
+    name             = "Miner"
+    mesh             = "human_miner"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:miner
+    name       = "Miner"
+    look       = human_looks:miner
+    animations = human_sets:man
+
+record human_looks:netrunner prototype
+    name             = "Netrunner"
+    mesh             = "human_netrunner"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:netrunner
+    name       = "Netrunner"
+    look       = human_looks:netrunner
+    animations = human_sets:woman
+
+record human_looks:operator prototype
+    name             = "Operator"
+    mesh             = "human_operator"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:operator
+    name       = "Operator"
+    look       = human_looks:operator
+    animations = human_sets:man
+
+record human_looks:pilgrim prototype
+    name             = "Pilgrim"
+    mesh             = "human_pilgrim"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:pilgrim
+    name       = "Pilgrim"
+    look       = human_looks:pilgrim
+    animations = human_sets:woman
+
+record human_looks:plain prototype
+    name             = "Plain"
+    mesh             = "human_plain"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:plain
+    name       = "Plain"
+    look       = human_looks:plain
+    animations = human_sets:woman
+
+record human_looks:raider prototype
+    name             = "Raider"
+    mesh             = "human_raider"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:raider
+    name       = "Raider"
+    look       = human_looks:raider
+    animations = human_sets:man
+
+record human_looks:rancher prototype
+    name             = "Rancher"
+    mesh             = "human_rancher"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:rancher
+    name       = "Rancher"
+    look       = human_looks:rancher
+    animations = human_sets:man
+
+record human_looks:scavenger prototype
+    name             = "Scavenger"
+    mesh             = "human_scavenger"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:scavenger
+    name       = "Scavenger"
+    look       = human_looks:scavenger
+    animations = human_sets:woman
+
+record human_looks:smuggler prototype
+    name             = "Smuggler"
+    mesh             = "human_smuggler"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:smuggler
+    name       = "Smuggler"
+    look       = human_looks:smuggler
+    animations = human_sets:woman
+
+record human_looks:town_barkeep prototype
+    name             = "Town barkeep"
+    mesh             = "human_town_barkeep"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:town_barkeep
+    name       = "Town barkeep"
+    look       = human_looks:town_barkeep
+    animations = human_sets:man
+
+record human_looks:town_cactus_keeper prototype
+    name             = "Town cactus keeper"
+    mesh             = "human_town_cactus_keeper"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:town_cactus_keeper
+    name       = "Town cactus keeper"
+    look       = human_looks:town_cactus_keeper
+    animations = human_sets:man
+
+record human_looks:town_doctor prototype
+    name             = "Town doctor"
+    mesh             = "human_town_doctor"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:town_doctor
+    name       = "Town doctor"
+    look       = human_looks:town_doctor
+    animations = human_sets:woman
+
+record human_looks:town_dreamer prototype
+    name             = "Town dreamer"
+    mesh             = "human_town_dreamer"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:town_dreamer
+    name       = "Town dreamer"
+    look       = human_looks:town_dreamer
+    animations = human_sets:woman
+
+record human_looks:town_driver prototype
+    name             = "Town driver"
+    mesh             = "human_town_driver"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:town_driver
+    name       = "Town driver"
+    look       = human_looks:town_driver
+    animations = human_sets:woman
+
+record human_looks:town_engineer prototype
+    name             = "Town engineer"
+    mesh             = "human_town_engineer"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:town_engineer
+    name       = "Town engineer"
+    look       = human_looks:town_engineer
+    animations = human_sets:man
+
+record human_looks:town_grocer prototype
+    name             = "Town grocer"
+    mesh             = "human_town_grocer"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:town_grocer
+    name       = "Town grocer"
+    look       = human_looks:town_grocer
+    animations = human_sets:woman
+
+record human_looks:town_gun_dealer prototype
+    name             = "Town gun dealer"
+    mesh             = "human_town_gun_dealer"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:town_gun_dealer
+    name       = "Town gun dealer"
+    look       = human_looks:town_gun_dealer
+    animations = human_sets:man
+
+record human_looks:town_innkeeper prototype
+    name             = "Town innkeeper"
+    mesh             = "human_town_innkeeper"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:town_innkeeper
+    name       = "Town innkeeper"
+    look       = human_looks:town_innkeeper
+    animations = human_sets:woman
+
+record human_looks:town_market_clerk prototype
+    name             = "Town market clerk"
+    mesh             = "human_town_market_clerk"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:town_market_clerk
+    name       = "Town market clerk"
+    look       = human_looks:town_market_clerk
+    animations = human_sets:woman
+
+record human_looks:town_matt prototype
+    name             = "Town matt"
+    mesh             = "human_town_matt"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:town_matt
+    name       = "Town matt"
+    look       = human_looks:town_matt
+    animations = human_sets:man
+
+record human_looks:town_miner prototype
+    name             = "Town miner"
+    mesh             = "human_town_miner"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:town_miner
+    name       = "Town miner"
+    look       = human_looks:town_miner
+    animations = human_sets:man
+
+record human_looks:town_motel_clerk prototype
+    name             = "Town motel clerk"
+    mesh             = "human_town_motel_clerk"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:town_motel_clerk
+    name       = "Town motel clerk"
+    look       = human_looks:town_motel_clerk
+    animations = human_sets:man
+
+record human_looks:town_musician prototype
+    name             = "Town musician"
+    mesh             = "human_town_musician"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:town_musician
+    name       = "Town musician"
+    look       = human_looks:town_musician
+    animations = human_sets:man
+
+record human_looks:town_nurse prototype
+    name             = "Town nurse"
+    mesh             = "human_town_nurse"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:town_nurse
+    name       = "Town nurse"
+    look       = human_looks:town_nurse
+    animations = human_sets:woman
+
+record human_looks:town_office_man prototype
+    name             = "Town office man"
+    mesh             = "human_town_office_man"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:town_office_man
+    name       = "Town office man"
+    look       = human_looks:town_office_man
+    animations = human_sets:man
+
+record human_looks:town_office_woman prototype
+    name             = "Town office woman"
+    mesh             = "human_town_office_woman"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:town_office_woman
+    name       = "Town office woman"
+    look       = human_looks:town_office_woman
+    animations = human_sets:woman
+
+record human_looks:town_pawnbroker prototype
+    name             = "Town pawnbroker"
+    mesh             = "human_town_pawnbroker"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:town_pawnbroker
+    name       = "Town pawnbroker"
+    look       = human_looks:town_pawnbroker
+    animations = human_sets:man
+
+record human_looks:town_sergeant prototype
+    name             = "Town sergeant"
+    mesh             = "human_town_sergeant"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:town_sergeant
+    name       = "Town sergeant"
+    look       = human_looks:town_sergeant
+    animations = human_sets:man
+
+record human_looks:town_singer prototype
+    name             = "Town singer"
+    mesh             = "human_town_singer"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:town_singer
+    name       = "Town singer"
+    look       = human_looks:town_singer
+    animations = human_sets:woman
+
+record human_looks:town_spur_keeper prototype
+    name             = "Town spur keeper"
+    mesh             = "human_town_spur_keeper"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:town_spur_keeper
+    name       = "Town spur keeper"
+    look       = human_looks:town_spur_keeper
+    animations = human_sets:woman
+
+record human_looks:town_tailor prototype
+    name             = "Town tailor"
+    mesh             = "human_town_tailor"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:town_tailor
+    name       = "Town tailor"
+    look       = human_looks:town_tailor
+    animations = human_sets:man
+
+record human_looks:town_tinkerer prototype
+    name             = "Town tinkerer"
+    mesh             = "human_town_tinkerer"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:town_tinkerer
+    name       = "Town tinkerer"
+    look       = human_looks:town_tinkerer
+    animations = human_sets:man
+
+record human_looks:welder prototype
+    name             = "Welder"
+    mesh             = "human_welder"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:welder
+    name       = "Welder"
+    look       = human_looks:welder
+    animations = human_sets:man
+
+record human_hands:fist prototype
+    name      = "Fists"
+    mesh      = "human_bare_fist_right"
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+    surface   = base:flesh
+
+    weapon
+        handling = base:fist_handling
+        grip     = base:fist_grip
+        damage   = 8
+
+record human_hands:left_fist prototype
+    name      = "Left Fist"
+    mesh      = "human_bare_fist_left"
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+    surface   = base:flesh
+
+record human_hands:grip prototype
+    name      = "Hand, Holding"
+    mesh      = "human_bare_grip_right"
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+    surface   = base:flesh
+
+record human_hands:trigger prototype
+    name      = "Hand, on the Trigger"
+    mesh      = "human_bare_trigger_right"
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+    surface   = base:flesh
+
+record human_hands:both prototype
+    name      = "Bare Hands"
+    mesh      = "human_bare_hands"
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+    surface   = base:flesh
+
+record human_player:bare_feet prototype
+    name      = "Bare Feet"
+    mesh      = "human_bare_feet"
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+    surface   = base:flesh
+
+record human_player:southwest_drifter_person prototype
+    name      = "Southwest drifter"
+    mesh      = "human_player_southwest_drifter"
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+    surface   = base:flesh
+
+record human_player:southwest_drifter_body prototype
+    name      = "Southwest drifter, Seen from Above"
+    mesh      = "human_player_southwest_drifter_body"
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+    surface   = base:flesh
+
+record human_player:southwest_drifter_sleeve_left prototype
+    name      = "Southwest drifter, Left Sleeve"
+    mesh      = "human_player_southwest_drifter_sleeve_left"
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+    surface   = base:flesh
+
+record human_player:southwest_drifter_sleeve_right prototype
+    name      = "Southwest drifter, Right Sleeve"
+    mesh      = "human_player_southwest_drifter_sleeve_right"
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+    surface   = base:flesh
+
+record human_player:southwest_drifter_outfit prototype
+    name      = "Southwest drifter Outfit"
+    mesh      = "human_player_southwest_drifter_sleeve_left"
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+    surface   = base:flesh
+
+    item
+        value  = 40
+        weight = 3
+
+    garment
+        slot      = "outfit"
+        kept      = true
+        picture   = "human_player_southwest_drifter_picture"
+        arm       = human_player:southwest_drifter_sleeve_right
+        other_arm = human_player:southwest_drifter_sleeve_left
+        body      = human_player:southwest_drifter_body
+        whole     = human_player:southwest_drifter_person
+
+record human_player:southwest_drifter_boots_worn prototype
+    name      = "Southwest drifter Boots, Worn"
+    mesh      = "human_player_southwest_drifter_boots_worn"
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+    surface   = base:flesh
+
+record human_player:southwest_drifter_boots prototype
+    name      = "Southwest drifter Boots"
+    mesh      = "human_player_southwest_drifter_boots"
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+    surface   = base:flesh
+
+    item
+        value  = 20
+        weight = 1.4
+
+    garment
+        slot    = "footwear"
+        picture = "human_player_southwest_drifter_boots_picture"
+        feet    = human_player:southwest_drifter_boots_worn
+
+record human_player:southwest_drifter_hat_worn prototype
+    name      = "Southwest drifter Hat, Worn"
+    mesh      = "human_player_southwest_drifter_hat_worn"
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+    surface   = base:flesh
+
+record human_player:southwest_drifter_hat prototype
+    name      = "Southwest drifter Hat"
+    mesh      = "human_player_southwest_drifter_hat"
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+    surface   = base:flesh
+
+    item
+        value  = 15
+        weight = 0.3
+
+    garment
+        slot    = "headwear"
+        picture = "human_player_southwest_drifter_hat_picture"
+        hat     = human_player:southwest_drifter_hat_worn
+
+record human_player:southwest_drifter_fist prototype
+    name      = "Fists"
+    mesh      = "human_player_southwest_drifter_fist_right"
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+    surface   = base:flesh
+
+    weapon
+        handling = base:fist_handling
+        grip     = base:fist_grip
+        damage   = 8
+
+record human_player:southwest_drifter_left_fist prototype
+    name      = "Left Fist"
+    mesh      = "human_player_southwest_drifter_fist_left"
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+    surface   = base:flesh
+
+record human_player:southwest_drifter_grip prototype
+    name      = "Hand, Holding"
+    mesh      = "human_player_southwest_drifter_grip_right"
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+    surface   = base:flesh
+
+record human_player:southwest_drifter_trigger prototype
+    name      = "Hand, on the Trigger"
+    mesh      = "human_player_southwest_drifter_trigger_right"
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+    surface   = base:flesh
+
+record human_player:southwest_drifter_hands prototype
+    name      = "Southwest drifter Gloves, Worn"
+    mesh      = "human_player_southwest_drifter_hands"
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+    surface   = base:flesh
+
+record human_player:southwest_drifter_gloves prototype
+    name      = "Southwest drifter Gloves"
+    mesh      = "human_player_southwest_drifter_fist_right"
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+    surface   = base:flesh
+
+    item
+        value  = 10
+        weight = 0.2
+
+    garment
+        slot    = "handwear"
+        picture = "human_player_southwest_drifter_gloves_picture"
+        bare    = human_player:southwest_drifter_fist
+        other   = human_player:southwest_drifter_left_fist
+        grip    = human_player:southwest_drifter_grip
+        trigger = human_player:southwest_drifter_trigger
+        hands   = human_player:southwest_drifter_hands
+
+# models human_bare_feet.glb human_bare_fist_left.glb human_bare_fist_right.glb human_bare_grip_right.glb human_bare_hand.jpg human_bare_hands.glb human_bare_trigger_right.glb human_cloth_air_mask.jpg human_cloth_bandolier.jpg human_cloth_bandolier_shine.jpg human_cloth_barrel_eye.jpg human_cloth_barrel_eye_glow.jpg human_cloth_barrel_eye_shine.jpg human_cloth_bedroll_pack.jpg human_cloth_black_trench.jpg human_cloth_bob_fringe.png human_cloth_bob_hair.png human_cloth_bolo_tie.jpg human_cloth_brawler_arm_right.jpg human_cloth_brawler_arm_right_shine.jpg human_cloth_breather.jpg human_cloth_canvas_trousers.jpg human_cloth_carbon_arm_1f100b.jpg human_cloth_carbon_arm_1f100b_shine.jpg human_cloth_carbon_arm_right_2d1910.jpg human_cloth_carbon_arm_right_2d1910_shine.jpg human_cloth_cargo_trousers.jpg human_cloth_charro_jacket.jpg human_cloth_chest_rig.jpg human_cloth_chip_row.jpg human_cloth_chip_row_shine.jpg human_cloth_chrome_forearm.jpg human_cloth_chrome_forearm_glow.jpg human_cloth_chrome_forearm_shine.jpg human_cloth_cluster_eye.jpg human_cloth_cluster_eye_glow.jpg human_cloth_cluster_eye_shine.jpg human_cloth_combed_hair.png human_cloth_cowboy_boots.jpg human_cloth_crew_cut.png human_cloth_cut_shorts.jpg human_cloth_dark_glasses.jpg human_cloth_dark_glasses_shine.jpg human_cloth_denim_jacket.jpg human_cloth_denim_shirt.jpg human_cloth_desert_shutter.jpg human_cloth_desert_shutter_glow.jpg human_cloth_desert_shutter_shine.jpg human_cloth_dust_cloak.jpg human_cloth_dust_mask.jpg human_cloth_ear_receiver.jpg human_cloth_ear_receiver_glow.jpg human_cloth_ear_receiver_shine.jpg human_cloth_gas_mask.jpg human_cloth_gas_mask_shine.jpg human_cloth_gas_tanks.jpg human_cloth_gas_tanks_shine.jpg human_cloth_gauntlets.jpg human_cloth_gauntlets_shine.jpg human_cloth_gold_eye.jpg human_cloth_gold_eye_glow.jpg human_cloth_gold_eye_shine.jpg human_cloth_guayabera.jpg human_cloth_hair_bun.png human_cloth_hard_hat.jpg human_cloth_head_wrap.jpg human_cloth_high_tops.jpg human_cloth_hook_arm.jpg human_cloth_hook_arm_shine.jpg human_cloth_jaw_frame.jpg human_cloth_jaw_frame_shine.jpg human_cloth_jeans.jpg human_cloth_laced_boots.jpg human_cloth_leather_gloves.jpg human_cloth_leather_trousers.jpg human_cloth_leather_vest.jpg human_cloth_lens_eye.jpg human_cloth_lens_eye_glow.jpg human_cloth_lens_eye_shine.jpg human_cloth_light_visor.jpg human_cloth_light_visor_glow.jpg human_cloth_light_visor_shine.jpg human_cloth_linen_trousers.jpg human_cloth_linesman_arm.jpg human_cloth_linesman_arm_shine.jpg human_cloth_lone_plate.jpg human_cloth_long_duster.jpg human_cloth_long_hair.png human_cloth_long_skirt.jpg human_cloth_lowrider_arm.jpg human_cloth_lowrider_arm_shine.jpg human_cloth_messy_hair.png human_cloth_mohawk.png human_cloth_mullet.png human_cloth_neckerchief.jpg human_cloth_neon_bob.png human_cloth_neon_shirt.jpg human_cloth_overalls.jpg human_cloth_patched_vest.jpg human_cloth_peaked_cap.jpg human_cloth_plated_forearm.jpg human_cloth_plated_forearm_glow.jpg human_cloth_plated_forearm_shine.jpg human_cloth_platform_boots.jpg human_cloth_ponytail.png human_cloth_pouch_belt.jpg human_cloth_radio_pack.jpg human_cloth_radio_pack_shine.jpg human_cloth_raised_goggles.jpg human_cloth_raised_goggles_shine.jpg human_cloth_red_sash.jpg human_cloth_riot_helmet.jpg human_cloth_riot_helmet_shine.jpg human_cloth_round_goggles.jpg human_cloth_round_goggles_shine.jpg human_cloth_route_visor.jpg human_cloth_route_visor_glow.jpg human_cloth_route_visor_shine.jpg human_cloth_rust_helmet.jpg human_cloth_rust_helmet_shine.jpg human_cloth_rusty_plates.jpg human_cloth_rusty_plates_shine.jpg human_cloth_serape.jpg human_cloth_shell_forearm.jpg human_cloth_shell_leg.jpg human_cloth_short_hair.png human_cloth_side_part.png human_cloth_skull_plate.jpg human_cloth_skull_plate_shine.jpg human_cloth_slicked_back.png human_cloth_steel_collar.jpg human_cloth_steel_collar_glow.jpg human_cloth_steel_collar_shine.jpg human_cloth_strapped_boots.jpg human_cloth_straw_hat.jpg human_cloth_street_mask.jpg human_cloth_striped_tee.jpg human_cloth_suit_hood.jpg human_cloth_suit_jacket.jpg human_cloth_sun_cap.jpg human_cloth_tech_jacket.jpg human_cloth_tech_undersuit.jpg human_cloth_temple_plates.jpg human_cloth_temple_plates_glow.jpg human_cloth_temple_plates_shine.jpg human_cloth_tied_bandana.jpg human_cloth_tool_belt.jpg human_cloth_tool_belt_shine.jpg human_cloth_turquoise_arm.jpg human_cloth_turquoise_arm_shine.jpg human_cloth_two_braids.png human_cloth_undercut.png human_cloth_vest_top.jpg human_cloth_wide_hat.jpg human_cloth_wind_shell.jpg human_cloth_work_gloves.jpg human_cloth_work_shirt.jpg human_cloth_work_shoes.jpg human_cloth_wrapped_trousers.jpg human_cloth_wrist_deck.jpg human_cloth_wrist_wraps.jpg human_collector.glb human_courier.glb human_diver.glb human_driver.glb human_guard.glb human_hazard.glb human_look_player_southwest_drifter_belt.jpg human_look_player_southwest_drifter_boots.jpg human_look_player_southwest_drifter_buckle.jpg human_look_player_southwest_drifter_coat.jpg human_look_player_southwest_drifter_computer.jpg human_look_player_southwest_drifter_computer_glow.jpg human_look_player_southwest_drifter_gloves.jpg human_look_player_southwest_drifter_hat.jpg human_look_player_southwest_drifter_legs.jpg human_look_player_southwest_drifter_plates.jpg human_look_player_southwest_drifter_plates_glow.jpg human_look_player_southwest_drifter_pouches.jpg human_look_player_southwest_drifter_radio.jpg human_look_player_southwest_drifter_radio_glow.jpg human_look_player_southwest_drifter_scarf.jpg human_look_player_southwest_drifter_sling.jpg human_look_player_southwest_drifter_wires.jpg human_mechanic.glb human_miner.glb human_netrunner.glb human_operator.glb human_pilgrim.glb human_plain.glb human_player_southwest_drifter.glb human_player_southwest_drifter_body.glb human_player_southwest_drifter_boots.glb human_player_southwest_drifter_boots_worn.glb human_player_southwest_drifter_fist_left.glb human_player_southwest_drifter_fist_right.glb human_player_southwest_drifter_grip_right.glb human_player_southwest_drifter_hand.jpg human_player_southwest_drifter_hands.glb human_player_southwest_drifter_hat.glb human_player_southwest_drifter_hat_worn.glb human_player_southwest_drifter_sleeve_left.glb human_player_southwest_drifter_sleeve_right.glb human_player_southwest_drifter_trigger_right.glb human_raider.glb human_rancher.glb human_scavenger.glb human_skin_collector.jpg human_skin_courier.jpg human_skin_diver.jpg human_skin_driver.jpg human_skin_guard.jpg human_skin_hazard.jpg human_skin_mechanic.jpg human_skin_miner.jpg human_skin_netrunner.jpg human_skin_operator.jpg human_skin_pilgrim.jpg human_skin_plain.jpg human_skin_raider.jpg human_skin_rancher.jpg human_skin_scavenger.jpg human_skin_smuggler.jpg human_skin_town_barkeep.jpg human_skin_town_cactus_keeper.jpg human_skin_town_doctor.jpg human_skin_town_dreamer.jpg human_skin_town_driver.jpg human_skin_town_engineer.jpg human_skin_town_grocer.jpg human_skin_town_gun_dealer.jpg human_skin_town_innkeeper.jpg human_skin_town_market_clerk.jpg human_skin_town_matt.jpg human_skin_town_miner.jpg human_skin_town_motel_clerk.jpg human_skin_town_musician.jpg human_skin_town_nurse.jpg human_skin_town_office_man.jpg human_skin_town_office_woman.jpg human_skin_town_pawnbroker.jpg human_skin_town_sergeant.jpg human_skin_town_singer.jpg human_skin_town_spur_keeper.jpg human_skin_town_tailor.jpg human_skin_town_tinkerer.jpg human_skin_welder.jpg human_smuggler.glb human_town_barkeep.glb human_town_cactus_keeper.glb human_town_doctor.glb human_town_dreamer.glb human_town_driver.glb human_town_engineer.glb human_town_grocer.glb human_town_gun_dealer.glb human_town_innkeeper.glb human_town_market_clerk.glb human_town_matt.glb human_town_miner.glb human_town_motel_clerk.glb human_town_musician.glb human_town_nurse.glb human_town_office_man.glb human_town_office_woman.glb human_town_pawnbroker.glb human_town_sergeant.glb human_town_singer.glb human_town_spur_keeper.glb human_town_tailor.glb human_town_tinkerer.glb human_welder.glb 
+# pictures human_player_southwest_drifter_boots_picture.png human_player_southwest_drifter_gloves_picture.png human_player_southwest_drifter_hat_picture.png human_player_southwest_drifter_picture.png 
+# movements human_man_aim.glb human_man_crouch.glb human_man_crouch_walk.glb human_man_dance.glb human_man_drive.glb human_man_fall.glb human_man_hit.glb human_man_idle.glb human_man_interact.glb human_man_jog.glb human_man_kneel_work.glb human_man_man_agree.glb human_man_man_argue.glb human_man_man_explain.glb human_man_man_listen.glb human_man_man_look_around.glb human_man_man_run.glb human_man_man_shift_weight.glb human_man_man_shrug.glb human_man_man_sit_at_table.glb human_man_man_sit_down.glb human_man_man_sit_easy.glb human_man_man_sit_looking.glb human_man_man_stand.glb human_man_man_stand_up.glb human_man_man_stroll.glb human_man_man_tell.glb human_man_man_wave.glb human_man_man_work.glb human_man_punch.glb human_man_reload.glb human_man_shoot.glb human_man_sit.glb human_man_sit_talk.glb human_man_sprint.glb human_man_swing.glb human_man_talk.glb human_man_walk.glb human_man_walk_formal.glb human_woman_aim.glb human_woman_crouch.glb human_woman_crouch_walk.glb human_woman_dance.glb human_woman_drive.glb human_woman_fall.glb human_woman_hit.glb human_woman_idle.glb human_woman_interact.glb human_woman_jog.glb human_woman_kneel_work.glb human_woman_punch.glb human_woman_reload.glb human_woman_shoot.glb human_woman_sit.glb human_woman_sit_talk.glb human_woman_sprint.glb human_woman_swing.glb human_woman_talk.glb human_woman_walk.glb human_woman_walk_formal.glb human_woman_woman_agree.glb human_woman_woman_argue.glb human_woman_woman_explain.glb human_woman_woman_listen.glb human_woman_woman_look_around.glb human_woman_woman_run.glb human_woman_woman_shift_weight.glb human_woman_woman_shrug.glb human_woman_woman_sit_at_table.glb human_woman_woman_sit_down.glb human_woman_woman_sit_easy.glb human_woman_woman_sit_looking.glb human_woman_woman_stand.glb human_woman_woman_stand_up.glb human_woman_woman_stroll.glb human_woman_woman_tell.glb human_woman_woman_wave.glb human_woman_woman_work.glb 

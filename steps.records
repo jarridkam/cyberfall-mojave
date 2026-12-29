@@ -1,0 +1,5 @@
+patch human_sets:man/man_stroll
+    clip = "town_walk_man"
+
+patch human_sets:woman/woman_stroll
+    clip = "town_walk_woman"

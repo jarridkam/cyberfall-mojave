@@ -200,16 +200,12 @@ animation_set cyberfall:own_movements
         clip = "human_man_man_stroll"
         use  = "walk"
 
-    animation run
-        clip = "human_man_man_run"
-        use  = "run"
-
     animation jog
-        clip = "human_man_jog"
+        clip = "player_jog"
         use  = "run"
 
     animation sprint
-        clip = "human_man_sprint"
+        clip = "player_sprint"
         use  = "run"
 
     animation crouch
@@ -370,6 +366,14 @@ patch human_player:southwest_drifter_hat
     name = "Southwest Hat"
 
 patch base:player
+    controller
+        walk_speed   = 3.6
+        run_speed    = 6.2
+        crouch_speed = 1.5
+        slow_speed   = 1.3
+        step_base    = 0.2
+        step_share   = 0.3
+
     hands
         bare       = human_hands:fist
         other      = human_hands:left_fist

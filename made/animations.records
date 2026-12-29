@@ -37,6 +37,27 @@ animation cyberfall:made_movements/melee_hook
     lands = 0.54
     kind  = "bare"
 
+animation cyberfall:made_movements/pistol_aim
+    owner = cyberfall:made_movements
+    clip  = "posed_man_pistol_aim"
+    use   = "sights"
+    kind  = "shot"
+    longest = 0.40
+
+animation cyberfall:made_movements/pistol_hold
+    owner = cyberfall:made_movements
+    clip  = "posed_man_pistol_hold"
+    use   = "aim"
+    kind  = "shot"
+    longest = 0.40
+
+animation cyberfall:made_movements/pistol_reload
+    owner = cyberfall:made_movements
+    clip  = "posed_man_pistol_reload"
+    use   = "reload"
+    kind  = "shot"
+    longest = 0.40
+
 animation cyberfall:made_movements/sword_block
     owner = cyberfall:made_movements
     clip  = "posed_man_sword_block"
@@ -136,6 +157,27 @@ animation cyberfall:made_movements_woman/melee_hook
     use   = "strike"
     lands = 0.54
     kind  = "bare"
+
+animation cyberfall:made_movements_woman/pistol_aim
+    owner = cyberfall:made_movements_woman
+    clip  = "posed_woman_pistol_aim"
+    use   = "sights"
+    kind  = "shot"
+    longest = 0.40
+
+animation cyberfall:made_movements_woman/pistol_hold
+    owner = cyberfall:made_movements_woman
+    clip  = "posed_woman_pistol_hold"
+    use   = "aim"
+    kind  = "shot"
+    longest = 0.40
+
+animation cyberfall:made_movements_woman/pistol_reload
+    owner = cyberfall:made_movements_woman
+    clip  = "posed_woman_pistol_reload"
+    use   = "reload"
+    kind  = "shot"
+    longest = 0.40
 
 animation cyberfall:made_movements_woman/sword_block
     owner = cyberfall:made_movements_woman

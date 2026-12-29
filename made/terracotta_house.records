@@ -8,4 +8,4 @@ record cyberfall:terracotta_house prototype
     red       = 1
     green     = 1
     blue      = 1
-    collision = "box"
+    collision = "mesh"

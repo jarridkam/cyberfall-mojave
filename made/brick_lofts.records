@@ -8,4 +8,4 @@ record cyberfall:brick_lofts prototype
     red       = 1
     green     = 1
     blue      = 1
-    collision = "box"
+    collision = "mesh"

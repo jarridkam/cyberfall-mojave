@@ -1,0 +1,13 @@
+# Made by the workbench from tech_desk. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:tech_desk prototype
+    name      = "Tech Desk"
+    mesh      = "tech_desk"
+    surface   = base:metal
+    layer     = 1
+    scatter   = 0
+    draw_distance = 2
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"

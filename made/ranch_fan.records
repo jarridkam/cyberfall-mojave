@@ -1,0 +1,55 @@
+# Made by the workbench from ranch_fan. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:ranch_fan prototype
+    name      = "Ranch Fan"
+    mesh      = "ranch_fan"
+    surface   = base:metal
+    layer     = 1
+    scatter   = 0
+    draw_distance = 2
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"
+
+    lamp light
+        offset_x      = 0
+        offset_y      = 0.1226
+        offset_z      = 0.1581
+        red           = 1
+        green         = 0.671
+        blue          = 0.352
+        candela       = 4.8
+        source_radius = 0.004
+        flicker       = 0
+        casts         = true
+        flame         = false
+        replaces_glow = true
+
+    lamp light_2
+        offset_x      = -0.1369
+        offset_y      = 0.1226
+        offset_z      = -0.0791
+        red           = 1
+        green         = 0.671
+        blue          = 0.352
+        candela       = 4.8
+        source_radius = 0.004
+        flicker       = 0
+        casts         = true
+        flame         = false
+        replaces_glow = true
+
+    lamp light_3
+        offset_x      = 0.1369
+        offset_y      = 0.1226
+        offset_z      = -0.0791
+        red           = 1
+        green         = 0.671
+        blue          = 0.352
+        candela       = 4.8
+        source_radius = 0.004
+        flicker       = 0
+        casts         = true
+        flame         = false
+        replaces_glow = true

@@ -1,0 +1,54 @@
+# Made by the workbench from ranch_road_lamp. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:ranch_road_lamp prototype
+    name      = "Ranch Road Lamp"
+    mesh      = "ranch_road_lamp"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"
+
+    lamp light
+        offset_x      = 0.3822
+        offset_y      = 4.0565
+        offset_z      = 0
+        red           = 1
+        green         = 0.72
+        blue          = 0.42
+        candela       = 53.6
+        source_radius = 0.004
+        flicker       = 0
+        casts         = true
+        flame         = false
+        replaces_glow = true
+
+    lamp light_2
+        offset_x      = -0.3822
+        offset_y      = 4.2565
+        offset_z      = 0
+        red           = 1
+        green         = 0.72
+        blue          = 0.42
+        candela       = 53.6
+        source_radius = 0.004
+        flicker       = 0
+        casts         = true
+        flame         = false
+        replaces_glow = true
+
+    lamp light_3
+        offset_x      = 0
+        offset_y      = 4.5556
+        offset_z      = 0
+        red           = 1
+        green         = 0.72
+        blue          = 0.42
+        candela       = 90.6
+        source_radius = 0.004
+        flicker       = 0
+        casts         = true
+        flame         = false
+        replaces_glow = true

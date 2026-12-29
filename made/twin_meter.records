@@ -1,0 +1,12 @@
+# Made by the workbench from twin_meter. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:twin_meter prototype
+    name      = "Twin Meter"
+    mesh      = "twin_meter"
+    surface   = base:metal
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"

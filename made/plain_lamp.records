@@ -1,0 +1,26 @@
+# Made by the workbench from plain_lamp. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:plain_lamp prototype
+    name      = "Plain Lamp"
+    mesh      = "plain_lamp"
+    surface   = base:metal
+    layer     = 1
+    scatter   = 0
+    draw_distance = 2
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"
+
+    lamp light
+        offset_x      = 0
+        offset_y      = 0.0499
+        offset_z      = 0
+        red           = 0.87
+        green         = 0.95
+        blue          = 1
+        candela       = 44.1
+        source_radius = 0.004
+        flicker       = 0
+        casts         = true
+        flame         = false

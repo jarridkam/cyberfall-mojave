@@ -1,0 +1,27 @@
+# Made by the workbench from cantina_lamp. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:cantina_lamp prototype
+    name      = "Cantina Lamp"
+    mesh      = "cantina_lamp"
+    surface   = base:metal
+    layer     = 1
+    scatter   = 0
+    draw_distance = 2
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "cylinder"
+
+    lamp light
+        offset_x      = 0
+        offset_y      = 0
+        offset_z      = 0
+        red           = 1
+        green         = 0.671
+        blue          = 0.352
+        candela       = 3.9
+        source_radius = 0.004
+        flicker       = 0
+        casts         = true
+        flame         = false
+        replaces_glow = true

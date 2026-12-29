@@ -1,0 +1,11 @@
+# Made by the workbench from cocktail_bar. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:cocktail_bar prototype
+    name      = "Cocktail Bar"
+    mesh      = "cocktail_bar"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"

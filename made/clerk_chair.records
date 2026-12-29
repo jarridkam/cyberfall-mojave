@@ -1,0 +1,18 @@
+# Made by the workbench from clerk_chair. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:clerk_chair prototype
+    name      = "Clerk Chair"
+    mesh      = "clerk_chair"
+    layer     = 1
+    scatter   = 0
+    draw_distance = 2
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"
+
+    seat
+        height  = 0.50
+        ahead   = -0.10
+        front   = 0.76
+        side    = 0.00

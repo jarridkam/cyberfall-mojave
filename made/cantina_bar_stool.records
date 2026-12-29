@@ -1,0 +1,19 @@
+# Made by the workbench from cantina_bar_stool. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:cantina_bar_stool prototype
+    name      = "Cantina Bar Stool"
+    mesh      = "cantina_bar_stool"
+    surface   = base:wood
+    layer     = 1
+    scatter   = 0
+    draw_distance = 2
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "box"
+
+    seat
+        height  = 0.73
+        ahead   = 0.00
+        front   = -0.53
+        side    = 0.00

@@ -1,0 +1,16 @@
+# Made by the workbench from fallen_bottle. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:fallen_bottle prototype
+    name      = "Fallen Bottle"
+    mesh      = "fallen_bottle"
+    layer     = 1
+    scatter   = 0
+    draw_distance = 2
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+    item
+        value  = 2
+        weight = 0.4

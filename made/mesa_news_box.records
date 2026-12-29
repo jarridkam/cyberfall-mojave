@@ -1,0 +1,12 @@
+# Made by the workbench from mesa_news_box. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:mesa_news_box prototype
+    name      = "Mesa News Box"
+    mesh      = "mesa_news_box"
+    surface   = base:metal
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "box"

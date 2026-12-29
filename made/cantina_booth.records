@@ -1,0 +1,22 @@
+# Made by the workbench from cantina_booth. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:cantina_booth prototype
+    name      = "Cantina Booth"
+    mesh      = "cantina_booth"
+    surface   = base:wood
+    layer     = 1
+    scatter   = 0
+    draw_distance = 2
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"
+
+    seat
+        height  = 0.48
+        ahead   = -0.02
+        places  = 2
+        spacing = 0.56
+        table   = true
+        front   = 0.00
+        side    = 1.20

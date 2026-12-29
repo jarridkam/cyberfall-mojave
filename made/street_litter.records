@@ -1,0 +1,12 @@
+# Made by the workbench from street_litter. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:street_litter prototype
+    name      = "Street Litter"
+    mesh      = "street_litter"
+    layer     = 1
+    scatter   = 0
+    draw_distance = 2
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "box"

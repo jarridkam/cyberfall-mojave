@@ -1,0 +1,33 @@
+# Made by the workbench from tram_stop. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:tram_stop prototype
+    name      = "Tram Stop"
+    mesh      = "tram_stop"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "box"
+
+    lamp light
+        offset_x      = 0
+        offset_y      = 2.5386
+        offset_z      = 0
+        red           = 1
+        green         = 0.296
+        blue          = 0.0134
+        candela       = 20
+        source_radius = 0.004
+        flicker       = 0
+        casts         = true
+        flame         = false
+
+    seat
+        height  = 0.51
+        ahead   = -0.42
+        places  = 2
+        spacing = 0.86
+        front   = 1.65
+        side    = 0.00

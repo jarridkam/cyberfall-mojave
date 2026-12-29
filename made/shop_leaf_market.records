@@ -1,0 +1,11 @@
+# Made by the workbench from shop_leaf_market. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:shop_leaf_market prototype
+    name      = "Shop Leaf Market"
+    mesh      = "shop_leaf_market"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"

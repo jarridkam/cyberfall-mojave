@@ -1,0 +1,16 @@
+# Made by the workbench from pistol_ammo. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:pistol_ammo prototype
+    name      = "Pistol Ammo"
+    mesh      = "pistol_ammo"
+    surface   = base:metal
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+    item
+        value  = 1
+        weight = 0.04

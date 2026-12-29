@@ -1,0 +1,20 @@
+# Made by the workbench from velvet_sofa. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:velvet_sofa prototype
+    name      = "Velvet Sofa"
+    mesh      = "velvet_sofa"
+    layer     = 1
+    scatter   = 0
+    draw_distance = 2
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "box"
+
+    seat
+        height  = 0.44
+        ahead   = 0.01
+        places  = 3
+        spacing = 0.58
+        front   = 0.78
+        side    = 0.00

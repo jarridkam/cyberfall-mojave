@@ -1,0 +1,12 @@
+# Made by the workbench from desert_post_box. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:desert_post_box prototype
+    name      = "Desert Post Box"
+    mesh      = "desert_post_box"
+    surface   = base:metal
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "box"

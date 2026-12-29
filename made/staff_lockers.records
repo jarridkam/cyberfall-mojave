@@ -1,0 +1,15 @@
+# Made by the workbench from staff_lockers. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:staff_lockers prototype
+    name      = "Staff Lockers"
+    mesh      = "staff_lockers"
+    surface   = base:wood
+    layer     = 1
+    scatter   = 0
+    draw_distance = 2
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "box"
+
+    container

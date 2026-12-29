@@ -1,0 +1,13 @@
+# Made by the workbench from ranch_table. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:ranch_table prototype
+    name      = "Ranch Table"
+    mesh      = "ranch_table"
+    surface   = base:metal
+    layer     = 1
+    scatter   = 0
+    draw_distance = 2
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "box"

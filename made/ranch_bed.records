@@ -1,0 +1,22 @@
+# Made by the workbench from ranch_bed. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:ranch_bed prototype
+    name      = "Ranch Bed"
+    mesh      = "ranch_bed"
+    surface   = base:wood
+    layer     = 1
+    scatter   = 0
+    draw_distance = 2
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"
+
+    seat
+        height  = 0.54
+        ahead   = -0.04
+        places  = 2
+        spacing = 0.76
+        lies    = true
+        front   = 1.49
+        side    = 0.00

@@ -1,0 +1,69 @@
+# Made by the workbench from house_altar. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:house_altar prototype
+    name      = "House Altar"
+    mesh      = "house_altar"
+    surface   = base:wood
+    layer     = 1
+    scatter   = 0
+    draw_distance = 2
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"
+
+    lamp light
+        offset_x      = 0.2786
+        offset_y      = 0.9255
+        offset_z      = -0.0648
+        red           = 1
+        green         = 0.48
+        blue          = 0.12
+        candela       = 2.21
+        source_radius = 0.004
+        flicker       = 0
+        casts         = true
+        flame         = false
+        replaces_glow = true
+
+    lamp light_2
+        offset_x      = -0.2786
+        offset_y      = 0.9255
+        offset_z      = -0.0648
+        red           = 1
+        green         = 0.48
+        blue          = 0.12
+        candela       = 2.21
+        source_radius = 0.004
+        flicker       = 0
+        casts         = true
+        flame         = false
+        replaces_glow = true
+
+    lamp light_3
+        offset_x      = 0.0972
+        offset_y      = 0.8363
+        offset_z      = 0.0972
+        red           = 1
+        green         = 0.48
+        blue          = 0.12
+        candela       = 2.21
+        source_radius = 0.004
+        flicker       = 0
+        casts         = true
+        flame         = false
+        replaces_glow = true
+
+    lamp light_4
+        offset_x      = -0.0972
+        offset_y      = 0.8363
+        offset_z      = 0.0972
+        red           = 1
+        green         = 0.48
+        blue          = 0.12
+        candela       = 2.21
+        source_radius = 0.004
+        flicker       = 0
+        casts         = true
+        flame         = false
+        replaces_glow = true

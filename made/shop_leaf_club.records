@@ -1,0 +1,11 @@
+# Made by the workbench from shop_leaf_club. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:shop_leaf_club prototype
+    name      = "Shop Leaf Club"
+    mesh      = "shop_leaf_club"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"

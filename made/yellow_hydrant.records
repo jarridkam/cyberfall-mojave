@@ -1,0 +1,12 @@
+# Made by the workbench from yellow_hydrant. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:yellow_hydrant prototype
+    name      = "Yellow Hydrant"
+    mesh      = "yellow_hydrant"
+    surface   = base:metal
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "box"

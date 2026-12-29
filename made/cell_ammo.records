@@ -1,0 +1,15 @@
+# Made by the workbench from cell_ammo. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:cell_ammo prototype
+    name      = "Cell Ammo"
+    mesh      = "cell_ammo"
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "cylinder"
+
+    item
+        value  = 3
+        weight = 0.02

@@ -1,0 +1,13 @@
+# Made by the workbench from motel_television. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:motel_television prototype
+    name      = "Motel Television"
+    mesh      = "motel_television"
+    surface   = base:wood
+    layer     = 1
+    scatter   = 0
+    draw_distance = 2
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "box"

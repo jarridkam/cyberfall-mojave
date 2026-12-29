@@ -1,0 +1,12 @@
+# Made by the workbench from oasis_pd_sign. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:oasis_pd_sign prototype
+    name      = "Oasis Pd Sign"
+    mesh      = "oasis_pd_sign"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "box"

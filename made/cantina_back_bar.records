@@ -1,0 +1,29 @@
+# Made by the workbench from cantina_back_bar. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:cantina_back_bar prototype
+    name      = "Cantina Back Bar"
+    mesh      = "cantina_back_bar"
+    surface   = base:wood
+    layer     = 1
+    scatter   = 0
+    draw_distance = 2
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "box"
+
+    container
+
+    lamp light
+        offset_x      = 0
+        offset_y      = 1.832
+        offset_z      = -0.011
+        red           = 0.8
+        green         = 0.94
+        blue          = 1
+        candela       = 7.32
+        source_radius = 0.004
+        flicker       = 0
+        casts         = true
+        flame         = false
+        replaces_glow = true

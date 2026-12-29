@@ -1,0 +1,28 @@
+# Made by the workbench from gun_case. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:gun_case prototype
+    name      = "Gun Case"
+    mesh      = "gun_case"
+    layer     = 1
+    scatter   = 0
+    draw_distance = 2
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "box"
+
+    container
+
+    lamp light
+        offset_x      = 0
+        offset_y      = 0.9771
+        offset_z      = 0.2237
+        red           = 0.8
+        green         = 0.94
+        blue          = 1
+        candela       = 5.22
+        source_radius = 0.004
+        flicker       = 0
+        casts         = true
+        flame         = false
+        replaces_glow = true

@@ -1,0 +1,20 @@
+# Made by the workbench from plaza_bench. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:plaza_bench prototype
+    name      = "Plaza Bench"
+    mesh      = "plaza_bench"
+    surface   = base:wood
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"
+
+    seat
+        height  = 0.45
+        ahead   = -0.06
+        places  = 2
+        spacing = 1.23
+        front   = 0.64
+        side    = 0.00

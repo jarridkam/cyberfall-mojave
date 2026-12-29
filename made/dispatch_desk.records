@@ -1,0 +1,11 @@
+# Made by the workbench from dispatch_desk. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:dispatch_desk prototype
+    name      = "Dispatch Desk"
+    mesh      = "dispatch_desk"
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"

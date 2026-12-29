@@ -1,0 +1,12 @@
+# Made by the workbench from nineties_stereo. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:nineties_stereo prototype
+    name      = "Nineties Stereo"
+    mesh      = "nineties_stereo"
+    layer     = 1
+    scatter   = 0
+    draw_distance = 2
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "box"

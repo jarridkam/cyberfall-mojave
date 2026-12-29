@@ -1,0 +1,12 @@
+# Made by the workbench from saguaro_sign. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:saguaro_sign prototype
+    name      = "Saguaro Sign"
+    mesh      = "saguaro_sign"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "box"

@@ -1,0 +1,19 @@
+# Made by the workbench from tech_chair. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:tech_chair prototype
+    name      = "Tech Chair"
+    mesh      = "tech_chair"
+    surface   = base:metal
+    layer     = 1
+    scatter   = 0
+    draw_distance = 2
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "box"
+
+    seat
+        height  = 0.46
+        ahead   = -0.05
+        front   = 0.63
+        side    = 0.00

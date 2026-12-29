@@ -1,0 +1,12 @@
+# Made by the workbench from bronze_bin. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:bronze_bin prototype
+    name      = "Bronze Bin"
+    mesh      = "bronze_bin"
+    surface   = base:metal
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "box"

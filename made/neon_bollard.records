@@ -1,0 +1,11 @@
+# Made by the workbench from neon_bollard. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:neon_bollard prototype
+    name      = "Neon Bollard"
+    mesh      = "neon_bollard"
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "cylinder"

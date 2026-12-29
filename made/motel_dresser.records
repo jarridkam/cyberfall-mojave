@@ -1,0 +1,13 @@
+# Made by the workbench from motel_dresser. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:motel_dresser prototype
+    name      = "Motel Dresser"
+    mesh      = "motel_dresser"
+    surface   = base:wood
+    layer     = 1
+    scatter   = 0
+    draw_distance = 2
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"

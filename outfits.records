@@ -1,0 +1,167 @@
+record cyberfall:night_rider_person prototype
+    name      = "Night Rider Outfit"
+    mesh      = "night_rider_person"
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+    surface   = base:flesh
+
+record cyberfall:night_rider_body prototype
+    name      = "Night Rider Outfit, Seen from Above"
+    mesh      = "night_rider_body"
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+    surface   = base:flesh
+
+record cyberfall:night_rider_sleeve_left prototype
+    name      = "Night Rider Sleeve, Left"
+    mesh      = "night_rider_sleeve_left"
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+    surface   = base:flesh
+
+record cyberfall:night_rider_sleeve_right prototype
+    name      = "Night Rider Sleeve, Right"
+    mesh      = "night_rider_sleeve_right"
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+    surface   = base:flesh
+
+record cyberfall:night_rider_outfit prototype
+    name      = "Night Rider Outfit"
+    mesh      = "night_rider_sleeve_left"
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+    surface   = base:flesh
+
+    item
+        value  = 90
+        weight = 4
+
+    garment
+        slot      = "outfit"
+        kept      = true
+        picture   = "portrait_night_rider"
+        covers    = "feet hat"
+        arm       = cyberfall:night_rider_sleeve_right
+        other_arm = cyberfall:night_rider_sleeve_left
+        body      = cyberfall:night_rider_body
+        whole     = cyberfall:night_rider_person
+
+record cyberfall:fingerless_gloves prototype
+    name      = "Fingerless Gloves"
+    mesh      = "southwest_hand_gloved_fist_right"
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+    surface   = base:flesh
+
+    item
+        value  = 8
+        weight = 0.2
+
+    garment
+        slot    = "handwear"
+        bare    = cyberfall:fingerless_fists
+        other   = cyberfall:fingerless_left_fist
+        grip    = cyberfall:fingerless_grip
+        trigger = cyberfall:fingerless_trigger
+        hands   = cyberfall:worn_hands_southwest_gloves
+
+record cyberfall:leather_gloves prototype
+    name      = "Leather Gloves"
+    mesh      = "southwest_hand_gloved_fist_right"
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+    surface   = base:flesh
+
+    item
+        value  = 12
+        weight = 0.2
+
+    garment
+        slot    = "handwear"
+        bare    = cyberfall:gloved_fists
+        other   = cyberfall:gloved_left_fist
+        grip    = cyberfall:gloved_grip
+        trigger = cyberfall:gloved_trigger
+        hands   = cyberfall:worn_hands_leather
+
+record cyberfall:own_outfit loot
+    list = base:player/container/pockets
+    item = human_player:southwest_drifter_outfit
+
+record cyberfall:own_gloves loot
+    list = base:player/container/pockets
+    item = human_player:southwest_drifter_gloves
+
+record cyberfall:own_boots loot
+    list = base:player/container/pockets
+    item = human_player:southwest_drifter_boots
+
+record cyberfall:own_hat loot
+    list = base:player/container/pockets
+    item = human_player:southwest_drifter_hat
+
+loot_list cyberfall:locker_clothes
+    name = "Clothes in a Locker"
+
+    loot outfit
+        item   = cyberfall:night_rider_outfit
+        chance = 0.2
+
+    loot gloves
+        item   = cyberfall:leather_gloves
+        chance = 0.5
+
+character cyberfall:night_rider
+    name       = "Night Rider"
+    look       = cyberfall:night_rider_person
+    animations = cyberfall:own_movements
+
+    health
+        most = 70
+
+    hands
+        bare = base:fists
+
+    temper
+        hostile = true
+        nerve   = 0.1
+
+    container
+        loot_list pockets
+            loot outfit
+                item = cyberfall:night_rider_outfit
+
+            loot gloves
+                item = cyberfall:leather_gloves
+
+            loot blade
+                item = cyberfall:lit_katana

@@ -1,0 +1,389 @@
+patch human_sets:body
+    right_hand  = "hand_r"
+    left_hand   = "hand_l"
+    closed_hand = cyberfall:closed_hand
+
+pose cyberfall:closed_hand
+    name = "Closed Hand"
+
+    pose_joint right_thumb_1
+        joint = "thumb_01_r"
+        x     = 23
+        y     = -21.4
+        z     = -26.7
+
+    pose_joint right_thumb_2
+        joint = "thumb_02_r"
+        x     = 16
+        y     = 16.2
+        z     = -6.4
+
+    pose_joint right_thumb_3
+        joint = "thumb_03_r"
+        x     = 76
+        y     = 4.4
+        z     = -42.1
+
+    pose_joint right_index_1
+        joint = "index_01_r"
+        x     = 49.1
+        y     = 14
+        z     = 45.3
+
+    pose_joint right_index_2
+        joint = "index_02_r"
+        x     = 49
+        y     = 25
+        z     = 50.2
+
+    pose_joint right_index_3
+        joint = "index_03_r"
+        x     = 60.2
+        y     = 21.6
+        z     = 60.3
+
+    pose_joint right_middle_1
+        joint = "middle_01_r"
+        x     = 35.7
+        y     = 17.5
+        z     = 49.9
+
+    pose_joint right_middle_2
+        joint = "middle_02_r"
+        x     = 47.5
+        y     = 13.4
+        z     = 59.7
+
+    pose_joint right_middle_3
+        joint = "middle_03_r"
+        x     = 51.3
+        y     = 15.5
+        z     = 65.7
+
+    pose_joint right_ring_1
+        joint = "ring_01_r"
+        x     = 30.4
+        y     = 22.2
+        z     = 55.9
+
+    pose_joint right_ring_2
+        joint = "ring_02_r"
+        x     = 39.5
+        y     = 6.7
+        z     = 61.7
+
+    pose_joint right_ring_3
+        joint = "ring_03_r"
+        x     = 43.1
+        y     = 9.8
+        z     = 68.9
+
+    pose_joint right_pinky_1
+        joint = "pinky_01_r"
+        x     = 23.3
+        y     = 29.8
+        z     = 61.7
+
+    pose_joint right_pinky_2
+        joint = "pinky_02_r"
+        x     = 29.2
+        y     = 3
+        z     = 62.8
+
+    pose_joint right_pinky_3
+        joint = "pinky_03_r"
+        x     = 35.5
+        y     = 5
+        z     = 71.1
+
+    pose_joint left_thumb_1
+        joint = "thumb_01_l"
+        x     = 23
+        y     = 21.4
+        z     = 26.7
+
+    pose_joint left_thumb_2
+        joint = "thumb_02_l"
+        x     = 16
+        y     = -16.2
+        z     = 6.4
+
+    pose_joint left_thumb_3
+        joint = "thumb_03_l"
+        x     = 76
+        y     = -4.4
+        z     = 42.1
+
+    pose_joint left_index_1
+        joint = "index_01_l"
+        x     = 49.1
+        y     = -14
+        z     = -45.3
+
+    pose_joint left_index_2
+        joint = "index_02_l"
+        x     = 49
+        y     = -25
+        z     = -50.2
+
+    pose_joint left_index_3
+        joint = "index_03_l"
+        x     = 60.2
+        y     = -21.6
+        z     = -60.3
+
+    pose_joint left_middle_1
+        joint = "middle_01_l"
+        x     = 35.7
+        y     = -17.5
+        z     = -49.8
+
+    pose_joint left_middle_2
+        joint = "middle_02_l"
+        x     = 47.5
+        y     = -13.4
+        z     = -59.7
+
+    pose_joint left_middle_3
+        joint = "middle_03_l"
+        x     = 51.3
+        y     = -15.5
+        z     = -65.7
+
+    pose_joint left_ring_1
+        joint = "ring_01_l"
+        x     = 30.4
+        y     = -22.2
+        z     = -55.9
+
+    pose_joint left_ring_2
+        joint = "ring_02_l"
+        x     = 39.5
+        y     = -6.7
+        z     = -61.7
+
+    pose_joint left_ring_3
+        joint = "ring_03_l"
+        x     = 43.1
+        y     = -9.8
+        z     = -68.9
+
+    pose_joint left_pinky_1
+        joint = "pinky_01_l"
+        x     = 23.3
+        y     = -29.8
+        z     = -61.7
+
+    pose_joint left_pinky_2
+        joint = "pinky_02_l"
+        x     = 29.2
+        y     = -3
+        z     = -62.8
+
+    pose_joint left_pinky_3
+        joint = "pinky_03_l"
+        x     = 35.5
+        y     = -5
+        z     = -71.1
+
+animation_set cyberfall:own_movements
+    neck = "neck_01"
+    head = "head"
+    body = human_sets:body
+    also = cyberfall:made_movements
+
+    animation stand
+        clip = "human_man_man_stand"
+        use  = "idle"
+
+    animation stroll
+        clip = "human_man_man_stroll"
+        use  = "walk"
+
+    animation run
+        clip = "human_man_man_run"
+        use  = "run"
+
+    animation jog
+        clip = "human_man_jog"
+        use  = "run"
+
+    animation sprint
+        clip = "human_man_sprint"
+        use  = "run"
+
+    animation crouch
+        clip = "human_man_crouch"
+        use  = "crouch"
+
+    animation crouch_walk
+        clip = "human_man_crouch_walk"
+        use  = "crouch_walk"
+
+patch human_sets:man
+    also = cyberfall:made_movements
+
+patch human_sets:woman
+    also = cyberfall:made_movements_woman
+
+record cyberfall:worn_hands_bare prototype
+    name      = "Bare Hands"
+    mesh      = "worn_hands_bare"
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+    surface   = base:flesh
+
+record cyberfall:worn_hands_southwest_gloves prototype
+    name      = "Southwest Gloves, Worn"
+    mesh      = "worn_hands_southwest_gloves"
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+    surface   = base:flesh
+
+record cyberfall:worn_hands_leather prototype
+    name      = "Leather Gloves, Worn"
+    mesh      = "worn_hands_bare"
+    layer     = 1
+    scatter   = 0
+    red       = 0.22
+    green     = 0.3
+    blue      = 0.36
+    collision = "none"
+    surface   = base:flesh
+
+record cyberfall:fingerless_fists prototype
+    name      = "Fists"
+    mesh      = "southwest_hand_fingerless_fist_right"
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+    surface   = base:flesh
+
+    weapon
+        handling = base:fist_handling
+        grip     = base:fist_grip
+        damage   = 8
+
+record cyberfall:fingerless_left_fist prototype
+    name      = "Left Fist"
+    mesh      = "southwest_hand_fingerless_fist_left"
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+    surface   = base:flesh
+
+record cyberfall:fingerless_grip prototype
+    name      = "Fingerless Gloves, Holding"
+    mesh      = "southwest_hand_fingerless_grip_right"
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+    surface   = base:flesh
+
+record cyberfall:fingerless_trigger prototype
+    name      = "Fingerless Gloves, on the Trigger"
+    mesh      = "southwest_hand_fingerless_trigger_right"
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+    surface   = base:flesh
+
+record cyberfall:gloved_fists prototype
+    name      = "Fists"
+    mesh      = "southwest_hand_gloved_fist_right"
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+    surface   = base:flesh
+
+    weapon
+        handling = base:fist_handling
+        grip     = base:fist_grip
+        damage   = 8
+
+record cyberfall:gloved_left_fist prototype
+    name      = "Left Fist"
+    mesh      = "southwest_hand_gloved_fist_left"
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+    surface   = base:flesh
+
+record cyberfall:gloved_grip prototype
+    name      = "Gloves, Holding"
+    mesh      = "southwest_hand_gloved_grip_right"
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+    surface   = base:flesh
+
+record cyberfall:gloved_trigger prototype
+    name      = "Gloves, on the Trigger"
+    mesh      = "southwest_hand_gloved_trigger_right"
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+    surface   = base:flesh
+
+patch human_player:southwest_drifter_outfit
+    name = "Southwest Outfit"
+
+patch human_player:southwest_drifter_gloves
+    name = "Southwest Gloves"
+
+patch human_player:southwest_drifter_boots
+    name = "Southwest Boots"
+
+patch human_player:southwest_drifter_hat
+    name = "Southwest Hat"
+
+patch base:player
+    hands
+        bare       = human_hands:fist
+        other      = human_hands:left_fist
+        grip       = human_hands:grip
+        trigger    = human_hands:trigger
+        arm        = human_player:southwest_drifter_sleeve_right
+        other_arm  = human_player:southwest_drifter_sleeve_left
+        wrist_out  = 0.035
+        wrist_up   = 0.006
+        wrist_back = 0.083
+
+    figure
+        body       = human_player:southwest_drifter_body
+        feet       = human_player:bare_feet
+        whole      = human_player:southwest_drifter_person
+        hands      = human_hands:both
+        animations = cyberfall:own_movements

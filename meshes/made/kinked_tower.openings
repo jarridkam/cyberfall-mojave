@@ -1,0 +1,19 @@
+# Made by the workbench from kinked_tower: where one can get into it and look in. The game does not read this file.
+# A building with rooms also needs collision = "mesh" in a patch of its prototype, or nobody gets through the door.
+# Metres from the middle of the building. yaw 0 looks along +z, 90 along +x, 180 along -z, 270 along -x.
+
+# storey <number> <as in a storey line> room <corners, 0.25 inside the wall>
+storey 1 level 0.140 height 9.808 room -18.570 -16.340 18.570 -16.340 18.570 16.340 -18.570 16.340
+
+# opening <storey> <what it is part of> <as in import.settings>; shut: a shutter that is down, in the whole lines only where there is no other door
+opening 1 glass_lobby doorway at -0.100 16.789 yaw 0 level 0.150 width 1.530 height 2.148
+opening 1 glass_lobby doorway at 19.019 4.035 yaw 90 level 0.150 width 1.530 height 2.148
+opening 1 glass_lobby doorway at -0.100 -16.789 yaw 180 level 0.150 width 1.530 height 2.148
+opening 1 glass_lobby doorway at -19.019 4.035 yaw 270 level 0.150 width 1.530 height 2.148
+opening 1 glass_shop doorway at -18.979 -1.950 yaw 270 level 0.150 width 0.980 height 2.148
+opening 1 food_stall window at 7.088 16.749 yaw 0 level 1.138 width 4.068 height 1.760
+opening 1 food_stall window at 18.979 -3.835 yaw 90 level 1.138 width 4.750 height 1.760
+opening 1 glass_shop window at -18.979 -4.335 yaw 270 level 0.488 width 3.750 height 2.350
+
+# Whole lines for import.settings. One line for each building: a second one takes the place of the first.
+street kinked_tower doorway at -0.100 16.789 yaw 0 level 0.150 width 1.530 height 2.148 doorway at 19.019 4.035 yaw 90 level 0.150 width 1.530 height 2.148 doorway at -0.100 -16.789 yaw 180 level 0.150 width 1.530 height 2.148 doorway at -19.019 4.035 yaw 270 level 0.150 width 1.530 height 2.148 doorway at -18.979 -1.950 yaw 270 level 0.150 width 0.980 height 2.148 window at 7.088 16.749 yaw 0 level 1.138 width 4.068 height 1.760 window at 18.979 -3.835 yaw 90 level 1.138 width 4.750 height 1.760 window at -18.979 -4.335 yaw 270 level 0.488 width 3.750 height 2.350

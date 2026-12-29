@@ -1,0 +1,12 @@
+# Made by the workbench from shouldered_megablock. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:shouldered_megablock prototype
+    name      = "Shouldered Megablock"
+    mesh      = "shouldered_megablock"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"

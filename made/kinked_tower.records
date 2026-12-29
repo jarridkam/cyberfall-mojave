@@ -1,0 +1,12 @@
+# Made by the workbench from kinked_tower. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:kinked_tower prototype
+    name      = "Kinked Tower"
+    mesh      = "kinked_tower"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"

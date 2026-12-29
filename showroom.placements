@@ -1,0 +1,29 @@
+scene cyberfall:showroom
+cyberfall:avenue show_street through 512 372 512 652
+
+cyberfall:dish_flats dish_flats at 489.2 409.7 yaw 90
+cyberfall:glass_tower glass_tower at 488.9 433.9 yaw 90
+cyberfall:corner_hotel corner_hotel at 490.9 459.8 yaw 90
+cyberfall:cocktail_bar cocktail_bar at 488.6 480.0 yaw 90
+cyberfall:saguaro_tower saguaro_tower at 487.8 500.6 yaw 90
+cyberfall:balcony_flats balcony_flats at 533.4 411.8 yaw 270
+cyberfall:skull_tower skull_tower at 537.3 440.4 yaw 270
+cyberfall:market_tower market_tower at 535.3 468.9 yaw 270
+
+cyberfall:taxi taxi at 503.5 409 yaw 180
+cyberfall:van van at 503.5 420 yaw 180
+cyberfall:lowrider lowrider at 503.5 431 yaw 180
+cyberfall:city_car city_car at 503.5 442 yaw 180
+cyberfall:pickup pickup at 520.5 409 yaw 0
+cyberfall:wedge wedge at 520.5 420 yaw 0
+cyberfall:buggy buggy at 520.5 431 yaw 0
+cyberfall:hauler hauler at 520.5 442 yaw 0
+
+cyberfall:vending vending at 498.2 421.5 yaw 90
+cyberfall:kiosk kiosk at 498.2 452.5 yaw 90
+cyberfall:terminal terminal at 525.0 424.4 yaw 270
+
+base:plank_table work_table at 499.6 405.5 yaw 90
+cyberfall:computer computer at 499.6 405.6 above 0.77 yaw 90
+cyberfall:deck deck at 499.7 406.1 above 0.77 yaw 100
+cyberfall:radio radio at 499.5 405.0 above 0.77 yaw 80

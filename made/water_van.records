@@ -1,0 +1,100 @@
+# Made by the workbench from water_van. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:water_van prototype
+    name      = "Water Van"
+    mesh      = "water_van"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "box"
+
+    container
+
+    vehicle
+        handling       = base:van
+        body           = cyberfall:water_van_body
+        steering_wheel = cyberfall:water_van_steering
+        eye_x          = 0.4275
+        eye_y          = 1.3592
+        eye_z          = 0.4775
+        steering_x     = 0.4275
+        steering_y     = 1.1305
+        steering_z     = 0.9838
+        steering_tilt  = 28.000
+        # front lamp at 0.526 0.766 2.275
+        # front lamp at -0.526 0.766 2.275
+        # back lamp at 0.546 0.916 -2.284
+        # back lamp at -0.546 0.916 -2.284
+        vehicle_wheel
+            wheel  = cyberfall:water_van_wheel
+            x      = 0.8810
+            y      = 0.3400
+            z      = 1.5075
+            radius = 0.3400
+            width  = 0.2000
+            steers = true
+            driven = false
+            left   = true
+        vehicle_wheel
+            wheel  = cyberfall:water_van_wheel
+            x      = -0.8810
+            y      = 0.3400
+            z      = 1.5075
+            radius = 0.3400
+            width  = 0.2000
+            steers = true
+            driven = false
+            left   = false
+        vehicle_wheel
+            wheel  = cyberfall:water_van_wheel
+            x      = 0.8752
+            y      = 0.3400
+            z      = -1.1925
+            radius = 0.3400
+            width  = 0.2000
+            steers = false
+            driven = true
+            left   = true
+        vehicle_wheel
+            wheel  = cyberfall:water_van_wheel
+            x      = -0.8752
+            y      = 0.3400
+            z      = -1.1925
+            radius = 0.3400
+            width  = 0.2000
+            steers = false
+            driven = true
+            left   = false
+
+record cyberfall:water_van_body prototype
+    name      = "Water Van Body"
+    mesh      = "water_van_body"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+record cyberfall:water_van_wheel prototype
+    name      = "Water Van Wheel"
+    mesh      = "water_van_wheel"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+record cyberfall:water_van_steering prototype
+    name      = "Water Van Steering Wheel"
+    mesh      = "water_van_steering"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"

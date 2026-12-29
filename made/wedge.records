@@ -1,0 +1,110 @@
+# Made by the workbench from wedge. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:wedge prototype
+    name      = "Wedge"
+    mesh      = "wedge"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "box"
+
+    container
+
+    vehicle
+        handling       = base:sports_car
+        body           = cyberfall:wedge_body
+        steering_wheel = cyberfall:wedge_steering
+        eye_x          = 0.4326
+        eye_y          = 1.0440
+        eye_z          = -0.2029
+        steering_x     = 0.4326
+        steering_y     = 0.8192
+        steering_z     = 0.2072
+        steering_tilt  = 23.000
+        # front lamp at 0.554 0.434 2.141
+        # front lamp at -0.554 0.434 2.141
+        # back lamp at 0.636 0.739 -2.150
+        # back lamp at -0.636 0.739 -2.150
+        vehicle_wheel
+            wheel  = cyberfall:wedge_wheel
+            x      = 0.8110
+            y      = 0.3200
+            z      = 1.1275
+            radius = 0.3200
+            width  = 0.3100
+            steers = true
+            driven = false
+            left   = true
+        vehicle_wheel
+            wheel  = cyberfall:wedge_wheel
+            x      = -0.8110
+            y      = 0.3200
+            z      = 1.1275
+            radius = 0.3200
+            width  = 0.3100
+            steers = true
+            driven = false
+            left   = false
+        vehicle_wheel
+            wheel  = cyberfall:wedge_wheel_2
+            x      = 0.8037
+            y      = 0.3300
+            z      = -1.3725
+            radius = 0.3300
+            width  = 0.3100
+            steers = false
+            driven = true
+            left   = true
+        vehicle_wheel
+            wheel  = cyberfall:wedge_wheel_2
+            x      = -0.8037
+            y      = 0.3300
+            z      = -1.3725
+            radius = 0.3300
+            width  = 0.3100
+            steers = false
+            driven = true
+            left   = false
+
+record cyberfall:wedge_body prototype
+    name      = "Wedge Body"
+    mesh      = "wedge_body"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+record cyberfall:wedge_wheel prototype
+    name      = "Wedge Wheel"
+    mesh      = "wedge_wheel"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+record cyberfall:wedge_wheel_2 prototype
+    name      = "Wedge Wheel 2"
+    mesh      = "wedge_wheel_2"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+record cyberfall:wedge_steering prototype
+    name      = "Wedge Steering Wheel"
+    mesh      = "wedge_steering"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"

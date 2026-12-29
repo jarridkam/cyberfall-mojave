@@ -1,0 +1,100 @@
+# Made by the workbench from patrol_car. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:patrol_car prototype
+    name      = "Patrol Car"
+    mesh      = "patrol_car"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "box"
+
+    container
+
+    vehicle
+        handling       = base:saloon
+        body           = cyberfall:patrol_car_body
+        steering_wheel = cyberfall:patrol_car_steering
+        eye_x          = 0.3687
+        eye_y          = 1.1900
+        eye_z          = -0.0475
+        steering_x     = 0.3687
+        steering_y     = 0.9708
+        steering_z     = 0.4410
+        steering_tilt  = 28.000
+        # front lamp at 0.481 0.585 2.478
+        # front lamp at -0.481 0.585 2.478
+        # back lamp at 0.498 0.697 -2.488
+        # back lamp at -0.498 0.697 -2.488
+        vehicle_wheel
+            wheel  = cyberfall:patrol_car_wheel
+            x      = 0.7660
+            y      = 0.3150
+            z      = 1.5725
+            radius = 0.3150
+            width  = 0.2000
+            steers = true
+            driven = false
+            left   = true
+        vehicle_wheel
+            wheel  = cyberfall:patrol_car_wheel
+            x      = -0.7660
+            y      = 0.3150
+            z      = 1.5725
+            radius = 0.3150
+            width  = 0.2000
+            steers = true
+            driven = false
+            left   = false
+        vehicle_wheel
+            wheel  = cyberfall:patrol_car_wheel
+            x      = 0.7610
+            y      = 0.3150
+            z      = -1.2975
+            radius = 0.3150
+            width  = 0.2000
+            steers = false
+            driven = true
+            left   = true
+        vehicle_wheel
+            wheel  = cyberfall:patrol_car_wheel
+            x      = -0.7610
+            y      = 0.3150
+            z      = -1.2975
+            radius = 0.3150
+            width  = 0.2000
+            steers = false
+            driven = true
+            left   = false
+
+record cyberfall:patrol_car_body prototype
+    name      = "Patrol Car Body"
+    mesh      = "patrol_car_body"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+record cyberfall:patrol_car_wheel prototype
+    name      = "Patrol Car Wheel"
+    mesh      = "patrol_car_wheel"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+record cyberfall:patrol_car_steering prototype
+    name      = "Patrol Car Steering Wheel"
+    mesh      = "patrol_car_steering"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"

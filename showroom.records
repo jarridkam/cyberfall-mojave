@@ -1,0 +1,21 @@
+scene cyberfall:showroom
+    name        = "Showroom"
+    scatter     = 0
+    biome       = "desert"
+    size        = 1024
+    base_height = 12
+    relief      = 0
+    spawn_x     = 512
+    spawn_z     = 398
+    spawn_yaw   = 180
+    hour        = 17
+    weather     = base:clear
+
+terrain_layer cyberfall:desert_ground
+    texture = "terrain_dirt"
+    biome   = "desert"
+    order   = 0
+    tiling  = 5
+    red     = 1
+    green   = 0.86
+    blue    = 0.66

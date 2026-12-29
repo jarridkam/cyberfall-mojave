@@ -1,0 +1,795 @@
+patch base:vehicles
+    miles = true
+
+vehicle_handling cyberfall:lowrider_handling
+    name       = "Lowrider"
+    mass       = 1750
+    bounce     = 1.5
+    damping    = 0.35
+    travel     = 0.22
+    lean_front = 0.4
+    lean_back  = 0.25
+    pull       = 6
+    power      = 85
+    grip_front = 0.98
+    grip_back  = 1.05
+
+vehicle_handling cyberfall:pickup_handling
+    name          = "Pickup"
+    mass          = 1800
+    center_height = 0.55
+    travel        = 0.28
+    pull          = 6.5
+    power         = 88
+    fastest       = 42
+    front_share   = 0.56
+
+patch cyberfall:buggy
+    vehicle
+        handling = base:light_car
+
+patch cyberfall:chrome_wedge
+    vehicle
+        handling = base:sports_car
+
+patch cyberfall:city_car
+    vehicle
+        handling = base:small_car
+
+patch cyberfall:coyote_coupe
+    vehicle
+        handling = base:sports_car
+
+patch cyberfall:desert_cabrio
+    vehicle
+        handling = base:saloon
+
+patch cyberfall:dune_buggy
+    vehicle
+        handling = base:light_car
+
+patch cyberfall:hauler
+    vehicle
+        handling = base:truck
+
+patch cyberfall:lowrider
+    vehicle
+        handling = cyberfall:lowrider_handling
+
+patch cyberfall:mesa_wagon
+    vehicle
+        handling = base:saloon
+
+patch cyberfall:mint_lowrider
+    vehicle
+        handling = cyberfall:lowrider_handling
+
+patch cyberfall:night_cab
+    vehicle
+        handling = base:saloon
+
+patch cyberfall:patrol_car
+    vehicle
+        handling = base:saloon
+
+patch cyberfall:pickup
+    vehicle
+        handling = cyberfall:pickup_handling
+
+patch cyberfall:rancho_pickup
+    vehicle
+        handling = cyberfall:pickup_handling
+
+patch cyberfall:sundown_lowrider
+    vehicle
+        handling = cyberfall:lowrider_handling
+
+patch cyberfall:taxi
+    vehicle
+        handling = base:saloon
+
+patch cyberfall:van
+    vehicle
+        handling = base:van
+
+patch cyberfall:water_van
+    vehicle
+        handling = base:van
+
+patch cyberfall:wedge
+    vehicle
+        handling = base:sports_car
+
+patch cyberfall:work_pickup
+    vehicle
+        handling = cyberfall:pickup_handling
+
+patch cyberfall:buggy_1
+    vehicle
+        handling = base:light_car
+        eye_x    = 0.326
+        eye_y    = 1.395
+        eye_z    = -0.218
+
+        vehicle_wheel front_left
+            x      = 0.696
+            y      = 0.375
+            z      = 1.152
+            radius = 0.375
+            width  = 0.31
+            steers = true
+            left   = true
+
+        vehicle_wheel front_right
+            x      = -0.696
+            y      = 0.375
+            z      = 1.152
+            radius = 0.375
+            width  = 0.31
+            steers = true
+
+        vehicle_wheel back_left
+            x      = 0.696
+            y      = 0.455
+            z      = -1.198
+            radius = 0.455
+            width  = 0.31
+            driven = true
+            left   = true
+
+        vehicle_wheel back_right
+            x      = -0.696
+            y      = 0.455
+            z      = -1.198
+            radius = 0.455
+            width  = 0.31
+            driven = true
+
+patch cyberfall:buggy_3
+    vehicle
+        handling = base:light_car
+        eye_x    = 0.341
+        eye_y    = 1.360
+        eye_z    = -0.215
+
+        vehicle_wheel front_left
+            x      = 0.741
+            y      = 0.445
+            z      = 1.130
+            radius = 0.445
+            width  = 0.32
+            steers = true
+            left   = true
+
+        vehicle_wheel front_right
+            x      = -0.741
+            y      = 0.445
+            z      = 1.130
+            radius = 0.445
+            width  = 0.32
+            steers = true
+
+        vehicle_wheel back_left
+            x      = 0.741
+            y      = 0.420
+            z      = -1.170
+            radius = 0.420
+            width  = 0.32
+            driven = true
+            left   = true
+
+        vehicle_wheel back_right
+            x      = -0.741
+            y      = 0.420
+            z      = -1.170
+            radius = 0.420
+            width  = 0.32
+            driven = true
+
+patch cyberfall:city_car_1
+    vehicle
+        handling = base:small_car
+        eye_x    = 0.291
+        eye_y    = 1.165
+        eye_z    = -0.447
+
+        vehicle_wheel front_left
+            x      = 0.641
+            y      = 0.255
+            z      = 0.952
+            radius = 0.255
+            width  = 0.16
+            steers = true
+            left   = true
+
+        vehicle_wheel front_right
+            x      = -0.641
+            y      = 0.255
+            z      = 0.952
+            radius = 0.255
+            width  = 0.16
+            steers = true
+
+        vehicle_wheel back_left
+            x      = 0.641
+            y      = 0.270
+            z      = -1.118
+            radius = 0.270
+            width  = 0.16
+            driven = true
+            left   = true
+
+        vehicle_wheel back_right
+            x      = -0.641
+            y      = 0.270
+            z      = -1.118
+            radius = 0.270
+            width  = 0.16
+            driven = true
+
+patch cyberfall:city_car_3
+    vehicle
+        handling = base:small_car
+        eye_x    = 0.299
+        eye_y    = 1.150
+        eye_z    = -0.492
+
+        vehicle_wheel front_left
+            x      = 0.661
+            y      = 0.280
+            z      = 0.958
+            radius = 0.280
+            width  = 0.17
+            steers = true
+            left   = true
+
+        vehicle_wheel front_right
+            x      = -0.661
+            y      = 0.280
+            z      = 0.958
+            radius = 0.280
+            width  = 0.17
+            steers = true
+
+        vehicle_wheel back_left
+            x      = 0.661
+            y      = 0.260
+            z      = -1.062
+            radius = 0.260
+            width  = 0.17
+            driven = true
+            left   = true
+
+        vehicle_wheel back_right
+            x      = -0.661
+            y      = 0.260
+            z      = -1.062
+            radius = 0.260
+            width  = 0.17
+            driven = true
+
+patch cyberfall:hauler_1
+    vehicle
+        handling = base:truck
+        eye_x    = 0.468
+        eye_y    = 1.743
+        eye_z    = 1.804
+
+        vehicle_wheel front_left
+            x      = 0.902
+            y      = 0.493
+            z      = 2.933
+            radius = 0.493
+            width  = 0.28
+            steers = true
+            left   = true
+
+        vehicle_wheel front_right
+            x      = -0.902
+            y      = 0.493
+            z      = 2.933
+            radius = 0.493
+            width  = 0.28
+            steers = true
+
+        vehicle_wheel middle_left
+            x      = 0.902
+            y      = 0.493
+            z      = -1.278
+            radius = 0.493
+            width  = 0.28
+            driven = true
+            left   = true
+
+        vehicle_wheel middle_right
+            x      = -0.902
+            y      = 0.493
+            z      = -1.278
+            radius = 0.493
+            width  = 0.28
+            driven = true
+
+        vehicle_wheel back_left
+            x      = 0.902
+            y      = 0.493
+            z      = -2.478
+            radius = 0.493
+            width  = 0.28
+            driven = true
+            left   = true
+
+        vehicle_wheel back_right
+            x      = -0.902
+            y      = 0.493
+            z      = -2.478
+            radius = 0.493
+            width  = 0.28
+            driven = true
+
+patch cyberfall:hauler_3
+    vehicle
+        handling = base:truck
+        eye_x    = 0.475
+        eye_y    = 1.767
+        eye_z    = 1.839
+
+        vehicle_wheel front_left
+            x      = 0.926
+            y      = 0.500
+            z      = 2.973
+            radius = 0.500
+            width  = 0.30
+            steers = true
+            left   = true
+
+        vehicle_wheel front_right
+            x      = -0.926
+            y      = 0.500
+            z      = 2.973
+            radius = 0.500
+            width  = 0.30
+            steers = true
+
+        vehicle_wheel middle_left
+            x      = 0.926
+            y      = 0.500
+            z      = -1.157
+            radius = 0.500
+            width  = 0.30
+            driven = true
+            left   = true
+
+        vehicle_wheel middle_right
+            x      = -0.926
+            y      = 0.500
+            z      = -1.157
+            radius = 0.500
+            width  = 0.30
+            driven = true
+
+        vehicle_wheel back_left
+            x      = 0.926
+            y      = 0.500
+            z      = -2.357
+            radius = 0.500
+            width  = 0.30
+            driven = true
+            left   = true
+
+        vehicle_wheel back_right
+            x      = -0.926
+            y      = 0.500
+            z      = -2.357
+            radius = 0.500
+            width  = 0.30
+            driven = true
+
+patch cyberfall:lowrider_1
+    vehicle
+        handling = cyberfall:lowrider_handling
+        eye_x    = 0.430
+        eye_y    = 1.105
+        eye_z    = -0.107
+
+        vehicle_wheel front_left
+            x      = 0.876
+            y      = 0.285
+            z      = 1.653
+            radius = 0.285
+            width  = 0.16
+            steers = true
+            left   = true
+
+        vehicle_wheel front_right
+            x      = -0.876
+            y      = 0.285
+            z      = 1.653
+            radius = 0.285
+            width  = 0.16
+            steers = true
+
+        vehicle_wheel back_left
+            x      = 0.876
+            y      = 0.305
+            z      = -1.397
+            radius = 0.305
+            width  = 0.16
+            driven = true
+            left   = true
+
+        vehicle_wheel back_right
+            x      = -0.876
+            y      = 0.305
+            z      = -1.397
+            radius = 0.305
+            width  = 0.16
+            driven = true
+
+patch cyberfall:lowrider_3
+    vehicle
+        handling = cyberfall:lowrider_handling
+        eye_x    = 0.437
+        eye_y    = 1.090
+        eye_z    = -0.112
+
+        vehicle_wheel front_left
+            x      = 0.901
+            y      = 0.315
+            z      = 1.688
+            radius = 0.315
+            width  = 0.16
+            steers = true
+            left   = true
+
+        vehicle_wheel front_right
+            x      = -0.901
+            y      = 0.315
+            z      = 1.688
+            radius = 0.315
+            width  = 0.16
+            steers = true
+
+        vehicle_wheel back_left
+            x      = 0.901
+            y      = 0.290
+            z      = -1.323
+            radius = 0.290
+            width  = 0.16
+            driven = true
+            left   = true
+
+        vehicle_wheel back_right
+            x      = -0.901
+            y      = 0.290
+            z      = -1.323
+            radius = 0.290
+            width  = 0.16
+            driven = true
+
+patch cyberfall:pickup_1
+    vehicle
+        handling = cyberfall:pickup_handling
+        eye_x    = 0.397
+        eye_y    = 1.364
+        eye_z    = 0.279
+
+        vehicle_wheel front_left
+            x      = 0.767
+            y      = 0.354
+            z      = 1.623
+            radius = 0.354
+            width  = 0.27
+            steers = true
+            left   = true
+
+        vehicle_wheel front_right
+            x      = -0.767
+            y      = 0.354
+            z      = 1.623
+            radius = 0.354
+            width  = 0.27
+            steers = true
+
+        vehicle_wheel back_left
+            x      = 0.767
+            y      = 0.394
+            z      = -1.487
+            radius = 0.394
+            width  = 0.27
+            driven = true
+            left   = true
+
+        vehicle_wheel back_right
+            x      = -0.767
+            y      = 0.394
+            z      = -1.487
+            radius = 0.394
+            width  = 0.27
+            driven = true
+
+patch cyberfall:pickup_3
+    vehicle
+        handling = cyberfall:pickup_handling
+        eye_x    = 0.407
+        eye_y    = 1.329
+        eye_z    = 0.336
+
+        vehicle_wheel front_left
+            x      = 0.801
+            y      = 0.415
+            z      = 1.643
+            radius = 0.415
+            width  = 0.28
+            steers = true
+            left   = true
+
+        vehicle_wheel front_right
+            x      = -0.801
+            y      = 0.415
+            z      = 1.643
+            radius = 0.415
+            width  = 0.28
+            steers = true
+
+        vehicle_wheel back_left
+            x      = 0.801
+            y      = 0.370
+            z      = -1.388
+            radius = 0.370
+            width  = 0.28
+            driven = true
+            left   = true
+
+        vehicle_wheel back_right
+            x      = -0.801
+            y      = 0.370
+            z      = -1.388
+            radius = 0.370
+            width  = 0.28
+            driven = true
+
+patch cyberfall:taxi_1
+    vehicle
+        handling = base:saloon
+        eye_x    = 0.369
+        eye_y    = 1.185
+        eye_z    = -0.087
+
+        vehicle_wheel front_left
+            x      = 0.760
+            y      = 0.310
+            z      = 1.532
+            radius = 0.310
+            width  = 0.19
+            steers = true
+            left   = true
+
+        vehicle_wheel front_right
+            x      = -0.760
+            y      = 0.310
+            z      = 1.532
+            radius = 0.310
+            width  = 0.19
+            steers = true
+
+        vehicle_wheel back_left
+            x      = 0.760
+            y      = 0.310
+            z      = -1.388
+            radius = 0.310
+            width  = 0.19
+            driven = true
+            left   = true
+
+        vehicle_wheel back_right
+            x      = -0.760
+            y      = 0.310
+            z      = -1.388
+            radius = 0.310
+            width  = 0.19
+            driven = true
+
+patch cyberfall:taxi_3
+    vehicle
+        handling = base:saloon
+        eye_x    = 0.369
+        eye_y    = 1.190
+        eye_z    = -0.072
+
+        vehicle_wheel front_left
+            x      = 0.766
+            y      = 0.315
+            z      = 1.547
+            radius = 0.315
+            width  = 0.20
+            steers = true
+            left   = true
+
+        vehicle_wheel front_right
+            x      = -0.766
+            y      = 0.315
+            z      = 1.547
+            radius = 0.315
+            width  = 0.20
+            steers = true
+
+        vehicle_wheel back_left
+            x      = 0.766
+            y      = 0.315
+            z      = -1.333
+            radius = 0.315
+            width  = 0.20
+            driven = true
+            left   = true
+
+        vehicle_wheel back_right
+            x      = -0.766
+            y      = 0.315
+            z      = -1.333
+            radius = 0.315
+            width  = 0.20
+            driven = true
+
+patch cyberfall:van_1
+    vehicle
+        handling = base:van
+        eye_x    = 0.397
+        eye_y    = 1.344
+        eye_z    = 0.487
+
+        vehicle_wheel front_left
+            x      = 0.815
+            y      = 0.315
+            z      = 1.478
+            radius = 0.315
+            width  = 0.19
+            steers = true
+            left   = true
+
+        vehicle_wheel front_right
+            x      = -0.815
+            y      = 0.315
+            z      = 1.478
+            radius = 0.315
+            width  = 0.19
+            steers = true
+
+        vehicle_wheel back_left
+            x      = 0.815
+            y      = 0.334
+            z      = -1.343
+            radius = 0.334
+            width  = 0.19
+            driven = true
+            left   = true
+
+        vehicle_wheel back_right
+            x      = -0.815
+            y      = 0.334
+            z      = -1.343
+            radius = 0.334
+            width  = 0.19
+            driven = true
+
+patch cyberfall:van_3
+    vehicle
+        handling = base:van
+        eye_x    = 0.407
+        eye_y    = 1.369
+        eye_z    = 0.447
+
+        vehicle_wheel front_left
+            x      = 0.841
+            y      = 0.350
+            z      = 1.487
+            radius = 0.350
+            width  = 0.20
+            steers = true
+            left   = true
+
+        vehicle_wheel front_right
+            x      = -0.841
+            y      = 0.350
+            z      = 1.487
+            radius = 0.350
+            width  = 0.20
+            steers = true
+
+        vehicle_wheel back_left
+            x      = 0.841
+            y      = 0.325
+            z      = -1.252
+            radius = 0.325
+            width  = 0.20
+            driven = true
+            left   = true
+
+        vehicle_wheel back_right
+            x      = -0.841
+            y      = 0.325
+            z      = -1.252
+            radius = 0.325
+            width  = 0.20
+            driven = true
+
+patch cyberfall:wedge_1
+    vehicle
+        handling = base:sports_car
+        eye_x    = 0.425
+        eye_y    = 1.019
+        eye_z    = -0.268
+
+        vehicle_wheel front_left
+            x      = 0.787
+            y      = 0.295
+            z      = 1.083
+            radius = 0.295
+            width  = 0.29
+            steers = true
+            left   = true
+
+        vehicle_wheel front_right
+            x      = -0.787
+            y      = 0.295
+            z      = 1.083
+            radius = 0.295
+            width  = 0.29
+            steers = true
+
+        vehicle_wheel back_left
+            x      = 0.787
+            y      = 0.340
+            z      = -1.458
+            radius = 0.340
+            width  = 0.29
+            driven = true
+            left   = true
+
+        vehicle_wheel back_right
+            x      = -0.787
+            y      = 0.340
+            z      = -1.458
+            radius = 0.340
+            width  = 0.29
+            driven = true
+
+patch cyberfall:wedge_3
+    vehicle
+        handling = base:sports_car
+        eye_x    = 0.433
+        eye_y    = 1.044
+        eye_z    = -0.203
+
+        vehicle_wheel front_left
+            x      = 0.811
+            y      = 0.320
+            z      = 1.127
+            radius = 0.320
+            width  = 0.31
+            steers = true
+            left   = true
+
+        vehicle_wheel front_right
+            x      = -0.811
+            y      = 0.320
+            z      = 1.127
+            radius = 0.320
+            width  = 0.31
+            steers = true
+
+        vehicle_wheel back_left
+            x      = 0.811
+            y      = 0.330
+            z      = -1.373
+            radius = 0.330
+            width  = 0.31
+            driven = true
+            left   = true
+
+        vehicle_wheel back_right
+            x      = -0.811
+            y      = 0.330
+            z      = -1.373
+            radius = 0.330
+            width  = 0.31
+            driven = true

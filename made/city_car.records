@@ -1,0 +1,110 @@
+# Made by the workbench from city_car. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:city_car prototype
+    name      = "City Car"
+    mesh      = "city_car"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "box"
+
+    container
+
+    vehicle
+        handling       = base:small_car
+        body           = cyberfall:city_car_body
+        steering_wheel = cyberfall:city_car_steering
+        eye_x          = 0.2988
+        eye_y          = 1.1500
+        eye_z          = -0.4925
+        steering_x     = 0.2988
+        steering_y     = 0.9185
+        steering_z     = 0.0047
+        steering_tilt  = 23.000
+        # front lamp at 0.372 0.604 1.553
+        # front lamp at -0.372 0.604 1.553
+        # back lamp at 0.387 0.740 -1.561
+        # back lamp at -0.387 0.740 -1.561
+        vehicle_wheel
+            wheel  = cyberfall:city_car_wheel
+            x      = 0.6610
+            y      = 0.2800
+            z      = 0.9575
+            radius = 0.2800
+            width  = 0.1700
+            steers = true
+            driven = false
+            left   = true
+        vehicle_wheel
+            wheel  = cyberfall:city_car_wheel
+            x      = -0.6610
+            y      = 0.2800
+            z      = 0.9575
+            radius = 0.2800
+            width  = 0.1700
+            steers = true
+            driven = false
+            left   = false
+        vehicle_wheel
+            wheel  = cyberfall:city_car_wheel_2
+            x      = 0.6487
+            y      = 0.2600
+            z      = -1.0625
+            radius = 0.2600
+            width  = 0.1700
+            steers = false
+            driven = true
+            left   = true
+        vehicle_wheel
+            wheel  = cyberfall:city_car_wheel_2
+            x      = -0.6487
+            y      = 0.2600
+            z      = -1.0625
+            radius = 0.2600
+            width  = 0.1700
+            steers = false
+            driven = true
+            left   = false
+
+record cyberfall:city_car_body prototype
+    name      = "City Car Body"
+    mesh      = "city_car_body"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+record cyberfall:city_car_wheel prototype
+    name      = "City Car Wheel"
+    mesh      = "city_car_wheel"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+record cyberfall:city_car_wheel_2 prototype
+    name      = "City Car Wheel 2"
+    mesh      = "city_car_wheel_2"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+record cyberfall:city_car_steering prototype
+    name      = "City Car Steering Wheel"
+    mesh      = "city_car_steering"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"

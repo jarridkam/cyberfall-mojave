@@ -1,0 +1,100 @@
+# Made by the workbench from night_cab. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:night_cab prototype
+    name      = "Night Cab"
+    mesh      = "night_cab"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "box"
+
+    container
+
+    vehicle
+        handling       = base:saloon
+        body           = cyberfall:night_cab_body
+        steering_wheel = cyberfall:night_cab_steering
+        eye_x          = 0.3687
+        eye_y          = 1.1900
+        eye_z          = -0.0725
+        steering_x     = 0.3687
+        steering_y     = 0.9664
+        steering_z     = 0.4061
+        steering_tilt  = 23.000
+        # front lamp at 0.481 0.585 2.413
+        # front lamp at -0.481 0.585 2.413
+        # back lamp at 0.498 0.697 -2.421
+        # back lamp at -0.498 0.697 -2.421
+        vehicle_wheel
+            wheel  = cyberfall:night_cab_wheel
+            x      = 0.7660
+            y      = 0.3150
+            z      = 1.5475
+            radius = 0.3150
+            width  = 0.2000
+            steers = true
+            driven = false
+            left   = true
+        vehicle_wheel
+            wheel  = cyberfall:night_cab_wheel
+            x      = -0.7660
+            y      = 0.3150
+            z      = 1.5475
+            radius = 0.3150
+            width  = 0.2000
+            steers = true
+            driven = false
+            left   = false
+        vehicle_wheel
+            wheel  = cyberfall:night_cab_wheel
+            x      = 0.7605
+            y      = 0.3150
+            z      = -1.3325
+            radius = 0.3150
+            width  = 0.2000
+            steers = false
+            driven = true
+            left   = true
+        vehicle_wheel
+            wheel  = cyberfall:night_cab_wheel
+            x      = -0.7605
+            y      = 0.3150
+            z      = -1.3325
+            radius = 0.3150
+            width  = 0.2000
+            steers = false
+            driven = true
+            left   = false
+
+record cyberfall:night_cab_body prototype
+    name      = "Night Cab Body"
+    mesh      = "night_cab_body"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+record cyberfall:night_cab_wheel prototype
+    name      = "Night Cab Wheel"
+    mesh      = "night_cab_wheel"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+record cyberfall:night_cab_steering prototype
+    name      = "Night Cab Steering Wheel"
+    mesh      = "night_cab_steering"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"

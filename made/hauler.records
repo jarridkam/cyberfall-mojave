@@ -1,0 +1,131 @@
+# Made by the workbench from hauler. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:hauler prototype
+    name      = "Hauler"
+    mesh      = "hauler"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "box"
+
+    lamp light
+        offset_x      = 0
+        offset_y      = 2.3077
+        offset_z      = 2.2021
+        red           = 1
+        green         = 0.747
+        blue          = 0.438
+        candela       = 2
+        source_radius = 0.004
+        flicker       = 0
+        casts         = true
+        flame         = false
+
+    vehicle
+        handling       = base:truck
+        body           = cyberfall:hauler_body
+        steering_wheel = cyberfall:hauler_steering
+        eye_x          = 0.4800
+        eye_y          = 1.6766
+        eye_z          = 1.7721
+        steering_x     = 0.4800
+        steering_y     = 1.4569
+        steering_z     = 2.2061
+        steering_tilt  = 23.000
+        # front lamp at 0.667 1.170 3.911
+        # front lamp at -0.667 1.170 3.911
+        # back lamp at 0.683 1.228 -3.921
+        # back lamp at -0.683 1.228 -3.921
+        vehicle_wheel
+            wheel  = cyberfall:hauler_wheel
+            x      = 0.9360
+            y      = 0.5004
+            z      = 2.9975
+            radius = 0.5004
+            width  = 0.3000
+            steers = true
+            driven = false
+            left   = true
+        vehicle_wheel
+            wheel  = cyberfall:hauler_wheel
+            x      = -0.9360
+            y      = 0.5004
+            z      = 2.9975
+            radius = 0.5004
+            width  = 0.3000
+            steers = true
+            driven = false
+            left   = false
+        vehicle_wheel
+            wheel  = cyberfall:hauler_wheel
+            x      = 0.9360
+            y      = 0.5004
+            z      = -1.0725
+            radius = 0.5004
+            width  = 0.3000
+            steers = false
+            driven = true
+            left   = true
+        vehicle_wheel
+            wheel  = cyberfall:hauler_wheel
+            x      = -0.9360
+            y      = 0.5004
+            z      = -1.0725
+            radius = 0.5004
+            width  = 0.3000
+            steers = false
+            driven = true
+            left   = false
+        vehicle_wheel
+            wheel  = cyberfall:hauler_wheel
+            x      = 0.9324
+            y      = 0.5004
+            z      = -2.2725
+            radius = 0.5004
+            width  = 0.3000
+            steers = false
+            driven = true
+            left   = true
+        vehicle_wheel
+            wheel  = cyberfall:hauler_wheel
+            x      = -0.9324
+            y      = 0.5004
+            z      = -2.2725
+            radius = 0.5004
+            width  = 0.3000
+            steers = false
+            driven = true
+            left   = false
+
+record cyberfall:hauler_body prototype
+    name      = "Hauler Body"
+    mesh      = "hauler_body"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+record cyberfall:hauler_wheel prototype
+    name      = "Hauler Wheel"
+    mesh      = "hauler_wheel"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+record cyberfall:hauler_steering prototype
+    name      = "Hauler Steering Wheel"
+    mesh      = "hauler_steering"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"

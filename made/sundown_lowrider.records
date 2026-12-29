@@ -1,0 +1,110 @@
+# Made by the workbench from sundown_lowrider. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:sundown_lowrider prototype
+    name      = "Sundown Lowrider"
+    mesh      = "sundown_lowrider"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "box"
+
+    container
+
+    vehicle
+        handling       = base:saloon
+        body           = cyberfall:sundown_lowrider_body
+        steering_wheel = cyberfall:sundown_lowrider_steering
+        eye_x          = 0.4450
+        eye_y          = 1.1300
+        eye_z          = -0.0775
+        steering_x     = 0.4450
+        steering_y     = 0.9108
+        steering_z     = 0.4110
+        steering_tilt  = 28.000
+        # front lamp at 0.599 0.555 2.708
+        # front lamp at -0.599 0.555 2.708
+        # back lamp at 0.614 0.637 -2.718
+        # back lamp at -0.614 0.637 -2.718
+        vehicle_wheel
+            wheel  = cyberfall:sundown_lowrider_wheel
+            x      = 0.9310
+            y      = 0.3050
+            z      = 1.7125
+            radius = 0.3050
+            width  = 0.1500
+            steers = true
+            driven = false
+            left   = true
+        vehicle_wheel
+            wheel  = cyberfall:sundown_lowrider_wheel
+            x      = -0.9310
+            y      = 0.3050
+            z      = 1.7125
+            radius = 0.3050
+            width  = 0.1500
+            steers = true
+            driven = false
+            left   = false
+        vehicle_wheel
+            wheel  = cyberfall:sundown_lowrider_wheel_2
+            x      = 0.9269
+            y      = 0.3050
+            z      = -1.2775
+            radius = 0.3050
+            width  = 0.1500
+            steers = false
+            driven = true
+            left   = true
+        vehicle_wheel
+            wheel  = cyberfall:sundown_lowrider_wheel_2
+            x      = -0.9269
+            y      = 0.3050
+            z      = -1.2775
+            radius = 0.3050
+            width  = 0.1500
+            steers = false
+            driven = true
+            left   = false
+
+record cyberfall:sundown_lowrider_body prototype
+    name      = "Sundown Lowrider Body"
+    mesh      = "sundown_lowrider_body"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+record cyberfall:sundown_lowrider_wheel prototype
+    name      = "Sundown Lowrider Wheel"
+    mesh      = "sundown_lowrider_wheel"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+record cyberfall:sundown_lowrider_wheel_2 prototype
+    name      = "Sundown Lowrider Wheel 2"
+    mesh      = "sundown_lowrider_wheel_2"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+record cyberfall:sundown_lowrider_steering prototype
+    name      = "Sundown Lowrider Steering Wheel"
+    mesh      = "sundown_lowrider_steering"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"

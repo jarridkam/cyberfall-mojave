@@ -1,0 +1,279 @@
+part hung_rooms
+    walls      : finish
+    trim       : finish
+    under      : finish
+    steel      : finish
+    shutter    : finish
+    dark_glass : finish
+    lit_glass  : finish
+    storey     : number  = 3.1 m
+    bay        : number  = 1.7 m
+    lit        : number  = 0.45
+    shut       : number  = 0.15
+    heading "Under it"
+    brace      : number  = 1.5 m
+    lamp       : prototype
+    lamp_every : number  = 9 m
+
+part glass_walk
+    steel      : finish
+    floor      : finish
+    glass      : finish
+    strip      : finish
+    bay        : number  = 1.6 m
+    lamp       : prototype
+
+part machine_deck
+    steel      : finish
+    floor      : finish
+    duct       : finish
+    casing     : finish
+    tank       : finish
+    grille     : finish
+    warning    : finish
+    girder     : number  = 0.9 m
+    machines   : number  = 0.7
+
+part patched_room
+    sheet_1    : finish
+    sheet_2    : finish
+    sheet_3    : finish
+    sheet_4    : finish
+    boards     : finish
+    poles      : finish
+    dim_glass  : finish
+    dark_glass : finish
+    lit        : number  = 0.35
+
+part plank_walk
+    boards     : finish
+    poles      : finish
+
+finish cyberfall:sheet_worn_tin
+    texture   = "sheet_worn_tin"
+    tiling    = 1.8
+    roughness = 0.7
+    metalness = 0.6
+    surface   = base:metal
+
+finish cyberfall:sheet_red_profile
+    texture   = "sheet_red_profile"
+    tiling    = 2.2
+    roughness = 0.7
+    surface   = base:metal
+
+finish cyberfall:sheet_teal
+    texture   = "sheet_worn_tin"
+    tiling    = 1.8
+    red       = 0.35
+    green     = 0.85
+    blue      = 0.85
+    roughness = 0.7
+    surface   = base:metal
+
+finish cyberfall:sheet_shutter
+    texture   = "sheet_shutter"
+    tiling    = 1.6
+    red       = 0.75
+    green     = 0.72
+    blue      = 0.66
+    surface   = base:metal
+
+finish cyberfall:sheet_rust
+    texture   = "sheet_rust"
+    tiling    = 1.6
+    surface   = base:metal
+
+finish cyberfall:sheet_plywood
+    texture   = "sheet_plywood"
+    tiling    = 1.4
+    red       = 0.7
+    green     = 0.65
+    blue      = 0.6
+    surface   = base:wood
+
+finish cyberfall:hung_plates
+    texture   = "sheet_plates"
+    tiling    = 3.4
+    red       = 1.1
+    green     = 1.0
+    blue      = 0.9
+    roughness = 0.7
+    surface   = base:metal
+
+finish cyberfall:hung_trim
+    texture   = "sheet_plates"
+    tiling    = 3.4
+    red       = 0.42
+    green     = 0.4
+    blue      = 0.4
+    roughness = 0.7
+    surface   = base:metal
+
+finish cyberfall:hung_ochre
+    texture   = "sheet_plates"
+    tiling    = 3.4
+    red       = 2.6
+    green     = 1.4
+    blue      = 0.5
+    roughness = 0.75
+    surface   = base:metal
+
+finish cyberfall:hung_steel
+    texture   = "terrain_rock"
+    tiling    = 1.2
+    red       = 0.3
+    green     = 0.3
+    blue      = 0.32
+    surface   = base:metal
+
+finish cyberfall:hung_pane_dark
+    red       = 0.03
+    green     = 0.035
+    blue      = 0.045
+    roughness = 0.15
+    surface   = base:stone
+
+finish cyberfall:hung_pane_lit
+    texture   = "glow_warm"
+    red       = 0.3
+    green     = 0.3
+    blue      = 0.3
+    lit       = "glow_warm"
+    glow      = 220
+    surface   = base:stone
+
+finish cyberfall:hung_pane_dim
+    red       = 0.5
+    green     = 0.24
+    blue      = 0.07
+    glow      = 45
+    surface   = base:stone
+
+finish cyberfall:hung_strip
+    red       = 1
+    green     = 0.62
+    blue      = 0.3
+    glow      = 900
+    surface   = base:stone
+
+finish cyberfall:hung_glass
+    red       = 0.3
+    green     = 0.42
+    blue      = 0.42
+    clear     = 0.75
+    roughness = 0.08
+    surface   = base:stone
+
+record cyberfall:gap_lamp prototype
+    name      = "Lamp Under a Bridge"
+    mesh      = "tunnel_light"
+    surface   = base:metal
+    layer     = 1
+    scatter   = 0
+    shade     = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+    lamp tube
+        offset_y      = -0.3
+        red           = 1
+        green         = 0.62
+        blue          = 0.32
+        candela       = 60
+        reach         = 9
+        source_radius = 0.2
+        flame         = false
+        replaces_glow = true
+
+strand cyberfall:hung_rooms
+    name  = "Hung Rooms"
+    group = "Between Buildings"
+    broad = 4.6
+    tall  = 3.1
+    reach = 34
+    juts  = 2.2
+    hung_rooms
+        walls      = cyberfall:hung_plates
+        trim       = cyberfall:hung_trim
+        under      = cyberfall:hung_trim
+        steel      = cyberfall:hung_steel
+        shutter    = cyberfall:sheet_shutter
+        dark_glass = cyberfall:hung_pane_dark
+        lit_glass  = cyberfall:hung_pane_lit
+        lamp       = cyberfall:gap_lamp
+
+strand cyberfall:hung_offices
+    name  = "Hung Offices"
+    group = "Between Buildings"
+    broad = 6
+    tall  = 6.2
+    reach = 34
+    juts  = 2.2
+    hung_rooms
+        walls      = cyberfall:hung_ochre
+        trim       = cyberfall:hung_trim
+        under      = cyberfall:hung_trim
+        steel      = cyberfall:hung_steel
+        shutter    = cyberfall:sheet_shutter
+        dark_glass = cyberfall:hung_pane_dark
+        lit_glass  = cyberfall:hung_pane_lit
+        lit        = 0.6
+        lamp       = cyberfall:gap_lamp
+
+strand cyberfall:glass_walk
+    name  = "Glass Walkway"
+    group = "Between Buildings"
+    broad = 2.4
+    tall  = 2.7
+    reach = 40
+    glass_walk
+        steel = cyberfall:hung_steel
+        floor = cyberfall:hung_trim
+        glass = cyberfall:hung_glass
+        strip = cyberfall:hung_strip
+        lamp  = cyberfall:gap_lamp
+
+strand cyberfall:machine_deck
+    name  = "Machine Deck"
+    group = "Between Buildings"
+    broad = 3
+    tall  = 2.2
+    reach = 34
+    juts  = 2.4
+    machine_deck
+        steel   = cyberfall:hung_steel
+        floor   = cyberfall:room_tread_plate
+        duct    = cyberfall:pipe_galvanised
+        casing  = cyberfall:hung_plates
+        tank    = cyberfall:sheet_rust
+        grille  = cyberfall:hung_pane_dark
+        warning = cyberfall:red_bulb
+
+strand cyberfall:patched_room
+    name  = "Patched Room"
+    group = "Between Buildings"
+    broad = 3
+    tall  = 2.4
+    reach = 9
+    juts  = 1.8
+    patched_room
+        sheet_1    = cyberfall:sheet_worn_tin
+        sheet_2    = cyberfall:sheet_rust
+        sheet_3    = cyberfall:sheet_teal
+        sheet_4    = cyberfall:sheet_red_profile
+        boards     = cyberfall:sheet_plywood
+        poles      = cyberfall:pipe_rust
+        dim_glass  = cyberfall:hung_pane_dim
+        dark_glass = cyberfall:hung_pane_dark
+
+strand cyberfall:plank_walk
+    name  = "Plank Walk"
+    group = "Between Buildings"
+    broad = 1.3
+    tall  = 2
+    reach = 14
+    plank_walk
+        boards = cyberfall:sheet_plywood
+        poles  = cyberfall:pipe_rust

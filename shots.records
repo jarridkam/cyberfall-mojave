@@ -27,12 +27,15 @@ patch cyberfall:gila_shotgun_handling
     shell = base:casing
 
 patch cyberfall:dust_devil_handling
+    skill = cyberfall:energy_guns
     light = cyberfall:amber_beam_light
 
 patch cyberfall:static_rifle_handling
+    skill = cyberfall:energy_guns
     light = cyberfall:red_beam_light
 
 patch cyberfall:sunstroke_handling
+    skill = cyberfall:energy_guns
     light = cyberfall:green_beam_light
 
 lamp cyberfall:quiet_light

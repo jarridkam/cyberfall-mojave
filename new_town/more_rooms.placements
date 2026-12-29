@@ -618,7 +618,7 @@ inside cyberfall:mirror_tower
         cyberfall:store_rack at -5.95 -9.52 yaw 0
         cyberfall:staff_lockers vault_1 at -2.42 -8.60 yaw 270
         cyberfall:staff_lockers vault_2 at -2.42 -7.86 yaw 270
-        cyberfall:staff_lockers vault_3 at -2.42 -7.12 yaw 270
+        cyberfall:staff_lockers vault_3 at -2.42 -7.12 yaw 270 lock.level 50 lock.locked true container.contents cyberfall:vault_goods
         cyberfall:staff_lockers vault_4 at -2.42 -6.38 yaw 270
         cyberfall:staff_lockers vault_5 at -2.42 -5.64 yaw 270
         cyberfall:store_rack at -9.52 -5.60 yaw 90

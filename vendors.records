@@ -1,0 +1,148 @@
+record cyberfall:sold_turquoise_nine loot
+    list       = cyberfall:gun_goods
+    item       = cyberfall:turquoise_nine
+    chance     = 0.6
+
+record cyberfall:sold_jackrabbit_smg loot
+    list       = cyberfall:gun_goods
+    item       = cyberfall:jackrabbit_smg
+    chance     = 0.5
+
+record cyberfall:sold_dust_devil loot
+    list       = cyberfall:gun_goods
+    item       = cyberfall:dust_devil
+    chance     = 0.5
+
+record cyberfall:sold_static_rifle loot
+    list       = cyberfall:gun_goods
+    item       = cyberfall:static_rifle
+    chance     = 0.4
+
+record cyberfall:sold_red_cord_katana loot
+    list       = cyberfall:gun_goods
+    item       = cyberfall:red_cord_katana
+    chance     = 0.4
+
+record cyberfall:sold_rifle_ammo loot
+    list       = cyberfall:gun_goods
+    item       = cyberfall:rifle_ammo
+    count      = 30
+    count_most = 90
+
+record cyberfall:sold_shell_ammo loot
+    list       = cyberfall:gun_goods
+    item       = cyberfall:shell_ammo
+    count      = 10
+    count_most = 30
+
+record cyberfall:sold_cell_ammo loot
+    list       = cyberfall:gun_goods
+    item       = cyberfall:cell_ammo
+    count      = 15
+    count_most = 45
+
+record cyberfall:sold_quiet_nine loot
+    list       = cyberfall:odd_goods
+    item       = cyberfall:quiet_nine
+    chance     = 0.5
+
+record cyberfall:sold_sunstroke loot
+    list       = cyberfall:odd_goods
+    item       = cyberfall:sunstroke
+    chance     = 0.3
+
+record cyberfall:sold_pit_viper loot
+    list       = cyberfall:odd_goods
+    item       = cyberfall:pit_viper
+    chance     = 0.6
+
+record cyberfall:sold_saint_sword loot
+    list       = cyberfall:odd_goods
+    item       = cyberfall:saint_sword
+    chance     = 0.4
+
+record cyberfall:sold_agave_machete loot
+    list       = cyberfall:general_goods
+    item       = cyberfall:agave_machete
+    chance     = 0.6
+
+record cyberfall:sold_fire_axe loot
+    list       = cyberfall:general_goods
+    item       = cyberfall:fire_axe
+    chance     = 0.4
+
+record cyberfall:traded_cells loot
+    list       = cyberfall:odd_goods
+    item       = cyberfall:cell_ammo
+    count      = 5
+    count_most = 20
+
+loot_list cyberfall:vault_goods
+    name = "Vault"
+
+    loot sword
+        item = cyberfall:coral_sword
+
+loot_list cyberfall:bar_goods
+    name = "Drinks"
+
+    loot bottle
+        item       = cyberfall:standing_bottle
+        count      = 6
+        count_most = 14
+
+    loot coffee
+        item       = cyberfall:coffee_cup
+        count      = 3
+        count_most = 8
+
+    loot soda
+        item       = cyberfall:soda_can
+        count      = 4
+        count_most = 10
+
+    loot smokes
+        item       = cyberfall:smokes
+        count      = 2
+        count_most = 6
+
+patch cyberfall:standing_bottle
+    name = "Bottle"
+
+    remedy
+        heals = 5
+        sound = sound:drunk
+
+patch cyberfall:coffee_cup
+    name = "Coffee"
+
+    remedy
+        heals = 3
+        sound = sound:drunk
+
+patch cyberfall:soda_can
+    name = "Soda"
+
+    remedy
+        heals = 3
+        sound = sound:drunk
+
+patch cyberfall:town_barkeep
+    trade
+        stock = cyberfall:bar_goods
+        buys  = "none"
+
+patch cyberfall:town_matt
+    trade
+        stock = cyberfall:bar_goods
+        buys  = "none"
+
+patch cyberfall:town_cactus_keeper
+    trade
+        stock = cyberfall:bar_goods
+        buys  = "none"
+
+patch cyberfall:town_spur_keeper
+    trade
+        stock = cyberfall:bar_goods
+        buys  = "none"

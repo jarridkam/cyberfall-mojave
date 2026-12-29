@@ -131,7 +131,7 @@ marker corner_4 at 1036.2 1108.2 yaw 45
 marker square at 1102.6 1052.4 yaw 180
 marker yard at 1086.0 1080.0 yaw 180
 
-cyberfall:town_barkeep keeper at 1052.0 1036.6 yaw 180 above 0.27 day.routine cyberfall:barkeeper day.home cyberfall:new_town/cantina/bed_1 day.work cyberfall:new_town/cantina/behind_bar day.leisure cyberfall:new_town/cantina/drink_1
+cyberfall:town_barkeep keeper at 1052.0 1036.6 yaw 180 above 0.27 day.routine cyberfall:barkeeper day.home cyberfall:new_town/cantina/bed_1 day.work cyberfall:new_town/cantina/behind_bar day.leisure cyberfall:new_town/cantina/drink_1 trade.store cyberfall:new_town/cantina/shelf_1
 cyberfall:gun_dealer gun_seller at 1064.7 1036.6 yaw 180 above 0.27 day.routine cyberfall:worker day.home cyberfall:new_town/cantina/bed_2 day.work cyberfall:new_town/a_spec/counter day.leisure cyberfall:new_town/cantina/drink_2 trade.stock cyberfall:gun_goods trade.store cyberfall:new_town/a_spec/safe trade.money 400
 cyberfall:shopkeeper_woman grocer at 1078.0 1036.6 yaw 180 above 0.27 day.routine cyberfall:worker day.home cyberfall:new_town/cantina/bed_3 day.work cyberfall:new_town/lofts/counter day.leisure cyberfall:new_town/cantina/drink_3 trade.stock cyberfall:general_goods trade.store cyberfall:new_town/lofts/shelf_1 trade.money 250
 cyberfall:walker_woman regular at 1057.0 1036.6 yaw 180 above 0.27 day.routine cyberfall:wanderer day.home cyberfall:new_town/cantina/bed_4 day.work cyberfall:new_town/corner_1 day.leisure cyberfall:new_town/cantina/drink_4 day.stroll cyberfall:new_town/square

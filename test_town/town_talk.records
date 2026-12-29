@@ -129,7 +129,13 @@ people cyberfall:town_residents "Residents"
             trigger = told
 
     trigger told
-        effect = discover cyberfall:shop_125
+        condition = scene is cyberfall:new_town
+        effect    = discover cyberfall:new_pawn
+
+    trigger told_in_test_town
+        when      = signal told
+        condition = scene is cyberfall:test_town
+        effect    = discover cyberfall:shop_125
 
 people cyberfall:barkeepers "Barkeepers"
     condition = value speaker day.routine is cyberfall:barkeeper

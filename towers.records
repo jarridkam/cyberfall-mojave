@@ -1,0 +1,313 @@
+part facade
+    balconies : boolean = false
+    fins      : boolean = true
+    signs     : integer = 0
+    floor     : number  = 3.5 m
+    bay       : number  = 4 m
+    lit       : number  = 0.14
+
+finish cyberfall:mirror_blue
+    texture   = "glass_floor"
+    tiling    = 3.5
+    red       = 0.35
+    green     = 0.55
+    blue      = 0.85
+    roughness = 0.08
+    metalness = 0.75
+    surface   = base:stone
+
+finish cyberfall:mirror_teal
+    texture   = "glass_floor"
+    tiling    = 3.5
+    red       = 0.3
+    green     = 0.75
+    blue      = 0.7
+    roughness = 0.08
+    metalness = 0.75
+    surface   = base:stone
+
+finish cyberfall:mirror_gold
+    texture   = "glass_floor"
+    tiling    = 3.5
+    red       = 1.0
+    green     = 0.72
+    blue      = 0.3
+    roughness = 0.14
+    metalness = 0.85
+    surface   = base:stone
+
+finish cyberfall:mirror_dark
+    texture   = "glass_floor"
+    tiling    = 3.5
+    red       = 0.16
+    green     = 0.18
+    blue      = 0.24
+    roughness = 0.05
+    metalness = 0.8
+    surface   = base:stone
+
+finish cyberfall:steel
+    texture   = "street_concrete"
+    tiling    = 4
+    red       = 1.4
+    green     = 1.45
+    blue      = 1.55
+    roughness = 0.3
+    metalness = 1
+    surface   = base:stone
+
+finish cyberfall:window_warm
+    texture   = "glow_warm"
+    red       = 0.3
+    green     = 0.3
+    blue      = 0.3
+    roughness = 0.1
+    lit       = "glow_warm"
+    glow      = 600
+    surface   = base:stone
+
+finish cyberfall:window_cool
+    texture   = "glow_cool"
+    red       = 0.3
+    green     = 0.3
+    blue      = 0.3
+    roughness = 0.1
+    lit       = "glow_cool"
+    glow      = 600
+    surface   = base:stone
+
+finish cyberfall:neon_pink
+    texture   = "glow_pink"
+    roughness = 1
+    lit       = "glow_pink"
+    glow      = 1500
+    surface   = base:stone
+
+finish cyberfall:neon_cyan
+    texture   = "glow_cyan"
+    roughness = 1
+    lit       = "glow_cyan"
+    glow      = 1500
+    surface   = base:stone
+
+finish cyberfall:glass_blue
+    texture = "facade_blue"
+    tiling  = 7
+    surface = base:stone
+
+finish cyberfall:glass_dark
+    texture = "facade_dark"
+    tiling  = 7
+    surface = base:stone
+
+finish cyberfall:glass_teal
+    texture = "facade_teal"
+    tiling  = 7
+    surface = base:stone
+
+finish cyberfall:glass_gold
+    texture = "facade_gold"
+    tiling  = 7
+    surface = base:stone
+
+finish cyberfall:metal
+    texture = "facade_metal"
+    tiling  = 6
+    surface = base:stone
+
+mass cyberfall:blue_tower
+    name  = "Blue Glass"
+    walls = cyberfall:mirror_blue
+    roof  = cyberfall:concrete
+    under = cyberfall:steel
+    inner = cyberfall:steel
+    facade
+        signs = 2
+
+mass cyberfall:dark_tower
+    name  = "Dark Glass"
+    walls = cyberfall:mirror_dark
+    roof  = cyberfall:concrete
+    under = cyberfall:steel
+    inner = cyberfall:steel
+    facade
+        balconies = true
+        fins      = false
+        bay       = 5
+        lit       = 0.22
+
+mass cyberfall:teal_tower
+    name  = "Teal Glass"
+    walls = cyberfall:mirror_teal
+    roof  = cyberfall:concrete
+    under = cyberfall:steel
+    inner = cyberfall:steel
+    facade
+        fins   = false
+        signs  = 3
+
+mass cyberfall:gold_tower
+    name  = "Gold Glass"
+    walls = cyberfall:mirror_gold
+    roof  = cyberfall:concrete
+    under = cyberfall:steel
+    inner = cyberfall:steel
+    facade
+        bay    = 2.6
+        lit    = 0.1
+
+mass cyberfall:metal_block
+    name  = "Metal"
+    walls = cyberfall:metal
+    roof  = cyberfall:concrete
+    under = cyberfall:steel
+    inner = cyberfall:steel
+    facade
+        fins   = false
+        lit    = 0
+        signs  = 4
+        floor  = 4.5
+
+curve cyberfall:tram
+    name      = "Tram Line"
+    corner    = 8
+    bend      = 30
+    grade     = 0.06
+    rank      = 2
+    clearance = 5.5
+    tunnel    = 6
+    lanes
+        ground    = cyberfall:asphalt
+        paint     = cyberfall:white_paint
+        kerb      = cyberfall:kerb_stone
+        concrete  = cyberfall:concrete
+        crossing  = cyberfall:white_paint
+        crossings = false
+        deck      = 0.6
+        wall      = 0
+        piers     = 30
+        lining    = cyberfall:paving
+    lane left_walk "Pavement"
+        width  = 2.75
+        rise   = 0.15
+        finish = cyberfall:paving
+    lane track "Track"
+        width = 2.8
+    lane right_walk "Pavement"
+        width  = 2.75
+        rise   = 0.15
+        finish = cyberfall:paving
+
+curve cyberfall:skyway
+    name      = "Skyway"
+    corner    = 3
+    bend      = 8
+    grade     = 0.1
+    clearance = 3.5
+    lanes
+        ground    = cyberfall:paving
+        paint     = cyberfall:white_paint
+        kerb      = cyberfall:kerb_stone
+        concrete  = cyberfall:concrete
+        crossing  = cyberfall:white_paint
+        crossings = false
+        deck      = 0.5
+        wall      = 0
+        piers     = 0
+    lane left_barrier "Barrier"
+        width  = 0.25
+        rise   = 0.95
+        lean   = 0.11
+        finish = cyberfall:concrete
+        edge   = cyberfall:concrete
+    lane path "Footpath"
+        width  = 4.4
+        finish = cyberfall:paving
+    lane right_barrier "Barrier"
+        width  = 0.25
+        rise   = 0.95
+        lean   = 0.11
+        finish = cyberfall:concrete
+        edge   = cyberfall:concrete
+
+terrain_layer cyberfall:city_ground
+    texture = "road_slabs"
+    order   = 0
+    tiling  = 1.83
+    biome   = "city"
+
+scene cyberfall:downtown
+    biome       = "city"
+    name        = "Downtown"
+    scatter     = 0
+    size        = 2048
+    base_height = 20
+    relief      = 0.5
+    wavelength  = 500
+    spawn_x     = 1003
+    spawn_z     = 962
+    spawn_yaw   = 160
+    hour        = 11
+
+front cyberfall:street_shops
+    name   = "Street Shops"
+    height = 4.6
+    depth  = 1.2
+    shopfront
+        walls         = cyberfall:concrete
+        board         = base:shop_board
+        letters       = cyberfall:sign_red
+        other_letters = cyberfall:sign_blue
+        frame         = base:shop_frame
+        glass         = base:shop_glass
+        inside        = base:shop_inside
+        shutter       = base:shop_shutter
+        awning        = base:shop_awning
+        goods         = base:shop_goods
+        other_goods   = base:shop_other_goods
+        lamp          = base:shop_light
+        names         = "RAMEN|CLINIC|PAWN|24 HOURS|NOODLES|IMPLANTS|TAILOR|LOANS|GUNS|PACHINKO|TEA|RADIO|NAILS|CHOP SHOP|DATA|FISH"
+
+front cyberfall:grand_shops
+    name   = "Grand Shops"
+    height = 7
+    depth  = 1.6
+    shopfront
+        shop          = 12
+        pillar        = 0.8
+        door          = 3
+        sill          = 0.2
+        band          = 1.4
+        shut          = 0
+        awnings       = 0
+        walls         = cyberfall:steel
+        board         = cyberfall:mirror_dark
+        letters       = cyberfall:sign_pink
+        other_letters = cyberfall:sign_blue
+        frame         = base:shop_frame
+        glass         = base:shop_glass
+        inside        = base:shop_inside
+        shutter       = base:shop_shutter
+        awning        = base:shop_awning
+        goods         = base:shop_goods
+        other_goods   = base:shop_other_goods
+        lamp          = base:shop_light
+        names         = "ORBITAL|SOUTHWEST|MIRAGE|HALCYON|ARCADE|GRAND HOTEL|BANK|KAIJU"
+
+finish cyberfall:sign_red
+    red   = 1
+    green = 0.12
+    blue  = 0.04
+    glow  = 700
+
+finish cyberfall:sign_blue
+    red   = 0.05
+    green = 0.6
+    blue  = 1
+    glow  = 700
+
+finish cyberfall:sign_pink
+    red   = 1
+    green = 0.08
+    blue  = 0.5
+    glow  = 700

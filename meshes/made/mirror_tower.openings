@@ -1,0 +1,46 @@
+# Made by the workbench from mirror_tower: where one can get into it and look in. The game does not read this file.
+# A building with rooms also needs collision = "mesh" in a patch of its prototype, or nobody gets through the door.
+# Metres from the middle of the building. yaw 0 looks along +z, 90 along +x, 180 along -z, 270 along -x.
+
+# storey <number> <as in a storey line> room <corners, 0.25 inside the wall>
+storey 1 level 0.140 height 4.212 room -9.750 -9.750 9.750 -9.750 9.750 9.750 -9.750 9.750
+storey 2 level 4.652 height 2.700 room -9.270 -9.270 9.270 -9.270 9.270 9.270 -9.270 9.270
+storey 3 level 7.652 height 2.700 room -9.270 -9.270 9.270 -9.270 9.270 9.270 -9.270 9.270
+storey 4 level 10.652 height 2.700 room -9.270 -9.270 9.270 -9.270 9.270 9.270 -9.270 9.270
+storey 5 level 13.652 height 2.700 room -9.270 -9.270 9.270 -9.270 9.270 9.270 -9.270 9.270
+storey 6 level 16.652 height 2.700 room -9.270 -9.270 9.270 -9.270 9.270 9.270 -9.270 9.270
+storey 7 level 19.652 height 2.700 room -9.270 -9.270 9.270 -9.270 9.270 9.270 -9.270 9.270
+storey 8 level 22.652 height 2.700 room -9.270 -9.270 9.270 -9.270 9.270 9.270 -9.270 9.270
+storey 9 level 25.652 height 2.700 room -9.270 -9.270 9.270 -9.270 9.270 9.270 -9.270 9.270
+storey 10 level 28.652 height 2.700 room -9.270 -9.270 9.270 -9.270 9.270 9.270 -9.270 9.270
+storey 11 level 31.652 height 2.700 room -9.270 -9.270 9.270 -9.270 9.270 9.270 -9.270 9.270
+storey 12 level 34.652 height 2.700 room -9.270 -9.270 9.270 -9.270 9.270 9.270 -9.270 9.270
+storey 13 level 37.652 height 2.700 room -9.270 -9.270 9.270 -9.270 9.270 9.270 -9.270 9.270
+
+# opening <storey> <what it is part of> <as in import.settings>; shut: a shutter that is down, in the whole lines only where there is no other door
+opening 1 house_door doorway at -4.000 10.071 yaw 0 level 0.150 width 1.080 height 1.972
+opening 1 house_door doorway at 0.000 10.071 yaw 0 level 0.150 width 1.080 height 1.972
+opening 1 house_door doorway at 4.000 10.071 yaw 0 level 0.150 width 1.080 height 1.972
+opening 1 glass_shop doorway at 8.990 10.061 yaw 0 level 0.150 width 1.400 height 2.142
+opening 1 glass_shop doorway at 10.061 -0.995 yaw 90 level 0.150 width 1.390 height 2.142
+shut 1 roll_shutter doorway at 10.060 4.000 yaw 90 level 0.150 width 2.980 height 2.242
+opening 1 glass_shop doorway at 10.061 6.895 yaw 90 level 0.150 width 1.170 height 2.142
+opening 1 house_door doorway at 10.071 -8.000 yaw 90 level 0.150 width 1.080 height 1.972
+opening 1 house_door doorway at 10.071 -4.000 yaw 90 level 0.150 width 1.080 height 1.972
+opening 1 house_door doorway at -8.000 -10.071 yaw 180 level 0.150 width 1.080 height 1.972
+opening 1 house_door doorway at -4.000 -10.071 yaw 180 level 0.150 width 1.080 height 1.972
+opening 1 house_door doorway at 0.000 -10.071 yaw 180 level 0.150 width 1.080 height 1.972
+opening 1 house_door doorway at 4.000 -10.071 yaw 180 level 0.150 width 1.080 height 1.972
+shut 1 roll_shutter doorway at 8.000 -10.060 yaw 180 level 0.150 width 2.980 height 2.242
+opening 1 house_door doorway at -10.071 -8.000 yaw 270 level 0.150 width 1.080 height 1.972
+opening 1 house_door doorway at -10.071 -4.000 yaw 270 level 0.150 width 1.080 height 1.972
+opening 1 house_door doorway at -10.071 4.000 yaw 270 level 0.150 width 1.080 height 1.972
+opening 1 house_door doorway at -10.071 8.000 yaw 270 level 0.150 width 1.080 height 1.972
+shut 1 roll_shutter doorway at -10.060 0.000 yaw 270 level 0.150 width 2.980 height 2.242
+opening 1 food_stall window at -8.000 10.060 yaw 0 level 1.132 width 3.380 height 1.760
+opening 1 glass_shop window at 7.290 10.061 yaw 0 level 0.382 width 1.960 height 2.440
+opening 1 glass_shop window at 10.061 0.705 yaw 90 level 0.552 width 1.970 height 2.350
+opening 1 glass_shop window at 10.061 8.595 yaw 90 level 0.542 width 2.190 height 2.300
+
+# Whole lines for import.settings. One line for each building: a second one takes the place of the first.
+street mirror_tower doorway at -4.000 10.071 yaw 0 level 0.150 width 1.080 height 1.972 doorway at 0.000 10.071 yaw 0 level 0.150 width 1.080 height 1.972 doorway at 4.000 10.071 yaw 0 level 0.150 width 1.080 height 1.972 doorway at 8.990 10.061 yaw 0 level 0.150 width 1.400 height 2.142 doorway at 10.061 -0.995 yaw 90 level 0.150 width 1.390 height 2.142 doorway at 10.061 6.895 yaw 90 level 0.150 width 1.170 height 2.142 doorway at 10.071 -8.000 yaw 90 level 0.150 width 1.080 height 1.972 doorway at 10.071 -4.000 yaw 90 level 0.150 width 1.080 height 1.972 doorway at -8.000 -10.071 yaw 180 level 0.150 width 1.080 height 1.972 doorway at -4.000 -10.071 yaw 180 level 0.150 width 1.080 height 1.972 doorway at 0.000 -10.071 yaw 180 level 0.150 width 1.080 height 1.972 doorway at 4.000 -10.071 yaw 180 level 0.150 width 1.080 height 1.972 doorway at -10.071 -8.000 yaw 270 level 0.150 width 1.080 height 1.972 doorway at -10.071 -4.000 yaw 270 level 0.150 width 1.080 height 1.972 doorway at -10.071 4.000 yaw 270 level 0.150 width 1.080 height 1.972 doorway at -10.071 8.000 yaw 270 level 0.150 width 1.080 height 1.972 window at -8.000 10.060 yaw 0 level 1.132 width 3.380 height 1.760 window at 7.290 10.061 yaw 0 level 0.382 width 1.960 height 2.440 window at 10.061 0.705 yaw 90 level 0.552 width 1.970 height 2.350 window at 10.061 8.595 yaw 90 level 0.542 width 2.190 height 2.300

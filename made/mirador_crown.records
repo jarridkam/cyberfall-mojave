@@ -1,0 +1,12 @@
+# Made by the workbench from mirador_crown. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:mirador_crown prototype
+    name      = "Mirador Crown"
+    mesh      = "mirador_crown"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "box"

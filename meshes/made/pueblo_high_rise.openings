@@ -1,0 +1,26 @@
+# Made by the workbench from pueblo_high_rise: where one can get into it and look in. The game does not read this file.
+# A building with rooms also needs collision = "mesh" in a patch of its prototype, or nobody gets through the door.
+# Metres from the middle of the building. yaw 0 looks along +z, 90 along +x, 180 along -z, 270 along -x.
+
+# storey <number> <as in a storey line> room <corners, 0.25 inside the wall>
+storey 1 level 0.140 height 9.766 room -17.730 -18.170 17.730 -18.170 17.730 18.170 -17.730 18.170
+
+# opening <storey> <what it is part of> <as in import.settings>; shut: a shutter that is down, in the whole lines only where there is no other door
+opening 1 house_door doorway at -12.722 18.589 yaw 0 level 0.150 width 1.080 height 1.976
+opening 1 glass_lobby doorway at -4.307 18.619 yaw 0 level 0.150 width 1.680 height 2.146
+opening 1 house_door doorway at 4.108 18.589 yaw 0 level 0.150 width 1.080 height 1.976
+opening 1 house_door doorway at 12.523 18.589 yaw 0 level 0.150 width 1.080 height 1.976
+opening 1 house_door doorway at 18.149 -6.808 yaw 90 level 0.150 width 1.080 height 1.976
+opening 1 house_door doorway at 18.149 13.916 yaw 90 level 0.150 width 1.080 height 1.976
+opening 1 glass_lobby doorway at 18.179 0.100 yaw 90 level 0.150 width 1.680 height 2.146
+shut 1 roll_shutter doorway at -12.722 -18.579 yaw 180 level 0.150 width 4.295 height 2.246
+opening 1 glass_lobby doorway at -4.307 -18.619 yaw 180 level 0.150 width 1.680 height 2.146
+opening 1 house_door doorway at 12.523 -18.589 yaw 180 level 0.150 width 1.080 height 1.976
+opening 1 glass_lobby doorway at -18.179 0.100 yaw 270 level 0.150 width 1.680 height 2.146
+opening 1 house_door doorway at -18.149 -13.716 yaw 270 level 0.150 width 1.080 height 1.976
+opening 1 house_door doorway at -18.149 7.008 yaw 270 level 0.150 width 1.080 height 1.976
+opening 1 house_door doorway at -18.149 13.916 yaw 270 level 0.150 width 1.080 height 1.976
+opening 1 food_stall window at -18.139 -6.808 yaw 270 level 1.136 width 3.188 height 1.760
+
+# Whole lines for import.settings. One line for each building: a second one takes the place of the first.
+street pueblo_high_rise doorway at -12.722 18.589 yaw 0 level 0.150 width 1.080 height 1.976 doorway at -4.307 18.619 yaw 0 level 0.150 width 1.680 height 2.146 doorway at 4.108 18.589 yaw 0 level 0.150 width 1.080 height 1.976 doorway at 12.523 18.589 yaw 0 level 0.150 width 1.080 height 1.976 doorway at 18.149 -6.808 yaw 90 level 0.150 width 1.080 height 1.976 doorway at 18.149 13.916 yaw 90 level 0.150 width 1.080 height 1.976 doorway at 18.179 0.100 yaw 90 level 0.150 width 1.680 height 2.146 doorway at -4.307 -18.619 yaw 180 level 0.150 width 1.680 height 2.146 doorway at 12.523 -18.589 yaw 180 level 0.150 width 1.080 height 1.976 doorway at -18.179 0.100 yaw 270 level 0.150 width 1.680 height 2.146 doorway at -18.149 -13.716 yaw 270 level 0.150 width 1.080 height 1.976 doorway at -18.149 7.008 yaw 270 level 0.150 width 1.080 height 1.976 doorway at -18.149 13.916 yaw 270 level 0.150 width 1.080 height 1.976 window at -18.139 -6.808 yaw 270 level 1.136 width 3.188 height 1.760

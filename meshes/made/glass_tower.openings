@@ -1,0 +1,48 @@
+# Made by the workbench from glass_tower: where one can get into it and look in. The game does not read this file.
+# A building with rooms also needs collision = "mesh" in a patch of its prototype, or nobody gets through the door.
+# Metres from the middle of the building. yaw 0 looks along +z, 90 along +x, 180 along -z, 270 along -x.
+
+# storey <number> <as in a storey line> room <corners, 0.25 inside the wall>
+storey 1 level 0.140 height 4.212 room -11.748 -7.748 11.748 -7.748 11.748 7.748 -11.748 7.748
+storey 2 level 4.652 height 2.700 room -11.750 -7.750 11.750 -7.750 11.750 7.750 -11.750 7.750
+storey 3 level 7.652 height 2.700 room -11.750 -7.750 11.750 -7.750 11.750 7.750 -11.750 7.750
+storey 4 level 10.652 height 2.700 room -11.750 -7.750 11.750 -7.750 11.750 7.750 -11.750 7.750
+storey 5 level 13.652 height 2.700 room -11.750 -7.750 11.750 -7.750 11.750 7.750 -11.750 7.750
+storey 6 level 16.652 height 2.700 room -11.750 -7.750 11.750 -7.750 11.750 7.750 -11.750 7.750
+storey 7 level 19.652 height 2.700 room -11.750 -7.750 11.750 -7.750 11.750 7.750 -11.750 7.750
+storey 8 level 22.652 height 2.700 room -7.750 -6.750 11.750 -6.750 11.750 6.750 -7.750 6.750
+storey 9 level 25.652 height 2.700 room -7.750 -6.750 11.750 -6.750 11.750 6.750 -7.750 6.750
+storey 10 level 28.652 height 2.700 room -7.750 -6.750 11.750 -6.750 11.750 6.750 -7.750 6.750
+storey 11 level 31.652 height 2.700 room -7.750 -6.750 11.750 -6.750 11.750 6.750 -7.750 6.750
+storey 12 level 34.652 height 2.700 room -7.750 -6.750 11.750 -6.750 11.750 6.750 -7.750 6.750
+storey 13 level 37.652 height 2.700 room -7.750 -6.750 11.750 -6.750 11.750 6.750 -7.750 6.750
+
+# opening <storey> <what it is part of> <as in import.settings>; shut: a shutter that is down, in the whole lines only where there is no other door
+opening 1 house_door doorway at -10.000 8.071 yaw 0 level 0.150 width 1.080 height 1.972
+opening 1 house_door doorway at -2.000 8.071 yaw 0 level 0.150 width 1.080 height 1.972
+opening 1 house_door doorway at 2.000 8.071 yaw 0 level 0.150 width 1.080 height 1.972
+opening 1 house_door doorway at 6.000 8.071 yaw 0 level 0.150 width 1.080 height 1.972
+opening 1 house_door doorway at 10.000 8.071 yaw 0 level 0.150 width 1.080 height 1.972
+opening 1 house_door doorway at 12.071 -6.000 yaw 90 level 0.150 width 1.080 height 1.972
+opening 1 house_door doorway at 12.071 -2.000 yaw 90 level 0.150 width 1.080 height 1.972
+opening 1 house_door doorway at 12.071 2.000 yaw 90 level 0.150 width 1.080 height 1.972
+opening 1 house_door doorway at 12.071 6.000 yaw 90 level 0.150 width 1.080 height 1.972
+opening 1 house_door doorway at -10.000 -8.071 yaw 180 level 0.150 width 1.080 height 1.972
+opening 1 house_door doorway at -6.000 -8.071 yaw 180 level 0.150 width 1.080 height 1.972
+opening 1 house_door doorway at -2.000 -8.071 yaw 180 level 0.150 width 1.080 height 1.972
+opening 1 house_door doorway at 2.000 -8.071 yaw 180 level 0.150 width 1.080 height 1.972
+shut 1 roll_shutter doorway at 6.000 -8.060 yaw 180 level 0.150 width 2.980 height 2.242
+opening 1 house_door doorway at 10.000 -8.071 yaw 180 level 0.150 width 1.080 height 1.972
+opening 1 house_door doorway at -12.071 -6.000 yaw 270 level 0.150 width 1.080 height 1.972
+opening 1 house_door doorway at -12.071 6.000 yaw 270 level 0.150 width 1.080 height 1.972
+shut 1 roll_shutter doorway at -12.060 2.000 yaw 270 level 0.150 width 2.980 height 2.242
+opening 1 food_stall window at -6.000 8.060 yaw 0 level 1.132 width 3.380 height 1.760
+opening 1 food_stall window at -12.060 -2.000 yaw 270 level 1.132 width 3.380 height 1.760
+
+# between <lower storey> <upper storey> <as in import.settings, so that stairs can go through>
+between 1 2 hollow at 0.000 0.000 level 4.452 width 23.496 depth 15.496 height 0.200
+between 7 8 hollow at 2.000 0.000 level 22.452 width 19.500 depth 13.500 height 0.200
+
+# Whole lines for import.settings. One line for each building: a second one takes the place of the first.
+street glass_tower doorway at -10.000 8.071 yaw 0 level 0.150 width 1.080 height 1.972 doorway at -2.000 8.071 yaw 0 level 0.150 width 1.080 height 1.972 doorway at 2.000 8.071 yaw 0 level 0.150 width 1.080 height 1.972 doorway at 6.000 8.071 yaw 0 level 0.150 width 1.080 height 1.972 doorway at 10.000 8.071 yaw 0 level 0.150 width 1.080 height 1.972 doorway at 12.071 -6.000 yaw 90 level 0.150 width 1.080 height 1.972 doorway at 12.071 -2.000 yaw 90 level 0.150 width 1.080 height 1.972 doorway at 12.071 2.000 yaw 90 level 0.150 width 1.080 height 1.972 doorway at 12.071 6.000 yaw 90 level 0.150 width 1.080 height 1.972 doorway at -10.000 -8.071 yaw 180 level 0.150 width 1.080 height 1.972 doorway at -6.000 -8.071 yaw 180 level 0.150 width 1.080 height 1.972 doorway at -2.000 -8.071 yaw 180 level 0.150 width 1.080 height 1.972 doorway at 2.000 -8.071 yaw 180 level 0.150 width 1.080 height 1.972 doorway at 10.000 -8.071 yaw 180 level 0.150 width 1.080 height 1.972 doorway at -12.071 -6.000 yaw 270 level 0.150 width 1.080 height 1.972 doorway at -12.071 6.000 yaw 270 level 0.150 width 1.080 height 1.972 window at -6.000 8.060 yaw 0 level 1.132 width 3.380 height 1.760 window at -12.060 -2.000 yaw 270 level 1.132 width 3.380 height 1.760
+all glass_tower hollow at 2.000 0.000 level 22.452 width 19.500 depth 13.500 height 0.200 hollow at 0.000 0.000 level 4.452 width 23.496 depth 15.496 height 0.200 doorway at -10.000 8.071 yaw 0 level 0.150 width 1.080 height 1.972 doorway at -2.000 8.071 yaw 0 level 0.150 width 1.080 height 1.972 doorway at 2.000 8.071 yaw 0 level 0.150 width 1.080 height 1.972 doorway at 6.000 8.071 yaw 0 level 0.150 width 1.080 height 1.972 doorway at 10.000 8.071 yaw 0 level 0.150 width 1.080 height 1.972 doorway at 12.071 -6.000 yaw 90 level 0.150 width 1.080 height 1.972 doorway at 12.071 -2.000 yaw 90 level 0.150 width 1.080 height 1.972 doorway at 12.071 2.000 yaw 90 level 0.150 width 1.080 height 1.972 doorway at 12.071 6.000 yaw 90 level 0.150 width 1.080 height 1.972 doorway at -10.000 -8.071 yaw 180 level 0.150 width 1.080 height 1.972 doorway at -6.000 -8.071 yaw 180 level 0.150 width 1.080 height 1.972 doorway at -2.000 -8.071 yaw 180 level 0.150 width 1.080 height 1.972 doorway at 2.000 -8.071 yaw 180 level 0.150 width 1.080 height 1.972 doorway at 10.000 -8.071 yaw 180 level 0.150 width 1.080 height 1.972 doorway at -12.071 -6.000 yaw 270 level 0.150 width 1.080 height 1.972 doorway at -12.071 6.000 yaw 270 level 0.150 width 1.080 height 1.972 window at -6.000 8.060 yaw 0 level 1.132 width 3.380 height 1.760 window at -12.060 -2.000 yaw 270 level 1.132 width 3.380 height 1.760

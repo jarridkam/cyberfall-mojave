@@ -1,0 +1,11 @@
+# Made by the workbench from balcony_flats. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:balcony_flats prototype
+    name      = "Balcony Flats"
+    mesh      = "balcony_flats"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "box"

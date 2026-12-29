@@ -1,0 +1,11 @@
+# Made by the workbench from terracotta_house. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:terracotta_house prototype
+    name      = "Terracotta House"
+    mesh      = "terracotta_house"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "box"

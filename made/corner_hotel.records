@@ -1,0 +1,11 @@
+# Made by the workbench from corner_hotel. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:corner_hotel prototype
+    name      = "Corner Hotel"
+    mesh      = "corner_hotel"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "box"

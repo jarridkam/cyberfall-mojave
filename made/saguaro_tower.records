@@ -1,0 +1,11 @@
+# Made by the workbench from saguaro_tower. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:saguaro_tower prototype
+    name      = "Saguaro Tower"
+    mesh      = "saguaro_tower"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"

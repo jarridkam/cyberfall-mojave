@@ -1,0 +1,11 @@
+# Made by the workbench from yellow_cantina. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:yellow_cantina prototype
+    name      = "Yellow Cantina"
+    mesh      = "yellow_cantina"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "box"

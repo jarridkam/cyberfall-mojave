@@ -1,0 +1,84 @@
+# Made by the workbench from blue_motel: where one can get into it and look in. The game does not read this file.
+# A building with rooms also needs collision = "mesh" in a patch of its prototype, or nobody gets through the door.
+# Metres from the middle of the building. yaw 0 looks along +z, 90 along +x, 180 along -z, 270 along -x.
+
+# storey <number> <as in a storey line> room <corners, 0.25 inside the wall>
+storey 1 level 0.140 height 4.211 room -11.749 -5.749 11.749 -5.749 11.749 5.749 -11.749 5.749
+storey 2 level 4.651 height 2.700 room -11.750 -5.750 11.750 -5.750 11.750 5.750 -11.750 5.750
+storey 3 level 7.651 height 2.700 room -11.750 -5.750 11.750 -5.750 11.750 5.750 -11.750 5.750
+
+# opening <storey> <what it is part of> <as in import.settings>; shut: a shutter that is down, in the whole lines only where there is no other door
+opening 1 house_door doorway at -10.000 6.071 yaw 0 level 0.150 width 1.080 height 1.971
+opening 1 glass_shop doorway at -4.940 6.061 yaw 0 level 0.150 width 1.260 height 2.141
+opening 1 house_door doorway at -2.000 6.071 yaw 0 level 0.150 width 1.080 height 1.971
+opening 1 glass_shop doorway at 0.920 6.061 yaw 0 level 0.150 width 1.220 height 2.141
+shut 1 roll_shutter doorway at 10.000 6.060 yaw 0 level 0.150 width 2.980 height 2.241
+opening 1 glass_shop doorway at 12.061 -2.920 yaw 90 level 0.150 width 1.220 height 2.141
+opening 1 glass_shop doorway at 12.061 -1.170 yaw 90 level 0.150 width 1.040 height 2.141
+opening 1 glass_shop doorway at -8.920 -6.061 yaw 180 level 0.150 width 1.220 height 2.141
+opening 1 glass_shop doorway at -4.920 -6.061 yaw 180 level 0.150 width 1.220 height 2.141
+opening 1 glass_shop doorway at -0.920 -6.061 yaw 180 level 0.150 width 1.220 height 2.141
+opening 1 glass_shop doorway at 3.080 -6.061 yaw 180 level 0.150 width 1.220 height 2.141
+opening 1 glass_shop doorway at 7.080 -6.061 yaw 180 level 0.150 width 1.220 height 2.141
+opening 1 glass_shop doorway at 11.080 -6.061 yaw 180 level 0.150 width 1.220 height 2.141
+opening 1 glass_shop doorway at -12.061 -5.080 yaw 270 level 0.150 width 1.220 height 2.141
+opening 1 glass_shop doorway at -12.061 -1.080 yaw 270 level 0.150 width 1.220 height 2.141
+opening 1 glass_shop doorway at -12.061 2.920 yaw 270 level 0.150 width 1.220 height 2.141
+opening 1 glass_shop window at -6.640 6.061 yaw 0 level 0.511 width 2.100 height 2.580
+opening 1 glass_shop window at 2.620 6.061 yaw 0 level 0.431 width 2.140 height 2.600
+opening 1 food_stall window at 6.000 6.060 yaw 0 level 1.131 width 3.380 height 1.760
+opening 1 glass_shop window at 12.061 -4.620 yaw 90 level 0.431 width 2.140 height 2.600
+opening 1 glass_shop window at 12.061 0.530 yaw 90 level 0.531 width 2.320 height 2.210
+opening 1 food_stall window at 12.060 4.000 yaw 90 level 1.131 width 3.380 height 1.760
+opening 1 glass_shop window at -10.620 -6.061 yaw 180 level 0.431 width 2.140 height 2.600
+opening 1 glass_shop window at -6.620 -6.061 yaw 180 level 0.431 width 2.140 height 2.600
+opening 1 glass_shop window at -2.620 -6.061 yaw 180 level 0.431 width 2.140 height 2.600
+opening 1 glass_shop window at 1.380 -6.061 yaw 180 level 0.431 width 2.140 height 2.600
+opening 1 glass_shop window at 5.380 -6.061 yaw 180 level 0.431 width 2.140 height 2.600
+opening 1 glass_shop window at 9.380 -6.061 yaw 180 level 0.431 width 2.140 height 2.600
+opening 1 glass_shop window at -12.061 -3.380 yaw 270 level 0.431 width 2.140 height 2.600
+opening 1 glass_shop window at -12.061 0.620 yaw 270 level 0.431 width 2.140 height 2.600
+opening 1 glass_shop window at -12.061 4.620 yaw 270 level 0.431 width 2.140 height 2.600
+opening 2 balcony_bay window at -10.000 6.059 yaw 0 level 4.661 width 2.400 height 2.250
+opening 2 balcony_bay window at -6.000 6.059 yaw 0 level 4.661 width 2.400 height 2.250
+opening 2 balcony_bay window at -2.000 6.059 yaw 0 level 4.661 width 2.400 height 2.250
+opening 2 balcony_bay window at 2.000 6.059 yaw 0 level 4.661 width 2.400 height 2.250
+opening 2 balcony_bay window at 6.000 6.059 yaw 0 level 4.661 width 2.400 height 2.250
+opening 2 balcony_bay window at 10.000 6.059 yaw 0 level 4.661 width 2.400 height 2.250
+opening 2 balcony_bay window at 12.059 -4.000 yaw 90 level 4.661 width 2.400 height 2.250
+opening 2 balcony_bay window at 12.059 0.000 yaw 90 level 4.661 width 2.400 height 2.250
+opening 2 balcony_bay window at 12.059 4.000 yaw 90 level 4.661 width 2.400 height 2.250
+opening 2 balcony_bay window at -10.000 -6.059 yaw 180 level 4.661 width 2.400 height 2.250
+opening 2 balcony_bay window at -6.000 -6.059 yaw 180 level 4.661 width 2.400 height 2.250
+opening 2 balcony_bay window at -2.000 -6.059 yaw 180 level 4.661 width 2.220 height 2.250
+opening 2 balcony_bay window at 2.000 -6.059 yaw 180 level 4.661 width 1.740 height 2.250
+opening 2 balcony_bay window at 6.000 -6.059 yaw 180 level 4.661 width 2.400 height 2.250
+opening 2 balcony_bay window at 10.000 -6.059 yaw 180 level 4.661 width 2.400 height 2.250
+opening 2 balcony_bay window at -12.059 -4.000 yaw 270 level 4.661 width 2.400 height 2.250
+opening 2 balcony_bay window at -12.059 0.000 yaw 270 level 4.661 width 2.400 height 2.250
+opening 2 balcony_bay window at -12.059 4.000 yaw 270 level 4.661 width 2.400 height 2.250
+opening 3 balcony_bay window at -10.000 6.059 yaw 0 level 7.661 width 2.400 height 2.250
+opening 3 balcony_bay window at -6.000 6.059 yaw 0 level 7.661 width 2.400 height 2.250
+opening 3 balcony_bay window at -2.000 6.059 yaw 0 level 7.661 width 2.400 height 2.250
+opening 3 balcony_bay window at 2.000 6.059 yaw 0 level 7.661 width 2.400 height 2.250
+opening 3 balcony_bay window at 6.000 6.059 yaw 0 level 7.661 width 2.400 height 2.250
+opening 3 balcony_bay window at 10.000 6.059 yaw 0 level 7.661 width 2.400 height 2.250
+opening 3 balcony_bay window at 12.059 -4.000 yaw 90 level 7.661 width 2.400 height 2.250
+opening 3 balcony_bay window at 12.059 0.000 yaw 90 level 7.661 width 2.400 height 2.250
+opening 3 balcony_bay window at 12.059 4.000 yaw 90 level 7.661 width 2.400 height 2.250
+opening 3 balcony_bay window at -10.000 -6.059 yaw 180 level 7.661 width 2.400 height 2.250
+opening 3 balcony_bay window at -6.000 -6.059 yaw 180 level 7.661 width 2.400 height 2.250
+opening 3 balcony_bay window at -2.000 -6.059 yaw 180 level 7.661 width 2.400 height 2.250
+opening 3 balcony_bay window at 2.000 -6.059 yaw 180 level 7.661 width 2.400 height 2.250
+opening 3 balcony_bay window at 6.000 -6.059 yaw 180 level 7.661 width 2.400 height 2.250
+opening 3 balcony_bay window at 10.000 -6.059 yaw 180 level 7.661 width 1.840 height 2.250
+opening 3 balcony_bay window at -12.059 -4.000 yaw 270 level 7.661 width 2.400 height 2.250
+opening 3 balcony_bay window at -12.059 0.000 yaw 270 level 7.661 width 2.400 height 2.250
+opening 3 balcony_bay window at -12.059 4.000 yaw 270 level 7.661 width 2.510 height 2.250
+
+# between <lower storey> <upper storey> <as in import.settings, so that stairs can go through>
+between 1 2 hollow at 0.000 0.000 level 4.451 width 23.498 depth 11.498 height 0.200
+
+# Whole lines for import.settings. One line for each building: a second one takes the place of the first.
+street blue_motel doorway at -10.000 6.071 yaw 0 level 0.150 width 1.080 height 1.971 doorway at -4.940 6.061 yaw 0 level 0.150 width 1.260 height 2.141 doorway at -2.000 6.071 yaw 0 level 0.150 width 1.080 height 1.971 doorway at 0.920 6.061 yaw 0 level 0.150 width 1.220 height 2.141 doorway at 12.061 -2.920 yaw 90 level 0.150 width 1.220 height 2.141 doorway at 12.061 -1.170 yaw 90 level 0.150 width 1.040 height 2.141 doorway at -8.920 -6.061 yaw 180 level 0.150 width 1.220 height 2.141 doorway at -4.920 -6.061 yaw 180 level 0.150 width 1.220 height 2.141 doorway at -0.920 -6.061 yaw 180 level 0.150 width 1.220 height 2.141 doorway at 3.080 -6.061 yaw 180 level 0.150 width 1.220 height 2.141 doorway at 7.080 -6.061 yaw 180 level 0.150 width 1.220 height 2.141 doorway at 11.080 -6.061 yaw 180 level 0.150 width 1.220 height 2.141 doorway at -12.061 -5.080 yaw 270 level 0.150 width 1.220 height 2.141 doorway at -12.061 -1.080 yaw 270 level 0.150 width 1.220 height 2.141 doorway at -12.061 2.920 yaw 270 level 0.150 width 1.220 height 2.141 window at -6.640 6.061 yaw 0 level 0.511 width 2.100 height 2.580 window at 2.620 6.061 yaw 0 level 0.431 width 2.140 height 2.600 window at 6.000 6.060 yaw 0 level 1.131 width 3.380 height 1.760 window at 12.061 -4.620 yaw 90 level 0.431 width 2.140 height 2.600 window at 12.061 0.530 yaw 90 level 0.531 width 2.320 height 2.210 window at 12.060 4.000 yaw 90 level 1.131 width 3.380 height 1.760 window at -10.620 -6.061 yaw 180 level 0.431 width 2.140 height 2.600 window at -6.620 -6.061 yaw 180 level 0.431 width 2.140 height 2.600 window at -2.620 -6.061 yaw 180 level 0.431 width 2.140 height 2.600 window at 1.380 -6.061 yaw 180 level 0.431 width 2.140 height 2.600 window at 5.380 -6.061 yaw 180 level 0.431 width 2.140 height 2.600 window at 9.380 -6.061 yaw 180 level 0.431 width 2.140 height 2.600 window at -12.061 -3.380 yaw 270 level 0.431 width 2.140 height 2.600 window at -12.061 0.620 yaw 270 level 0.431 width 2.140 height 2.600 window at -12.061 4.620 yaw 270 level 0.431 width 2.140 height 2.600
+all blue_motel hollow at 0.000 0.000 level 4.451 width 23.498 depth 11.498 height 0.200 doorway at -10.000 6.071 yaw 0 level 0.150 width 1.080 height 1.971 doorway at -4.940 6.061 yaw 0 level 0.150 width 1.260 height 2.141 doorway at -2.000 6.071 yaw 0 level 0.150 width 1.080 height 1.971 doorway at 0.920 6.061 yaw 0 level 0.150 width 1.220 height 2.141 doorway at 12.061 -2.920 yaw 90 level 0.150 width 1.220 height 2.141 doorway at 12.061 -1.170 yaw 90 level 0.150 width 1.040 height 2.141 doorway at -8.920 -6.061 yaw 180 level 0.150 width 1.220 height 2.141 doorway at -4.920 -6.061 yaw 180 level 0.150 width 1.220 height 2.141 doorway at -0.920 -6.061 yaw 180 level 0.150 width 1.220 height 2.141 doorway at 3.080 -6.061 yaw 180 level 0.150 width 1.220 height 2.141 doorway at 7.080 -6.061 yaw 180 level 0.150 width 1.220 height 2.141 doorway at 11.080 -6.061 yaw 180 level 0.150 width 1.220 height 2.141 doorway at -12.061 -5.080 yaw 270 level 0.150 width 1.220 height 2.141 doorway at -12.061 -1.080 yaw 270 level 0.150 width 1.220 height 2.141 doorway at -12.061 2.920 yaw 270 level 0.150 width 1.220 height 2.141 window at -6.640 6.061 yaw 0 level 0.511 width 2.100 height 2.580 window at 2.620 6.061 yaw 0 level 0.431 width 2.140 height 2.600 window at 6.000 6.060 yaw 0 level 1.131 width 3.380 height 1.760 window at 12.061 -4.620 yaw 90 level 0.431 width 2.140 height 2.600 window at 12.061 0.530 yaw 90 level 0.531 width 2.320 height 2.210 window at 12.060 4.000 yaw 90 level 1.131 width 3.380 height 1.760 window at -10.620 -6.061 yaw 180 level 0.431 width 2.140 height 2.600 window at -6.620 -6.061 yaw 180 level 0.431 width 2.140 height 2.600 window at -2.620 -6.061 yaw 180 level 0.431 width 2.140 height 2.600 window at 1.380 -6.061 yaw 180 level 0.431 width 2.140 height 2.600 window at 5.380 -6.061 yaw 180 level 0.431 width 2.140 height 2.600 window at 9.380 -6.061 yaw 180 level 0.431 width 2.140 height 2.600 window at -12.061 -3.380 yaw 270 level 0.431 width 2.140 height 2.600 window at -12.061 0.620 yaw 270 level 0.431 width 2.140 height 2.600 window at -12.061 4.620 yaw 270 level 0.431 width 2.140 height 2.600 window at -10.000 6.059 yaw 0 level 4.661 width 2.400 height 2.250 window at -6.000 6.059 yaw 0 level 4.661 width 2.400 height 2.250 window at -2.000 6.059 yaw 0 level 4.661 width 2.400 height 2.250 window at 2.000 6.059 yaw 0 level 4.661 width 2.400 height 2.250 window at 6.000 6.059 yaw 0 level 4.661 width 2.400 height 2.250 window at 10.000 6.059 yaw 0 level 4.661 width 2.400 height 2.250 window at 12.059 -4.000 yaw 90 level 4.661 width 2.400 height 2.250 window at 12.059 0.000 yaw 90 level 4.661 width 2.400 height 2.250 window at 12.059 4.000 yaw 90 level 4.661 width 2.400 height 2.250 window at -10.000 -6.059 yaw 180 level 4.661 width 2.400 height 2.250 window at -6.000 -6.059 yaw 180 level 4.661 width 2.400 height 2.250 window at -2.000 -6.059 yaw 180 level 4.661 width 2.220 height 2.250 window at 2.000 -6.059 yaw 180 level 4.661 width 1.740 height 2.250 window at 6.000 -6.059 yaw 180 level 4.661 width 2.400 height 2.250 window at 10.000 -6.059 yaw 180 level 4.661 width 2.400 height 2.250 window at -12.059 -4.000 yaw 270 level 4.661 width 2.400 height 2.250 window at -12.059 0.000 yaw 270 level 4.661 width 2.400 height 2.250 window at -12.059 4.000 yaw 270 level 4.661 width 2.400 height 2.250 window at -10.000 6.059 yaw 0 level 7.661 width 2.400 height 2.250 window at -6.000 6.059 yaw 0 level 7.661 width 2.400 height 2.250 window at -2.000 6.059 yaw 0 level 7.661 width 2.400 height 2.250 window at 2.000 6.059 yaw 0 level 7.661 width 2.400 height 2.250 window at 6.000 6.059 yaw 0 level 7.661 width 2.400 height 2.250 window at 10.000 6.059 yaw 0 level 7.661 width 2.400 height 2.250 window at 12.059 -4.000 yaw 90 level 7.661 width 2.400 height 2.250 window at 12.059 0.000 yaw 90 level 7.661 width 2.400 height 2.250 window at 12.059 4.000 yaw 90 level 7.661 width 2.400 height 2.250 window at -10.000 -6.059 yaw 180 level 7.661 width 2.400 height 2.250 window at -6.000 -6.059 yaw 180 level 7.661 width 2.400 height 2.250 window at -2.000 -6.059 yaw 180 level 7.661 width 2.400 height 2.250 window at 2.000 -6.059 yaw 180 level 7.661 width 2.400 height 2.250 window at 6.000 -6.059 yaw 180 level 7.661 width 2.400 height 2.250 window at 10.000 -6.059 yaw 180 level 7.661 width 1.840 height 2.250 window at -12.059 -4.000 yaw 270 level 7.661 width 2.400 height 2.250 window at -12.059 0.000 yaw 270 level 7.661 width 2.400 height 2.250 window at -12.059 4.000 yaw 270 level 7.661 width 2.510 height 2.250

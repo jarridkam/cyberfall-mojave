@@ -1,0 +1,17 @@
+# Made by the workbench from terracotta_megablock: where one can get into it and look in. The game does not read this file.
+# A building with rooms also needs collision = "mesh" in a patch of its prototype, or nobody gets through the door.
+# Metres from the middle of the building. yaw 0 looks along +z, 90 along +x, 180 along -z, 270 along -x.
+
+# storey <number> <as in a storey line> room <corners, 0.25 inside the wall>
+storey 1 level 0.140 height 8.360 room -21.120 -14.640 21.120 -14.640 21.120 14.640 -21.120 14.640
+
+# opening <storey> <what it is part of> <as in import.settings>; shut: a shutter that is down, in the whole lines only where there is no other door
+opening 1 glass_lobby doorway at -0.100 15.089 yaw 0 level 0.150 width 1.950 height 2.140
+opening 1 glass_lobby doorway at 21.569 0.100 yaw 90 level 0.150 width 1.950 height 2.140
+opening 1 glass_shop doorway at -10.967 -15.049 yaw 180 level 0.150 width 1.050 height 2.140
+opening 1 glass_lobby doorway at -0.100 -15.089 yaw 180 level 0.150 width 1.950 height 2.140
+opening 1 glass_lobby doorway at -21.569 0.100 yaw 270 level 0.150 width 1.950 height 2.140
+opening 1 glass_shop window at -7.933 -15.049 yaw 180 level 0.610 width 4.978 height 2.290
+
+# Whole lines for import.settings. One line for each building: a second one takes the place of the first.
+street terracotta_megablock doorway at -0.100 15.089 yaw 0 level 0.150 width 1.950 height 2.140 doorway at 21.569 0.100 yaw 90 level 0.150 width 1.950 height 2.140 doorway at -10.967 -15.049 yaw 180 level 0.150 width 1.050 height 2.140 doorway at -0.100 -15.089 yaw 180 level 0.150 width 1.950 height 2.140 doorway at -21.569 0.100 yaw 270 level 0.150 width 1.950 height 2.140 window at -7.933 -15.049 yaw 180 level 0.610 width 4.978 height 2.290

@@ -1,0 +1,33 @@
+# Made by the workbench from cactus_works. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:cactus_works prototype
+    name      = "Cactus Works"
+    mesh      = "cactus_works"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"
+
+    emitter smoke
+        offset_x      = 0.85
+        offset_y      = 4.7176
+        offset_z      = 0.85
+        look          = "smoke"
+        count         = 40
+        life          = 5
+        velocity_y    = 0.7
+        scatter       = 0.08
+        lift          = 0.3
+        drag          = 0.5
+        turbulence    = 0.12
+        wind          = 0.4
+        size_from     = 0.06
+        size_to       = 0.7
+        red           = 0.2
+        green         = 0.19
+        blue          = 0.18
+        alpha         = 0.25
+        spread        = 0.04

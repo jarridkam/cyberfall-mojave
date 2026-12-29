@@ -18,40 +18,40 @@ os.makedirs(probe,exist_ok=True); stands={}; surface={}
 script=lambda wanted:open(f'{probe}/standing.as','w',newline='\n').write('''int  frames = 0;
 bool clears = true;
 
-float surface(float x, float z, float ground)
+float Surface(float x, float z, float ground)
 {
-    return 2.2 - world::free_distance(vector3(x, ground + 2.2, z), vector3(0, -1, 0), 6);
+    return 2.2 - World::FreeDistance(Vector3(x, ground + 2.2, z), Vector3(0, -1, 0), 6);
 }
 
-void look(int index, float x, float z, float above)
+void Look(int index, float x, float z, float above)
 {
-    float   ground = world::ground_below(vector3(x, 60, z));
-    vector3 place  = vector3(x, ground + above, z);
+    float   ground = World::GroundBelow(Vector3(x, 60, z));
+    Vector3 place  = Vector3(x, ground + above, z);
     if (!clears)
     {
-        log::print("SURFACE " + index + " " + surface(x, z, ground) + " " + surface(x + 0.2, z, ground) + " " + surface(x - 0.2, z, ground) + " " + surface(x, z + 0.2, ground) + " " + surface(x, z - 0.2, ground));
+        Log::Print("SURFACE " + index + " " + Surface(x, z, ground) + " " + Surface(x + 0.2, z, ground) + " " + Surface(x - 0.2, z, ground) + " " + Surface(x, z + 0.2, ground) + " " + Surface(x, z - 0.2, ground));
         return;
     }
     for (int count = 0; count < 5; ++count)
     {
-        object thing = world::nearest(place, 0.5);
+        Object thing = World::Nearest(place, 0.5);
         if (!thing.exists) { return; }
-        vector3 stands = thing.position;
-        if (math::absolute(stands.x - x) < 0.02 && math::absolute(stands.z - z) < 0.02) { log::print("STANDS " + index + " " + (stands.y - ground)); }
-        thing.remove();
+        Vector3 stands = thing.position;
+        if (Math::Absolute(stands.x - x) < 0.02 && Math::Absolute(stands.z - z) < 0.02) { Log::Print("STANDS " + index + " " + (stands.y - ground)); }
+        thing.Remove();
     }
 }
 
-void all()
+void All()
 {
-'''+'\n'.join(f'    look({k}, {t[3]}, {t[4]}, {t[5]});' for k,t in enumerate(things) if k in wanted)+'''
+'''+'\n'.join(f'    Look({k}, {t[3]}, {t[4]}, {t[5]});' for k,t in enumerate(things) if k in wanted)+'''
 }
 
-void on_update(float seconds)
+void OnUpdate(float seconds)
 {
     ++frames;
-    if (frames == 50) { all(); }
-    if (frames == 70) { clears = false; all(); }
+    if (frames == 50) { All(); }
+    if (frames == 70) { clears = false; All(); }
 }
 ''')
 try:

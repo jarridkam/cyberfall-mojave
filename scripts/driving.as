@@ -4,41 +4,41 @@ const float hint_seconds = 6;
 
 float driven_for = 0;
 
-void DrawHint(float place, content::action action, string words)
+void DrawHint(float place, Content::Action action, string words)
 {
-    string line = (ui::key(action) + " " + words).upper;
-    ui::shadowed(ui::width * 0.98 - ui::text_width(line), place, line, ui::faded(pink_pale, math::clamped(hint_seconds - driven_for, 0, 1)));
+    string line = (Ui::Key(action) + " " + words).upper;
+    Ui::Shadowed(Ui::width * 0.98 - Ui::TextWidth(line), place, line, Ui::Faded(pink_pale, Math::Clamped(hint_seconds - driven_for, 0, 1)));
 }
 
 string SpeedShown()
 {
-    return "" + int(math::absolute(player::vehicle_speed) * (content::vehicle_rules("base:vehicles").miles ? 2.237 : 3.6) + 0.5);
+    return "" + int(Math::Absolute(Player::vehicle_speed) * (Content::VehicleRules("base:vehicles").miles ? 2.237 : 3.6) + 0.5);
 }
 
-void on_update(float seconds)
+void OnUpdate(float seconds)
 {
-    if (!player::vehicle.exists)
+    if (!Player::vehicle.exists)
     {
         driven_for = 0;
         return;
     }
-    if (input::is_paused || input::menu_open || dialogue::is_active || player.is_down)
+    if (Input::is_paused || Input::menu_open || Dialogue::is_active || player.is_down)
     {
         return;
     }
     driven_for += seconds;
-    string unit_shown = content::vehicle_rules("base:vehicles").miles ? " MPH" : " KM/H";
-    ui::font = "cyberfall:font_page";
-    float edge = ui::width * 0.98 - ui::text_width(unit_shown);
-    ui::shadowed(edge, ui::height * 0.965 - ui::line_height, unit_shown, pink_pale);
+    string unit_shown = Content::VehicleRules("base:vehicles").miles ? " MPH" : " KM/H";
+    Ui::font = "cyberfall:font_page";
+    float edge = Ui::width * 0.98 - Ui::TextWidth(unit_shown);
+    Ui::Shadowed(edge, Ui::height * 0.965 - Ui::line_height, unit_shown, pink_pale);
     if (driven_for < hint_seconds)
     {
-        DrawHint(ui::height * 0.965 - ui::height * 0.075 - ui::line_height * 6.0, "base:toggle_camera", "View");
-        DrawHint(ui::height * 0.965 - ui::height * 0.075 - ui::line_height * 4.8, "base:switch_lights", "Lights");
-        DrawHint(ui::height * 0.965 - ui::height * 0.075 - ui::line_height * 3.6, "base:horn", "Horn");
-        DrawHint(ui::height * 0.965 - ui::height * 0.075 - ui::line_height * 2.4, "base:hand_brake", "Hand brake");
-        DrawHint(ui::height * 0.965 - ui::height * 0.075 - ui::line_height * 1.2, "base:leave_vehicle", "Get out");
+        DrawHint(Ui::height * 0.965 - Ui::height * 0.075 - Ui::line_height * 6.0, "base:toggle_camera", "View");
+        DrawHint(Ui::height * 0.965 - Ui::height * 0.075 - Ui::line_height * 4.8, "base:switch_lights", "Lights");
+        DrawHint(Ui::height * 0.965 - Ui::height * 0.075 - Ui::line_height * 3.6, "base:horn", "Horn");
+        DrawHint(Ui::height * 0.965 - Ui::height * 0.075 - Ui::line_height * 2.4, "base:hand_brake", "Hand brake");
+        DrawHint(Ui::height * 0.965 - Ui::height * 0.075 - Ui::line_height * 1.2, "base:leave_vehicle", "Get out");
     }
-    ui::font = "cyberfall:font_menu";
-    Glowing(edge - ui::text_width(SpeedShown()), ui::height * 0.968 - ui::line_height, SpeedShown(), cactus);
+    Ui::font = "cyberfall:font_menu";
+    Glowing(edge - Ui::TextWidth(SpeedShown()), Ui::height * 0.968 - Ui::line_height, SpeedShown(), cactus);
 }

@@ -11,9 +11,9 @@ const uint settings = 3;
 const uint leave    = 4;
 const uint entries  = 5;
 
-object            last_target;
-content::location announced;
-content::location named_last;
+Object            last_target;
+Content::Location announced;
+Content::Location named_last;
 float             announced_for = 0;
 float             since_named   = 0;
 bool              is_discovery  = false;
@@ -28,55 +28,55 @@ uint  answer         = 1;
 float last_x         = 0;
 float last_y         = 0;
 
-void on_start()
+void OnStart()
 {
-    ui::shows_notices = true;
+    Ui::shows_notices = true;
 }
 
-void on_items_moved(object from, object to, content::prototype prototype, int64 count)
+void OnItemsMoved(Object from, Object to, Content::Prototype prototype, int64 count)
 {
-    if (to == player && !input::menu_open)
+    if (to == player && !Input::menu_open)
     {
-        ui::notify("+" + count + " " + prototype.name);
+        Ui::Notify("+" + count + " " + prototype.name);
     }
 }
 
-void on_aimed(object target)
+void OnAimed(Object target)
 {
     last_target = target;
 }
 
-void on_quest_changed(content::quest quest, quest::progress progress)
+void OnQuestChanged(Content::Quest quest, Quest::Progress progress)
 {
-    ui::notify((progress == quest::progress::active ? "Quest started: " : progress == quest::progress::succeeded ? "Quest completed: " : "Quest failed: ") + quest::title(quest));
+    Ui::Notify((progress == Quest::Progress::active ? "Quest started: " : progress == Quest::Progress::succeeded ? "Quest completed: " : "Quest failed: ") + Quest::Title(quest));
 }
 
-void on_objective_changed(content::objective objective, quest::progress progress)
+void OnObjectiveChanged(Content::Objective objective, Quest::Progress progress)
 {
-    if (progress != quest::progress::unstarted && quest::words(objective) != "")
+    if (progress != Quest::Progress::unstarted && Quest::Words(objective) != "")
     {
-        ui::notify((progress == quest::progress::active ? "New objective: " : progress == quest::progress::succeeded ? "Done: " : "Failed: ") + quest::words(objective));
+        Ui::Notify((progress == Quest::Progress::active ? "New objective: " : progress == Quest::Progress::succeeded ? "Done: " : "Failed: ") + Quest::Words(objective));
     }
 }
 
-void on_standing_changed(content::faction faction, int64 change, int64 standing)
+void OnStandingChanged(Content::Faction faction, int64 change, int64 standing)
 {
-    if (!faction.hidden && faction.name != "" && faction::grade(standing) != faction::grade(standing - change))
+    if (!faction.hidden && faction.name != "" && Faction::Grade(standing) != Faction::Grade(standing - change))
     {
-        ui::notify(faction.name + ": " + faction::grade(standing));
+        Ui::Notify(faction.name + ": " + Faction::Grade(standing));
     }
 }
 
-void on_bounty_changed(content::faction faction, int64 change, int64 bounty)
+void OnBountyChanged(Content::Faction faction, int64 change, int64 bounty)
 {
-    ui::notify(bounty == 0 ? faction.name + ": nothing against you any more" : (change > 0 ? "Wanted by " : "Still wanted by ") + faction.name + ": " + bounty + " " + trade::money.name);
+    Ui::Notify(bounty == 0 ? faction.name + ": nothing against you any more" : (change > 0 ? "Wanted by " : "Still wanted by ") + faction.name + ": " + bounty + " " + Trade::money.name);
 }
 
-void Announce(content::location location, bool discovery)
+void Announce(Content::Location location, bool discovery)
 {
     if (is_discovery && announced.exists && announced != location && announced_for < 1)
     {
-        ui::notify("You discovered: " + announced.name);
+        Ui::Notify("You discovered: " + announced.name);
     }
     announced     = location;
     announced_for = 0;
@@ -85,16 +85,16 @@ void Announce(content::location location, bool discovery)
     since_named   = 0;
 }
 
-void on_location_discovered(content::location location)
+void OnLocationDiscovered(Content::Location location)
 {
     if (location.name != "")
     {
         Announce(location, true);
-        sound::play("sound:discovered");
+        Sound::Play("sound:discovered");
     }
 }
 
-void on_location_entered(content::location location)
+void OnLocationEntered(Content::Location location)
 {
     if (location.name != "" && location.kind.exists && location.kind.every_visit && !(announced.exists && is_discovery) && (location != named_last || since_named > quiet_after))
     {
@@ -104,101 +104,101 @@ void on_location_entered(content::location location)
 
 void DrawAnnouncement()
 {
-    float  shown  = math::minimum(math::minimum(announced_for / 0.6, (announcement - announced_for) / 1.2), 1);
+    float  shown  = Math::Minimum(Math::Minimum(announced_for / 0.6, (announcement - announced_for) / 1.2), 1);
     float  u      = Unit();
-    float  middle = ui::width * 0.5;
-    float  top    = ui::height * 0.2;
-    ui::font = "cyberfall:font_name";
+    float  middle = Ui::width * 0.5;
+    float  top    = Ui::height * 0.2;
+    Ui::font = "cyberfall:font_name";
     string words = announced.name.upper;
-    float  half  = ui::text_width(words) * 0.5 + u * 30;
-    float  line  = top + ui::line_height + u * 6;
-    ui::rounded(middle - half, top - u * 16, half * 2, ui::line_height + u * 32, 40, 40, ui::faded(0x00000068, shown));
-    GlowingCentered(middle, top, words, ui::faded(pink, shown));
-    ui::rectangle(middle - half * shown, line, half * shown - u * 10, 1.5, ui::faded(purple, shown * 0.8));
-    ui::rectangle(middle + u * 10,       line, half * shown - u * 10, 1.5, ui::faded(purple, shown * 0.8));
-    ui::picture("sunset_seal", middle - u * 7, line - u * 7, u * 14, u * 14, ui::faded(0xffffffff, shown));
+    float  half  = Ui::TextWidth(words) * 0.5 + u * 30;
+    float  line  = top + Ui::line_height + u * 6;
+    Ui::Rounded(middle - half, top - u * 16, half * 2, Ui::line_height + u * 32, 40, 40, Ui::Faded(0x00000068, shown));
+    GlowingCentered(middle, top, words, Ui::Faded(pink, shown));
+    Ui::Rectangle(middle - half * shown, line, half * shown - u * 10, 1.5, Ui::Faded(purple, shown * 0.8));
+    Ui::Rectangle(middle + u * 10,       line, half * shown - u * 10, 1.5, Ui::Faded(purple, shown * 0.8));
+    Ui::Picture("sunset_seal", middle - u * 7, line - u * 7, u * 14, u * 14, Ui::Faded(0xffffffff, shown));
     if (is_discovery)
     {
-        ui::font = "cyberfall:font_page";
-        GlowingCentered(middle, top - ui::line_height - u * 1.5, "YOU DISCOVERED", ui::faded(cactus, shown));
+        Ui::font = "cyberfall:font_page";
+        GlowingCentered(middle, top - Ui::line_height - u * 1.5, "YOU DISCOVERED", Ui::Faded(cactus, shown));
     }
 }
 
 void Bold(float y, string words, uint colour)
 {
-    ui::text(ui::width * 0.5 - ui::text_width(words) * 0.5 + 2, y + 2, words, ui::faded(0x000000ff, float(colour & 255) / 255 * 0.8));
-    ui::text(ui::width * 0.5 - ui::text_width(words) * 0.5, y, words, colour);
+    Ui::Text(Ui::width * 0.5 - Ui::TextWidth(words) * 0.5 + 2, y + 2, words, Ui::Faded(0x000000ff, float(colour & 255) / 255 * 0.8));
+    Ui::Text(Ui::width * 0.5 - Ui::TextWidth(words) * 0.5, y, words, colour);
 }
 
 void DrawPrompt()
 {
-    if (!player.hands.drawn && !player::vehicle.exists)
+    if (!player.hands.drawn && !Player::vehicle.exists)
     {
-        ui::rectangle(ui::width * 0.5 - 1, ui::height * 0.5 - 1, 3, 3, 0xffffffc0);
+        Ui::Rectangle(Ui::width * 0.5 - 1, Ui::height * 0.5 - 1, 3, 3, 0xffffffc0);
     }
     if (!last_target.exists)
     {
         return;
     }
-    float y = ui::height * 0.74;
-    ui::font = "cyberfall:font_mid";
+    float y = Ui::height * 0.74;
+    Ui::font = "cyberfall:font_mid";
     Bold(y, last_target.name.upper, last_target.is_private ? pink : aqua);
-    for (uint index = 0; index < offer::count; index++)
+    for (uint index = 0; index < Offer::count; index++)
     {
-        y += ui::line_height * 1.15;
-        Bold(y, (ui::key(offer::action(index)) + " " + offer::text(index)).upper, last_target.is_private ? pink : aqua);
+        y += Ui::line_height * 1.15;
+        Bold(y, (Ui::Key(Offer::Action(index)) + " " + Offer::Text(index)).upper, last_target.is_private ? pink : aqua);
     }
-    if (player::is_watched)
+    if (Player::is_watched)
     {
-        Bold(y + ui::line_height * 1.15, "SOMEBODY IS WATCHING", pink_text_dim);
+        Bold(y + Ui::line_height * 1.15, "SOMEBODY IS WATCHING", pink_text_dim);
     }
 }
 
 uint ColourOf(string words)
 {
-    return words.contains("failed") || words.contains("Failed") || words.contains("Wanted") || words.contains("broke") || words.contains("Needs") ? pink : words.starts_with("+") || words.contains("ompleted") || words.starts_with("Done") || words.contains("is now") ? green : aqua;
+    return words.Contains("failed") || words.Contains("Failed") || words.Contains("Wanted") || words.Contains("broke") || words.Contains("Needs") ? pink : words.StartsWith("+") || words.Contains("ompleted") || words.StartsWith("Done") || words.Contains("is now") ? green : aqua;
 }
 
 void DrawNotices()
 {
-    ui::font = "cyberfall:font_page";
-    float height = ui::line_height * 1.3;
-    float y      = ui::height * 0.7 - height * ui::notice_count;
-    for (uint index = 0; index < ui::notice_count; index++)
+    Ui::font = "cyberfall:font_page";
+    float height = Ui::line_height * 1.3;
+    float y      = Ui::height * 0.7 - height * Ui::notice_count;
+    for (uint index = 0; index < Ui::notice_count; index++)
     {
-        Bold(y, ui::notice(index).upper, ui::faded(ColourOf(ui::notice(index)), float(math::clamped(ui::notice_seconds(index) / 0.5, 0, 1))));
+        Bold(y, Ui::Notice(index).upper, Ui::Faded(ColourOf(Ui::Notice(index)), float(Math::Clamped(Ui::NoticeSeconds(index) / 0.5, 0, 1))));
         y += height;
     }
 }
 
 string EntryName(uint index)
 {
-    return index == resume ? "CONTINUE" : index == save ? "SAVE" : index == load ? "LOAD" : index == settings ? "SETTINGS" : game::from_editor ? "BACK TO EDITOR" : "QUIT";
+    return index == resume ? "CONTINUE" : index == save ? "SAVE" : index == load ? "LOAD" : index == settings ? "SETTINGS" : Game::from_editor ? "BACK TO EDITOR" : "QUIT";
 }
 
 bool IsPossible(uint index)
 {
-    return index != load || game::has_save;
+    return index != load || Game::has_save;
 }
 
 uint RowTotal()
 {
-    return page == "" ? setting::page_count : setting::count(page);
+    return page == "" ? Setting::page_count : Setting::Count(page);
 }
 
 string RowName(uint index)
 {
-    return page == "" ? setting::page(index).upper : setting::at(page, index).name.upper;
+    return page == "" ? Setting::Page(index).upper : Setting::At(page, index).name.upper;
 }
 
 void ChangeRow(uint index, int way)
 {
     if (page != "")
     {
-        setting::step(setting::at(page, index), way);
+        Setting::Step(Setting::At(page, index), way);
         return;
     }
-    page   = setting::page(index);
+    page   = Setting::Page(index);
     chosen = 0;
 }
 
@@ -208,20 +208,20 @@ void ChooseEntry(uint index)
     {
         return;
     }
-    sound::play("sound:confirm");
+    Sound::Play("sound:confirm");
     entry = index;
     if (index == resume)
     {
-        game::resume();
+        Game::Resume();
     }
     else if (index == save)
     {
-        game::save();
+        Game::Save();
     }
     else if (index == load)
     {
-        game::load_last();
-        game::resume();
+        Game::LoadLast();
+        Game::Resume();
     }
     else if (index == settings)
     {
@@ -229,9 +229,9 @@ void ChooseEntry(uint index)
         page           = "";
         chosen         = 0;
     }
-    else if (game::from_editor)
+    else if (Game::from_editor)
     {
-        game::quit();
+        Game::Quit();
     }
     else
     {
@@ -245,7 +245,7 @@ void AnswerLeaving(uint index)
     asks_to_leave = false;
     if (index == 0)
     {
-        game::quit();
+        Game::Quit();
     }
 }
 
@@ -273,29 +273,29 @@ void GoBack()
         asks_to_leave  = false;
         return;
     }
-    game::resume();
+    Game::Resume();
 }
 
 float ListLeft()
 {
-    return ui::width * 0.075;
+    return Ui::width * 0.075;
 }
 
 float ListTop()
 {
-    return ui::height * 0.43;
+    return Ui::height * 0.43;
 }
 
 float ListStep()
 {
-    ui::font = "cyberfall:font_menu";
-    return ui::line_height * 1.45;
+    Ui::font = "cyberfall:font_menu";
+    return Ui::line_height * 1.45;
 }
 
 int PointedRow()
 {
-    float row = (input::pointer_y - ListTop()) / ListStep() - (asks_to_leave ? 1.4 : 0);
-    return input::pointer_x < ListLeft() || input::pointer_x > ListLeft() + ui::width * 0.52 || row < 0 ? -1 : int(math::floor(row));
+    float row = (Input::pointer_y - ListTop()) / ListStep() - (asks_to_leave ? 1.4 : 0);
+    return Input::pointer_x < ListLeft() || Input::pointer_x > ListLeft() + Ui::width * 0.52 || row < 0 ? -1 : int(Math::Floor(row));
 }
 
 void Click()
@@ -312,8 +312,8 @@ void Click()
     else if (shows_settings && row < int(RowTotal()))
     {
         chosen = uint(row);
-        ChangeRow(chosen, input::pointer_x < ListLeft() + ui::width * 0.35 ? -1 : 1);
-        sound::play("sound:tick");
+        ChangeRow(chosen, Input::pointer_x < ListLeft() + Ui::width * 0.35 ? -1 : 1);
+        Sound::Play("sound:tick");
     }
     else if (shows_settings && row == int(RowTotal()))
     {
@@ -325,7 +325,7 @@ void Click()
     }
 }
 
-void on_pause_action(content::action action)
+void OnPauseAction(Content::Action action)
 {
     bool down     = action == "base:menu_down";
     bool sideways = action == "base:menu_left" || action == "base:menu_right";
@@ -352,7 +352,7 @@ void on_pause_action(content::action action)
     else if (shows_settings && (down || action == "base:menu_up"))
     {
         chosen = (chosen + (down ? 1 : RowTotal())) % (RowTotal() + 1);
-        sound::play("sound:tick");
+        Sound::Play("sound:tick");
     }
     else if (shows_settings && chosen == RowTotal() && action == "base:menu_select")
     {
@@ -361,12 +361,12 @@ void on_pause_action(content::action action)
     else if (shows_settings && chosen < RowTotal() && (sideways && page != "" || action == "base:menu_select"))
     {
         ChangeRow(chosen, action == "base:menu_left" ? -1 : 1);
-        sound::play("sound:tick");
+        Sound::Play("sound:tick");
     }
     else if (!shows_settings && (down || action == "base:menu_up"))
     {
         entry = NextEntry(entry, down);
-        sound::play("sound:tick");
+        Sound::Play("sound:tick");
     }
     else if (!shows_settings && action == "base:menu_select")
     {
@@ -378,27 +378,27 @@ void DrawTitle(float x, float y)
 {
     float  u     = Unit();
     string words = "C Y B E R F A L L";
-    ui::font = "cyberfall:font_title";
-    float  width  = ui::text_width(words);
+    Ui::font = "cyberfall:font_title";
+    float  width  = Ui::TextWidth(words);
     float  middle = x + width * 0.5;
-    float  line   = y + ui::line_height + u * 6;
-    uint   colour = ui::faded(pink, clock - math::floor(clock / 7) * 7 < 0.12 ? 0.55 : 1);
+    float  line   = y + Ui::line_height + u * 6;
+    uint   colour = Ui::Faded(pink, clock - Math::Floor(clock / 7) * 7 < 0.12 ? 0.55 : 1);
     for (int side = -1; side <= 1; side += 2)
     {
-        ui::text(x + side * u * 1.1, y, words, ui::faded(colour, 0.12));
-        ui::text(x, y + side * u * 1.1, words, ui::faded(colour, 0.12));
-        ui::text(x + side * u * 2.2, y, words, ui::faded(colour, 0.06));
-        ui::text(x, y + side * u * 2.2, words, ui::faded(colour, 0.06));
-        ui::line(middle + side * u * 18, line,           middle + side * width * 0.5, line,           1.5, ui::faded(purple, 0.8));
-        ui::line(middle + side * u * 21, line + u * 2.5, middle + side * width * 0.5, line + u * 2.5, 1,   ui::faded(purple, 0.3));
+        Ui::Text(x + side * u * 1.1, y, words, Ui::Faded(colour, 0.12));
+        Ui::Text(x, y + side * u * 1.1, words, Ui::Faded(colour, 0.12));
+        Ui::Text(x + side * u * 2.2, y, words, Ui::Faded(colour, 0.06));
+        Ui::Text(x, y + side * u * 2.2, words, Ui::Faded(colour, 0.06));
+        Ui::Line(middle + side * u * 18, line,           middle + side * width * 0.5, line,           1.5, Ui::Faded(purple, 0.8));
+        Ui::Line(middle + side * u * 21, line + u * 2.5, middle + side * width * 0.5, line + u * 2.5, 1,   Ui::Faded(purple, 0.3));
         float end = middle + side * width * 0.5;
-        ui::line(end - u * 2, line, end, line - u * 2, 1.5, purple);
-        ui::line(end, line - u * 2, end + u * 2, line, 1.5, purple);
-        ui::line(end + u * 2, line, end, line + u * 2, 1.5, purple);
-        ui::line(end, line + u * 2, end - u * 2, line, 1.5, purple);
+        Ui::Line(end - u * 2, line, end, line - u * 2, 1.5, purple);
+        Ui::Line(end, line - u * 2, end + u * 2, line, 1.5, purple);
+        Ui::Line(end + u * 2, line, end, line + u * 2, 1.5, purple);
+        Ui::Line(end, line + u * 2, end - u * 2, line, 1.5, purple);
     }
-    ui::text(x, y, words, colour);
-    ui::picture("sunset_seal", middle - u * 13, line - u * 13, u * 26, u * 26);
+    Ui::Text(x, y, words, colour);
+    Ui::Picture("sunset_seal", middle - u * 13, line - u * 13, u * 26, u * 26);
 }
 
 void DrawEntry(float y, string words, string beside, bool possible, bool live)
@@ -406,23 +406,23 @@ void DrawEntry(float y, string words, string beside, bool possible, bool live)
     float u    = Unit();
     float x    = ListLeft();
     float step = ListStep();
-    float text = y + (step - ui::line_height) * 0.5;
+    float text = y + (step - Ui::line_height) * 0.5;
     if (live)
     {
-        ui::rectangle(x + u * 13, y + step * 0.12, ui::width * 0.3, step * 0.76, 0x14330f59);
-        ui::rectangle(x + u * 13, y + step * 0.12, 2, step * 0.76, cactus);
+        Ui::Rectangle(x + u * 13, y + step * 0.12, Ui::width * 0.3, step * 0.76, 0x14330f59);
+        Ui::Rectangle(x + u * 13, y + step * 0.12, 2, step * 0.76, cactus);
         Chevrons(x, y + step * 0.3, u * 10, step * 0.4, true);
         Glowing(x + u * 16, text, words, cactus);
     }
     else
     {
-        ui::text(x + u * 16, text, words, possible ? pink_pale : ui::faded(purple_dim, 0.7));
+        Ui::Text(x + u * 16, text, words, possible ? pink_pale : Ui::Faded(purple_dim, 0.7));
     }
     if (beside != "")
     {
-        float after = x + u * 22 + ui::text_width(words);
-        ui::font = "cyberfall:font_small";
-        ui::text(after, y + (step - ui::line_height) * 0.5, beside, ui::faded(purple_dim, 0.8));
+        float after = x + u * 22 + Ui::TextWidth(words);
+        Ui::font = "cyberfall:font_small";
+        Ui::Text(after, y + (step - Ui::line_height) * 0.5, beside, Ui::Faded(purple_dim, 0.8));
     }
 }
 
@@ -433,53 +433,53 @@ void DrawSetting(uint index, float y, bool live)
     {
         return;
     }
-    content::setting shown = setting::at(page, index);
+    Content::Setting shown = Setting::At(page, index);
     float u      = Unit();
     float step   = ListStep();
-    float x      = ListLeft() + ui::width * 0.3;
-    float width  = ui::width * 0.24;
+    float x      = ListLeft() + Ui::width * 0.3;
+    float width  = Ui::width * 0.24;
     float middle = y + step * 0.5;
     float tall   = step * 0.18;
-    uint  lights = uint(math::round(setting::share(shown) * 12));
+    uint  lights = uint(Math::Round(Setting::Share(shown) * 12));
     uint  arrow  = live ? pink : pink_text_dim;
     float piece  = width * 0.6 / 12;
-    ui::line(x + u * 4, middle - tall, x, middle, 2, arrow);
-    ui::line(x, middle, x + u * 4, middle + tall, 2, arrow);
-    ui::line(x + width - u * 4, middle - tall, x + width, middle, 2, arrow);
-    ui::line(x + width, middle, x + width - u * 4, middle + tall, 2, arrow);
+    Ui::Line(x + u * 4, middle - tall, x, middle, 2, arrow);
+    Ui::Line(x, middle, x + u * 4, middle + tall, 2, arrow);
+    Ui::Line(x + width - u * 4, middle - tall, x + width, middle, 2, arrow);
+    Ui::Line(x + width, middle, x + width - u * 4, middle + tall, 2, arrow);
     for (uint light = 0; light < 12 && shown.on == ""; light++)
     {
-        ui::rectangle(x + u * 9 + light * piece, middle - tall, piece - u * 1.2, tall * 2, light < lights ? ui::faded(Neon(light / 11.0), live ? 1 : 0.7) : ui::faded(purple_dim, 0.05));
+        Ui::Rectangle(x + u * 9 + light * piece, middle - tall, piece - u * 1.2, tall * 2, light < lights ? Ui::Faded(Neon(light / 11.0), live ? 1 : 0.7) : Ui::Faded(purple_dim, 0.05));
     }
-    ui::font = "cyberfall:font_page";
-    TextRight(x + width - u * 9, middle - ui::line_height * 0.5, setting::shown(shown).upper, live ? pink_pale : pink_text_dim);
+    Ui::font = "cyberfall:font_page";
+    TextRight(x + width - u * 9, middle - Ui::line_height * 0.5, Setting::Shown(shown).upper, live ? pink_pale : pink_text_dim);
 }
 
 void DrawSmallHeading(string words)
 {
-    ui::font = "cyberfall:font_page";
-    Glowing(ListLeft(), ListTop() - ui::line_height * 1.6, words, purple);
+    Ui::font = "cyberfall:font_page";
+    Glowing(ListLeft(), ListTop() - Ui::line_height * 1.6, words, purple);
 }
 
 void DrawPause()
 {
-    float  bar  = ui::height * 0.075;
+    float  bar  = Ui::height * 0.075;
     float  step = ListStep();
     float  top  = ListTop();
     string help = shows_settings ? KeysOf("base:menu_up", "base:menu_down") + " SELECT   " + KeysOf("base:menu_left", "base:menu_right") + " CHANGE   " + KeysOf("base:menu_back") + " BACK"
                                  : KeysOf("base:menu_up", "base:menu_down") + " SELECT   " + KeysOf("base:menu_select") + " CONFIRM   " + KeysOf("base:menu_back") + (asks_to_leave ? " BACK" : " CONTINUE");
     Veil(0.35);
-    ui::picture("edge_shade", 0, 0, ui::width, ui::height);
+    Ui::Picture("edge_shade", 0, 0, Ui::width, Ui::height);
     for (uint slice = 0; slice < 32; slice++)
     {
-        ui::rectangle(slice * ui::width * 0.62 / 32, 0, ui::width * 0.62 / 32, ui::height, ui::faded(0x08040aff, 0.82 * (1 - slice * slice / 1024.0)));
+        Ui::Rectangle(slice * Ui::width * 0.62 / 32, 0, Ui::width * 0.62 / 32, Ui::height, Ui::Faded(0x08040aff, 0.82 * (1 - slice * slice / 1024.0)));
     }
-    ui::tiled("scan_lines", 0, 0, ui::width, ui::height, scan_size);
-    ui::rectangle(0, 0, ui::width, bar, 0x000000ff);
-    ui::rectangle(0, ui::height - bar, ui::width, bar, 0x000000ff);
-    ui::rectangle(0, bar, ui::width, 1, ui::faded(purple, 0.35));
-    ui::rectangle(0, ui::height - bar - 1, ui::width, 1, ui::faded(purple, 0.35));
-    DrawTitle(ListLeft(), ui::height * 0.17);
+    Ui::Tiled("scan_lines", 0, 0, Ui::width, Ui::height, scan_size);
+    Ui::Rectangle(0, 0, Ui::width, bar, 0x000000ff);
+    Ui::Rectangle(0, Ui::height - bar, Ui::width, bar, 0x000000ff);
+    Ui::Rectangle(0, bar, Ui::width, 1, Ui::Faded(purple, 0.35));
+    Ui::Rectangle(0, Ui::height - bar - 1, Ui::width, 1, Ui::Faded(purple, 0.35));
+    DrawTitle(ListLeft(), Ui::height * 0.17);
     if (shows_settings)
     {
         DrawSmallHeading(page == "" ? "SETTINGS" : page.upper);
@@ -492,8 +492,8 @@ void DrawPause()
     else if (asks_to_leave)
     {
         DrawSmallHeading("QUIT");
-        ui::font = "cyberfall:font_menu";
-        ui::text(ListLeft() + Unit() * 16, top, "LEAVE THE DESERT?", pink_pale);
+        Ui::font = "cyberfall:font_menu";
+        Ui::Text(ListLeft() + Unit() * 16, top, "LEAVE THE DESERT?", pink_pale);
         DrawEntry(top + step * 1.4, "YES", "", true, answer == 0);
         DrawEntry(top + step * 2.4, "NO", "", true, answer == 1);
     }
@@ -501,22 +501,22 @@ void DrawPause()
     {
         for (uint index = 0; index < entries; index++)
         {
-            DrawEntry(top + index * step, EntryName(index), index == load && !game::has_save ? "NO SAVES" : "", IsPossible(index), index == entry);
+            DrawEntry(top + index * step, EntryName(index), index == load && !Game::has_save ? "NO SAVES" : "", IsPossible(index), index == entry);
         }
     }
-    ui::font = "cyberfall:font_page";
-    ui::text(ListLeft(), ui::height - bar * 0.5 - ui::line_height * 0.5, world::scene.name.upper + "   DAY " + (world::day + 1), purple_dim);
-    TextRight(ui::width - ListLeft(), ui::height - bar * 0.5 - ui::line_height * 0.5, help, pink_text_dim);
+    Ui::font = "cyberfall:font_page";
+    Ui::Text(ListLeft(), Ui::height - bar * 0.5 - Ui::line_height * 0.5, World::scene.name.upper + "   DAY " + (World::day + 1), purple_dim);
+    TextRight(Ui::width - ListLeft(), Ui::height - bar * 0.5 - Ui::line_height * 0.5, help, pink_text_dim);
 }
 
 void FollowPointer()
 {
-    if (input::pointer_x == last_x && input::pointer_y == last_y)
+    if (Input::pointer_x == last_x && Input::pointer_y == last_y)
     {
         return;
     }
-    last_x = input::pointer_x;
-    last_y = input::pointer_y;
+    last_x = Input::pointer_x;
+    last_y = Input::pointer_y;
     int row = PointedRow();
     if (row < 0)
     {
@@ -536,18 +536,18 @@ void FollowPointer()
     }
 }
 
-void on_update(float seconds)
+void OnUpdate(float seconds)
 {
     clock += seconds;
-    if (input::is_paused && !was_paused)
+    if (Input::is_paused && !was_paused)
     {
         shows_settings = false;
         asks_to_leave  = false;
         entry          = resume;
-        last_x         = input::pointer_x;
-        last_y         = input::pointer_y;
+        last_x         = Input::pointer_x;
+        last_y         = Input::pointer_y;
     }
-    was_paused = input::is_paused;
+    was_paused = Input::is_paused;
     if (was_paused)
     {
         FollowPointer();
@@ -561,14 +561,14 @@ void on_update(float seconds)
         announced_for += seconds;
         if (announced_for >= announcement)
         {
-            announced = content::location();
+            announced = Content::Location();
         }
-        else if (!input::menu_open && !dialogue::is_active && !player.is_down)
+        else if (!Input::menu_open && !Dialogue::is_active && !player.is_down)
         {
             DrawAnnouncement();
         }
     }
-    if (!player.is_down && !input::menu_open && !dialogue::is_active)
+    if (!player.is_down && !Input::menu_open && !Dialogue::is_active)
     {
         DrawPrompt();
     }

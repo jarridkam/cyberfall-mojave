@@ -63,14 +63,14 @@ uint GearIndex(uint row)
     return 0;
 }
 
-bool IsKnown(content::faction faction)
+bool IsKnown(Content::Faction faction)
 {
     return !faction.hidden && faction.name != "";
 }
 
-content::faction KnownFaction(uint row)
+Content::Faction KnownFaction(uint row)
 {
-    foreach (auto faction : content::every_faction)
+    foreach (auto faction : Content::every_faction)
     {
         if (IsKnown(faction))
         {
@@ -81,13 +81,13 @@ content::faction KnownFaction(uint row)
             row--;
         }
     }
-    return content::faction();
+    return Content::Faction();
 }
 
 uint FactionCount()
 {
     uint count = 0;
-    foreach (auto faction : content::every_faction)
+    foreach (auto faction : Content::every_faction)
     {
         count += IsKnown(faction) ? 1 : 0;
     }
@@ -96,11 +96,11 @@ uint FactionCount()
 
 uint RowCount()
 {
-    return page == status    ? attribute::count + skill::count
-         : page == perks     ? perk::count
+    return page == status    ? Attribute::count + Skill::count
+         : page == perks     ? Perk::count
          : page == items     ? player.items.size
          : page == equipment ? GearCount()
-         : page == quests    ? quest::known_count
+         : page == quests    ? Quest::known_count
          :                     FactionCount();
 }
 
@@ -139,7 +139,7 @@ void Pick(uint row)
 
 void SettlePick()
 {
-    Pick(RowCount() == 0 ? 0 : uint(math::minimum(Picked(), RowCount() - 1)));
+    Pick(RowCount() == 0 ? 0 : uint(Math::Minimum(Picked(), RowCount() - 1)));
 }
 
 void GoTo(uint wanted)
@@ -148,13 +148,13 @@ void GoTo(uint wanted)
     {
         if (ShowsPockets(wanted))
         {
-            input::menu_open = false;
-            inventory::open();
+            Input::menu_open = false;
+            Inventory::Open();
         }
         else
         {
-            inventory::close();
-            input::menu_open = true;
+            Inventory::Close();
+            Input::menu_open = true;
         }
     }
     shown_for = !is_open || wanted != page ? 0 : shown_for;
@@ -166,17 +166,17 @@ void GoTo(uint wanted)
 
 void CloseMenu()
 {
-    inventory::close();
-    input::menu_open = false;
+    Inventory::Close();
+    Input::menu_open = false;
     is_open          = false;
 }
 
 void OpenQuests()
 {
     GoTo(quests);
-    for (uint index = 0; index < quest::known_count; index++)
+    for (uint index = 0; index < Quest::known_count; index++)
     {
-        quest_at = quest::known(index) == quest::followed ? index : quest_at;
+        quest_at = Quest::Known(index) == Quest::followed ? index : quest_at;
     }
 }
 
@@ -186,45 +186,45 @@ void Act()
     {
         return;
     }
-    if (page == status && stat_at < attribute::count)
+    if (page == status && stat_at < Attribute::count)
     {
-        attribute::spend(attribute::listed(stat_at));
+        Attribute::Spend(Attribute::Listed(stat_at));
     }
     else if (page == status)
     {
-        skill::spend(skill::listed(stat_at - attribute::count));
+        Skill::Spend(Skill::Listed(stat_at - Attribute::count));
     }
     else if (page == perks)
     {
-        content::perk wanted = perk::listed(perk_at);
-        if (!perk::has(wanted) && !perk::take(wanted))
+        Content::Perk wanted = Perk::Listed(perk_at);
+        if (!Perk::Has(wanted) && !Perk::Take(wanted))
         {
-            ui::notify(perk::meets(wanted) ? "No perk to choose yet" : "Needs " + perk::needs(wanted));
+            Ui::Notify(Perk::Meets(wanted) ? "No perk to choose yet" : "Needs " + Perk::Needs(wanted));
         }
     }
     else if (page == items)
     {
-        inventory::use(item_at);
+        Inventory::Use(item_at);
     }
     else if (page == equipment)
     {
-        inventory::use(GearIndex(gear_at));
+        Inventory::Use(GearIndex(gear_at));
     }
     else if (page == quests)
     {
-        content::quest wanted = quest::known(quest_at);
-        if (wanted == quest::followed)
+        Content::Quest wanted = Quest::Known(quest_at);
+        if (wanted == Quest::followed)
         {
-            quest::follow_nothing();
+            Quest::FollowNothing();
         }
-        else if (quest::progress_of(wanted) == quest::progress::active)
+        else if (Quest::ProgressOf(wanted) == Quest::Progress::active)
         {
-            quest::follow(wanted);
+            Quest::Follow(wanted);
         }
     }
 }
 
-void HandlePockets(content::action action)
+void HandlePockets(Content::Action action)
 {
     uint index = page == items ? item_at : GearIndex(gear_at);
     if (RowCount() == 0)
@@ -233,32 +233,32 @@ void HandlePockets(content::action action)
     }
     if (action == "base:menu_action")
     {
-        inventory::drop(index);
+        Inventory::Drop(index);
     }
     else if (action == "base:menu_action_five")
     {
-        inventory::mend(index);
+        Inventory::Mend(index);
     }
     for (uint slot = 0; slot <= 9; slot++)
     {
         if (action == "base:quickslot" + slot)
         {
-            inventory::put_on_belt(index, slot);
+            Inventory::PutOnBelt(index, slot);
         }
     }
 }
 
-void on_action_pressed(content::action action)
+void OnActionPressed(Content::Action action)
 {
     if (!is_open)
     {
-        if (input::menu_open || dialogue::is_active || player.is_down)
+        if (Input::menu_open || Dialogue::is_active || player.is_down)
         {
             return;
         }
         if (action == "base:character_sheet")
         {
-            GoTo(perk::picks > 0 && player::points == 0 && perk::count > 0 ? perks : page);
+            GoTo(Perk::picks > 0 && Player::points == 0 && Perk::count > 0 ? perks : page);
         }
         else if (action == "base:journal")
         {
@@ -276,19 +276,19 @@ void on_action_pressed(content::action action)
     }
     else if (action == "base:inventory" && !ShowsPockets(page))
     {
-        input::menu_open = false;
+        Input::menu_open = false;
         page             = items;
         shown_for        = 0;
     }
     else if (action == "base:menu_left" || action == "base:menu_right")
     {
         GoTo((page + (action == "base:menu_right" ? 1 : pages - 1)) % pages);
-        sound::play("sound:tick");
+        Sound::Play("sound:tick");
     }
     else if ((action == "base:menu_up" || action == "base:menu_down") && RowCount() != 0)
     {
         Pick((Picked() + (action == "base:menu_down" ? 1 : RowCount() - 1)) % RowCount());
-        sound::play("sound:tick");
+        Sound::Play("sound:tick");
     }
     else if (action == "base:menu_select")
     {
@@ -305,33 +305,33 @@ void DrawTabs(float x, float y, float width, float height)
     float cell = width / pages;
     float u    = Unit();
     uint  goes = page;
-    ui::font = "cyberfall:font_mid";
+    Ui::font = "cyberfall:font_mid";
     for (uint index = 0; index < pages; index++)
     {
         float middle  = x + (index + 0.5) * cell;
-        float words   = y + (height - ui::line_height) * 0.5;
-        bool  pointed = input::is_over(x + index * cell, y, cell, height);
-        goes = input::is_clicked(x + index * cell, y, cell, height) ? index : goes;
+        float words   = y + (height - Ui::line_height) * 0.5;
+        bool  pointed = Input::IsOver(x + index * cell, y, cell, height);
+        goes = Input::IsClicked(x + index * cell, y, cell, height) ? index : goes;
         if (index != page)
         {
-            ui::text(middle - ui::text_width(PageName(index)) * 0.5, words, PageName(index), pointed ? pink_pale : pink_text_dim);
+            Ui::Text(middle - Ui::TextWidth(PageName(index)) * 0.5, words, PageName(index), pointed ? pink_pale : pink_text_dim);
             continue;
         }
         GlowingCentered(middle, words, PageName(index), cactus);
         for (int side = -1; side <= 1; side += 2)
         {
-            float edge = middle + side * (ui::text_width(PageName(index)) * 0.5 + u * 7);
-            ui::line(edge, y + height * 0.18, edge, y + height * 0.82, 1.5, cactus);
-            ui::line(edge, y + height * 0.18, edge - side * u * 2.5, y + height * 0.18, 1.5, cactus);
-            ui::line(edge, y + height * 0.82, edge - side * u * 2.5, y + height * 0.82, 1.5, cactus);
+            float edge = middle + side * (Ui::TextWidth(PageName(index)) * 0.5 + u * 7);
+            Ui::Line(edge, y + height * 0.18, edge, y + height * 0.82, 1.5, cactus);
+            Ui::Line(edge, y + height * 0.18, edge - side * u * 2.5, y + height * 0.18, 1.5, cactus);
+            Ui::Line(edge, y + height * 0.82, edge - side * u * 2.5, y + height * 0.82, 1.5, cactus);
         }
     }
-    ui::rectangle(x, y + height + u * 2, width, 1, ui::faded(pink_text, 0.4));
-    ui::rectangle(x, y + height + u * 4, width, 1, ui::faded(pink_text, 0.12));
+    Ui::Rectangle(x, y + height + u * 2, width, 1, Ui::Faded(pink_text, 0.4));
+    Ui::Rectangle(x, y + height + u * 4, width, 1, Ui::Faded(pink_text, 0.12));
     if (goes != page)
     {
         GoTo(goes);
-        sound::play("sound:tick");
+        Sound::Play("sound:tick");
     }
 }
 
@@ -340,16 +340,16 @@ void DrawFooter(float x, float y, float width, float height)
     float  u     = Unit();
     float  bar   = width * 0.22;
     double most  = player.health.most + player.health.bonus;
-    double left  = math::maximum(most - player.health.lost, 0.0);
-    ui::font = "cyberfall:font_page";
-    float words = y + (height - ui::line_height) * 0.5;
-    ui::rectangle(x, y - u * 3, width, 1, ui::faded(pink_text, 0.4));
-    ui::text(x, words, "HP", pink_pale);
+    double left  = Math::Maximum(most - player.health.lost, 0.0);
+    Ui::font = "cyberfall:font_page";
+    float words = y + (height - Ui::line_height) * 0.5;
+    Ui::Rectangle(x, y - u * 3, width, 1, Ui::Faded(pink_text, 0.4));
+    Ui::Text(x, words, "HP", pink_pale);
     NeonBar(x + u * 14, y + height * 0.5 - u * 1.5, bar, u * 3, left / most);
-    ui::text(x + u * 19 + bar, words, math::round(left) + "/" + math::round(most), cactus);
-    ui::text(x + bar + u * 62, words, "LVL " + player::level, pink_pale);
-    NeonBar(x + bar + u * 94, y + height * 0.5 - u * 1.5, bar * 0.7, u * 3, player::level_progress);
-    ui::text(x + bar * 1.7 + u * 104, words, trade::coins(player) + " " + trade::money.name.upper, pink_text_dim);
+    Ui::Text(x + u * 19 + bar, words, Math::Round(left) + "/" + Math::Round(most), cactus);
+    Ui::Text(x + bar + u * 62, words, "LVL " + Player::level, pink_pale);
+    NeonBar(x + bar + u * 94, y + height * 0.5 - u * 1.5, bar * 0.7, u * 3, Player::level_progress);
+    Ui::Text(x + bar * 1.7 + u * 104, words, Trade::Coins(player) + " " + Trade::money.name.upper, pink_text_dim);
     for (uint index = 0; index < 3; index++)
     {
         Lamp(x + width - u * (8 + (2 - index) * 9), y + height * 0.5 - u * 2, u * 4, u * 4);
@@ -358,12 +358,12 @@ void DrawFooter(float x, float y, float width, float height)
 
 string StatName(uint index)
 {
-    return index < attribute::count ? attribute::listed(index).name : skill::listed(index - attribute::count).name;
+    return index < Attribute::count ? Attribute::Listed(index).name : Skill::Listed(index - Attribute::count).name;
 }
 
 int64 StatValue(uint index)
 {
-    return index < attribute::count ? attribute::value(attribute::listed(index)) : skill::value(skill::listed(index - attribute::count));
+    return index < Attribute::count ? Attribute::Value(Attribute::Listed(index)) : Skill::Value(Skill::Listed(index - Attribute::count));
 }
 
 void DrawStats(float x, float y, float width, string title, uint from, uint until)
@@ -381,43 +381,43 @@ void DrawStats(float x, float y, float width, string title, uint from, uint unti
 
 string ToSpend()
 {
-    return "LEVEL " + player::level
-         + (player::points > 0 ? "   -   " + player::points + (player::points == 1 ? " POINT" : " POINTS") + " TO SPEND" : "")
-         + (perk::picks > 0 && perk::count > 0 ? "   -   " + perk::picks + (perk::picks == 1 ? " PERK" : " PERKS") + " TO CHOOSE" : "");
+    return "LEVEL " + Player::level
+         + (Player::points > 0 ? "   -   " + Player::points + (Player::points == 1 ? " POINT" : " POINTS") + " TO SPEND" : "")
+         + (Perk::picks > 0 && Perk::count > 0 ? "   -   " + Perk::picks + (Perk::picks == 1 ? " PERK" : " PERKS") + " TO CHOOSE" : "");
 }
 
 void DrawStatus(float x, float y, float width, float height)
 {
     float u      = Unit();
     float column = (width - u * 28) / 3;
-    uint  half   = attribute::count + (skill::count + 1) / 2;
-    ui::font = "cyberfall:font_big";
+    uint  half   = Attribute::count + (Skill::count + 1) / 2;
+    Ui::font = "cyberfall:font_big";
     Glowing(x, y, player.name.upper, cactus);
-    ui::picture("sunset_seal", x + width - ui::line_height * 1.2, y, ui::line_height * 1.2, ui::line_height * 1.2);
-    float top = y + ui::line_height * 1.1;
-    ui::font = "cyberfall:font_page";
-    ui::text(x, top, ToSpend(), purple_dim);
-    top += ui::line_height * 1.8;
-    DrawStats(x,                         top, column, "Attributes", 0,                attribute::count);
-    DrawStats(x + column + u * 14,       top, column, "Skills",     attribute::count, half);
-    DrawStats(x + (column + u * 14) * 2, top, column, " ",          half,             attribute::count + skill::count);
+    Ui::Picture("sunset_seal", x + width - Ui::line_height * 1.2, y, Ui::line_height * 1.2, Ui::line_height * 1.2);
+    float top = y + Ui::line_height * 1.1;
+    Ui::font = "cyberfall:font_page";
+    Ui::Text(x, top, ToSpend(), purple_dim);
+    top += Ui::line_height * 1.8;
+    DrawStats(x,                         top, column, "Attributes", 0,                Attribute::count);
+    DrawStats(x + column + u * 14,       top, column, "Skills",     Attribute::count, half);
+    DrawStats(x + (column + u * 14) * 2, top, column, " ",          half,             Attribute::count + Skill::count);
     if (RowCount() == 0)
     {
         return;
     }
-    bool   is_skill = stat_at >= attribute::count;
-    float  detail   = y + height - ui::line_height * 4;
-    ui::rectangle(x, detail, width, 1, ui::faded(pink_text, 0.3));
+    bool   is_skill = stat_at >= Attribute::count;
+    float  detail   = y + height - Ui::line_height * 4;
+    Ui::Rectangle(x, detail, width, 1, Ui::Faded(pink_text, 0.3));
     detail += u * 4;
-    ui::font = "cyberfall:font_mid";
+    Ui::font = "cyberfall:font_mid";
     Glowing(x, detail, StatName(stat_at).upper, cactus);
-    NeonBar(x + width * 0.3, detail + ui::line_height * 0.5 - u * 1.5, width * 0.55, u * 3, StatValue(stat_at) / 100.0);
+    NeonBar(x + width * 0.3, detail + Ui::line_height * 0.5 - u * 1.5, width * 0.55, u * 3, StatValue(stat_at) / 100.0);
     TextRight(x + width, detail, "" + StatValue(stat_at), cactus);
-    detail += ui::line_height * 1.2;
-    detail = Note(x, detail, width, is_skill ? skill::listed(stat_at - attribute::count).about + " " + math::floor(skill::progress(skill::listed(stat_at - attribute::count)) * 100) + "% of the way to the next point." : attribute::listed(stat_at).about);
-    if (player::points > 0)
+    detail += Ui::line_height * 1.2;
+    detail = Note(x, detail, width, is_skill ? Skill::Listed(stat_at - Attribute::count).about + " " + Math::Floor(Skill::Progress(Skill::Listed(stat_at - Attribute::count)) * 100) + "% of the way to the next point." : Attribute::Listed(stat_at).about);
+    if (Player::points > 0)
     {
-        ui::help(x, detail + u * 2, KeysOf("base:menu_select") + " SPEND A POINT", pink_text, cactus);
+        Ui::Help(x, detail + u * 2, KeysOf("base:menu_select") + " SPEND A POINT", pink_text, cactus);
     }
 }
 
@@ -426,35 +426,35 @@ void DrawPerks(float x, float y, float width, float height)
     float u      = Unit();
     float column = (width - u * 14) * 0.5;
     float other  = x + column + u * 14;
-    float top    = Heading(x, y, column, perk::picks > 0 ? "Perks   " + perk::picks + " to choose" : "Perks");
+    float top    = Heading(x, y, column, Perk::picks > 0 ? "Perks   " + Perk::picks + " to choose" : "Perks");
     uint  fits   = FittingRows(y + height - top);
-    uint  first  = FirstRow(top_row, perk_at, perk::count, fits);
+    uint  first  = FirstRow(top_row, perk_at, Perk::count, fits);
     top_row = first;
-    if (perk::count == 0)
+    if (Perk::count == 0)
     {
         Note(x, top, column, "None yet.");
         return;
     }
-    for (uint index = first; index < perk::count && index < first + fits; index++)
+    for (uint index = first; index < Perk::count && index < first + fits; index++)
     {
-        content::perk shown = perk::listed(index);
-        if (ListRow(x, top, column, shown.name.upper, perk::has(shown) ? "YOURS" : "", index == perk_at, perk::has(shown) ? cactus : perk::meets(shown) ? pink_pale : pink_text_dim))
+        Content::Perk shown = Perk::Listed(index);
+        if (ListRow(x, top, column, shown.name.upper, Perk::Has(shown) ? "YOURS" : "", index == perk_at, Perk::Has(shown) ? cactus : Perk::Meets(shown) ? pink_pale : pink_text_dim))
         {
             perk_at = index;
         }
         top += RowHeight();
     }
-    content::perk shown = perk::listed(perk_at);
+    Content::Perk shown = Perk::Listed(perk_at);
     top = Heading(other, y, column, shown.name);
-    top = Stat(other, top, column, "Needs", perk::needs(shown) == "" ? "Nothing" : perk::needs(shown), perk::meets(shown) ? cactus : pink);
+    top = Stat(other, top, column, "Needs", Perk::Needs(shown) == "" ? "Nothing" : Perk::Needs(shown), Perk::Meets(shown) ? cactus : pink);
     top = Note(other, top + u * 4, column, shown.about) + u * 8;
-    if (perk::has(shown) || perk::can_take(shown))
+    if (Perk::Has(shown) || Perk::CanTake(shown))
     {
-        ui::help(other, top, perk::has(shown) ? "THIS ONE IS YOURS" : KeysOf("base:menu_select") + " CHOOSE THIS ONE", perk::has(shown) ? cactus : pink_text, cactus);
+        Ui::Help(other, top, Perk::Has(shown) ? "THIS ONE IS YOURS" : KeysOf("base:menu_select") + " CHOOSE THIS ONE", Perk::Has(shown) ? cactus : pink_text, cactus);
     }
 }
 
-string BeltMark(content::prototype kind)
+string BeltMark(Content::Prototype kind)
 {
     for (uint slot = 0; slot <= 9; slot++)
     {
@@ -466,15 +466,15 @@ string BeltMark(content::prototype kind)
     return "";
 }
 
-string KindOf(content::prototype kind)
+string KindOf(Content::Prototype kind)
 {
-    return kind.weapon.exists ? "Weapon" : kind.garment.exists ? "Clothing" : kind.remedy.exists ? "Medical" : kind == trade::money ? "Money" : "Goods";
+    return kind.weapon.exists ? "Weapon" : kind.garment.exists ? "Clothing" : kind.remedy.exists ? "Medical" : kind == Trade::money ? "Money" : "Goods";
 }
 
 double WeightOfAll()
 {
     double sum = 0;
-    foreach (item_stack stack : player.items)
+    foreach (ItemStack stack : player.items)
     {
         sum += stack.prototype.item.weight * stack.count;
     }
@@ -483,20 +483,20 @@ double WeightOfAll()
 
 string Percent(double share)
 {
-    return "" + math::round(share * 100) + "%";
+    return "" + Math::Round(share * 100) + "%";
 }
 
 float DrawItem(float x, float y, float width, uint index)
 {
-    item_stack         stack = player.items[index];
-    content::prototype kind  = stack.prototype;
+    ItemStack          stack = player.items[index];
+    Content::Prototype kind  = stack.prototype;
     y = Heading(x, y, width, kind.name);
     y = Stat(x, y, width, "Type", KindOf(kind));
-    y = Stat(x, y, width, "Value", "" + kind.item.value + " " + trade::money.name);
-    y = Stat(x, y, width, "Weight", text::fixed(kind.item.weight, 1) + " kg");
+    y = Stat(x, y, width, "Value", "" + kind.item.value + " " + Trade::money.name);
+    y = Stat(x, y, width, "Weight", Text::Fixed(kind.item.weight, 1) + " kg");
     if (kind.remedy.exists)
     {
-        y = Stat(x, y, width, "Restores", math::round(kind.remedy.heals) + " HP");
+        y = Stat(x, y, width, "Restores", Math::Round(kind.remedy.heals) + " HP");
     }
     if (stack.stolen)
     {
@@ -504,36 +504,36 @@ float DrawItem(float x, float y, float width, uint index)
     }
     if (kind.weapon.exists)
     {
-        content::handling handling = kind.weapon.handling;
+        Content::Handling handling = kind.weapon.handling;
         int64             loaded   = handling.magazine - (stack.thing.exists ? stack.thing.weapon.spent : 0);
-        y = Stat(x, y, width, "Damage", "" + math::round(kind.weapon.damage) + (handling.pellets > 1 ? " x " + handling.pellets : ""));
+        y = Stat(x, y, width, "Damage", "" + Math::Round(kind.weapon.damage) + (handling.pellets > 1 ? " x " + handling.pellets : ""));
         y = Stat(x, y, width, "Skill", handling.skill.exists ? handling.skill.name : "None");
         if (handling.magazine > 0)
         {
             y = Stat(x, y, width, "Magazine", loaded + " / " + handling.magazine);
             NeonBar(x, y, width, Unit() * 3, double(loaded) / handling.magazine);
-            y = Stat(x, y + Unit() * 7, width, "Reserve", "" + player.items.count(kind.weapon.ammunition));
+            y = Stat(x, y + Unit() * 7, width, "Reserve", "" + player.items.Count(kind.weapon.ammunition));
         }
-        y = Stat(x, y, width, "Condition", Percent(1 - stack.wear), stack.wear > content::repair_rules("base:repairs").worn_from ? pink : cactus);
-        y = Stat(x, y, width, "Range", text::fixed(handling.reach, handling.reach < 10 ? 1 : 0) + " m");
+        y = Stat(x, y, width, "Condition", Percent(1 - stack.wear), stack.wear > Content::RepairRules("base:repairs").worn_from ? pink : cactus);
+        y = Stat(x, y, width, "Range", Text::Fixed(handling.reach, handling.reach < 10 ? 1 : 0) + " m");
     }
     return y + Unit() * 8;
 }
 
 string MendingWords(uint index)
 {
-    content::prototype used = inventory::mended_with(index);
-    return used.exists ? KeysOf("base:menu_action_five") + " REPAIR " + Percent(inventory::mending_share) + " WITH " + used.name.upper : "";
+    Content::Prototype used = Inventory::MendedWith(index);
+    return used.exists ? KeysOf("base:menu_action_five") + " REPAIR " + Percent(Inventory::mending_share) + " WITH " + used.name.upper : "";
 }
 
-string UseWords(content::prototype kind, bool is_on)
+string UseWords(Content::Prototype kind, bool is_on)
 {
     return kind.weapon.exists ? (is_on ? "IN HAND" : KeysOf("base:menu_select") + " DRAW THIS ONE") : kind.garment.exists ? KeysOf("base:menu_select") + (is_on ? " TAKE OFF" : " PUT ON") : KeysOf("base:menu_select") + " USE";
 }
 
 bool IsInUse(uint index)
 {
-    return player.items[index].prototype.garment.exists ? inventory::is_worn(index) : player.items[index].prototype.weapon.exists && player.held.exists && player.held.name == player.items[index].prototype.name;
+    return player.items[index].prototype.garment.exists ? Inventory::IsWorn(index) : player.items[index].prototype.weapon.exists && player.held.exists && player.held.name == player.items[index].prototype.name;
 }
 
 string ItemWords(uint index)
@@ -543,13 +543,13 @@ string ItemWords(uint index)
 
 float HelpLine(float x, float y, float width, string words)
 {
-    ui::help(x, y, Fitted(words, width), pink_text, cactus);
-    return words == "" ? y : y + ui::line_height * 1.2;
+    Ui::Help(x, y, Fitted(words, width), pink_text, cactus);
+    return words == "" ? y : y + Ui::line_height * 1.2;
 }
 
 void DrawItemHelp(float x, float y, float width, uint index)
 {
-    ui::font = "cyberfall:font_page";
+    Ui::font = "cyberfall:font_page";
     y = HelpLine(x, y, width, UseWords(player.items[index].prototype, IsInUse(index)));
     y = HelpLine(x, y, width, MendingWords(index));
     y = HelpLine(x, y, width, KeysOf("base:menu_action") + " DROP");
@@ -562,12 +562,12 @@ void DrawItems(float x, float y, float width, float height)
     float column = (width - u * 14) * 0.5;
     float other  = x + column + u * 14;
     float top    = Heading(x, y, column, "Carried");
-    float below  = y + height - ui::line_height * 3;
+    float below  = y + height - Ui::line_height * 3;
     uint  fits   = FittingRows(below - top - u * 4);
     uint  first  = FirstRow(top_row, item_at, player.items.size, fits);
     top_row = first;
-    Stat(x, below, column, trade::money.name, "" + trade::coins(player));
-    Stat(x, below + ui::line_height * 1.35, column, "Weight", text::fixed(WeightOfAll(), 1) + " kg");
+    Stat(x, below, column, Trade::money.name, "" + Trade::Coins(player));
+    Stat(x, below + Ui::line_height * 1.35, column, "Weight", Text::Fixed(WeightOfAll(), 1) + " kg");
     if (player.items.size == 0)
     {
         Note(x, top, column, "NOTHING BUT THE CLOTHES ON YOUR BACK.");
@@ -586,9 +586,9 @@ void DrawItems(float x, float y, float width, float height)
 
 bool ShowsClothes()
 {
-    for (uint slot = 0; slot < inventory::slots; slot++)
+    for (uint slot = 0; slot < Inventory::slots; slot++)
     {
-        if (inventory::worn(slot).exists && inventory::worn(slot).garment.picture != "")
+        if (Inventory::Worn(slot).exists && Inventory::Worn(slot).garment.picture != "")
         {
             return true;
         }
@@ -598,12 +598,12 @@ bool ShowsClothes()
 
 void DrawPictures(bool bodies, float x, float y, float tall)
 {
-    for (uint slot = 0; slot < inventory::slots; slot++)
+    for (uint slot = 0; slot < Inventory::slots; slot++)
     {
-        object garment = inventory::worn(slot);
-        if (garment.exists && garment.garment.picture != "" && garment.garment.body.exists == bodies && !inventory::is_covered(slot))
+        Object garment = Inventory::Worn(slot);
+        if (garment.exists && garment.garment.picture != "" && garment.garment.body.exists == bodies && !Inventory::IsCovered(slot))
         {
-            ui::picture(garment.garment.picture, x, y, tall * 0.5, tall);
+            Ui::Picture(garment.garment.picture, x, y, tall * 0.5, tall);
         }
     }
 }
@@ -623,10 +623,10 @@ void DrawEquipment(float x, float y, float width, float height)
     top_row = first;
     if (figure)
     {
-        float tall = math::minimum(height, middle * 2);
+        float tall = Math::Minimum(height, middle * 2);
         DrawPictures(true,  x + column + gap + (middle - tall * 0.5) * 0.5, y + (height - tall) * 0.5, tall);
         DrawPictures(false, x + column + gap + (middle - tall * 0.5) * 0.5, y + (height - tall) * 0.5, tall);
-        ui::font = "cyberfall:font_page";
+        Ui::font = "cyberfall:font_page";
     }
     if (count == 0)
     {
@@ -645,54 +645,54 @@ void DrawEquipment(float x, float y, float width, float height)
     DrawItemHelp(other, DrawItem(other, y, column, GearIndex(gear_at)), column, GearIndex(gear_at));
 }
 
-void DrawBox(float x, float y, float size, quest::progress progress)
+void DrawBox(float x, float y, float size, Quest::Progress progress)
 {
-    uint colour = progress == quest::progress::active ? cactus : progress == quest::progress::failed ? pink : cactus_dim;
+    uint colour = progress == Quest::Progress::active ? cactus : progress == Quest::Progress::failed ? pink : cactus_dim;
     FlatPanel(x, y, size, size, 0x00000060, colour, 1.5);
-    if (progress == quest::progress::succeeded)
+    if (progress == Quest::Progress::succeeded)
     {
-        ui::line(x + size * 0.2, y + size * 0.5, x + size * 0.42, y + size * 0.75, 1.8, colour);
-        ui::line(x + size * 0.42, y + size * 0.75, x + size * 0.82, y + size * 0.25, 1.8, colour);
+        Ui::Line(x + size * 0.2, y + size * 0.5, x + size * 0.42, y + size * 0.75, 1.8, colour);
+        Ui::Line(x + size * 0.42, y + size * 0.75, x + size * 0.82, y + size * 0.25, 1.8, colour);
     }
-    else if (progress == quest::progress::failed)
+    else if (progress == Quest::Progress::failed)
     {
-        ui::line(x + size * 0.25, y + size * 0.25, x + size * 0.75, y + size * 0.75, 1.8, colour);
-        ui::line(x + size * 0.75, y + size * 0.25, x + size * 0.25, y + size * 0.75, 1.8, colour);
+        Ui::Line(x + size * 0.25, y + size * 0.25, x + size * 0.75, y + size * 0.75, 1.8, colour);
+        Ui::Line(x + size * 0.75, y + size * 0.25, x + size * 0.25, y + size * 0.75, 1.8, colour);
     }
 }
 
-string GroupWords(content::group group)
+string GroupWords(Content::Group group)
 {
-    return group.name.upper + (quest::needed_in(group) == 0 ? "" : "   " + quest::done_in(group) + " OF " + quest::needed_in(group));
+    return group.name.upper + (Quest::NeededIn(group) == 0 ? "" : "   " + Quest::DoneIn(group) + " OF " + Quest::NeededIn(group));
 }
 
-void DrawObjectives(content::quest quest, float x, float y, float width, float bottom)
+void DrawObjectives(Content::Quest quest, float x, float y, float width, float bottom)
 {
-    float          size = ui::line_height * 0.6;
-    content::group last;
-    for (uint index = 0; index < quest::objective_count(quest); index++)
+    float          size = Ui::line_height * 0.6;
+    Content::Group last;
+    for (uint index = 0; index < Quest::ObjectiveCount(quest); index++)
     {
-        content::objective objective = quest::objective(quest, index);
-        quest::progress    progress  = quest::progress_of(objective);
-        content::group     group     = quest::heading(objective);
-        string             words     = quest::words(objective) + (objective.optional ? " (optional)" : "");
+        Content::Objective objective = Quest::Objective(quest, index);
+        Quest::Progress    progress  = Quest::ProgressOf(objective);
+        Content::Group     group     = Quest::Heading(objective);
+        string             words     = Quest::Words(objective) + (objective.optional ? " (optional)" : "");
         float              indent    = size + Unit() * 5;
-        if (progress == quest::progress::unstarted || quest::words(objective) == "")
+        if (progress == Quest::Progress::unstarted || Quest::Words(objective) == "")
         {
             continue;
         }
-        if (y + ui::line_height + ui::wrapped_height(width - indent, words) > bottom)
+        if (y + Ui::line_height + Ui::WrappedHeight(width - indent, words) > bottom)
         {
             return;
         }
         if (group.exists && group != last && group.name != "")
         {
-            ui::text(x, y, GroupWords(group), purple);
-            y += ui::line_height * 1.3;
+            Ui::Text(x, y, GroupWords(group), purple);
+            y += Ui::line_height * 1.3;
         }
         last = group;
-        DrawBox(x, y + (ui::line_height - size) * 0.5, size, progress);
-        y += ui::wrapped(x + indent, y, width - indent, words, progress == quest::progress::active ? cactus : cactus_dim) + Unit() * 2.5;
+        DrawBox(x, y + (Ui::line_height - size) * 0.5, size, progress);
+        y += Ui::Wrapped(x + indent, y, width - indent, words, progress == Quest::Progress::active ? cactus : cactus_dim) + Unit() * 2.5;
     }
 }
 
@@ -704,34 +704,34 @@ void DrawQuests(float x, float y, float width, float height)
     float wide   = width - column - u * 14;
     float top    = Heading(x, y, column, "Quests");
     uint  fits   = FittingRows(y + height - top);
-    uint  first  = FirstRow(top_row, quest_at, quest::known_count, fits);
+    uint  first  = FirstRow(top_row, quest_at, Quest::known_count, fits);
     top_row = first;
-    if (quest::known_count == 0)
+    if (Quest::known_count == 0)
     {
         Note(x, top, column, "NO QUESTS YET.\n\nAsk around. People in the districts know things.");
         return;
     }
-    for (uint index = first; index < quest::known_count && index < first + fits; index++)
+    for (uint index = first; index < Quest::known_count && index < first + fits; index++)
     {
-        content::quest  shown    = quest::known(index);
-        quest::progress progress = quest::progress_of(shown);
-        if (ListRow(x, top, column, quest::title(shown).upper, shown == quest::followed ? "FOLLOWED" : progress == quest::progress::succeeded ? "DONE" : progress == quest::progress::failed ? "FAILED" : "", index == quest_at, progress == quest::progress::active ? pink_pale : pink_text_dim))
+        Content::Quest  shown    = Quest::Known(index);
+        Quest::Progress progress = Quest::ProgressOf(shown);
+        if (ListRow(x, top, column, Quest::Title(shown).upper, shown == Quest::followed ? "FOLLOWED" : progress == Quest::Progress::succeeded ? "DONE" : progress == Quest::Progress::failed ? "FAILED" : "", index == quest_at, progress == Quest::Progress::active ? pink_pale : pink_text_dim))
         {
             quest_at = index;
         }
         top += RowHeight();
     }
-    content::quest shown = quest::known(quest_at);
-    top = Heading(other, y, wide, quest::title(shown));
-    if (quest::story(shown) != "")
+    Content::Quest shown = Quest::Known(quest_at);
+    top = Heading(other, y, wide, Quest::Title(shown));
+    if (Quest::Story(shown) != "")
     {
-        top = Note(other, top, wide, quest::story(shown)) + u * 6;
+        top = Note(other, top, wide, Quest::Story(shown)) + u * 6;
     }
-    float below = y + height - ui::line_height;
+    float below = y + height - Ui::line_height;
     DrawObjectives(shown, other, top, wide, below - u * 4);
-    if (quest::progress_of(shown) == quest::progress::active)
+    if (Quest::ProgressOf(shown) == Quest::Progress::active)
     {
-        ui::help(other, below, KeysOf("base:menu_select") + (shown == quest::followed ? " HIDE FROM COMPASS AND MAP" : " SHOW ON COMPASS AND MAP"), pink_text, cactus);
+        Ui::Help(other, below, KeysOf("base:menu_select") + (shown == Quest::followed ? " HIDE FROM COMPASS AND MAP" : " SHOW ON COMPASS AND MAP"), pink_text, cactus);
     }
 }
 
@@ -752,30 +752,30 @@ void DrawStanding(float x, float y, float width, float height)
     }
     for (uint index = first; index < count && index < first + fits; index++)
     {
-        content::faction shown = KnownFaction(index);
-        if (ListRow(x, top, column, shown.name.upper, faction::grade(shown).upper, index == faction_at, faction::is_hostile(shown) ? pink : pink_pale))
+        Content::Faction shown = KnownFaction(index);
+        if (ListRow(x, top, column, shown.name.upper, Faction::Grade(shown).upper, index == faction_at, Faction::IsHostile(shown) ? pink : pink_pale))
         {
             faction_at = index;
         }
         top += RowHeight();
     }
-    content::faction shown = KnownFaction(faction_at);
-    int64            value = faction::standing(shown);
+    Content::Faction shown = KnownFaction(faction_at);
+    int64            value = Faction::Standing(shown);
     top = Heading(other, y, column, shown.name);
     top = Stat(other, top, column, "Standing", (value > 0 ? "+" : "") + value, value < 0 ? pink : cactus);
     NeonBar(other, top, column, u * 3, (value + 100) / 200.0);
-    top = Stat(other, top + u * 7, column, "They call you", faction::grade(shown));
-    if (faction::is_member(shown))
+    top = Stat(other, top + u * 7, column, "They call you", Faction::Grade(shown));
+    if (Faction::IsMember(shown))
     {
         top = Stat(other, top, column, "Member", "Yes");
     }
-    if (faction::is_hostile(shown))
+    if (Faction::IsHostile(shown))
     {
         top = Stat(other, top, column, "On sight", "They attack", pink);
     }
-    if (faction::bounty(shown) > 0)
+    if (Faction::Bounty(shown) > 0)
     {
-        top = Stat(other, top, column, "Bounty", faction::bounty(shown) + " " + trade::money.name, pink);
+        top = Stat(other, top, column, "Bounty", Faction::Bounty(shown) + " " + Trade::money.name, pink);
     }
     Note(other, top + u * 4, column, shown.about);
 }
@@ -808,44 +808,44 @@ void DrawPage(float x, float y, float width, float height)
     }
     if (shown_for * 3.5 < 1)
     {
-        ui::rectangle(x, y + height * shown_for * 3.5, width, 2, ui::faded(cactus, 0.5 * (1 - shown_for * 3.5)));
+        Ui::Rectangle(x, y + height * shown_for * 3.5, width, 2, Ui::Faded(cactus, 0.5 * (1 - shown_for * 3.5)));
     }
 }
 
 void DrawMenu()
 {
     float u      = Unit();
-    float width  = math::minimum(ui::width * 0.88, ui::height * 1.75);
-    float height = ui::height * 0.84;
-    float x      = (ui::width - width) * 0.5;
-    float y      = (ui::height - height) * 0.5;
+    float width  = Math::Minimum(Ui::width * 0.88, Ui::height * 1.75);
+    float height = Ui::height * 0.84;
+    float x      = (Ui::width - width) * 0.5;
+    float y      = (Ui::height - height) * 0.5;
     float inner  = u * 17;
     Veil(0.7);
     Panel(x, y, width, height, u * 7);
-    ui::font = "cyberfall:font_page";
-    float foot = ui::line_height * 1.8;
-    ui::font = "cyberfall:font_mid";
-    float tabs = ui::line_height * 1.8;
+    Ui::font = "cyberfall:font_page";
+    float foot = Ui::line_height * 1.8;
+    Ui::font = "cyberfall:font_mid";
+    float tabs = Ui::line_height * 1.8;
     DrawTabs(x + inner, y + inner, width - inner * 2, tabs);
     DrawFooter(x + inner, y + height - inner - foot, width - inner * 2, foot);
     DrawPage(x + inner, y + inner + tabs + u * 12, width - inner * 2, height - inner * 2 - tabs - foot - u * 21);
 }
 
-void on_skill_changed(content::skill skill, int64 change, int64 value)
+void OnSkillChanged(Content::Skill skill, int64 change, int64 value)
 {
-    if (!skill.hidden && skill.name != "" && !input::menu_open)
+    if (!skill.hidden && skill.name != "" && !Input::menu_open)
     {
-        ui::notify(skill.name + (change > 0 ? " is now " : " is down to ") + value);
+        Ui::Notify(skill.name + (change > 0 ? " is now " : " is down to ") + value);
     }
 }
 
-void on_level_gained(int64 level)
+void OnLevelGained(int64 level)
 {
-    ui::notify("Level " + level + (player::points > 0 || perk::picks > 0 ? ", " + ui::key("base:character_sheet") + " to grow" : ""));
-    sound::play("sound:discovered");
+    Ui::Notify("Level " + level + (Player::points > 0 || Perk::picks > 0 ? ", " + Ui::Key("base:character_sheet") + " to grow" : ""));
+    Sound::Play("sound:discovered");
 }
 
-void on_perk_changed(content::perk perk, bool gained)
+void OnPerkChanged(Content::Perk perk, bool gained)
 {
     if (perk.hidden)
     {
@@ -853,15 +853,15 @@ void on_perk_changed(content::perk perk, bool gained)
     }
     if (perk.name != "")
     {
-        ui::notify(perk.name + (gained ? " is yours" : " is gone"));
+        Ui::Notify(perk.name + (gained ? " is yours" : " is gone"));
     }
     if (gained)
     {
-        sound::play("sound:confirm");
+        Sound::Play("sound:confirm");
     }
 }
 
-void on_scene_opened()
+void OnSceneOpened()
 {
     if (is_open)
     {
@@ -869,15 +869,15 @@ void on_scene_opened()
     }
 }
 
-void on_update(float seconds)
+void OnUpdate(float seconds)
 {
     clock += seconds;
     lit    = 0;
-    if (!is_open && inventory::is_open && !inventory::other.exists)
+    if (!is_open && Inventory::is_open && !Inventory::other.exists)
     {
         GoTo(items);
     }
-    else if (is_open && ShowsPockets(page) && !inventory::is_open)
+    else if (is_open && ShowsPockets(page) && !Inventory::is_open)
     {
         CloseMenu();
     }
@@ -885,7 +885,7 @@ void on_update(float seconds)
     {
         CloseMenu();
     }
-    if (is_open && !input::is_paused)
+    if (is_open && !Input::is_paused)
     {
         shown_for += seconds;
         SettlePick();

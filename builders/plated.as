@@ -1,4 +1,4 @@
-void AddWindows(part::plated given, building_wall here, float along, float width, float low, float high, int seed)
+void AddWindows(Part::Plated given, BuildingWall here, float along, float width, float low, float high, int seed)
 {
     int first = int((here.base + low) / given.storey) + 1;
     for (int level = first; level * given.storey - here.base + given.storey * 0.75f < high; ++level)
@@ -9,50 +9,50 @@ void AddWindows(part::plated given, building_wall here, float along, float width
         float wide  = (width - 0.5f) / panes;
         for (int pane = 0; pane < panes; ++pane)
         {
-            bool shines = here.chance(seed * 131 + level * 17 + pane) < given.lit;
-            here.panel(shines ? here.chance(seed + level * 5 + pane * 3) < 0.7f ? given.lit_glass : given.dim_glass : given.glass, along + 0.25f + pane * wide + 0.08f, up, wide - 0.16f, tall, 0.04f);
+            bool shines = here.Chance(seed * 131 + level * 17 + pane) < given.lit;
+            here.Panel(shines ? here.Chance(seed + level * 5 + pane * 3) < 0.7f ? given.lit_glass : given.dim_glass : given.glass, along + 0.25f + pane * wide + 0.08f, up, wide - 0.16f, tall, 0.04f);
         }
-        here.box(given.trim, along + 0.15f, up - 0.22f, width - 0.3f, 0.2f, 0.32f);
-        here.box(given.trim, along + 0.15f, up + tall, width - 0.3f, 0.14f, 0.18f);
+        here.Box(given.trim, along + 0.15f, up - 0.22f, width - 0.3f, 0.2f, 0.32f);
+        here.Box(given.trim, along + 0.15f, up + tall, width - 0.3f, 0.14f, 0.18f);
     }
 }
 
-void AddLouvres(part::plated given, building_wall here, float along, float width, float low, float high)
+void AddLouvres(Part::Plated given, BuildingWall here, float along, float width, float low, float high)
 {
-    here.panel(given.trim, along + 0.3f, low + 0.4f, width - 0.6f, high - low - 0.8f, 0.05f);
+    here.Panel(given.trim, along + 0.3f, low + 0.4f, width - 0.6f, high - low - 0.8f, 0.05f);
     int slats = int((high - low - 0.8f) / 0.9f);
     for (int slat = 0; slat < slats; ++slat)
     {
-        here.box(given.trim, along + 0.3f, low + 0.5f + slat * 0.9f, width - 0.6f, 0.22f, 0.45f);
+        here.Box(given.trim, along + 0.3f, low + 0.5f + slat * 0.9f, width - 0.6f, 0.22f, 0.45f);
     }
 }
 
-void AddRibs(part::plated given, building_wall here, float along, float width, float low, float high)
+void AddRibs(Part::Plated given, BuildingWall here, float along, float width, float low, float high)
 {
     int   ribs    = int(width / 1.1f) < 2 ? 2 : int(width / 1.1f);
     float spacing = width / ribs;
     for (int rib = 0; rib < ribs; ++rib)
     {
-        here.box(given.trim, along + (rib + 0.5f) * spacing - 0.17f, low + 0.2f, 0.34f, high - low - 0.4f, 0.55f);
+        here.Box(given.trim, along + (rib + 0.5f) * spacing - 0.17f, low + 0.2f, 0.34f, high - low - 0.4f, 0.55f);
     }
 }
 
-void AddPlate(part::plated given, building_wall here, float along, float width, float low, float high, int seed)
+void AddPlate(Part::Plated given, BuildingWall here, float along, float width, float low, float high, int seed)
 {
-    here.box(given.second, along + 0.15f, low + 0.15f, width - 0.3f, high - low - 0.3f, 0.3f);
-    if (here.chance(seed + 41) < 0.5f)
+    here.Box(given.second, along + 0.15f, low + 0.15f, width - 0.3f, high - low - 0.3f, 0.3f);
+    if (here.Chance(seed + 41) < 0.5f)
     {
-        here.box(given.trim, along + width * 0.5f - 0.12f, low + 0.15f, 0.24f, high - low - 0.3f, 0.42f);
+        here.Box(given.trim, along + width * 0.5f - 0.12f, low + 0.15f, 0.24f, high - low - 0.3f, 0.42f);
     }
-    if (here.chance(seed + 43) < 0.35f)
+    if (here.Chance(seed + 43) < 0.35f)
     {
         float up = low + (high - low) * 0.62f;
-        here.box(given.trim, along + 0.6f, up, width - 1.2f, 1.5f, 0.7f);
-        here.panel(given.glass, along + 0.8f, up + 0.25f, width - 1.6f, 1.0f, 0.75f);
+        here.Box(given.trim, along + 0.6f, up, width - 1.2f, 1.5f, 0.7f);
+        here.Panel(given.glass, along + 0.8f, up + 0.25f, width - 1.6f, 1.0f, 0.75f);
     }
 }
 
-void build_plated(part::plated given, building_wall here)
+void BuildPlated(Part::Plated given, BuildingWall here)
 {
     if (here.is_walkway || here.is_plaza)
     {
@@ -65,15 +65,15 @@ void build_plated(part::plated given, building_wall here)
     if (here.base < 0.5f && here.height > 9)
     {
         low = 4.2f;
-        here.box(given.trim, 0, 0, here.width, low, 0.4f);
+        here.Box(given.trim, 0, 0, here.width, low, 0.4f);
         for (int column = 0; column < columns; ++column)
         {
-            here.box(given.second, column * width + width * 0.5f - 0.5f, 0, 1, low - 0.3f, 0.75f);
+            here.Box(given.second, column * width + width * 0.5f - 0.5f, 0, 1, low - 0.3f, 0.75f);
         }
     }
     for (int number = int((here.base + low) / field); low < here.height - 0.5f; ++number)
     {
-        float high = math::minimum((number + 1) * field - here.base, here.height);
+        float high = Math::Minimum((number + 1) * field - here.base, here.height);
         if (high - low < 1.5f)
         {
             low = high;
@@ -81,8 +81,8 @@ void build_plated(part::plated given, building_wall here)
         }
         for (int column = 0; column < columns; ++column)
         {
-            bool  turns = here.chance(9000 + number * 53 + column) < 0.22f;
-            float pick  = here.chance(turns ? 5000 + number * 71 + column : 100 + column);
+            bool  turns = here.Chance(9000 + number * 53 + column) < 0.22f;
+            float pick  = here.Chance(turns ? 5000 + number * 71 + column : 100 + column);
             float along = column * width;
             int   seed  = 20000 + number * 97 + column * 13;
             if (pick < given.plates)
@@ -104,12 +104,12 @@ void build_plated(part::plated given, building_wall here)
         }
         if (high < here.height - 0.6f)
         {
-            here.box(given.trim, 0, high - 0.45f, here.width, 0.9f, 0.7f);
-            here.box(given.line, 0, high - 0.6f, here.width, 0.07f, 0.72f);
+            here.Box(given.trim, 0, high - 0.45f, here.width, 0.9f, 0.7f);
+            here.Box(given.line, 0, high - 0.6f, here.width, 0.07f, 0.72f);
         }
         low = high;
     }
-    here.box(given.trim, 0,                  0, 0.6f, here.height, 0.5f);
-    here.box(given.trim, here.width - 0.6f,  0, 0.6f, here.height, 0.5f);
-    here.box(given.trim, 0, here.height - 0.7f, here.width, 0.7f, 0.85f);
+    here.Box(given.trim, 0,                  0, 0.6f, here.height, 0.5f);
+    here.Box(given.trim, here.width - 0.6f,  0, 0.6f, here.height, 0.5f);
+    here.Box(given.trim, 0, here.height - 0.7f, here.width, 0.7f, 0.85f);
 }

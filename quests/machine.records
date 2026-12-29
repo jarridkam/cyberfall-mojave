@@ -1,0 +1,82 @@
+quest cyberfall:machine
+    name            = "Out of Order"
+    journal_start   = "The machine beside the shop at the crossing is broken. The shopkeeper pays whoever mends it."
+    journal_success = "The machine works again."
+    pay             = 60
+
+    reward learned
+        skill  = cyberfall:repair
+        points = 2
+
+    objective mend
+        text   = "Repair the machine beside the shop"
+        target = cyberfall:new_town/broken_machine
+        done   = open report
+
+    objective report
+        text   = "Tell the shopkeeper"
+        target = cyberfall:shopkeeper_woman
+        done   = succeed
+
+    trigger mended
+        when   = signal base:repaired of cyberfall:new_town/broken_machine
+        effect = complete mend
+
+    trigger accepted
+        effect = start
+
+    trigger reported
+        effect = complete report
+
+    topic greeting
+        speaker = cyberfall:shopkeeper_woman
+        kind    = greeting
+        line "[rain > 0 ? Come in, you are dripping. : Good to see somebody.] [met cyberfall:shopkeeper_woman ? What do you need this time? : I do not think we have met.]"
+
+    topic work
+        speaker   = cyberfall:shopkeeper_woman
+        text      = "Is something the matter?"
+        condition = quest cyberfall:machine is unstarted
+        line "The machine outside has been dead for a week and the office will not send anybody. 60 credits if it runs again."
+            choice skilled "[Repair 15] I can do that."
+                check   = skill cyberfall:repair >= 15
+                trigger = accepted
+                line "You look like you can. I sell the parts, if you have none."
+                fail line "With those hands? Try it if you like."
+                    trigger = accepted
+            choice ready "I even have the parts with me."
+                condition = carrying base:spare_parts
+                trigger   = accepted
+                line "Then what are you waiting for?"
+            choice leave "Not today."
+
+    topic mended_it
+        speaker    = cyberfall:shopkeeper_woman
+        text       = "The machine works again."
+        importance = 10
+        condition  = objective report is open
+        line "I heard it hum. Here, you have earned it."
+            trigger = reported
+
+    topic storm
+        speaker   = cyberfall:shopkeeper_woman
+        text      = "Terrible weather."
+        condition = weather is base:storm or rain >= 5
+        line "Good for the shop. Nobody leaves before it is over."
+
+    topic rider_clothes
+        speaker   = cyberfall:shopkeeper_woman
+        text      = "Is something wrong with my clothes?"
+        condition = wearing cyberfall:night_rider_outfit and not dead cyberfall:new_town/night_rider
+        line "Those are a rider's clothes. Take them off before the sergeant sees you."
+
+    topic sergeant
+        speaker   = cyberfall:shopkeeper_woman
+        text      = "I have spoken to the sergeant."
+        condition = met cyberfall:sergeant and quest cyberfall:rider is active
+        line "About the rider? [skill cyberfall:guns < 40 ? You do not look like much of a shot. Be careful. : Then I am sorry for the rider.]"
+
+    topic farewell
+        speaker = cyberfall:shopkeeper_woman
+        kind    = goodbye
+        line "[hour 20 to 5 ? Get home safely. It is late. : Come back soon.]"

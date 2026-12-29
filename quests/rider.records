@@ -1,0 +1,76 @@
+quest cyberfall:rider
+    name            = "Rider South of Town"
+    journal_start   = "The sergeant at the crossing pays for the Night Rider who waits on the south road."
+    journal_success = "The Night Rider is dead and the sergeant has paid."
+    pay             = 150
+
+    reward thanks
+        faction  = cyberfall:police
+        standing = 10
+
+    objective find_rider
+        text   = "Deal with the Night Rider"
+        target = cyberfall:new_town/night_rider
+        done   = open report
+
+    objective report
+        text    = "Tell the sergeant"
+        journal = "The rider will not trouble the south road again. The sergeant owes me 150 credits."
+        target  = cyberfall:sergeant
+        done    = succeed
+
+    trigger rider_dead
+        when   = signal base:died of cyberfall:new_town/night_rider
+        effect = complete find_rider
+
+    trigger accepted
+        effect = start
+
+    fact extra "Paid extra"
+        yes_or_no = true
+
+    trigger haggled
+        effect = set_fact extra 1; start
+
+    trigger extra_pay
+        when      = quest cyberfall:rider succeeded
+        condition = fact extra == 1
+        effect    = give base:coin 50
+
+    trigger reported
+        effect = complete report
+
+    topic greeting
+        speaker = cyberfall:sergeant
+        kind    = greeting
+        line "Keep your hands where I can see them. What is it?"
+
+    topic work
+        speaker   = cyberfall:sergeant
+        text      = "Do you have any work?"
+        condition = quest cyberfall:rider is unstarted
+        line "A Night Rider waits on the south road and goes for everybody who passes. I cannot leave the crossing. 150 credits if you make sure it stops."
+            choice take "I will see to it."
+                trigger = accepted
+                line "South, just outside of town. You will not have to look for long."
+            choice haggle "[Streetwise 20] The last one you sent did not come back, did they? 200."
+                check   = skill cyberfall:streetwise >= 20
+                trigger = haggled
+                line "Word gets around. Fine, 50 more when it is done. South, just outside of town."
+                fail line "You know nothing about it. 150."
+                    choice agree "150, then."
+                        trigger = accepted
+            choice leave "Not today."
+
+    topic done
+        speaker    = cyberfall:sergeant
+        text       = "The rider is dead."
+        importance = 10
+        condition  = objective report is open
+        line "Heard the noise from here. Here is what I promised."
+            trigger = reported
+
+    topic farewell
+        speaker = cyberfall:sergeant
+        kind    = goodbye
+        line "Move along."

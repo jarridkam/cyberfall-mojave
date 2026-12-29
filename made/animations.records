@@ -1,0 +1,201 @@
+# Made by the workbench on its page Animations. Changes here are lost: write a patch in a file of your own.
+
+animation_set cyberfall:made_movements
+
+animation cyberfall:made_movements/knife_block
+    owner = cyberfall:made_movements
+    clip  = "posed_man_knife_block"
+    use   = "sights"
+    kind  = "swing"
+    longest = 0.40
+
+animation cyberfall:made_movements/knife_hold
+    owner = cyberfall:made_movements
+    clip  = "posed_man_knife_hold"
+    use   = "aim"
+    kind  = "swing"
+    longest = 0.40
+
+animation cyberfall:made_movements/knife_slash
+    owner = cyberfall:made_movements
+    clip  = "posed_man_knife_slash"
+    use   = "swing"
+    kind  = "swing"
+    longest = 0.40
+
+animation cyberfall:made_movements/knife_slash_back
+    owner = cyberfall:made_movements
+    clip  = "posed_man_knife_slash_back"
+    use   = "swing_back"
+    kind  = "swing"
+    longest = 0.40
+
+animation cyberfall:made_movements/melee_hook
+    owner = cyberfall:made_movements
+    clip  = "posed_man_melee_hook"
+    use   = "strike"
+    lands = 0.54
+    kind  = "bare"
+
+animation cyberfall:made_movements/sword_block
+    owner = cyberfall:made_movements
+    clip  = "posed_man_sword_block"
+    use   = "sights"
+    kind  = "swing"
+
+animation cyberfall:made_movements/sword_hold
+    owner = cyberfall:made_movements
+    clip  = "posed_man_sword_hold"
+    use   = "aim"
+    kind  = "swing"
+
+animation cyberfall:made_movements/sword_regular_a
+    owner = cyberfall:made_movements
+    clip  = "posed_man_sword_regular_a"
+    use   = "strike"
+    lands = 0.58
+    kind  = "swing"
+
+animation cyberfall:made_movements/sword_regular_b
+    owner = cyberfall:made_movements
+    clip  = "posed_man_sword_regular_b"
+    use   = "strike"
+    lands = 0.47
+    kind  = "swing"
+
+animation cyberfall:made_movements/sword_regular_c
+    owner = cyberfall:made_movements
+    clip  = "posed_man_sword_regular_c"
+    use   = "strike"
+    lands = 0.32
+    kind  = "swing"
+
+animation cyberfall:made_movements/sword_slash
+    owner = cyberfall:made_movements
+    clip  = "posed_man_sword_slash"
+    use   = "swing"
+    kind  = "swing"
+
+animation cyberfall:made_movements/sword_slash_back
+    owner = cyberfall:made_movements
+    clip  = "posed_man_sword_slash_back"
+    use   = "swing_back"
+    kind  = "swing"
+
+animation cyberfall:made_movements/drive
+    owner = cyberfall:made_movements
+    clip  = "posed_man_drive"
+    use   = "drive"
+    longest = 0.162
+
+animation cyberfall:made_movements/drive_wide
+    owner = cyberfall:made_movements
+    clip  = "posed_man_drive_wide"
+    use   = "drive"
+    longest = 0.177
+
+animation cyberfall:made_movements/drive_round
+    owner = cyberfall:made_movements
+    clip  = "posed_man_drive_round"
+    use   = "drive"
+    longest = 0.190
+
+animation_set cyberfall:made_movements_woman
+
+animation cyberfall:made_movements_woman/knife_block
+    owner = cyberfall:made_movements_woman
+    clip  = "posed_woman_knife_block"
+    use   = "sights"
+    kind  = "swing"
+    longest = 0.40
+
+animation cyberfall:made_movements_woman/knife_hold
+    owner = cyberfall:made_movements_woman
+    clip  = "posed_woman_knife_hold"
+    use   = "aim"
+    kind  = "swing"
+    longest = 0.40
+
+animation cyberfall:made_movements_woman/knife_slash
+    owner = cyberfall:made_movements_woman
+    clip  = "posed_woman_knife_slash"
+    use   = "swing"
+    kind  = "swing"
+    longest = 0.40
+
+animation cyberfall:made_movements_woman/knife_slash_back
+    owner = cyberfall:made_movements_woman
+    clip  = "posed_woman_knife_slash_back"
+    use   = "swing_back"
+    kind  = "swing"
+    longest = 0.40
+
+animation cyberfall:made_movements_woman/melee_hook
+    owner = cyberfall:made_movements_woman
+    clip  = "posed_woman_melee_hook"
+    use   = "strike"
+    lands = 0.54
+    kind  = "bare"
+
+animation cyberfall:made_movements_woman/sword_block
+    owner = cyberfall:made_movements_woman
+    clip  = "posed_woman_sword_block"
+    use   = "sights"
+    kind  = "swing"
+
+animation cyberfall:made_movements_woman/sword_hold
+    owner = cyberfall:made_movements_woman
+    clip  = "posed_woman_sword_hold"
+    use   = "aim"
+    kind  = "swing"
+
+animation cyberfall:made_movements_woman/sword_regular_a
+    owner = cyberfall:made_movements_woman
+    clip  = "posed_woman_sword_regular_a"
+    use   = "strike"
+    lands = 0.58
+    kind  = "swing"
+
+animation cyberfall:made_movements_woman/sword_regular_b
+    owner = cyberfall:made_movements_woman
+    clip  = "posed_woman_sword_regular_b"
+    use   = "strike"
+    lands = 0.47
+    kind  = "swing"
+
+animation cyberfall:made_movements_woman/sword_regular_c
+    owner = cyberfall:made_movements_woman
+    clip  = "posed_woman_sword_regular_c"
+    use   = "strike"
+    lands = 0.32
+    kind  = "swing"
+
+animation cyberfall:made_movements_woman/sword_slash
+    owner = cyberfall:made_movements_woman
+    clip  = "posed_woman_sword_slash"
+    use   = "swing"
+    kind  = "swing"
+
+animation cyberfall:made_movements_woman/sword_slash_back
+    owner = cyberfall:made_movements_woman
+    clip  = "posed_woman_sword_slash_back"
+    use   = "swing_back"
+    kind  = "swing"
+
+animation cyberfall:made_movements_woman/drive
+    owner = cyberfall:made_movements_woman
+    clip  = "posed_woman_drive"
+    use   = "drive"
+    longest = 0.162
+
+animation cyberfall:made_movements_woman/drive_wide
+    owner = cyberfall:made_movements_woman
+    clip  = "posed_woman_drive_wide"
+    use   = "drive"
+    longest = 0.177
+
+animation cyberfall:made_movements_woman/drive_round
+    owner = cyberfall:made_movements_woman
+    clip  = "posed_woman_drive_round"
+    use   = "drive"
+    longest = 0.190

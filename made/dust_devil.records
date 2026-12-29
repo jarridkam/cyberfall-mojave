@@ -2,7 +2,7 @@
 
 grip cyberfall:dust_devil_grip
     x      = -0.028
-    y      = 0.0303
+    y      = 0.0197
     z      = -0.0619
     roll   = 90
     length = 0.2813
@@ -45,7 +45,7 @@ handling cyberfall:dust_devil_handling
     damage_type    = base:bullet
     reach          = 125
     seconds        = 0.2729
-    raise_seconds  = 0.281
+    raise_seconds  = 0.278
     heard          = 32
     force          = 1.245
     hold_ahead     = 0.42
@@ -60,12 +60,12 @@ handling cyberfall:dust_devil_handling
     pellets        = 1
     magazine       = 8
     reload_seconds = 1.45
-    spread         = 0.91
-    aim_spread     = 0.1001
-    move_spread    = 0.7735
-    shot_spread    = 0.455
+    spread         = 1.21
+    aim_spread     = 0.1331
+    move_spread    = 1.0285
+    shot_spread    = 0.605
     aim_zoom       = 1.15
-    aim_seconds    = 0.1424
+    aim_seconds    = 0.1412
     fade_from      = 41.25
     flash          = cyberfall:dust_devil_flash
     tracer         = cyberfall:dust_devil_beam
@@ -86,8 +86,8 @@ record cyberfall:dust_devil prototype
     collision = "none"
 
     item
-        value  = 220
-        weight = 0.62
+        value  = 175
+        weight = 0.56
 
     weapon
         handling   = cyberfall:dust_devil_handling

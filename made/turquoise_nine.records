@@ -2,7 +2,7 @@
 
 grip cyberfall:turquoise_nine_grip
     x      = -0.029
-    y      = 0.0168
+    y      = 0.0165
     z      = -0.0596
     roll   = 90
     length = 0.1838
@@ -13,7 +13,7 @@ handling cyberfall:turquoise_nine_handling
     damage_type    = base:bullet
     reach          = 64.6421
     seconds        = 0.1901
-    raise_seconds  = 0.287
+    raise_seconds  = 0.2875
     heard          = 55
     force          = 1.0724
     hold_ahead     = 0.42
@@ -33,7 +33,7 @@ handling cyberfall:turquoise_nine_handling
     move_spread    = 1.1663
     shot_spread    = 0.6861
     aim_zoom       = 1.4
-    aim_seconds    = 0.1448
+    aim_seconds    = 0.145
     fade_from      = 21.3319
     flash          = base:muzzle_flash
     smoke          = base:muzzle_smoke
@@ -57,7 +57,7 @@ record cyberfall:turquoise_nine prototype
 
     item
         value  = 225
-        weight = 0.74
+        weight = 0.75
 
     weapon
         handling   = cyberfall:turquoise_nine_handling

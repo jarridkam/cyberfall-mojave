@@ -13,13 +13,13 @@ handling cyberfall:lit_katana_handling
     damage_type    = base:blade
     reach          = 1.95
     seconds        = 0.4393
-    raise_seconds  = 0.2775
+    raise_seconds  = 0.278
     heard          = 10
     force          = 0.8
     hold_ahead     = 0.42
     hold_tip       = 34
     block_share    = 0.35
-    shake          = 0.355
+    shake          = 0.356
     arc            = 104.255
     hit_from       = 0.0879
     hit_until      = 0.2284
@@ -30,6 +30,7 @@ handling cyberfall:lit_katana_handling
 record cyberfall:lit_katana prototype
     name      = "Lit Katana"
     mesh      = "lit_katana"
+    surface   = base:metal
     layer     = 1
     scatter   = 0
     red       = 1
@@ -39,7 +40,7 @@ record cyberfall:lit_katana prototype
 
     item
         value  = 240
-        weight = 0.55
+        weight = 0.56
 
     weapon
         handling   = cyberfall:lit_katana_handling

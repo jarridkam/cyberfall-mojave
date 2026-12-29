@@ -6,7 +6,7 @@ grip cyberfall:my_sidearm_grip
     z      = -0.066
     roll   = 90
     length = 0.16
-    sight  = 0.069
+    sight  = 0.0694
 
 handling cyberfall:my_sidearm_handling
     kind           = "shot"

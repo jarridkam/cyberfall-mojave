@@ -1,19 +1,19 @@
 # Made by the workbench from saguaro_magnum. Changes here are lost: write a patch in a file of your own.
 
 grip cyberfall:saguaro_magnum_grip
-    x      = -0.0252
+    x      = -0.0254
     y      = 0.0214
     z      = -0.033
     roll   = 90
-    length = 0.2359
-    sight  = 0.0852
+    length = 0.2364
+    sight  = 0.086
 
 handling cyberfall:saguaro_magnum_handling
     kind           = "shot"
     damage_type    = base:bullet
     reach          = 135
     seconds        = 0.4167
-    raise_seconds  = 0.306
+    raise_seconds  = 0.304
     heard          = 60
     force          = 1.3229
     hold_ahead     = 0.42
@@ -33,7 +33,7 @@ handling cyberfall:saguaro_magnum_handling
     move_spread    = 1.3175
     shot_spread    = 0.775
     aim_zoom       = 1.15
-    aim_seconds    = 0.1524
+    aim_seconds    = 0.1516
     fade_from      = 44.55
     flash          = base:muzzle_flash
     smoke          = base:muzzle_smoke
@@ -57,7 +57,7 @@ record cyberfall:saguaro_magnum prototype
 
     item
         value  = 155
-        weight = 1.12
+        weight = 1.08
 
     weapon
         handling   = cyberfall:saguaro_magnum_handling

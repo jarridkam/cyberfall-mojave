@@ -13,7 +13,7 @@ handling cyberfall:border_carbine_handling
     damage_type    = base:bullet
     reach          = 260
     seconds        = 0.0952
-    raise_seconds  = 0.442
+    raise_seconds  = 0.4425
     heard          = 90
     force          = 1.3601
     hold_ahead     = 0.42
@@ -33,7 +33,7 @@ handling cyberfall:border_carbine_handling
     move_spread    = 0.5525
     shot_spread    = 0.325
     aim_zoom       = 1.15
-    aim_seconds    = 0.2068
+    aim_seconds    = 0.207
     fade_from      = 85.8
     flash          = base:muzzle_flash
     smoke          = base:muzzle_smoke
@@ -57,7 +57,7 @@ record cyberfall:border_carbine prototype
 
     item
         value  = 405
-        weight = 3.84
+        weight = 3.85
 
     weapon
         handling   = cyberfall:border_carbine_handling

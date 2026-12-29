@@ -83,7 +83,7 @@ void on_action_pressed(content::action action)
     }
     else if (action == "base:menu_left" || action == "base:menu_right")
     {
-        own_side = action == "base:menu_right";
+        own_side = action == "base:menu_left";
         chosen   = 0;
         step_chosen(0);
         sound::play("sound:tick");
@@ -106,35 +106,58 @@ void on_action_pressed(content::action action)
     }
 }
 
-string title()
+string title_of(object holder)
 {
-    return trade::is_open ? "TRADE: " + trade::partner.name.upper : (inventory::other.is_private ? "STEAL: " : "SEARCH: ") + inventory::other.name.upper;
+    return holder == player ? "YOU" : trade::is_open ? trade::partner.name.upper : (inventory::other.is_private ? "STEAL: " : "SEARCH: ") + inventory::other.name.upper;
 }
 
-string column_title(object holder)
+string beside_title(object holder)
 {
-    return (holder == player ? "YOU" : trade::is_open ? "FOR SALE" : "CONTENTS") + (trade::is_open ? "   " + trade::coins(holder) + " " + trade::money.name.upper : "");
+    return trade::is_open ? "" + trade::coins(holder) + " " + trade::money.name.upper : holder == player || !inventory::other.is_private ? "" : player::is_watched ? "SOMEBODY IS WATCHING" : "NOT YOURS";
 }
 
-void draw_column(object holder, bool live, float x, float y, float width, float height)
+string details()
+{
+    if (chosen >= shown_holder().items.size || is_hidden(chosen))
+    {
+        return "";
+    }
+    content::prototype kind = shown_holder().items[chosen].prototype;
+    return kind.name.upper + "   VALUE " + kind.item.value + "   WEIGHT " + text::fixed(kind.item.weight, 1) + "   " + (kind.weapon.exists ? "WEAPON" : kind.garment.exists ? "CLOTHING" : kind.remedy.exists ? "MEDICAL" : "GOODS");
+}
+
+void draw_side(object holder, bool live, float x, float y, float width, float height)
 {
     float u       = unit();
+    float inner   = u * 8;
     uint  size    = holder.items.size;
     uint  shown   = 0;
     int   clicked = -1;
+    flat_panel(x, y, width, height, 0x08050de6, live ? pink : ui::faded(pink_text_dim, 0.6), 2);
+    x     += inner;
+    width -= inner * 2;
     ui::font = "cyberfall:font_mid";
+    float beside = ui::text_width(beside_title(holder));
+    text_right(x + width, y + u * 8, beside_title(holder), trade::is_open ? cactus : player::is_watched ? pink : pink_text_dim);
+    ui::font = "cyberfall:font_big";
     if (live)
     {
-        glowing(x, y, column_title(holder), pink);
+        glowing(x, y + u * 5, fitted(title_of(holder), width - beside - u * 6), pink);
     }
     else
     {
-        ui::text(x, y, column_title(holder), pink_text_dim);
+        ui::text(x, y + u * 5, fitted(title_of(holder), width - beside - u * 6), pink_text_dim);
     }
-    y      += ui::line_height + u * 1.5;
-    height -= ui::line_height + u * 4;
-    ui::rectangle(x, y, width, 1, ui::faded(pink_text, 0.35));
-    y      += u * 2.5;
+    ui::rectangle(x, y + u * 21, width, 1, ui::faded(pink_text, 0.35));
+    if (live)
+    {
+        string refusal = trade::is_open && !is_hidden(chosen) ? objection_at(chosen, own_side) : "";
+        ui::font = "cyberfall:font_page";
+        ui::text(x, y + height - u * 13, fitted((refusal != "" ? refusal : details()).upper, width), refusal != "" ? pink : cactus);
+    }
+    ui::font = "cyberfall:font_mid";
+    height  -= u * 41;
+    y       += u * 24;
     uint fits  = fitting_rows(height);
     uint first = live ? first_row(top_row, chosen, size, fits) : 0;
     top_row = live ? first : top_row;
@@ -167,16 +190,6 @@ void draw_column(object holder, bool live, float x, float y, float width, float 
     }
 }
 
-string details()
-{
-    if (chosen >= shown_holder().items.size || is_hidden(chosen))
-    {
-        return "";
-    }
-    content::prototype kind = shown_holder().items[chosen].prototype;
-    return kind.name.upper + "   VALUE " + kind.item.value + "   WEIGHT " + text::fixed(kind.item.weight, 1) + "   " + (kind.weapon.exists ? "WEAPON" : kind.garment.exists ? "CLOTHING" : kind.remedy.exists ? "MEDICAL" : "GOODS");
-}
-
 string mending_help()
 {
     if (!own_side || chosen >= player.items.size || player.items[chosen].wear < 0.005)
@@ -201,29 +214,18 @@ string help()
 
 void draw_window()
 {
-    float  u       = unit();
-    float  width   = math::minimum(ui::width * 0.86, ui::height * 1.5);
-    float  height  = ui::height * 0.64;
-    float  x       = (ui::width - width) * 0.5;
-    float  y       = (ui::height - height) * 0.5;
-    float  inner   = u * 9.6;
-    float  column  = (width - inner * 3) * 0.5;
-    bool   owned   = !trade::is_open && inventory::other.is_private;
-    string refusal = trade::is_open && !is_hidden(chosen) ? objection_at(chosen, own_side) : "";
+    float u      = unit();
+    float gap    = u * 7;
+    float width  = (math::minimum(ui::width * 0.9, ui::height * 1.56) - gap) * 0.5;
+    float height = ui::height * 0.64;
+    float y      = (ui::height - height) * 0.46;
     veil(0.45);
-    flat_panel(x, y, width, height, 0x08050de6, pink, 2);
-    ui::font = "cyberfall:font_big";
-    glowing(x + inner, y + u * 5, fitted(title(), width * 0.65), owned ? pink : pink_pale);
-    ui::font = "cyberfall:font_mid";
-    if (owned)
-    {
-        text_right(x + width - inner, y + u * 8, player::is_watched ? "SOMEBODY IS WATCHING" : "NOT YOURS", player::is_watched ? pink : pink_text_dim);
-    }
-    draw_column(inventory::other, !own_side, x + inner,              y + u * 26, column, height - u * 62);
-    draw_column(player,           own_side,  x + inner * 2 + column, y + u * 26, column, height - u * 62);
+    draw_side(player,           own_side,  ui::width * 0.5 - gap * 0.5 - width, y, width, height);
+    draw_side(inventory::other, !own_side, ui::width * 0.5 + gap * 0.5,         y, width, height);
     ui::font = "cyberfall:font_page";
-    ui::text(x + inner, y + height - u * 30, refusal != "" ? refusal.upper : details(), refusal != "" ? pink : cactus);
-    ui::help(x + inner, y + height - u * 15, help(), pink_text_dim, cactus);
+    float wide = ui::text_width(help());
+    ui::rectangle(ui::width * 0.5 - wide * 0.5 - u * 6, y + height + gap, wide + u * 12, ui::line_height + u * 6, 0x08050de6);
+    ui::help(ui::width * 0.5 - wide * 0.5, y + height + gap + u * 3, help(), pink_text_dim, cactus);
 }
 
 void on_update(float seconds)

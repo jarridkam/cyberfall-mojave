@@ -1,0 +1,34 @@
+weather cyberfall:amber_haze
+    name       = "Amber Haze"
+    clouds     = 0.4
+    gloom      = 0.05
+    visibility = 12000
+    town_haze  = 1000
+    wind       = 1
+
+patch cyberfall:new_town
+    weather = cyberfall:amber_haze
+
+forecast cyberfall:new_town_haze
+    scene   = cyberfall:new_town
+    weather = cyberfall:amber_haze
+    weight  = 4
+    hours   = 15
+
+forecast cyberfall:new_town_clear
+    scene   = cyberfall:new_town
+    weather = base:clear
+    weight  = 2
+    hours   = 8
+
+forecast cyberfall:new_town_fair
+    scene   = cyberfall:new_town
+    weather = base:fair
+    weight  = 2
+    hours   = 7
+
+forecast cyberfall:new_town_rain
+    scene   = cyberfall:new_town
+    weather = base:rain
+    weight  = 1
+    hours   = 3

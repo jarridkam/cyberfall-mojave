@@ -44,15 +44,16 @@ int64 picks_left()
 
 void begin_picking(object thing)
 {
-    picking          = true;
-    armed            = false;
-    pressed          = false;
-    strains          = false;
-    target           = thing;
-    angle            = 0;
-    turned           = 0;
-    wear             = player.lockpicking.wear;
-    input::menu_open = true;
+    picking              = true;
+    armed                = false;
+    pressed              = false;
+    strains              = false;
+    target               = thing;
+    angle                = 0;
+    turned               = 0;
+    wear                 = player.lockpicking.wear;
+    input::menu_open     = true;
+    input::hides_pointer = true;
 }
 
 void stop_picking()

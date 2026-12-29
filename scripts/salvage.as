@@ -221,10 +221,12 @@ float row_height()
     return ui::line_height * 1.45;
 }
 
-void list_row(float x, float y, float width, string name, string value, bool live, uint colour = pink_pale)
+bool list_row(float x, float y, float width, string name, string value, bool live, uint colour = pink_pale)
 {
-    float height = row_height();
-    float middle = y + (height - ui::line_height) * 0.5;
+    float height  = row_height();
+    float middle  = y + (height - ui::line_height) * 0.5;
+    bool  pointed = input::is_over(x - unit() * 3, y, width + unit() * 6, height);
+    bool  clicked = input::is_clicked(x - unit() * 3, y, width + unit() * 6, height);
     if (live)
     {
         ui::rectangle(x - unit() * 3, y + 1, width + unit() * 6, height - 2, 0x14330f73);
@@ -233,9 +235,23 @@ void list_row(float x, float y, float width, string name, string value, bool liv
     }
     else
     {
+        ui::rectangle(x - unit() * 3, y + 1, width + unit() * 6, height - 2, pointed ? 0x1c401548 : 0);
         ui::text(x, middle, fitted(name, width - ui::text_width(value) - unit() * 4), colour);
     }
     text_right(x + width, middle, value, live ? cactus : cactus_dim);
+    if (clicked && live)
+    {
+        input::press("base:menu_select");
+    }
+    return clicked && !live;
+}
+
+void turn_wheel()
+{
+    if (input::wheel != 0)
+    {
+        input::press(input::wheel < 0 ? "base:menu_down" : "base:menu_up");
+    }
 }
 
 uint fitting_rows(float height)
@@ -243,9 +259,10 @@ uint fitting_rows(float height)
     return uint(math::maximum(math::floor(height / row_height()), 1));
 }
 
-uint first_row(uint chosen, uint count, uint fitting)
+uint first_row(uint before, uint chosen, uint count, uint fitting)
 {
-    return count <= fitting || chosen < fitting / 2 ? 0 : uint(math::minimum(chosen - fitting / 2, count - fitting));
+    uint kept = count <= fitting ? 0 : uint(math::minimum(before, count - fitting));
+    return chosen < kept ? chosen : chosen >= kept + fitting ? chosen + 1 - fitting : kept;
 }
 
 string keys_of(string first, string second = "")

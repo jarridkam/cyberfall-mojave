@@ -1,6 +1,7 @@
 #include "salvage.as"
 
 uint chosen   = 0;
+uint top_row  = 0;
 bool own_side = false;
 bool was_open = false;
 
@@ -117,9 +118,10 @@ string column_title(object holder)
 
 void draw_column(object holder, bool live, float x, float y, float width, float height)
 {
-    float u     = unit();
-    uint  size  = holder.items.size;
-    uint  shown = 0;
+    float u       = unit();
+    uint  size    = holder.items.size;
+    uint  shown   = 0;
+    int   clicked = -1;
     ui::font = "cyberfall:font_mid";
     if (live)
     {
@@ -134,7 +136,8 @@ void draw_column(object holder, bool live, float x, float y, float width, float 
     ui::rectangle(x, y, width, 1, ui::faded(pink_text, 0.35));
     y      += u * 2.5;
     uint fits  = fitting_rows(height);
-    uint first = live ? first_row(chosen, size, fits) : 0;
+    uint first = live ? first_row(top_row, chosen, size, fits) : 0;
+    top_row = live ? first : top_row;
     for (uint index = first; index < size && shown < fits; index++)
     {
         item_stack stack = holder.items[index];
@@ -144,13 +147,23 @@ void draw_column(object holder, bool live, float x, float y, float width, float 
         }
         string value = trade::is_open ? "" + price_at(index, holder == player) : stack.count > 1 ? "x" + stack.count : "";
         string words = stack.prototype.name.upper + (trade::is_open && stack.count > 1 ? " x" + stack.count : "") + (holder == player ? worn_mark(index).upper : "") + wear_mark(stack) + (stack.stolen ? "  (STOLEN)" : "");
-        list_row(x + u * 3, y, width - u * 6, words, value, live && index == chosen, trade::is_open && objection_at(index, holder == player) != "" ? pink_text_dim : pink_pale);
+        if (list_row(x + u * 3, y, width - u * 6, words, value, live && index == chosen, trade::is_open && objection_at(index, holder == player) != "" ? pink_text_dim : pink_pale))
+        {
+            clicked = index;
+        }
         y += row_height();
         shown++;
     }
     if (shown == 0)
     {
         ui::text(x, y + u * 2, "EMPTY", pink_text_dim);
+    }
+    if (clicked >= 0)
+    {
+        top_row  = first;
+        own_side = holder == player;
+        chosen   = clicked;
+        sound::play("sound:tick");
     }
 }
 
@@ -210,7 +223,7 @@ void draw_window()
     draw_column(player,           own_side,  x + inner * 2 + column, y + u * 26, column, height - u * 62);
     ui::font = "cyberfall:font_page";
     ui::text(x + inner, y + height - u * 30, refusal != "" ? refusal.upper : details(), refusal != "" ? pink : cactus);
-    ui::text(x + inner, y + height - u * 15, help(), pink_text_dim);
+    ui::help(x + inner, y + height - u * 15, help(), pink_text_dim, cactus);
 }
 
 void on_update(float seconds)
@@ -220,6 +233,7 @@ void on_update(float seconds)
     {
         own_side = false;
         chosen   = 0;
+        top_row  = 0;
     }
     was_open = inventory::is_open;
     if (!was_open || !inventory::other.exists || input::is_paused)
@@ -231,5 +245,6 @@ void on_update(float seconds)
     {
         step_chosen(0);
     }
+    turn_wheel();
     draw_window();
 }

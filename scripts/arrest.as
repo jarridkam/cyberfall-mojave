@@ -99,6 +99,7 @@ void on_update(float seconds)
     ui::font = "cyberfall:font_label";
     float height = said + ui::line_height + (tall + u * 1.8) * choice_count + inner * 2 + u * 28;
     float row    = ui::height * 0.95 - height;
+    bool  answers = false;
     lit = 0;
     panel(left, row, width, height, u * 5);
     lamp(left + u * 1.5, row + height * 0.5, u * 1.6, u * 9);
@@ -109,6 +110,15 @@ void on_update(float seconds)
     row += glowing_wrapped(left + inner, row, width - inner * 2, demand(), cactus) + u * 7;
     for (uint index = 0; index < choice_count; index++)
     {
+        if (input::is_over(left + inner, row, width - inner * 2, tall))
+        {
+            chosen = index;
+        }
+        if (open_for >= quiet_for && input::is_clicked(left + inner, row, width - inner * 2, tall))
+        {
+            chosen  = index;
+            answers = true;
+        }
         bool live = index == chosen && is_possible(index);
         slot(left + inner, row, width - inner * 2, tall, live, !is_possible(index));
         ui::font = "cyberfall:font_reply";
@@ -117,4 +127,8 @@ void on_update(float seconds)
     }
     ui::font = "cyberfall:font_page";
     ui::text(left + inner, row + u * 3, keys_of("base:menu_up", "base:menu_down") + " CHOOSE   " + keys_of("base:menu_select") + " OR 1-3 SELECT", pink_text_dim);
+    if (answers)
+    {
+        answer(chosen);
+    }
 }

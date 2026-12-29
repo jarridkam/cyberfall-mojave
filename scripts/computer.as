@@ -29,6 +29,7 @@ uint   tries     = 0;
 uint   chosen    = 0;
 uint   turn      = 0;
 uint   row       = 0;
+uint   top_row   = 0;
 
 int64 skill_now()
 {
@@ -384,22 +385,32 @@ void draw_screen(float left, float top, float width, float height, string title,
     ui::tiled("scan_lines", left, top, width, height, scan_size);
     glowing(left + 24, top + 18, title.upper, bright);
     ui::rectangle(left + 24, top + 24 + ui::line_height, width - 48, 1, dim);
-    ui::text(left + 24, top + height - 16 - ui::line_height, help.upper, dim);
+    ui::help(left + 24, top + height - 16 - ui::line_height, help.upper, dim, bright);
 }
 
 void draw_memory(float left, float top)
 {
     float line_height = ui::line_height + 2;
     float cell        = ui::text_width("0") * 1.1;
+    bool  tries_one   = false;
     for (uint line = 0; line < line_count; line++)
     {
         string text   = line_at(line);
-        string choice = line == chosen ? choice_in(line) : "";
-        int    marked = choice == "" ? -1 : text.find(choice);
         float  x      = left + (line / column_lines) * (line_width * cell + ui::text_width("000000000"));
         float  y      = top + (line % column_lines) * line_height;
         ui::text(x, y, "" + (4096 + line * 16), dim);
         x += ui::text_width("00000");
+        if (choice_in(line) != "" && input::is_over(x, y - 1, line_width * cell, line_height))
+        {
+            chosen = line;
+        }
+        if (choice_in(line) != "" && armed && input::is_clicked(x, y - 1, line_width * cell, line_height))
+        {
+            chosen    = line;
+            tries_one = true;
+        }
+        string choice = line == chosen ? choice_in(line) : "";
+        int    marked = choice == "" ? -1 : text.find(choice);
         if (marked >= 0)
         {
             ui::rectangle(x + marked * cell - 1, y - 1, choice.length * cell + 2, line_height, bright);
@@ -410,6 +421,10 @@ void draw_memory(float left, float top)
             bool   lit    = marked >= 0 && int(column) >= marked && int(column) < marked + int(choice.length);
             ui::text(x + (column + 0.5) * cell - ui::text_width(letter) * 0.5, y, letter, lit ? screen : is_letter(text[column]) ? bright : dim);
         }
+    }
+    if (tries_one)
+    {
+        try_choice();
     }
 }
 
@@ -471,12 +486,23 @@ void draw_files()
         ui::text(left + 24, y, "Nothing is stored here", dim);
     }
     uint visible = uint((height - (y - top) - ui::line_height - 30) / tall);
-    uint first   = row >= visible ? row - visible + 1 : 0;
+    uint first   = first_row(top_row, row, row_count(), visible);
+    bool opens   = false;
+    top_row = first;
     for (uint index = first; index < row_count() && index < first + visible; index++)
     {
         bool   is_file = index < computer::count;
         object works   = computer::controls;
         string title   = is_file ? computer::file(index).title : (!works.lock.exists ? "Switch " : works.lock.locked ? "Unlock " : "Lock ") + works.name;
+        if (input::is_over(left + 14, y - 4, width - 28, tall))
+        {
+            row = index;
+        }
+        if (input::is_clicked(left + 14, y - 4, width - 28, tall))
+        {
+            row   = index;
+            opens = true;
+        }
         if (index == row)
         {
             ui::rectangle(left + 14, y - 4, width - 28, tall, bar);
@@ -490,6 +516,10 @@ void draw_files()
         }
         y += tall;
     }
+    if (opens)
+    {
+        choose_row();
+    }
 }
 
 void on_update(float seconds)
@@ -500,13 +530,18 @@ void on_update(float seconds)
     }
     if (computer::is_open && !was_open)
     {
-        row = 0;
+        row     = 0;
+        top_row = 0;
     }
     was_open = computer::is_open;
     armed    = hacking;
     if (input::is_paused)
     {
         return;
+    }
+    if (hacking || was_open)
+    {
+        turn_wheel();
     }
     if (hacking)
     {

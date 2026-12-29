@@ -52,9 +52,7 @@ vector3 place_at(float x, float y)
 
 void show_player()
 {
-    middle    = map::player;
-    pointer_x = margin + box_width() * 0.5;
-    pointer_y = head + box_height() * 0.5;
+    middle = map::player;
 }
 
 void set_map(bool open)
@@ -93,7 +91,7 @@ void on_action_pressed(content::action action)
     {
         set_map(true);
     }
-    else if (is_open && action == "base:menu_click")
+    else if (is_open && action == "base:menu_click" && is_in_box(input::pointer_x, input::pointer_y))
     {
         is_held = true;
         dragged = 0;
@@ -119,16 +117,14 @@ void on_action_released(content::action action)
 void move_view(float seconds)
 {
     float   slide = box_width() * metres_per_pixel() * slide_speed * seconds;
-    vector3 under = place_at(pointer_x, pointer_y);
-    dragged += math::absolute(input::look_x) + math::absolute(input::look_y);
+    vector3 under = place_at(input::pointer_x, input::pointer_y);
+    vector3 moved = vector3(input::pointer_x - pointer_x, 0, input::pointer_y - pointer_y);
+    dragged  += moved.length;
+    pointer_x = input::pointer_x;
+    pointer_y = input::pointer_y;
     if (is_held && dragged >= still)
     {
-        middle -= vector3(input::look_x, 0, input::look_y) * metres_per_pixel();
-    }
-    else if (!is_held)
-    {
-        pointer_x = math::clamped(pointer_x + input::look_x, margin, margin + box_width());
-        pointer_y = math::clamped(pointer_y + input::look_y, head, head + box_height());
+        middle -= moved * metres_per_pixel();
     }
     if (input::wheel != 0)
     {
@@ -219,8 +215,6 @@ void draw_pointed()
     {
         draw_label(pointer_x, pointer_y + 24, (pointed.is_waypoint ? "Your mark" : pointed.is_discovered ? pointed.title : "Undiscovered") + "   " + math::round(pointed.distance) + " m", pointed.is_waypoint ? cactus : is_followed(pointed) ? pink : sand);
     }
-    ui::line(pointer_x - 9, pointer_y, pointer_x + 9, pointer_y, 1.5, ui::white);
-    ui::line(pointer_x, pointer_y - 9, pointer_x, pointer_y + 9, 1.5, ui::white);
 }
 
 void draw_scale()
@@ -264,7 +258,7 @@ void draw_map()
     draw_scale();
     draw_pointed();
     ui::font = "cyberfall:font_page";
-    ui::text((ui::width - ui::text_width(help)) * 0.5, head + box_height() + 14, help, pink_text_dim);
+    ui::help((ui::width - ui::text_width(help)) * 0.5, head + box_height() + 14, help, pink_text_dim, cactus);
 }
 
 void on_update(float seconds)

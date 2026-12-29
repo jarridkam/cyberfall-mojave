@@ -33,6 +33,7 @@ void on_update(float seconds)
     ui::shadowed(edge, ui::height * 0.965 - ui::line_height, unit_shown, pink_pale);
     if (driven_for < hint_seconds)
     {
+        draw_hint(ui::height * 0.965 - ui::height * 0.075 - ui::line_height * 6.0, "base:toggle_camera", "View");
         draw_hint(ui::height * 0.965 - ui::height * 0.075 - ui::line_height * 4.8, "base:switch_lights", "Lights");
         draw_hint(ui::height * 0.965 - ui::height * 0.075 - ui::line_height * 3.6, "base:horn", "Horn");
         draw_hint(ui::height * 0.965 - ui::height * 0.075 - ui::line_height * 2.4, "base:hand_brake", "Hand brake");

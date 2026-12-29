@@ -35,6 +35,11 @@ void draw_message()
     {
         ui::font = "cyberfall:font_page";
         glowing_centered(ui::width * 0.5, row, answers(), pink_text);
+        ui::help((ui::width - ui::text_width(answers())) * 0.5, row, answers(), pink_text, cactus);
+        if (message::cancel == "" && input::is_clicked(left, (ui::height - height) * 0.5, width, height))
+        {
+            input::press("base:menu_select");
+        }
     }
 }
 

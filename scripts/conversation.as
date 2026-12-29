@@ -1,6 +1,7 @@
 #include "salvage.as"
 
-const uint list_rows = 10;
+const uint  list_rows   = 10;
+const float quiet_after = 0.25;
 
 const content::talk_rules rules = "base:talk";
 
@@ -9,6 +10,10 @@ uint   chosen      = 0;
 uint   lines_back  = 0;
 uint   heard       = 0;
 float  typed       = 0;
+float  since       = 0;
+uint   top_thing   = 0;
+int    clicked     = -1;
+int    turns       = 0;
 bool   was_active  = false;
 bool   lists       = false;
 bool   looks_back  = false;
@@ -75,6 +80,7 @@ void choose(uint index)
         chosen      = index == highlighted ? chosen : 0;
         highlighted = index;
         lists       = true;
+        input::rest_pointer();
         sound::play("sound:tick");
     }
     else
@@ -318,6 +324,10 @@ void draw_box(uint index, float x, float y, float width, float height, bool live
     float tab    = ui::text_width(group) + u * 14;
     float middle = y + height * 0.5;
     uint  arrow  = live ? pink : pink_text_dim;
+    if (input::is_clicked(x + u * 1.5, y, tab, height))
+    {
+        turns = input::pointer_x < x + u * 1.5 + tab * 0.5 ? -1 : 1;
+    }
     ui::cut(x, y, width, height, u * 2, live && lists ? 0x081a0af2 : 0x050f08e6);
     if (live)
     {
@@ -344,6 +354,14 @@ void draw_box(uint index, float x, float y, float width, float height, bool live
 
 void draw_option(uint index, float x, float y, float width, float height)
 {
+    if (!lists && !message::is_open && input::is_over(x, y, width, height))
+    {
+        highlighted = index;
+    }
+    if (input::is_clicked(x, y, width, height))
+    {
+        clicked = int(index);
+    }
     bool   shut   = dialogue::is_locked(index);
     bool   live   = index == highlighted && !shut;
     bool   asks   = dialogue::ask_count(index) != 0;
@@ -508,8 +526,9 @@ void draw_signal()
     }
 }
 
-void draw_tone(float x, float y, float width, float height, string words, uint colour, bool on)
+void draw_tone(float x, float y, float width, float height, string words, uint colour, dialogue::manner tone)
 {
+    bool on = dialogue::tone == tone;
     if (on)
     {
         ui::picture("soft_dot", x - u * 2, y - u * 2, width + u * 4, height + u * 4, ui::faded(colour, 0.3));
@@ -519,7 +538,12 @@ void draw_tone(float x, float y, float width, float height, string words, uint c
     {
         ui::outline(x, y, width, height, u * 2, 1, ui::faded(orange, 0.5));
     }
-    ui::text(x + (width - ui::text_width(words)) * 0.5, y + (height - ui::line_height) * 0.5, words, on ? ink : pink_text_dim);
+    ui::text(x + (width - ui::text_width(words)) * 0.5, y + (height - ui::line_height) * 0.5, words, on ? ink : input::is_over(x, y, width, height) ? pink_pale : pink_text_dim);
+    if (!on && !message::is_open && input::is_clicked(x, y, width, height))
+    {
+        dialogue::tone = tone;
+        sound::play("sound:tick");
+    }
 }
 
 string keys()
@@ -544,10 +568,10 @@ void draw_footer()
     ui::font = "cyberfall:font_small";
     ui::text(x, y + (height - ui::line_height) * 0.5, "TONE", pink_text);
     x += u * 20;
-    draw_tone(x,                       y + (height - tall) * 0.5, button, tall, "POLITE", purple, dialogue::tone == dialogue::manner::polite);
-    draw_tone(x + button + u * 3,      y + (height - tall) * 0.5, button, tall, "NORMAL", green,  dialogue::tone == dialogue::manner::plain);
-    draw_tone(x + button * 2 + u * 6,  y + (height - tall) * 0.5, button, tall, "BLUNT",  pink,   dialogue::tone == dialogue::manner::blunt);
-    ui::text(left + width - inner - u * 8 - ui::text_width(keys().upper), y + (height - ui::line_height) * 0.5, keys().upper, pink_text_dim);
+    draw_tone(x,                       y + (height - tall) * 0.5, button, tall, "POLITE", purple, dialogue::manner::polite);
+    draw_tone(x + button + u * 3,      y + (height - tall) * 0.5, button, tall, "NORMAL", green,  dialogue::manner::plain);
+    draw_tone(x + button * 2 + u * 6,  y + (height - tall) * 0.5, button, tall, "BLUNT",  pink,   dialogue::manner::blunt);
+    ui::help(left + width - inner - u * 8 - ui::text_width(keys().upper), y + (height - ui::line_height) * 0.5, keys().upper, pink_text_dim, cactus);
 }
 
 void draw_list()
@@ -555,7 +579,9 @@ void draw_list()
     uint from  = group_start(chosen);
     uint count = group_end(chosen) - from;
     uint shown = math::minimum(count, list_rows);
-    uint first = from + (count <= list_rows || chosen - from < list_rows / 2 ? 0 : math::minimum(chosen - from - list_rows / 2, count - list_rows));
+    uint first = from + first_row(top_thing > from ? top_thing - from : 0, chosen - from, count, list_rows);
+    int  picks = -1;
+    top_thing = first;
     ui::font = "cyberfall:font_small";
     float head = ui::line_height * 1.8;
     ui::font = "cyberfall:font_reply";
@@ -564,18 +590,76 @@ void draw_list()
     float height = head + shown * item + inner * 3;
     float y      = box_y - height - u * 1.5;
     panel(box_x - inner, y, box_w + inner * 2, height, inner);
+    if (input::is_clicked(box_x - inner, y, box_w + inner * 2, height))
+    {
+        clicked = -1;
+        turns   = 0;
+        if (input::pointer_y < y + inner + head)
+        {
+            turns = input::pointer_x < box_x + box_w * 0.25 ? -1 : 1;
+        }
+    }
+    else if (input::was_pressed("base:menu_click") && clicked < 0 && turns == 0 && takes_clicks())
+    {
+        lists = false;
+    }
     ui::font = "cyberfall:font_small";
     ui::text(box_x + u * 3, y + inner + head * 0.25, "< " + dialogue::ask_group(highlighted, chosen).upper + " >   " + (chosen - from + 1) + " OF " + count, purple);
     ui::font = "cyberfall:font_reply";
     for (uint thing = first; thing < first + shown; thing++)
     {
         float row = y + inner + head + (thing - first) * item;
+        if (input::is_over(box_x + u, row, box_w - u * 2, item))
+        {
+            chosen = thing;
+        }
+        if (input::is_clicked(box_x + u, row, box_w - u * 2, item))
+        {
+            chosen = thing;
+            picks  = int(thing);
+        }
         if (thing == chosen)
         {
             ui::rectangle(box_x + u, row, box_w - u * 2, item, 0x0d3314e6);
             ui::rectangle(box_x + u, row + 2, 3, item - 4, cactus);
         }
         ui::text(box_x + u * 5, row + (item - ui::line_height) * 0.5, fitted(dialogue::ask_name(highlighted, thing), box_w - u * 10), thing == chosen ? cactus : pink_pale);
+    }
+    if (picks >= 0 && takes_clicks())
+    {
+        select();
+    }
+}
+
+bool takes_clicks()
+{
+    return since >= quiet_after && !message::is_open;
+}
+
+void answer_click()
+{
+    if (message::is_open || !input::was_pressed("base:menu_click"))
+    {
+        return;
+    }
+    if (!is_said())
+    {
+        typed = dialogue::line.length;
+    }
+    else if (takes_clicks() && turns != 0)
+    {
+        chosen      = clicked < 0 || uint(clicked) == highlighted ? chosen : 0;
+        highlighted = clicked < 0 ? highlighted : uint(clicked);
+        turn_subject(turns > 0);
+    }
+    else if (takes_clicks() && clicked >= 0 && lists && uint(clicked) == highlighted)
+    {
+        lists = false;
+    }
+    else if (takes_clicks() && clicked >= 0)
+    {
+        lists = false;
+        choose(uint(clicked));
     }
 }
 
@@ -596,9 +680,9 @@ void draw_history()
     glowing(x + inner, y + border + u * 3, "LOG // " + dialogue::speaker_name.upper, pink_text);
     float highest = y + border + u * 6 + ui::line_height;
     ui::font = "cyberfall:font_small";
-    string back = (ui::key("base:talk_history") + ui::key("base:menu_back") + " BACK").upper;
+    string back = (ui::key("base:menu_back") + " BACK").upper;
     float  row  = y + height - inner - ui::line_height;
-    ui::text(x + width - inner - ui::text_width(back), row, back, pink_text_dim);
+    ui::help(x + width - inner - ui::text_width(back), row, back, pink_text_dim, cactus);
     row -= u * 3;
     ui::font = "cyberfall:font_speech";
     for (uint past = lines_back; past < count; past++)
@@ -637,11 +721,17 @@ void follow_talk(float seconds)
     if (!goes_on || dialogue::history_count != heard || dialogue::line != last_line)
     {
         typed     = 0;
+        since     = 0;
         heard     = dialogue::history_count;
         last_line = dialogue::line;
+        if (dialogue::is_active)
+        {
+            input::rest_pointer();
+        }
     }
     clock      += seconds;
     typed      += seconds * rules.letters;
+    since       = is_said() ? since + seconds : 0;
     highlighted = goes_on && highlighted < dialogue::option_count ? highlighted : 0;
     lists       = goes_on && lists && dialogue::ask_count(highlighted) != 0;
     chosen      = goes_on && chosen < dialogue::ask_count(highlighted) ? chosen : 0;
@@ -656,8 +746,14 @@ void on_update(float seconds)
         return;
     }
     follow_talk(message::is_open ? 0 : seconds);
+    if (dialogue::is_active && !message::is_open && input::wheel != 0)
+    {
+        move_mark(input::wheel < 0);
+    }
     lay_out();
-    lit = 0;
+    lit     = 0;
+    clicked = -1;
+    turns   = 0;
     if (dialogue::is_active && looks_back)
     {
         draw_history();
@@ -672,6 +768,7 @@ void on_update(float seconds)
         {
             draw_list();
         }
+        answer_click();
     }
     else if (dialogue::is_speaking && !input::menu_open)
     {

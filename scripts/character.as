@@ -17,6 +17,7 @@ uint  item_at     = 0;
 uint  gear_at     = 0;
 uint  quest_at    = 0;
 uint  faction_at  = 0;
+uint  top_row     = 0;
 
 string page_name(uint index)
 {
@@ -157,6 +158,7 @@ void go_to(uint wanted)
         }
     }
     shown_for = !is_open || wanted != page ? 0 : shown_for;
+    top_row   = !is_open || wanted != page ? 0 : top_row;
     is_open   = true;
     page      = wanted;
     settle_pick();
@@ -302,14 +304,17 @@ void draw_tabs(float x, float y, float width, float height)
 {
     float cell = width / pages;
     float u    = unit();
+    uint  goes = page;
     ui::font = "cyberfall:font_mid";
     for (uint index = 0; index < pages; index++)
     {
-        float middle = x + (index + 0.5) * cell;
-        float words  = y + (height - ui::line_height) * 0.5;
+        float middle  = x + (index + 0.5) * cell;
+        float words   = y + (height - ui::line_height) * 0.5;
+        bool  pointed = input::is_over(x + index * cell, y, cell, height);
+        goes = input::is_clicked(x + index * cell, y, cell, height) ? index : goes;
         if (index != page)
         {
-            ui::text(middle - ui::text_width(page_name(index)) * 0.5, words, page_name(index), pink_text_dim);
+            ui::text(middle - ui::text_width(page_name(index)) * 0.5, words, page_name(index), pointed ? pink_pale : pink_text_dim);
             continue;
         }
         glowing_centered(middle, words, page_name(index), cactus);
@@ -323,6 +328,11 @@ void draw_tabs(float x, float y, float width, float height)
     }
     ui::rectangle(x, y + height + u * 2, width, 1, ui::faded(pink_text, 0.4));
     ui::rectangle(x, y + height + u * 4, width, 1, ui::faded(pink_text, 0.12));
+    if (goes != page)
+    {
+        go_to(goes);
+        sound::play("sound:tick");
+    }
 }
 
 void draw_footer(float x, float y, float width, float height)
@@ -361,7 +371,10 @@ void draw_stats(float x, float y, float width, string title, uint from, uint unt
     y = heading(x, y, width, title);
     for (uint index = from; index < until; index++)
     {
-        list_row(x, y, width, stat_name(index).upper, "" + stat_value(index), index == stat_at);
+        if (list_row(x, y, width, stat_name(index).upper, "" + stat_value(index), index == stat_at))
+        {
+            stat_at = index;
+        }
         y += row_height();
     }
 }
@@ -401,8 +414,11 @@ void draw_status(float x, float y, float width, float height)
     neon_bar(x + width * 0.3, detail + ui::line_height * 0.5 - u * 1.5, width * 0.55, u * 3, stat_value(stat_at) / 100.0);
     text_right(x + width, detail, "" + stat_value(stat_at), cactus);
     detail += ui::line_height * 1.2;
-    note(x, detail, width, (is_skill ? skill::listed(stat_at - attribute::count).about + " " + math::floor(skill::progress(skill::listed(stat_at - attribute::count)) * 100) + "% of the way to the next point." : attribute::listed(stat_at).about)
-       + (player::points > 0 ? "   " + keys_of("base:menu_select") + " SPEND A POINT" : ""));
+    detail = note(x, detail, width, is_skill ? skill::listed(stat_at - attribute::count).about + " " + math::floor(skill::progress(skill::listed(stat_at - attribute::count)) * 100) + "% of the way to the next point." : attribute::listed(stat_at).about);
+    if (player::points > 0)
+    {
+        ui::help(x, detail + u * 2, keys_of("base:menu_select") + " SPEND A POINT", pink_text, cactus);
+    }
 }
 
 void draw_perks(float x, float y, float width, float height)
@@ -412,7 +428,8 @@ void draw_perks(float x, float y, float width, float height)
     float other  = x + column + u * 14;
     float top    = heading(x, y, column, perk::picks > 0 ? "Perks   " + perk::picks + " to choose" : "Perks");
     uint  fits   = fitting_rows(y + height - top);
-    uint  first  = first_row(perk_at, perk::count, fits);
+    uint  first  = first_row(top_row, perk_at, perk::count, fits);
+    top_row = first;
     if (perk::count == 0)
     {
         note(x, top, column, "None yet.");
@@ -421,7 +438,10 @@ void draw_perks(float x, float y, float width, float height)
     for (uint index = first; index < perk::count && index < first + fits; index++)
     {
         content::perk shown = perk::listed(index);
-        list_row(x, top, column, shown.name.upper, perk::has(shown) ? "YOURS" : "", index == perk_at, perk::has(shown) ? cactus : perk::meets(shown) ? pink_pale : pink_text_dim);
+        if (list_row(x, top, column, shown.name.upper, perk::has(shown) ? "YOURS" : "", index == perk_at, perk::has(shown) ? cactus : perk::meets(shown) ? pink_pale : pink_text_dim))
+        {
+            perk_at = index;
+        }
         top += row_height();
     }
     content::perk shown = perk::listed(perk_at);
@@ -430,7 +450,7 @@ void draw_perks(float x, float y, float width, float height)
     top = note(other, top + u * 4, column, shown.about) + u * 8;
     if (perk::has(shown) || perk::can_take(shown))
     {
-        ui::text(other, top, perk::has(shown) ? "THIS ONE IS YOURS" : keys_of("base:menu_select") + " CHOOSE THIS ONE", perk::has(shown) ? cactus : pink_text);
+        ui::help(other, top, perk::has(shown) ? "THIS ONE IS YOURS" : keys_of("base:menu_select") + " CHOOSE THIS ONE", perk::has(shown) ? cactus : pink_text, cactus);
     }
 }
 
@@ -503,7 +523,7 @@ float draw_item(float x, float y, float width, uint index)
 string mending_words(uint index)
 {
     content::prototype used = inventory::mended_with(index);
-    return used.exists ? keys_of("base:menu_action_five") + " REPAIR " + percent(inventory::mending_share) + " WITH " + used.name.upper + "\n" : "";
+    return used.exists ? keys_of("base:menu_action_five") + " REPAIR " + percent(inventory::mending_share) + " WITH " + used.name.upper : "";
 }
 
 string use_words(content::prototype kind, bool is_on)
@@ -521,10 +541,19 @@ string item_words(uint index)
     return player.items[index].prototype.name.upper + belt_mark(player.items[index].prototype) + (player.items[index].stolen ? " (STOLEN)" : "");
 }
 
+float help_line(float x, float y, float width, string words)
+{
+    ui::help(x, y, fitted(words, width), pink_text, cactus);
+    return words == "" ? y : y + ui::line_height * 1.2;
+}
+
 void draw_item_help(float x, float y, float width, uint index)
 {
     ui::font = "cyberfall:font_page";
-    ui::wrapped(x, y, width, use_words(player.items[index].prototype, is_in_use(index)) + "\n" + mending_words(index) + keys_of("base:menu_action") + " DROP\n[0]-[9] PUT ON THE BELT", pink_text);
+    y = help_line(x, y, width, use_words(player.items[index].prototype, is_in_use(index)));
+    y = help_line(x, y, width, mending_words(index));
+    y = help_line(x, y, width, keys_of("base:menu_action") + " DROP");
+    help_line(x, y, width, "[0]-[9] PUT ON THE BELT");
 }
 
 void draw_items(float x, float y, float width, float height)
@@ -535,7 +564,8 @@ void draw_items(float x, float y, float width, float height)
     float top    = heading(x, y, column, "Carried");
     float below  = y + height - ui::line_height * 3;
     uint  fits   = fitting_rows(below - top - u * 4);
-    uint  first  = first_row(item_at, player.items.size, fits);
+    uint  first  = first_row(top_row, item_at, player.items.size, fits);
+    top_row = first;
     stat(x, below, column, trade::money.name, "" + trade::coins(player));
     stat(x, below + ui::line_height * 1.35, column, "Weight", text::fixed(weight_of_all(), 1) + " kg");
     if (player.items.size == 0)
@@ -545,7 +575,10 @@ void draw_items(float x, float y, float width, float height)
     }
     for (uint index = first; index < player.items.size && index < first + fits; index++)
     {
-        list_row(x, top, column, item_words(index), player.items[index].count > 1 ? "x" + player.items[index].count : is_in_use(index) ? "IN USE" : "", index == item_at);
+        if (list_row(x, top, column, item_words(index), player.items[index].count > 1 ? "x" + player.items[index].count : is_in_use(index) ? "IN USE" : "", index == item_at))
+        {
+            item_at = index;
+        }
         top += row_height();
     }
     draw_item_help(other, draw_item(other, y, column, item_at), column, item_at);
@@ -586,7 +619,8 @@ void draw_equipment(float x, float y, float width, float height)
     float top    = heading(x, y, column, "Weapons and clothes");
     uint  count  = gear_count();
     uint  fits   = fitting_rows(y + height - top);
-    uint  first  = first_row(gear_at, count, fits);
+    uint  first  = first_row(top_row, gear_at, count, fits);
+    top_row = first;
     if (figure)
     {
         float tall = math::minimum(height, middle * 2);
@@ -602,7 +636,10 @@ void draw_equipment(float x, float y, float width, float height)
     for (uint index = first; index < count && index < first + fits; index++)
     {
         uint place = gear_index(index);
-        list_row(x, top, column, item_words(place), is_in_use(place) ? (player.items[place].prototype.weapon.exists ? "IN HAND" : "WORN") : "", index == gear_at);
+        if (list_row(x, top, column, item_words(place), is_in_use(place) ? (player.items[place].prototype.weapon.exists ? "IN HAND" : "WORN") : "", index == gear_at))
+        {
+            gear_at = index;
+        }
         top += row_height();
     }
     draw_item_help(other, draw_item(other, y, column, gear_index(gear_at)), column, gear_index(gear_at));
@@ -667,7 +704,8 @@ void draw_quests(float x, float y, float width, float height)
     float wide   = width - column - u * 14;
     float top    = heading(x, y, column, "Quests");
     uint  fits   = fitting_rows(y + height - top);
-    uint  first  = first_row(quest_at, quest::known_count, fits);
+    uint  first  = first_row(top_row, quest_at, quest::known_count, fits);
+    top_row = first;
     if (quest::known_count == 0)
     {
         note(x, top, column, "NO QUESTS YET.\n\nAsk around. People in the districts know things.");
@@ -677,7 +715,10 @@ void draw_quests(float x, float y, float width, float height)
     {
         content::quest  shown    = quest::known(index);
         quest::progress progress = quest::progress_of(shown);
-        list_row(x, top, column, shown.name.upper, shown == quest::followed ? "FOLLOWED" : progress == quest::progress::succeeded ? "DONE" : progress == quest::progress::failed ? "FAILED" : "", index == quest_at, progress == quest::progress::active ? pink_pale : pink_text_dim);
+        if (list_row(x, top, column, shown.name.upper, shown == quest::followed ? "FOLLOWED" : progress == quest::progress::succeeded ? "DONE" : progress == quest::progress::failed ? "FAILED" : "", index == quest_at, progress == quest::progress::active ? pink_pale : pink_text_dim))
+        {
+            quest_at = index;
+        }
         top += row_height();
     }
     content::quest shown = quest::known(quest_at);
@@ -690,7 +731,7 @@ void draw_quests(float x, float y, float width, float height)
     draw_objectives(shown, other, top, wide, below - u * 4);
     if (quest::progress_of(shown) == quest::progress::active)
     {
-        ui::text(other, below, keys_of("base:menu_select") + (shown == quest::followed ? " HIDE FROM COMPASS AND MAP" : " SHOW ON COMPASS AND MAP"), pink_text);
+        ui::help(other, below, keys_of("base:menu_select") + (shown == quest::followed ? " HIDE FROM COMPASS AND MAP" : " SHOW ON COMPASS AND MAP"), pink_text, cactus);
     }
 }
 
@@ -702,7 +743,8 @@ void draw_standing(float x, float y, float width, float height)
     float top    = heading(x, y, column, "Who you stand with");
     uint  count  = faction_count();
     uint  fits   = fitting_rows(y + height - top);
-    uint  first  = first_row(faction_at, count, fits);
+    uint  first  = first_row(top_row, faction_at, count, fits);
+    top_row = first;
     if (count == 0)
     {
         note(x, top, column, "NOBODY KNOWS YOUR NAME YET.");
@@ -711,7 +753,10 @@ void draw_standing(float x, float y, float width, float height)
     for (uint index = first; index < count && index < first + fits; index++)
     {
         content::faction shown = known_faction(index);
-        list_row(x, top, column, shown.name.upper, faction::grade(shown).upper, index == faction_at, faction::is_hostile(shown) ? pink : pink_pale);
+        if (list_row(x, top, column, shown.name.upper, faction::grade(shown).upper, index == faction_at, faction::is_hostile(shown) ? pink : pink_pale))
+        {
+            faction_at = index;
+        }
         top += row_height();
     }
     content::faction shown = known_faction(faction_at);
@@ -844,6 +889,7 @@ void on_update(float seconds)
     {
         shown_for += seconds;
         settle_pick();
+        turn_wheel();
         draw_menu();
     }
 }

@@ -173,7 +173,7 @@ void draw_notices()
 
 string entry_name(uint index)
 {
-    return index == resume ? "CONTINUE" : index == save ? "SAVE" : index == load ? "LOAD" : index == settings ? "SETTINGS" : "QUIT";
+    return index == resume ? "CONTINUE" : index == save ? "SAVE" : index == load ? "LOAD" : index == settings ? "SETTINGS" : game::from_editor ? "BACK TO EDITOR" : "QUIT";
 }
 
 bool is_possible(uint index)
@@ -228,6 +228,10 @@ void choose_entry(uint index)
         shows_settings = true;
         page           = "";
         chosen         = 0;
+    }
+    else if (game::from_editor)
+    {
+        game::quit();
     }
     else
     {

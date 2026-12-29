@@ -108,3 +108,8 @@ patch base:villagers
 
 patch base:bandits
     hidden = true
+
+fact cyberfall:first_steps
+
+patch base:map_rules
+    notice = 90

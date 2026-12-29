@@ -1,15 +1,27 @@
 #include "salvage.as"
 
-const float half_view  = 80;
-const float fading     = 18;
-const float aim        = 5;
-const float nearly_far = 400;
-const float covering   = 28;
-const float storey     = 3.5;
-const uint  ground     = 0x0000008c;
+const float half_view     = 80;
+const float fading        = 18;
+const float aim           = 5;
+const float nearly_far    = 400;
+const float covering      = 28;
+const float storey        = 3.5;
+const float worth_known   = 200;
+const float worth_unknown = 70;
+const uint  ground        = 0x0000008c;
 
 const uint sand  = 0xffd999ff;
 const uint north = 0xff594dff;
+
+bool IsFollowed(Map::Mark mark)
+{
+    return mark.is_quest || mark.is_waypoint;
+}
+
+bool IsShown(Map::Mark mark)
+{
+    return !mark.is_inside && (IsFollowed(mark) || mark.distance < (mark.is_discovered ? worth_known : worth_unknown));
+}
 
 float StripTall()
 {
@@ -40,7 +52,7 @@ bool IsCovered(float place)
 {
     foreach (Map::Mark mark : Map::around)
     {
-        if (!mark.is_inside && Math::Absolute(PlaceOf(Math::TurnBetween(Map::heading, mark.bearing)) - place) < covering)
+        if (IsShown(mark) && Math::Absolute(PlaceOf(Math::TurnBetween(Map::heading, mark.bearing)) - place) < covering)
         {
             return true;
         }
@@ -73,11 +85,6 @@ void DrawStep(float x, float y, float way, uint colour)
 {
     Ui::Line(x - 5, y, x, y - 4 * way, 1.6, colour);
     Ui::Line(x, y - 4 * way, x + 5, y, 1.6, colour);
-}
-
-bool IsFollowed(Map::Mark mark)
-{
-    return mark.is_quest || mark.is_waypoint;
 }
 
 void DrawMark(Map::Mark mark, float top)
@@ -124,7 +131,7 @@ void DrawCompass()
     foreach (Map::Mark mark : Map::around)
     {
         float turn = Math::Absolute(Math::TurnBetween(Map::heading, mark.bearing));
-        if (mark.is_inside)
+        if (!IsShown(mark))
         {
             continue;
         }

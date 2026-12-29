@@ -1,0 +1,237 @@
+patch base:coin
+    name = "Credits"
+
+patch base:trade_rules
+    counter_reach = 10
+
+patch cyberfall:walker_man
+    container
+        contents = cyberfall:pocket_money
+
+patch cyberfall:walker_woman
+    container
+        contents = cyberfall:pocket_money
+
+record cyberfall:own_credits loot
+    list  = base:player/container/pockets
+    item  = base:coin
+    count = 120
+
+loot_list cyberfall:pocket_money
+    name = "Pocket Money"
+
+    loot credits
+        item       = base:coin
+        count      = 3
+        count_most = 25
+
+loot_list cyberfall:general_goods
+    name = "General Goods"
+
+    loot bandage
+        item       = base:bandage
+        count      = 3
+        count_most = 8
+
+    loot lockpick
+        item       = base:lockpick
+        count      = 2
+        count_most = 6
+
+    loot pistol_rounds
+        item       = cyberfall:pistol_ammo
+        count      = 12
+        count_most = 36
+
+    loot leather_gloves
+        item       = cyberfall:leather_gloves
+        count      = 1
+        count_most = 1
+        chance     = 0.5
+
+loot_list cyberfall:clothes_goods
+    name = "Clothes"
+
+    loot southwest_outfit
+        item       = human_player:southwest_drifter_outfit
+        count      = 1
+        count_most = 1
+
+    loot southwest_hat
+        item       = human_player:southwest_drifter_hat
+        count      = 1
+        count_most = 2
+
+    loot southwest_boots
+        item       = human_player:southwest_drifter_boots
+        count      = 1
+        count_most = 2
+
+    loot night_rider_outfit
+        item       = cyberfall:night_rider_outfit
+        count      = 1
+        count_most = 1
+        chance     = 0.7
+
+    loot leather_gloves
+        item       = cyberfall:leather_gloves
+        count      = 1
+        count_most = 3
+
+    loot fingerless_gloves
+        item       = cyberfall:fingerless_gloves
+        count      = 1
+        count_most = 3
+
+loot_list cyberfall:gun_goods
+    name = "Guns"
+
+    loot sidearm
+        item       = cyberfall:my_sidearm
+        count      = 1
+        count_most = 2
+
+    loot slab_pistol
+        item   = cyberfall:slab_pistol
+        chance = 0.7
+
+    loot magnum
+        item   = cyberfall:saguaro_magnum
+        chance = 0.6
+
+    loot pistol_rounds
+        item       = cyberfall:pistol_ammo
+        count      = 30
+        count_most = 90
+
+    loot knife
+        item   = cyberfall:cartridge_knife
+        chance = 0.7
+
+    loot chopper
+        item   = cyberfall:street_chopper
+        chance = 0.5
+
+    loot katana
+        item   = cyberfall:lit_katana
+        chance = 0.4
+
+loot_list cyberfall:odd_goods
+    name = "Odds and Ends"
+
+    loot lockpick
+        item       = base:lockpick
+        count      = 4
+        count_most = 9
+
+    loot sidearm
+        item       = cyberfall:my_sidearm
+        count      = 1
+        count_most = 1
+        chance     = 0.4
+
+    loot bandage
+        item       = base:bandage
+        count      = 1
+        count_most = 4
+        chance     = 0.7
+
+    loot night_rider_outfit
+        item       = cyberfall:night_rider_outfit
+        count      = 1
+        count_most = 1
+        chance     = 0.5
+
+character cyberfall:tailor
+    name       = "Tailor"
+    look       = human_looks:town_tailor
+    animations = human_sets:man
+
+    day
+
+    health
+        most = 60
+
+    hands
+        bare = base:fists
+
+    temper
+        nerve   = 0.4
+        faction = cyberfall:residents
+
+    container
+        contents = cyberfall:pocket_money
+
+    trade
+        buys = "garment"
+
+character cyberfall:gun_dealer
+    name       = "Gun Dealer"
+    look       = human_looks:town_gun_dealer
+    animations = human_sets:man
+
+    day
+
+    health
+        most = 60
+
+    hands
+        bare = base:fists
+
+    temper
+        nerve   = 0.4
+        faction = cyberfall:residents
+
+    container
+        contents = cyberfall:pocket_money
+
+    trade
+        buys  = "weapon"
+        mends = true
+
+character cyberfall:shopkeeper_woman
+    name       = "Shopkeeper"
+    look       = human_looks:town_grocer
+    animations = human_sets:woman
+
+    day
+
+    health
+        most = 60
+
+    hands
+        bare = base:fists
+
+    temper
+        nerve   = 0.4
+        faction = cyberfall:residents
+
+    container
+        contents = cyberfall:pocket_money
+
+    trade
+
+character cyberfall:fence
+    name       = "Pawnbroker"
+    look       = human_looks:town_pawnbroker
+    animations = human_sets:man
+
+    day
+
+    health
+        most = 60
+
+    hands
+        bare = base:fists
+
+    temper
+        nerve   = 0.4
+        faction = cyberfall:residents
+
+    container
+        contents = cyberfall:pocket_money
+
+    trade
+
+loot_list cyberfall:empty_safe
+    name = "Empty Safe"

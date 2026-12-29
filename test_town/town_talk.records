@@ -1,0 +1,165 @@
+name_list cyberfall:men
+    given  = "Abel | Amos | Curtis | Dario | Emmett | Felix | Gus | Hector | Ike | Leon | Marlon | Nestor | Otis | Ruben | Silas | Tomas | Vernon | Wade"
+    family = "Acosta | Barlow | Castillo | Dunn | Escobar | Fuentes | Garza | Holt | Ibarra | Kessler | Lund | Mercer | Navarro | Ortega | Pruitt | Quintana | Rowe | Salas | Tate | Vance"
+
+name_list cyberfall:women
+    given  = "Ada | Belinda | Carmen | Delia | Esther | Flora | Gloria | Hazel | Ines | June | Lorena | Mabel | Nadia | Opal | Paloma | Rosa | Sylvia | Teresa | Vera | Wilma"
+    family = "Acosta | Barlow | Castillo | Dunn | Escobar | Fuentes | Garza | Holt | Ibarra | Kessler | Lund | Mercer | Navarro | Ortega | Pruitt | Quintana | Rowe | Salas | Tate | Vance"
+
+patch cyberfall:walker_man
+    talk
+        names = cyberfall:men
+
+patch cyberfall:walker_woman
+    talk
+        names = cyberfall:women
+
+patch cyberfall:tailor
+    talk
+        job = "tailor"
+
+patch cyberfall:gun_dealer
+    talk
+        job = "gun dealer"
+
+patch cyberfall:shopkeeper_woman
+    talk
+        job = "shopkeeper"
+
+patch cyberfall:fence
+    talk
+        job = "pawnbroker"
+
+patch cyberfall:officer
+    talk
+        job = "officer"
+
+patch cyberfall:sergeant
+    talk
+        job = "sergeant"
+
+people cyberfall:townsfolk "Townsfolk"
+    everyone = true
+    polite   = 2
+    blunt    = -5
+
+    topic where "Where is [asked]?"
+        importance = 5
+        subject    = "where"
+        ask        = "places"
+        line "[asked] is [way]."
+        unknown line "[asked]? [Could not tell you. | Never been there. | Ask somebody who gets around more.]"
+
+    topic who "Do you know [asked]?"
+        importance = 4
+        subject    = "who"
+        ask        = "people"
+        line "[asked]? Should be [way]."
+        unknown line "[The name says nothing to me. | Not that I know of. | No, sorry.]"
+
+people cyberfall:town_residents "Residents"
+    faction = cyberfall:residents
+    within  = cyberfall:townsfolk
+    polite  = 3
+    blunt   = -6
+
+    topic hello
+        kind = greeting
+        line "[visits > 0 ? You again. : Morning, or whatever it is by now.] [liking >= 20 ? Good to see you. : What is it?]"
+
+    topic hello_late
+        kind       = greeting
+        importance = 1
+        condition  = hour 21 to 5
+        line "[visits > 0 ? Still up as well? : Do I know you? It is late.]"
+
+    topic hello_wet
+        kind       = greeting
+        importance = 2
+        condition  = rain >= 2
+        line "[Make it quick, I am getting wet. | Some weather. What is it?]"
+
+    topic hello_angry
+        kind       = greeting
+        importance = 3
+        condition  = liking <= -20
+        line "I have nothing to say to you."
+
+    topic work "What do you do?"
+        importance = 3
+        subject    = "work"
+        condition  = speaker has work
+        liking     = 2
+        line "I am a [job] at [work]."
+            choice with "Who else works there?"
+                condition = speaker has coworker
+                line "[coworker]. We get along."
+                    then = topics
+            choice fine "Sounds like honest work."
+                liking = 2
+                then   = topics
+            choice pity "Better you than me."
+                liking = -4
+                then   = topics
+
+    topic no_work "What do you do?"
+        importance = 3
+        subject    = "work"
+        condition  = not speaker has work
+        line "This and that. Mostly I walk around and look for the next job."
+
+    topic home "Do you live around here?"
+        importance = 1
+        subject    = "home"
+        condition  = speaker has home
+        line "At [home]. [The lift is broken, but the roof holds. | You hear every neighbour. | It is a bed.]"
+
+    topic news "What is new?"
+        importance = 2
+        subject    = "news"
+        line "[quest cyberfall:rider is succeeded ? Somebody took care of that rider. The south road is quiet again. : They say a rider in black waits on the south road. Stay in town.]"
+
+    topic favour "Where could I sell something, no questions asked?"
+        importance = 2
+        subject    = "favour"
+        locked     = true
+        condition  = liking >= 10
+        single_use = true
+        line "You did not hear it from me. The Pawn Shop. He never asks."
+            trigger = told
+
+    trigger told
+        effect = discover cyberfall:shop_125
+
+people cyberfall:barkeepers "Barkeepers"
+    condition = value speaker day.routine is cyberfall:barkeeper
+    within    = cyberfall:town_residents
+
+    topic hello
+        kind = greeting
+        line "[visits > 0 ? The usual? : Sit wherever you like.]"
+
+    topic work "How is business?"
+        importance = 3
+        subject    = "work"
+        line "[hour 11 to 18 ? Slow until the shifts end. : Look around you.] People drink more than they talk here."
+
+    topic news "What do people talk about?"
+        importance = 6
+        subject    = "news"
+        line "[rain >= 2 ? The rain, mostly. : Money, mostly.] And the machine beside the shop at the crossing. Broken for a week, and the shopkeeper would pay to have it mended."
+
+people cyberfall:town_police "Oasis PD"
+    faction = cyberfall:police
+    within  = cyberfall:townsfolk
+    polite  = 1
+    blunt   = -10
+
+    topic hello
+        kind = greeting
+        line "[bounty cyberfall:police > 0 ? We should talk about your fine. : Keep moving, unless you need something.]"
+
+    topic safe "Is it safe around here?"
+        importance = 3
+        subject    = "news"
+        line "On the crossings, yes. We stay on the crossings."

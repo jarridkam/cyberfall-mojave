@@ -1,0 +1,11 @@
+# Made by the workbench from radio_1. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:radio_1 prototype
+    name      = "Radio 1"
+    mesh      = "radio_1"
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "box"

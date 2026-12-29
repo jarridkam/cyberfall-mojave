@@ -1,0 +1,23 @@
+# Made by the workbench from wedge_1. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:wedge_1 prototype
+    name      = "Wedge 1"
+    mesh      = "wedge_1"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"
+
+    lamp light
+        offset_x      = 0
+        offset_y      = 1.0574
+        offset_z      = -0.5564
+        red           = 1
+        green         = 0.72
+        blue          = 0.42
+        candela       = 40
+        source_radius = 0.004
+        flicker       = 0

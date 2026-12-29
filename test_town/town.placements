@@ -1,0 +1,1322 @@
+scene cyberfall:test_town
+
+flatten ground at 1024 1024 radius 330 fade 90 height 40
+
+cyberfall:street   across_1 through 814 844 1234 844
+cyberfall:street   across_2 through 814 934 1234 934
+cyberfall:avenue   across_3 through 484 1024 814 1024 1234 1024 1564 1024
+cyberfall:street   across_4 through 814 1114 1234 1114
+cyberfall:street   across_5 through 814 1204 1234 1204
+cyberfall:street   down_1   through 814 844 814 1204
+cyberfall:street   down_2   through 914 844 914 1204
+cyberfall:avenue   down_3   through 1024 514 1024 844 1024 1204 1024 1534
+cyberfall:street   down_4   through 1134 844 1134 1204
+cyberfall:street   down_5   through 1234 844 1234 1204
+
+cyberfall:skull_tower  skull_tower      at   995.80   999.80 yaw   0.0
+cyberfall:saguaro_tower saguaro_tower    at  1046.20   999.80 yaw   0.0
+cyberfall:glass_tower  glass_tower      at   997.80  1046.20 yaw 180.0
+cyberfall:market_tower market_tower     at  1046.20  1046.20 yaw 180.0
+cyberfall:block_2      house_1          at   830.00   858.00 yaw 180.0
+cyberfall:vending_2                     at   828.89   849.59 yaw 180.0 above 0.267
+cyberfall:block_4      house_2          at   851.00   858.00 yaw 180.0
+cyberfall:vending_2                     at   854.15   849.49 yaw 180.0 above 0.267
+cyberfall:block_9      house_3          at   877.20   860.00 yaw 180.0
+cyberfall:kiosk_4                       at   876.18   849.41 yaw 180.0 above 0.267
+cyberfall:kiosk_4                       at   878.67   849.49 yaw 180.0 above 0.267
+cyberfall:block_9      house_4          at   834.00   918.00 yaw   0.0
+cyberfall:vending_1                     at   826.54   928.43 yaw   0.0 above 0.267
+cyberfall:block_12     house_5          at   857.00   918.00 yaw   0.0
+cyberfall:kiosk_4                       at   852.28   928.52 yaw   0.0 above 0.267
+cyberfall:block_5      house_6          at   881.20   918.00 yaw   0.0
+cyberfall:kiosk_1                       at   870.71   928.40 yaw   0.0 above 0.267
+cyberfall:block_3      house_7          at   830.00   873.00 yaw 270.0
+cyberfall:block_10     house_8          at   834.00   890.00 yaw 270.0
+cyberfall:vending_2                     at   819.48   893.82 yaw 270.0 above 0.267
+cyberfall:block_2      house_9          at   900.00   861.00 yaw  90.0
+cyberfall:vending_1                     at   908.47   865.77 yaw  90.0 above 0.267
+cyberfall:vending_4                     at   908.58   858.50 yaw  90.0 above 0.267
+cyberfall:block_11     house_10         at   896.00   884.00 yaw  90.0
+cyberfall:vending_4                     at   908.48   888.62 yaw  90.0 above 0.267
+cyberfall:block_1      house_11         at   828.00   950.00 yaw 180.0
+cyberfall:vending_4                     at   824.61   939.52 yaw 180.0 above 0.267
+cyberfall:block_3      house_12         at   846.00   950.00 yaw 180.0
+cyberfall:block_11     house_13         at   867.00   952.00 yaw 180.0
+cyberfall:vending_1                     at   858.40   939.51 yaw 180.0 above 0.267
+cyberfall:block_7      house_14         at   891.20   952.00 yaw 180.0
+cyberfall:vending_2                     at   890.37   939.51 yaw 180.0 above 0.267
+cyberfall:block_2      house_15         at   830.00  1003.80 yaw   0.0
+cyberfall:block_10     house_16         at   849.00   997.80 yaw   0.0
+cyberfall:block_4      house_17         at   870.40  1003.80 yaw   0.0
+cyberfall:block_12     house_18         at   891.40  1001.80 yaw   0.0
+cyberfall:block_12     house_19         at   830.00   969.00 yaw 270.0
+cyberfall:vending_1                     at   819.46   964.57 yaw 270.0 above 0.267
+cyberfall:kiosk_4                       at   819.52   965.80 yaw 270.0 above 0.267
+cyberfall:block_3      house_20         at   898.00   971.00 yaw  90.0
+cyberfall:block_12     house_21         at   830.00  1046.20 yaw 180.0
+cyberfall:vending_1                     at   824.44  1035.61 yaw 180.0 above 0.267
+cyberfall:block_4      house_22         at   852.20  1044.20 yaw 180.0
+cyberfall:block_1      house_23         at   871.60  1046.20 yaw 180.0
+cyberfall:kiosk_4                       at   869.59  1035.80 yaw 180.0 above 0.267
+cyberfall:vending_2                     at   872.12  1035.65 yaw 180.0 above 0.267
+cyberfall:block_5      house_24         at   893.00  1046.20 yaw 180.0
+cyberfall:vending_4                     at   890.69  1035.68 yaw 180.0 above 0.267
+cyberfall:block_3      house_25         at   828.00  1098.00 yaw   0.0
+cyberfall:vending_2                     at   823.50  1108.59 yaw   0.0 above 0.267
+cyberfall:vending_1                     at   823.50  1108.37 yaw   0.0
+cyberfall:block_11     house_26         at   852.00  1096.00 yaw   0.0
+cyberfall:kiosk_1                       at   843.03  1108.58 yaw   0.0 above 0.267
+cyberfall:block_8      house_27         at   880.20  1098.00 yaw   0.0
+cyberfall:block_3      house_28         at   830.00  1063.20 yaw 270.0
+cyberfall:block_9      house_29         at   898.00  1069.20 yaw  90.0
+cyberfall:vending_4                     at   908.43  1070.36 yaw  90.0 above 0.267
+cyberfall:block_5      house_30         at   843.00  1130.00 yaw 180.0
+cyberfall:kiosk_2                       at   842.74  1119.55 yaw 180.0 above 0.267
+cyberfall:block_8      house_31         at   873.00  1130.00 yaw 180.0
+cyberfall:vending_1                     at   880.69  1119.47 yaw 180.0 above 0.267
+cyberfall:block_3      house_32         at   897.00  1130.00 yaw 180.0
+cyberfall:vending_2                     at   893.59  1119.63 yaw 180.0 above 0.267
+cyberfall:kiosk_4                       at   895.08  1119.60 yaw 180.0 above 0.267
+cyberfall:block_4      house_33         at   832.00  1190.00 yaw   0.0
+cyberfall:block_9      house_34         at   857.00  1188.00 yaw   0.0
+cyberfall:block_10     house_35         at   880.40  1184.00 yaw   0.0
+cyberfall:block_11     house_36         at   832.00  1153.00 yaw 270.0
+cyberfall:block_2      house_37         at   900.00  1149.00 yaw  90.0
+cyberfall:vending_1                     at   908.51  1145.57 yaw  90.0 above 0.267
+cyberfall:block_4      house_38         at   900.00  1174.00 yaw  90.0
+cyberfall:block_7      house_39         at   930.00   862.00 yaw 180.0
+cyberfall:vending_4                     at   931.68   849.61 yaw 180.0 above 0.34
+cyberfall:vending_4                     at   927.79   849.60 yaw 180.0 above 0.35
+cyberfall:block_2      house_40         at   949.00   858.00 yaw 180.0
+cyberfall:block_11     house_41         at   972.00   862.00 yaw 180.0
+cyberfall:block_10     house_42         at   995.00   864.00 yaw 180.0
+cyberfall:block_8      house_43         at   934.00   918.00 yaw   0.0
+cyberfall:kiosk_4                       at   924.97   928.46 yaw   0.0 above 0.267
+cyberfall:vending_1                     at   929.09   928.60 yaw   0.0 above 0.267
+cyberfall:block_12     house_44         at   957.00   918.00 yaw   0.0
+cyberfall:kiosk_1                       at   957.30   928.32 yaw   0.0 above 0.267
+cyberfall:block_5      house_45         at   980.40   918.00 yaw   0.0
+cyberfall:block_3      house_46         at  1001.40   918.00 yaw   0.0
+cyberfall:vending_4                     at  1000.75   928.45 yaw   0.0 above 0.267
+cyberfall:block_9      house_47         at   930.00   887.00 yaw 270.0
+cyberfall:kiosk_1                       at   919.55   876.99 yaw 270.0 above 0.267
+cyberfall:kiosk_2                       at   919.56   891.83 yaw 270.0 above 0.267
+cyberfall:tower_8      house_48         at   999.80   893.00 yaw  90.0
+cyberfall:block_10     house_49         at   930.00   954.00 yaw 180.0
+cyberfall:block_11     house_50         at   953.00   952.00 yaw 180.0
+cyberfall:kiosk_2                       at   952.99   939.54 yaw 180.0 above 0.267
+cyberfall:vending_4                     at   950.25   939.68 yaw 180.0 above 0.267
+cyberfall:block_2      house_51         at   976.00   948.00 yaw 180.0
+cyberfall:kiosk_4                       at   972.31   939.42 yaw 180.0 above 0.267
+cyberfall:block_7      house_52         at   998.00   952.00 yaw 180.0
+cyberfall:vending_1                     at   993.34   939.47 yaw 180.0 above 0.267
+cyberfall:kiosk_4                       at  1001.43   939.42 yaw 180.0 above 0.267
+cyberfall:block_6      house_53         at   928.00  1001.80 yaw   0.0
+cyberfall:vending_1                     at   930.39  1012.12 yaw   0.0 above 0.267
+cyberfall:tower_7      house_54         at   948.20   997.80 yaw   0.0
+cyberfall:vending_2                     at   942.58  1012.39 yaw   0.0 above 0.267
+cyberfall:block_1      house_55         at   972.20  1001.80 yaw   0.0
+cyberfall:vending_1                     at   971.34  1012.25 yaw   0.0 above 0.267
+cyberfall:kiosk_1                       at   970.50  1012.30 yaw   0.0 above 0.267
+cyberfall:block_4      house_56         at  1003.80   977.00 yaw  90.0
+cyberfall:vending_2                     at  1012.20   982.39 yaw  90.0 above 0.267
+cyberfall:tower_1      house_57         at   930.00  1046.20 yaw 180.0
+cyberfall:kiosk_2                       at   925.95  1035.64 yaw 180.0 above 0.267
+cyberfall:tower_4      house_58         at   953.00  1046.20 yaw 180.0
+cyberfall:kiosk_4                       at   951.51  1035.76 yaw 180.0 above 0.267
+cyberfall:tower_1      house_59         at   930.00  1098.00 yaw   0.0
+cyberfall:block_9      house_60         at   953.00  1098.00 yaw   0.0
+cyberfall:vending_4                     at   956.68  1108.51 yaw   0.0 above 0.267
+cyberfall:vending_1                     at   952.53  1108.56 yaw   0.0 above 0.267
+cyberfall:block_6      house_61         at   974.40  1098.00 yaw   0.0
+cyberfall:kiosk_1                       at   971.83  1108.34 yaw   0.0 above 0.267
+cyberfall:block_2      house_62         at   991.40  1100.00 yaw   0.0
+cyberfall:kiosk_1                       at   985.09  1108.54 yaw   0.0 above 0.267
+cyberfall:tower_1      house_63         at   930.00  1074.20 yaw 270.0
+cyberfall:vending_2                     at   919.66  1074.86 yaw 270.0 above 0.267
+cyberfall:tower_5      house_64         at   999.80  1071.20 yaw  90.0
+cyberfall:block_8      house_65         at   934.00  1130.00 yaw 180.0
+cyberfall:vending_1                     at   923.96  1119.55 yaw 180.0 above 0.267
+cyberfall:block_11     house_66         at   961.00  1132.00 yaw 180.0
+cyberfall:kiosk_2                       at   951.69  1119.52 yaw 180.0 above 0.267
+cyberfall:vending_4                     at   961.05  1119.67 yaw 180.0 above 0.267
+cyberfall:block_10     house_67         at   993.40  1134.00 yaw 180.0
+cyberfall:kiosk_1                       at   994.43  1119.53 yaw 180.0 above 0.267
+cyberfall:block_3      house_68         at   928.00  1188.00 yaw   0.0
+cyberfall:block_5      house_69         at   952.00  1188.00 yaw   0.0
+cyberfall:block_6      house_70         at   976.00  1188.00 yaw   0.0
+cyberfall:block_4      house_71         at   996.20  1190.00 yaw   0.0
+cyberfall:block_3      house_72         at   930.00  1147.00 yaw 270.0
+cyberfall:vending_1                     at   919.50  1150.42 yaw 270.0 above 0.267
+cyberfall:vending_2                     at   919.53  1143.47 yaw 270.0 above 0.267
+cyberfall:block_2      house_73         at   928.00  1166.40 yaw 270.0
+cyberfall:tower_5      house_74         at   999.80  1163.00 yaw  90.0
+cyberfall:kiosk_1                       at  1012.35  1158.32 yaw  90.0 above 0.267
+cyberfall:tower_4      house_75         at  1050.20   860.00 yaw 180.0
+cyberfall:vending_1                     at  1050.56   849.46 yaw 180.0 above 1.479
+cyberfall:block_3      house_76         at  1071.60   860.00 yaw 180.0
+cyberfall:vending_4                     at  1073.89   849.58 yaw 180.0 above 0.269
+cyberfall:block_8      house_77         at  1104.60   860.00 yaw 180.0
+cyberfall:block_7      house_78         at  1046.20   916.00 yaw   0.0
+cyberfall:block_4      house_79         at  1067.60   920.00 yaw   0.0
+cyberfall:kiosk_2                       at  1070.66   928.35 yaw   0.0 above 0.267
+cyberfall:block_6      house_80         at  1089.60   918.00 yaw   0.0
+cyberfall:kiosk_1                       at  1092.43   928.59 yaw   0.0 above 0.267
+cyberfall:block_10     house_81         at  1107.00   914.00 yaw   0.0
+cyberfall:tower_7      house_82         at  1050.20   881.00 yaw 270.0
+cyberfall:kiosk_2                       at  1035.77   885.13 yaw 270.0 above 0.269
+cyberfall:block_1      house_83         at  1118.00   877.00 yaw  90.0
+cyberfall:vending_1                     at  1128.47   874.27 yaw  90.0 above 0.267
+cyberfall:tower_4      house_84         at  1050.20   950.00 yaw 180.0
+cyberfall:vending_2                     at  1050.12   939.70 yaw 180.0 above 0.267
+cyberfall:kiosk_2                       at  1046.05   939.56 yaw 180.0 above 0.267
+cyberfall:tower_5      house_85         at  1080.40   952.00 yaw 180.0
+cyberfall:tower_8      house_86         at  1111.40   952.00 yaw 180.0
+cyberfall:kiosk_1                       at  1100.92   939.62 yaw 180.0 above 0.267
+cyberfall:block_12     house_87         at  1065.20  1001.80 yaw   0.0
+cyberfall:vending_2                     at  1065.68  1012.37 yaw   0.0 above 0.267
+cyberfall:tower_6      house_88         at  1084.20   999.80 yaw   0.0
+cyberfall:tower_2      house_89         at  1106.40  1001.80 yaw   0.0
+cyberfall:kiosk_2                       at  1106.04  1012.28 yaw   0.0 above 0.267
+cyberfall:block_1      house_90         at  1046.20   976.00 yaw 270.0
+cyberfall:block_3      house_91         at  1063.20  1046.20 yaw 180.0
+cyberfall:kiosk_4                       at  1063.75  1035.70 yaw 180.0 above 0.267
+cyberfall:block_9      house_92         at  1084.60  1046.20 yaw 180.0
+cyberfall:vending_2                     at  1088.79  1035.75 yaw 180.0 above 0.267
+cyberfall:block_10     house_93         at  1107.60  1050.20 yaw 180.0
+cyberfall:block_4      house_94         at  1048.20  1100.00 yaw   0.0
+cyberfall:vending_1                     at  1047.22  1108.42 yaw   0.0 above 0.267
+cyberfall:block_3      house_95         at  1067.60  1098.00 yaw   0.0
+cyberfall:vending_2                     at  1066.17  1108.43 yaw   0.0 above 0.267
+cyberfall:vending_1                     at  1068.18  1108.46 yaw   0.0 above 0.267
+cyberfall:block_10     house_96         at  1087.60  1094.00 yaw   0.0
+cyberfall:vending_2                     at  1090.49  1108.41 yaw   0.0 above 0.267
+cyberfall:block_7      house_97         at  1106.60  1096.00 yaw   0.0
+cyberfall:kiosk_2                       at  1111.31  1108.39 yaw   0.0 above 0.267
+cyberfall:tower_3      house_98         at  1046.20  1065.20 yaw 270.0
+cyberfall:kiosk_1                       at  1035.68  1064.70 yaw 270.0 above 0.267
+cyberfall:block_3      house_99         at  1118.00  1071.20 yaw  90.0
+cyberfall:block_3      house_100        at  1044.20  1130.00 yaw 180.0
+cyberfall:block_4      house_101        at  1063.20  1128.00 yaw 180.0
+cyberfall:vending_4                     at  1061.40  1119.66 yaw 180.0 above 0.267
+cyberfall:block_6      house_102        at  1083.40  1130.00 yaw 180.0
+cyberfall:kiosk_4                       at  1080.22  1119.67 yaw 180.0 above 0.267
+cyberfall:block_2      house_103        at  1101.60  1128.00 yaw 180.0
+cyberfall:block_1      house_104        at  1119.00  1130.00 yaw 180.0
+cyberfall:block_11     house_105        at  1050.20  1186.00 yaw   0.0
+cyberfall:vending_4                     at  1053.80  1198.52 yaw   0.0 above 0.267
+cyberfall:block_5      house_106        at  1077.60  1188.00 yaw   0.0
+cyberfall:kiosk_2                       at  1072.05  1198.37 yaw   0.0 above 0.267
+cyberfall:block_9      house_107        at  1114.00  1188.00 yaw   0.0
+cyberfall:block_2      house_108        at  1044.20  1158.00 yaw 270.0
+cyberfall:tower_6      house_109        at  1116.00  1158.00 yaw  90.0
+cyberfall:vending_1                     at  1128.58  1157.06 yaw  90.0 above 0.267
+cyberfall:vending_1                     at  1128.32  1162.30 yaw  90.0 above 0.267
+cyberfall:block_11     house_110        at  1154.00   862.00 yaw 180.0
+cyberfall:kiosk_1                       at  1155.70   849.54 yaw 180.0 above 0.267
+cyberfall:block_7      house_111        at  1180.00   862.00 yaw 180.0
+cyberfall:block_10     house_112        at  1200.20   864.00 yaw 180.0
+cyberfall:block_11     house_113        at  1154.00   916.00 yaw   0.0
+cyberfall:block_3      house_114        at  1175.40   918.00 yaw   0.0
+cyberfall:kiosk_4                       at  1172.18   928.59 yaw   0.0 above 0.267
+cyberfall:vending_4                     at  1175.89   928.57 yaw   0.0 above 0.267
+cyberfall:block_5      house_115        at  1196.40   918.00 yaw   0.0
+cyberfall:kiosk_4                       at  1204.05   928.48 yaw   0.0 above 0.267
+cyberfall:kiosk_1                       at  1205.24   928.35 yaw   0.0 above 0.267
+cyberfall:block_1      house_116        at  1217.80   918.00 yaw   0.0
+cyberfall:vending_2                     at  1213.83   928.33 yaw   0.0 above 0.267
+cyberfall:block_8      house_117        at  1150.00   887.00 yaw 270.0
+cyberfall:kiosk_4                       at  1139.47   885.39 yaw 270.0 above 0.267
+cyberfall:vending_4                     at  1139.69   892.19 yaw 270.0 above 0.267
+cyberfall:block_2      house_118        at  1220.00   866.00 yaw  90.0
+cyberfall:block_10     house_119        at  1214.00   887.20 yaw  90.0
+cyberfall:vending_4                     at  1228.35   884.65 yaw  90.0 above 0.267
+cyberfall:block_11     house_120        at  1163.00   952.00 yaw 180.0
+cyberfall:block_6      house_121        at  1184.00   950.00 yaw 180.0
+cyberfall:kiosk_4                       at  1185.48   939.64 yaw 180.0 above 0.267
+cyberfall:block_7      house_122        at  1202.20   952.00 yaw 180.0
+cyberfall:kiosk_4                       at  1198.11   939.47 yaw 180.0 above 0.267
+cyberfall:vending_4                     at  1199.05   939.41 yaw 180.0 above 0.267
+cyberfall:block_1      house_123        at  1219.60   950.00 yaw 180.0
+cyberfall:vending_1                     at  1215.15   939.49 yaw 180.0 above 0.267
+cyberfall:block_10     house_124        at  1150.00   997.80 yaw   0.0
+cyberfall:block_5      house_125        at  1183.20  1001.80 yaw   0.0
+cyberfall:vending_4                     at  1185.15  1012.15 yaw   0.0 above 0.269
+cyberfall:kiosk_2                       at  1182.76  1012.27 yaw   0.0 above 0.271
+cyberfall:block_4      house_126        at  1208.20  1003.80 yaw   0.0
+cyberfall:block_7      house_127        at  1152.00   973.00 yaw 270.0
+cyberfall:kiosk_1                       at  1139.41   971.66 yaw 270.0 above 0.267
+cyberfall:block_6      house_128        at  1218.00   971.00 yaw  90.0
+cyberfall:kiosk_4                       at  1228.45   972.35 yaw  90.0 above 0.276
+cyberfall:block_6      house_129        at  1218.00   989.00 yaw  90.0
+cyberfall:block_11     house_130        at  1154.00  1048.20 yaw 180.0
+cyberfall:kiosk_1                       at  1144.02  1035.73 yaw 180.0 above 0.271
+cyberfall:block_4      house_131        at  1179.40  1044.20 yaw 180.0
+cyberfall:block_7      house_132        at  1200.40  1048.20 yaw 180.0
+cyberfall:vending_4                     at  1200.07  1035.80 yaw 180.0 above 0.356
+cyberfall:kiosk_4                       at  1203.22  1035.76 yaw 180.0 above 0.277
+cyberfall:block_6      house_133        at  1148.00  1098.00 yaw   0.0
+cyberfall:kiosk_4                       at  1145.24  1108.33 yaw   0.0 above 0.267
+cyberfall:block_12     house_134        at  1165.40  1098.00 yaw   0.0
+cyberfall:kiosk_2                       at  1170.03  1108.58 yaw   0.0 above 0.267
+cyberfall:block_9      house_135        at  1188.40  1098.00 yaw   0.0
+cyberfall:kiosk_4                       at  1191.16  1108.52 yaw   0.0 above 0.267
+cyberfall:block_2      house_136        at  1211.80  1100.00 yaw   0.0
+cyberfall:block_8      house_137        at  1150.00  1073.20 yaw 270.0
+cyberfall:block_2      house_138        at  1220.00  1048.20 yaw  90.0
+cyberfall:block_11     house_139        at  1216.00  1073.60 yaw  90.0
+cyberfall:block_1      house_140        at  1148.00  1130.00 yaw 180.0
+cyberfall:block_9      house_141        at  1169.00  1130.00 yaw 180.0
+cyberfall:block_3      house_142        at  1191.20  1130.00 yaw 180.0
+cyberfall:kiosk_2                       at  1192.89  1119.43 yaw 180.0 above 0.267
+cyberfall:block_5      house_143        at  1212.20  1130.00 yaw 180.0
+cyberfall:vending_2                     at  1213.49  1119.52 yaw 180.0 above 0.267
+cyberfall:block_8      house_144        at  1154.00  1188.00 yaw   0.0
+cyberfall:block_4      house_145        at  1179.40  1190.00 yaw   0.0
+cyberfall:block_2      house_146        at  1203.40  1190.00 yaw   0.0
+cyberfall:vending_1                     at  1204.07  1198.32 yaw   0.0 above 0.267
+cyberfall:block_4      house_147        at  1148.00  1160.00 yaw 270.0
+cyberfall:block_12     house_148        at  1218.00  1149.00 yaw  90.0
+cyberfall:kiosk_1                       at  1228.41  1150.09 yaw  90.0 above 0.267
+cyberfall:block_4      house_149        at  1220.00  1170.00 yaw  90.0
+cyberfall:kiosk_1                       at  1228.51  1176.60 yaw  90.0 above 0.267
+
+cyberfall:taxi_3                        at   846.38   841.90 yaw 269.8 above 0.118
+cyberfall:city_car_3                    at   890.09   841.90 yaw 269.5 above 0.118
+cyberfall:pickup_1                      at  1046.63   841.90 yaw 268.1 above 1.923
+cyberfall:lowrider_3                    at  1053.41   841.90 yaw 271.0 above 0.829
+cyberfall:taxi_3                        at  1107.37   841.90 yaw 271.8 above 0.15
+cyberfall:pickup_3                      at  1159.44   841.90 yaw 270.0 above 0.118
+cyberfall:lowrider_3                    at  1209.77   841.90 yaw 268.4 above 0.118
+cyberfall:wedge_1                       at   832.53   846.10 yaw  89.0 above 0.118
+cyberfall:pickup_3                      at   852.18   846.10 yaw  90.5 above 0.118
+cyberfall:city_car_3                    at   979.38   846.10 yaw  90.8 above 0.168
+cyberfall:city_car_3                    at  1093.80   846.10 yaw  88.5 above 0.155
+cyberfall:hauler_1                      at  1109.10   846.10 yaw  89.1 above 0.15
+cyberfall:wedge_3                       at  1167.21   846.10 yaw  91.9 above 0.118
+cyberfall:van_3                         at   846.73   931.90 yaw 268.5 above 0.118
+cyberfall:buggy_3                       at   864.76   931.90 yaw 269.4 above 0.118
+cyberfall:city_car_3                    at  1078.14   931.90 yaw 271.0 above 0.118
+cyberfall:van_3                         at  1165.02   931.90 yaw 271.7 above 0.118
+cyberfall:city_car_1                    at  1170.63   931.90 yaw 271.0 above 0.118
+cyberfall:hauler_1                      at  1218.17   931.90 yaw 271.5 above 0.118
+cyberfall:taxi_3                        at   853.90   936.10 yaw  89.5 above 0.118
+cyberfall:taxi_3                        at   879.14   936.10 yaw  89.2 above 0.118
+cyberfall:van_1                         at   885.19   936.10 yaw  90.4 above 0.118
+cyberfall:taxi_1                        at   991.76   936.10 yaw  89.8 above 0.118
+cyberfall:wedge_3                       at  1055.58   936.10 yaw  91.4 above 0.118
+cyberfall:pickup_3                      at  1084.62   936.10 yaw  88.0 above 0.118
+cyberfall:hauler_1                      at  1099.38   936.10 yaw  90.2 above 0.118
+cyberfall:van_1                         at  1185.29   936.10 yaw  91.3 above 0.118
+cyberfall:pickup_1                      at   839.73  1015.65 yaw 269.9 above 0.118
+cyberfall:van_3                         at   846.84  1015.65 yaw 271.8 above 0.118
+cyberfall:taxi_3                        at   858.33  1015.65 yaw 269.9 above 0.118
+cyberfall:pickup_1                      at   865.87  1015.65 yaw 268.1 above 0.118
+cyberfall:taxi_3                        at   880.00  1015.65 yaw 268.5 above 0.118
+cyberfall:hauler_3                      at   895.36  1015.65 yaw 270.7 above 0.118
+cyberfall:buggy_3                       at   944.02  1015.65 yaw 268.3 above 0.118
+cyberfall:pickup_3                      at   950.85  1015.65 yaw 269.2 above 0.118
+cyberfall:van_1                         at   969.70  1015.65 yaw 268.9 above 0.118
+cyberfall:van_3                         at   976.24  1015.65 yaw 270.9 above 0.118
+cyberfall:city_car_3                    at   981.47  1015.65 yaw 268.2 above 0.118
+cyberfall:pickup_3                      at   992.85  1015.65 yaw 268.8 above 0.118
+cyberfall:hauler_3                      at  1001.71  1015.65 yaw 268.9 above 0.118
+cyberfall:lowrider_1                    at  1046.39  1015.65 yaw 271.6 above 0.118
+cyberfall:wedge_1                       at  1053.56  1015.65 yaw 268.6 above 0.118
+cyberfall:lowrider_1                    at  1060.09  1015.65 yaw 268.9 above 0.118
+cyberfall:city_car_3                    at  1083.30  1015.65 yaw 269.6 above 0.118
+cyberfall:taxi_1                        at  1089.02  1015.65 yaw 270.9 above 0.118
+cyberfall:van_1                         at  1096.24  1015.65 yaw 270.3 above 0.118
+cyberfall:taxi_1                        at  1102.82  1015.65 yaw 268.8 above 0.118
+cyberfall:buggy_1                       at  1108.51  1015.65 yaw 270.4 above 0.118
+cyberfall:hauler_1                      at  1155.56  1015.65 yaw 270.1 above 0.117
+cyberfall:city_car_3                    at  1182.85  1015.65 yaw 270.9 above 0.123
+cyberfall:buggy_1                       at  1189.09  1015.65 yaw 268.8 above 0.123
+cyberfall:lowrider_3                    at  1213.93  1015.65 yaw 269.6 above 0.168
+cyberfall:city_car_3                    at   841.38  1032.35 yaw  91.6 above 0.118
+cyberfall:van_1                         at   846.90  1032.35 yaw  90.8 above 0.118
+cyberfall:pickup_3                      at   853.67  1032.35 yaw  90.4 above 0.118
+cyberfall:pickup_1                      at   860.58  1032.35 yaw  89.5 above 0.118
+cyberfall:city_car_3                    at   866.08  1032.35 yaw  88.0 above 0.118
+cyberfall:van_1                         at   872.47  1032.35 yaw  91.5 above 0.118
+cyberfall:buggy_3                       at   878.87  1032.35 yaw  90.1 above 0.118
+cyberfall:lowrider_3                    at   885.86  1032.35 yaw  90.9 above 0.118
+cyberfall:buggy_3                       at   892.89  1032.35 yaw  89.9 above 0.118
+cyberfall:wedge_1                       at   898.26  1032.35 yaw  88.9 above 0.118
+cyberfall:lowrider_3                    at   935.68  1032.35 yaw  90.2 above 0.118
+cyberfall:taxi_1                        at   952.48  1032.35 yaw  88.7 above 0.118
+cyberfall:pickup_1                      at   965.55  1032.35 yaw  91.0 above 0.118
+cyberfall:hauler_1                      at  1067.85  1032.35 yaw  90.5 above 0.118
+cyberfall:lowrider_1                    at  1096.89  1032.35 yaw  91.9 above 0.118
+cyberfall:lowrider_1                    at  1104.80  1032.35 yaw  91.9 above 0.118
+cyberfall:pickup_1                      at  1112.82  1032.35 yaw  88.2 above 0.118
+cyberfall:buggy_3                       at  1151.52  1032.35 yaw  88.3 above 0.113
+cyberfall:city_car_1                    at  1157.61  1032.35 yaw  92.0 above 0.119
+cyberfall:city_car_3                    at  1162.22  1032.35 yaw  88.8 above 0.12
+cyberfall:buggy_3                       at  1173.80  1032.35 yaw  91.3 above 0.124
+cyberfall:pickup_1                      at  1180.98  1032.35 yaw  89.4 above 0.121
+cyberfall:lowrider_1                    at  1188.90  1032.35 yaw  91.3 above 0.123
+cyberfall:taxi_3                        at  1196.88  1032.35 yaw  92.0 above 0.123
+cyberfall:taxi_1                        at  1203.40  1032.35 yaw  90.0 above 0.125
+cyberfall:hauler_1                      at  1211.63  1032.35 yaw  90.7 above 0.108
+cyberfall:van_3                         at   774.18  1018.80 yaw 271.7 above 0.125
+cyberfall:hauler_1                      at   879.78  1018.80 yaw 271.1 above 0.118
+cyberfall:van_1                         at  1085.05  1018.80 yaw 269.1 above 0.118
+cyberfall:wedge_3                       at  1307.01  1018.80 yaw 271.2 above -0.001
+cyberfall:buggy_3                       at  1318.38  1018.80 yaw 270.4 above -0.001
+cyberfall:wedge_3                       at  1330.21  1018.80 yaw 269.3 above -0.001
+cyberfall:van_1                         at   708.62  1029.20 yaw  88.4 above -0.002
+cyberfall:wedge_1                       at   746.29  1029.20 yaw  89.5 above 0.125
+cyberfall:city_car_3                    at   764.39  1029.20 yaw  91.6 above 0.198
+cyberfall:hauler_3                      at   772.23  1029.20 yaw  88.5 above 0.091
+cyberfall:lowrider_1                    at   882.36  1029.20 yaw  88.5 above 0.118
+cyberfall:buggy_3                       at   998.34  1029.20 yaw  91.1 above 0.118
+cyberfall:city_car_1                    at  1049.14  1029.20 yaw  90.6 above 0.118
+cyberfall:taxi_1                        at  1168.47  1029.20 yaw  90.4 above 0.127
+cyberfall:city_car_3                    at  1261.03  1029.20 yaw  88.8 above 0.659
+cyberfall:van_3                         at   832.42  1111.90 yaw 269.7 above 0.118
+cyberfall:buggy_1                       at   953.48  1111.90 yaw 269.2 above 0.118
+cyberfall:pickup_3                      at   960.66  1111.90 yaw 270.9 above 0.118
+cyberfall:wedge_3                       at  1087.46  1111.90 yaw 269.7 above 0.118
+cyberfall:taxi_3                        at  1103.53  1111.90 yaw 268.5 above 0.118
+cyberfall:van_1                         at  1211.14  1111.90 yaw 270.1 above 0.118
+cyberfall:van_1                         at   832.57  1116.10 yaw  90.3 above 0.118
+cyberfall:pickup_1                      at   847.07  1116.10 yaw  90.6 above 0.118
+cyberfall:van_1                         at   866.62  1116.10 yaw  90.8 above 0.118
+cyberfall:pickup_3                      at   880.62  1116.10 yaw  89.7 above 0.118
+cyberfall:buggy_3                       at   887.22  1116.10 yaw  90.7 above 0.118
+cyberfall:van_1                         at  1107.73  1116.10 yaw  90.9 above 0.118
+cyberfall:city_car_3                    at  1157.48  1116.10 yaw  89.9 above 0.118
+cyberfall:taxi_1                        at  1169.80  1116.10 yaw  91.4 above 0.118
+cyberfall:buggy_1                       at  1208.55  1116.10 yaw  88.9 above 0.118
+cyberfall:buggy_3                       at   831.99  1201.90 yaw 270.8 above 0.118
+cyberfall:pickup_1                      at   878.29  1201.90 yaw 270.8 above 0.118
+cyberfall:buggy_1                       at   898.67  1201.90 yaw 270.6 above 0.118
+cyberfall:hauler_1                      at   936.46  1201.90 yaw 269.9 above 0.118
+cyberfall:hauler_3                      at  1047.40  1201.90 yaw 271.3 above 0.118
+cyberfall:taxi_1                        at   841.92  1206.10 yaw  91.5 above 0.118
+cyberfall:lowrider_3                    at   940.43  1206.10 yaw  89.0 above 0.118
+cyberfall:buggy_1                       at   947.15  1206.10 yaw  88.3 above 0.118
+cyberfall:city_car_1                    at   986.32  1206.10 yaw  89.3 above 0.118
+cyberfall:lowrider_3                    at  1156.76  1206.10 yaw  89.2 above 0.118
+cyberfall:taxi_3                        at   811.90   870.68 yaw   0.3 above 0.118
+cyberfall:lowrider_1                    at   811.90   883.48 yaw 358.6 above 0.118
+cyberfall:city_car_1                    at   811.90   906.61 yaw   1.2 above 0.118
+cyberfall:buggy_3                       at   811.90  1072.55 yaw   0.8 above 0.118
+cyberfall:pickup_1                      at   811.90  1145.12 yaw 358.5 above 0.118
+cyberfall:wedge_3                       at   911.90  1053.62 yaw 359.1 above 0.118
+cyberfall:taxi_1                        at   911.90  1060.98 yaw   1.5 above 0.118
+cyberfall:pickup_1                      at   911.90  1083.89 yaw 359.4 above 0.118
+cyberfall:taxi_3                        at   916.10   887.19 yaw 179.8 above 0.118
+cyberfall:city_car_1                    at   916.10   914.22 yaw 180.6 above 0.118
+cyberfall:wedge_3                       at   916.10  1078.01 yaw 181.3 above 0.118
+cyberfall:lowrider_1                    at   916.10  1175.48 yaw 181.3 above 0.118
+cyberfall:pickup_1                      at  1015.65   862.86 yaw   1.2 above 0.763
+cyberfall:wedge_3                       at  1015.65   875.23 yaw   1.8 above 0.153
+cyberfall:taxi_3                        at  1015.65   881.14 yaw 358.4 above 0.119
+cyberfall:pickup_1                      at  1015.65   888.69 yaw 359.2 above 0.12
+cyberfall:city_car_1                    at  1015.65   908.41 yaw 359.4 above 0.12
+cyberfall:van_3                         at  1015.65   915.01 yaw   1.8 above 0.112
+cyberfall:van_3                         at  1015.65   957.57 yaw   0.4 above 0.118
+cyberfall:hauler_1                      at  1015.65   966.24 yaw 358.6 above 0.118
+cyberfall:hauler_3                      at  1015.65   976.64 yaw   0.8 above 0.118
+cyberfall:taxi_1                        at  1015.65   991.94 yaw   1.4 above 0.118
+cyberfall:wedge_1                       at  1015.65  1052.34 yaw   1.6 above 0.118
+cyberfall:city_car_1                    at  1015.65  1059.09 yaw   0.3 above 0.118
+cyberfall:lowrider_3                    at  1015.65  1065.49 yaw   1.1 above 0.118
+cyberfall:buggy_3                       at  1015.65  1079.74 yaw   0.2 above 0.118
+cyberfall:taxi_3                        at  1015.65  1091.93 yaw   1.7 above 0.118
+cyberfall:buggy_3                       at  1015.65  1098.85 yaw   1.1 above 0.118
+cyberfall:taxi_3                        at  1015.65  1131.28 yaw   1.5 above 0.118
+cyberfall:taxi_1                        at  1015.65  1138.01 yaw 358.7 above 0.118
+cyberfall:pickup_1                      at  1015.65  1145.18 yaw 358.3 above 0.118
+cyberfall:city_car_3                    at  1015.65  1163.51 yaw 358.1 above 0.118
+cyberfall:pickup_3                      at  1015.65  1170.38 yaw   1.4 above 0.118
+cyberfall:buggy_3                       at  1015.65  1183.15 yaw   0.7 above 0.118
+cyberfall:city_car_1                    at  1015.65  1188.47 yaw 359.7 above 0.118
+cyberfall:van_3                         at  1032.35   889.34 yaw 179.9 above 0.119
+cyberfall:van_3                         at  1032.35   908.67 yaw 180.1 above 0.118
+cyberfall:lowrider_3                    at  1032.35   915.47 yaw 181.2 above 0.109
+cyberfall:taxi_3                        at  1032.35   954.79 yaw 180.1 above 0.118
+cyberfall:pickup_1                      at  1032.35   980.00 yaw 180.4 above 0.118
+cyberfall:pickup_1                      at  1032.35   993.17 yaw 179.1 above 0.118
+cyberfall:lowrider_3                    at  1032.35  1046.86 yaw 181.9 above 0.118
+cyberfall:van_1                         at  1032.35  1054.44 yaw 180.5 above 0.118
+cyberfall:taxi_3                        at  1032.35  1060.82 yaw 180.0 above 0.118
+cyberfall:taxi_1                        at  1032.35  1076.92 yaw 180.6 above 0.118
+cyberfall:wedge_1                       at  1032.35  1098.34 yaw 178.8 above 0.118
+cyberfall:van_1                         at  1032.35  1161.35 yaw 179.9 above 0.118
+cyberfall:van_1                         at  1018.80   722.57 yaw 359.9 above -0.001
+cyberfall:van_1                         at  1018.80   778.42 yaw   1.3 above -0.001
+cyberfall:van_3                         at  1018.80   808.98 yaw   1.9 above -0.001
+cyberfall:wedge_3                       at  1018.80   815.84 yaw   1.8 above -0.001
+cyberfall:pickup_1                      at  1018.80   871.63 yaw 360.0 above 0.316
+cyberfall:wedge_1                       at  1018.80   982.39 yaw   2.0 above 0.118
+cyberfall:taxi_1                        at  1018.80  1089.93 yaw   1.8 above 0.118
+cyberfall:taxi_3                        at  1018.80  1184.61 yaw 359.3 above 0.118
+cyberfall:lowrider_3                    at  1018.80  1241.36 yaw   0.3 above 0.118
+cyberfall:buggy_1                       at  1018.80  1289.60 yaw 358.8 above 0.118
+cyberfall:taxi_3                        at  1018.80  1319.53 yaw 359.1 above 0.118
+cyberfall:buggy_3                       at  1029.20   770.67 yaw 178.8 above -0.001
+cyberfall:wedge_1                       at  1029.20   776.33 yaw 178.1 above -0.001
+cyberfall:city_car_1                    at  1029.20   807.59 yaw 179.7 above -0.001
+cyberfall:wedge_1                       at  1029.20   862.15 yaw 181.8 above 0.805
+cyberfall:van_3                         at  1029.20   868.52 yaw 178.5 above 0.454
+cyberfall:buggy_1                       at  1029.20   972.98 yaw 179.9 above 0.118
+cyberfall:hauler_1                      at  1029.20   997.15 yaw 180.9 above 0.118
+cyberfall:taxi_3                        at  1131.90   953.37 yaw   0.3 above 0.118
+cyberfall:lowrider_3                    at  1131.90   960.65 yaw 358.9 above 0.118
+cyberfall:city_car_3                    at  1131.90   995.60 yaw   0.8 above 0.118
+cyberfall:hauler_1                      at  1136.10   893.22 yaw 180.6 above 0.118
+cyberfall:buggy_3                       at  1136.10   997.17 yaw 182.0 above 0.118
+cyberfall:hauler_1                      at  1136.10  1051.91 yaw 181.5 above 0.118
+cyberfall:pickup_1                      at  1136.10  1163.85 yaw 180.6 above 0.118
+cyberfall:van_1                         at  1136.10  1170.99 yaw 181.1 above 0.118
+cyberfall:buggy_3                       at  1231.90   955.21 yaw 359.2 above 0.147
+cyberfall:buggy_3                       at  1231.90   981.65 yaw 359.3 above 0.11
+cyberfall:lowrider_3                    at  1231.90  1086.88 yaw   1.0 above 0.148
+cyberfall:buggy_1                       at  1231.90  1140.52 yaw   1.8 above 0.118
+cyberfall:pickup_1                      at  1236.10  1045.75 yaw 178.1 above 0.141
+cyberfall:city_car_3                    at  1236.10  1139.47 yaw 181.7 above 0.118
+cyberfall:lowrider_3                    at  1236.10  1174.61 yaw 181.6 above 0.118
+
+cyberfall:wedge_1                       at   860.36   895.44 yaw   5.2
+cyberfall:pickup_3                      at   875.23   893.28 yaw 178.8
+cyberfall:van_1                         at   845.75   876.54 yaw 354.9
+cyberfall:wedge_3                       at   879.47   877.55 yaw  86.9
+cyberfall:buggy_3                       at   859.95   881.53 yaw 183.4
+cyberfall:buggy_3                       at   887.99   901.54 yaw 270.3
+cyberfall:plant_4                       at   852.65   887.82 yaw 175.8
+cyberfall:buggy_1                       at   867.16   875.42 yaw 268.3
+cyberfall:plant_5                       at   877.68   902.50 yaw 272.7
+cyberfall:hauler_1                      at   863.64   985.47 yaw 358.0
+cyberfall:city_car_1                    at   866.24   972.59 yaw  91.4
+cyberfall:plant_1                       at   849.69   973.66 yaw 267.0
+cyberfall:van_1                         at   873.42   967.53 yaw 181.6
+cyberfall:buggy_3                       at   874.00   988.82 yaw 270.6
+cyberfall:plant_3                       at   881.46   977.71 yaw 181.3
+cyberfall:plant_4                       at   845.74   962.08 yaw 184.2
+cyberfall:buggy_3                       at   834.77   981.59 yaw 178.2
+cyberfall:lowrider_1                    at   872.72  1059.80 yaw 177.4
+cyberfall:plant_1                       at   848.33  1078.90 yaw  87.1
+cyberfall:plant_5                       at   844.50  1064.41 yaw 266.3
+cyberfall:plant_3                       at   852.93  1058.67 yaw  95.7
+cyberfall:plant_1                       at   860.55  1079.94 yaw 272.7
+cyberfall:plant_5                       at   861.28  1068.46 yaw  94.8
+cyberfall:pickup_3                      at   872.89  1070.97 yaw 274.0
+cyberfall:taxi_1                        at   837.80  1078.49 yaw 356.5
+cyberfall:plant_5                       at   884.69  1060.43 yaw 180.8
+cyberfall:plant_5                       at   880.86  1158.43 yaw  95.8
+cyberfall:hauler_1                      at   857.86  1146.31 yaw  93.6
+cyberfall:city_car_3                    at   844.99  1162.89 yaw 182.7
+cyberfall:plant_5                       at   866.93  1141.17 yaw  91.7
+cyberfall:plant_4                       at   873.41  1150.75 yaw  87.0
+cyberfall:plant_1                       at   858.98  1171.83 yaw 181.2
+cyberfall:pickup_3                      at   888.22  1157.21 yaw   0.3
+cyberfall:hauler_1                      at   867.28  1161.31 yaw 354.7
+cyberfall:plant_3                       at   852.40  1160.91 yaw 184.8
+cyberfall:wedge_1                       at   840.18  1174.38 yaw 268.7
+cyberfall:plant_4                       at   890.02  1148.59 yaw  89.8
+cyberfall:plant_4                       at   982.03   883.98 yaw 184.8
+cyberfall:plant_4                       at   970.78   876.60 yaw   3.1
+cyberfall:van_3                         at   970.03   889.91 yaw 358.0
+cyberfall:plant_4                       at   954.53   868.42 yaw 274.4
+cyberfall:lowrider_3                    at   944.54   871.80 yaw  87.9
+cyberfall:pickup_3                      at   944.57   896.66 yaw 175.4
+cyberfall:lowrider_3                    at   968.25   900.46 yaw 179.5
+cyberfall:plant_4                       at   984.89   901.31 yaw 271.7
+cyberfall:plant_5                       at   958.25   881.65 yaw 272.9
+cyberfall:plant_3                       at   946.52   977.27 yaw 182.9
+cyberfall:pickup_1                      at   979.41   975.00 yaw 275.7
+cyberfall:hauler_3                      at   968.75   984.22 yaw  89.5
+cyberfall:plant_4                       at   988.22   984.90 yaw 270.4
+cyberfall:plant_5                       at   987.47   974.91 yaw  86.4
+cyberfall:taxi_1                        at   955.80   976.85 yaw 175.7
+cyberfall:plant_5                       at   966.19  1074.14 yaw 266.0
+cyberfall:van_1                         at   943.50  1083.81 yaw 182.5
+cyberfall:lowrider_1                    at   984.42  1061.15 yaw 179.4
+cyberfall:hauler_3                      at   968.98  1060.94 yaw 269.3
+cyberfall:pickup_3                      at   946.20  1075.51 yaw  93.7
+cyberfall:wedge_3                       at   942.77  1065.93 yaw   3.8
+cyberfall:lowrider_1                    at   954.33  1067.93 yaw   4.7
+cyberfall:wedge_1                       at   949.73  1159.84 yaw  85.3
+cyberfall:plant_1                       at   958.89  1167.15 yaw 272.4
+cyberfall:plant_1                       at   971.51  1154.24 yaw 264.7
+cyberfall:plant_4                       at   977.84  1169.25 yaw 177.4
+cyberfall:buggy_1                       at   983.74  1150.40 yaw 358.6
+cyberfall:plant_5                       at   962.53  1152.15 yaw 274.0
+cyberfall:buggy_3                       at   970.61  1174.67 yaw  88.0
+cyberfall:plant_5                       at   941.72  1166.08 yaw  95.2
+cyberfall:plant_5                       at   950.10  1174.83 yaw 274.1
+cyberfall:van_1                         at  1064.64   896.04 yaw 269.8
+cyberfall:city_car_3                    at  1084.47   873.51 yaw 181.6
+cyberfall:plant_3                       at  1083.82   899.13 yaw 266.6
+cyberfall:plant_4                       at  1075.52   872.15 yaw 265.3
+cyberfall:wedge_3                       at  1069.10   884.36 yaw 266.5
+cyberfall:plant_3                       at  1104.16   887.82 yaw   3.6
+cyberfall:city_car_3                    at  1085.08   866.43 yaw  91.8
+cyberfall:buggy_1                       at  1079.81   889.99 yaw  85.9
+cyberfall:van_1                         at  1076.12   903.28 yaw  94.1
+cyberfall:plant_1                       at  1080.22   980.56 yaw  93.3
+cyberfall:plant_4                       at  1086.89   970.05 yaw  89.6
+cyberfall:pickup_1                      at  1097.28   980.35 yaw 265.3
+cyberfall:lowrider_1                    at  1056.23   963.14 yaw 265.7
+cyberfall:wedge_1                       at  1058.02   980.70 yaw  93.5
+cyberfall:city_car_1                    at  1105.14   974.08 yaw 179.3
+cyberfall:van_1                         at  1067.81   967.82 yaw  90.0
+cyberfall:city_car_3                    at  1106.68   980.43 yaw 358.2
+cyberfall:plant_3                       at  1076.84   966.91 yaw 177.4
+cyberfall:plant_5                       at  1078.56  1070.10 yaw  86.6
+cyberfall:plant_4                       at  1099.42  1066.84 yaw 272.7
+cyberfall:plant_4                       at  1096.88  1077.99 yaw  93.0
+cyberfall:van_1                         at  1088.70  1075.98 yaw  91.7
+cyberfall:city_car_3                    at  1072.11  1071.08 yaw 179.0
+cyberfall:pickup_1                      at  1064.49  1081.06 yaw  84.8
+cyberfall:city_car_1                    at  1079.16  1061.11 yaw 271.1
+cyberfall:hauler_3                      at  1051.58  1084.28 yaw   1.2
+cyberfall:van_3                         at  1075.42  1157.07 yaw 182.7
+cyberfall:hauler_3                      at  1078.50  1173.62 yaw  84.1
+cyberfall:plant_5                       at  1109.65  1142.26 yaw 267.8
+cyberfall:pickup_1                      at  1058.09  1164.16 yaw 357.6
+cyberfall:city_car_3                    at  1095.41  1137.39 yaw   0.3
+cyberfall:taxi_1                        at  1074.25  1144.38 yaw 359.6
+cyberfall:plant_4                       at  1091.18  1159.65 yaw 183.3
+cyberfall:buggy_3                       at  1100.16  1154.04 yaw 183.4
+cyberfall:city_car_3                    at  1091.97  1175.30 yaw 181.4
+cyberfall:taxi_3                        at  1083.05  1151.40 yaw 270.2
+cyberfall:lowrider_1                    at  1056.34  1146.62 yaw 176.4
+cyberfall:van_1                         at  1108.16  1174.42 yaw  93.2
+cyberfall:city_car_1                    at  1103.20  1146.86 yaw   4.4
+cyberfall:pickup_1                      at  1193.15   896.44 yaw 268.2
+cyberfall:plant_1                       at  1174.69   877.52 yaw 174.5
+cyberfall:hauler_3                      at  1173.35   896.60 yaw 176.6
+cyberfall:taxi_1                        at  1187.48   883.24 yaw 273.3
+cyberfall:city_car_1                    at  1204.19   899.00 yaw 184.2
+cyberfall:city_car_1                    at  1176.98   979.82 yaw 185.2
+cyberfall:lowrider_1                    at  1187.23   981.30 yaw 184.8
+cyberfall:taxi_1                        at  1202.43   972.36 yaw 273.8
+cyberfall:plant_5                       at  1177.67   990.32 yaw  91.6
+cyberfall:plant_4                       at  1200.07   984.27 yaw  89.2
+cyberfall:taxi_3                        at  1163.10   994.19 yaw 174.5
+cyberfall:plant_3                       at  1195.00  1079.27 yaw  93.4
+cyberfall:plant_3                       at  1163.44  1068.23 yaw 181.1
+cyberfall:hauler_1                      at  1176.90  1073.70 yaw 268.8
+cyberfall:city_car_1                    at  1180.33  1055.42 yaw 177.9
+cyberfall:plant_1                       at  1192.86  1067.12 yaw 183.7
+cyberfall:buggy_1                       at  1176.10  1083.86 yaw 185.1
+cyberfall:plant_5                       at  1196.93  1154.59 yaw 175.4
+cyberfall:plant_4                       at  1158.77  1154.08 yaw 183.4 above -0.006
+cyberfall:hauler_1                      at  1180.31  1168.74 yaw  87.9
+cyberfall:city_car_3                    at  1189.83  1153.43 yaw 270.1
+cyberfall:city_car_3                    at  1158.51  1176.58 yaw 273.9
+cyberfall:lowrider_1                    at  1193.13  1146.28 yaw   3.1
+cyberfall:plant_4                       at  1168.68  1148.30 yaw 176.0
+cyberfall:plant_3                       at  1182.07  1143.92 yaw 358.8
+cyberfall:van_3                         at  1193.82  1165.62 yaw   5.6
+cyberfall:plant_1                       at  1163.85  1166.15 yaw 185.8
+cyberfall:plant_5                       at  1200.80  1169.94 yaw 272.0
+cyberfall:plant_5                       at  1174.49  1159.14 yaw 359.6
+cyberfall:plant_4                       at  1169.63  1175.71 yaw  89.7
+cyberfall:lowrider_3                    at  1205.81  1148.31 yaw 359.8
+cyberfall:night_rider night_rider at 1004 1296 yaw 30
+marker let_out at 1036.6 1042.0 yaw 0
+marker corner_1 at 920.4 940.4 yaw 45
+marker corner_2 at 907.6 927.6 yaw 225
+marker corner_3 at 920.4 1036.6 yaw 45
+marker corner_4 at 907.6 1011.4 yaw 225
+marker corner_5 at 920.4 1120.4 yaw 45
+marker corner_6 at 907.6 1107.6 yaw 225
+marker corner_7 at 1036.6 940.4 yaw 45
+marker corner_8 at 1011.4 927.6 yaw 225
+marker corner_9 at 1036.6 1036.6 yaw 45
+marker corner_10 at 1011.4 1011.4 yaw 225
+marker corner_11 at 1036.6 1120.4 yaw 45
+marker corner_12 at 1011.4 1107.6 yaw 225
+marker corner_13 at 1140.4 940.4 yaw 45
+marker corner_14 at 1127.6 927.6 yaw 225
+marker corner_15 at 1140.4 1036.6 yaw 45
+marker corner_16 at 1127.6 1011.4 yaw 225
+marker corner_17 at 1140.4 1120.4 yaw 45
+marker corner_18 at 1127.6 1107.6 yaw 225
+cyberfall:town_barkeep walker_1 at 920.40 940.40 yaw 45 above 0.27 day.routine cyberfall:barkeeper day.home cyberfall:test_town/house_90/bed_1 day.work cyberfall:test_town/house_90/behind_bar day.leisure cyberfall:test_town/house_90/drink_1 temper.faction cyberfall:household_a_90
+cyberfall:town_spur_keeper walker_2 at 908.70 928.50 yaw 225 above 0.27 day.routine cyberfall:barkeeper day.home cyberfall:test_town/house_90/bed_2 day.work cyberfall:test_town/house_94/behind_bar day.leisure cyberfall:test_town/house_90/drink_2 temper.faction cyberfall:household_a_90
+cyberfall:walker_man walker_3 at 922.60 1036.60 yaw 45 above 0.27 day.routine cyberfall:worker day.home cyberfall:test_town/house_90/bed_3 day.work cyberfall:test_town/house_137/bench_1 day.leisure cyberfall:test_town/house_90/drink_3 temper.faction cyberfall:household_b_90
+cyberfall:town_driver walker_4 at 907.60 1012.30 yaw 225 above 0.27 day.routine cyberfall:worker day.home cyberfall:test_town/house_90/bed_4 day.work cyberfall:test_town/house_137/bench_2 day.leisure cyberfall:test_town/house_90/drink_4 temper.faction cyberfall:household_b_90
+cyberfall:tailor walker_5 at 921.50 1120.40 yaw 45 above 0.27 day.routine cyberfall:worker day.home cyberfall:test_town/house_90/bed_5 day.work cyberfall:test_town/house_94/counter day.leisure cyberfall:test_town/house_90/drink_5 trade.stock cyberfall:clothes_goods trade.store cyberfall:test_town/house_94/safe trade.money 300
+cyberfall:walker_woman walker_6 at 909.80 1108.50 yaw 225 above 0.27 day.routine cyberfall:wanderer day.home cyberfall:test_town/house_90/bed_6 day.work cyberfall:test_town/corner_7 day.leisure cyberfall:test_town/house_90/drink_6 day.stroll cyberfall:test_town/corner_11 temper.faction cyberfall:household_d_90
+cyberfall:town_rancher walker_7 at 1036.60 940.40 yaw 45 above 0.27 day.routine cyberfall:wanderer day.home cyberfall:test_town/house_90/bed_7 day.work cyberfall:test_town/corner_8 day.leisure cyberfall:test_town/house_90/drink_7 day.stroll cyberfall:test_town/corner_12 temper.faction cyberfall:household_d_90
+cyberfall:town_dreamer walker_8 at 1012.50 928.50 yaw 225 above 0.27 day.routine cyberfall:wanderer day.home cyberfall:test_town/house_90/bed_8 day.work cyberfall:test_town/corner_9 day.leisure cyberfall:test_town/house_90/drink_8 day.stroll cyberfall:test_town/corner_3
+cyberfall:town_cactus_keeper walker_9 at 1038.80 1036.60 yaw 45 above 0.27 day.routine cyberfall:barkeeper day.home cyberfall:test_town/house_55/bed_1 day.work cyberfall:test_town/house_56/behind_bar day.leisure cyberfall:test_town/house_56/drink_1 temper.faction cyberfall:household_a_55
+cyberfall:shopkeeper_woman walker_10 at 1011.40 1012.30 yaw 225 above 0.27 day.routine cyberfall:worker day.home cyberfall:test_town/house_55/bed_2 day.work cyberfall:test_town/house_56/counter day.leisure cyberfall:test_town/house_56/drink_2 temper.faction cyberfall:household_a_55 trade.stock cyberfall:general_goods trade.store cyberfall:test_town/house_56/safe trade.money 250
+cyberfall:town_tinkerer walker_11 at 1037.70 1120.40 yaw 45 above 0.27 day.routine cyberfall:worker day.home cyberfall:test_town/house_55/bed_3 day.work cyberfall:test_town/house_65/bench_1 day.leisure cyberfall:test_town/house_56/drink_3 temper.faction cyberfall:household_b_55
+cyberfall:town_courier walker_12 at 1013.60 1108.50 yaw 225 above 0.27 day.routine cyberfall:worker day.home cyberfall:test_town/house_55/bed_4 day.work cyberfall:test_town/house_65/bench_2 day.leisure cyberfall:test_town/house_56/drink_4 temper.faction cyberfall:household_b_55
+cyberfall:gun_dealer walker_13 at 1140.40 940.40 yaw 45 above 0.27 day.routine cyberfall:worker day.home cyberfall:test_town/house_55/bed_5 day.work cyberfall:test_town/house_65/till day.leisure cyberfall:test_town/house_56/drink_5 trade.stock cyberfall:gun_goods trade.store cyberfall:test_town/house_65/safe trade.money 400
+cyberfall:town_innkeeper walker_14 at 1128.70 928.50 yaw 225 above 0.27 day.routine cyberfall:wanderer day.home cyberfall:test_town/house_55/bed_6 day.work cyberfall:test_town/corner_10 day.leisure cyberfall:test_town/house_56/drink_6 day.stroll cyberfall:test_town/corner_13 temper.faction cyberfall:household_d_55
+cyberfall:town_miner walker_15 at 1142.60 1036.60 yaw 45 above 0.27 day.routine cyberfall:wanderer day.home cyberfall:test_town/house_55/bed_7 day.work cyberfall:test_town/corner_2 day.leisure cyberfall:test_town/house_56/drink_7 day.stroll cyberfall:test_town/corner_1 temper.faction cyberfall:household_d_55
+cyberfall:town_singer walker_16 at 1127.60 1012.30 yaw 225 above 0.27 day.routine cyberfall:wanderer day.home cyberfall:test_town/house_55/bed_8 day.work cyberfall:test_town/corner_4 day.leisure cyberfall:test_town/house_56/drink_8 day.stroll cyberfall:test_town/corner_5
+cyberfall:town_matt walker_17 at 1141.50 1120.40 yaw 45 above 0.27 day.routine cyberfall:barkeeper day.home cyberfall:test_town/house_104/bed_1 day.work cyberfall:test_town/house_137/behind_bar day.leisure cyberfall:test_town/house_137/drink_1 temper.faction cyberfall:household_a_104
+cyberfall:shopkeeper_woman walker_18 at 1129.80 1108.50 yaw 225 above 0.27 day.routine cyberfall:worker day.home cyberfall:test_town/house_104/bed_2 day.work cyberfall:test_town/house_137/till day.leisure cyberfall:test_town/house_137/drink_2 temper.faction cyberfall:household_a_104 trade.stock cyberfall:general_goods trade.store cyberfall:test_town/house_137/safe trade.money 250
+cyberfall:town_musician walker_19 at 920.40 941.60 yaw 45 above 0.27 day.routine cyberfall:worker day.home cyberfall:test_town/house_104/bed_3 day.work cyberfall:test_town/house_137/bench_3 day.leisure cyberfall:test_town/house_137/drink_3 temper.faction cyberfall:household_b_104
+cyberfall:town_smuggler walker_20 at 908.70 929.70 yaw 225 above 0.27 day.routine cyberfall:worker day.home cyberfall:test_town/house_104/bed_4 day.work cyberfall:test_town/house_137/bench_4 day.leisure cyberfall:test_town/house_137/drink_4 temper.faction cyberfall:household_b_104
+cyberfall:fence walker_21 at 922.60 1037.80 yaw 45 above 0.27 day.routine cyberfall:worker day.home cyberfall:test_town/house_104/bed_5 day.work cyberfall:test_town/house_125/till day.leisure cyberfall:test_town/house_137/drink_5 trade.stock cyberfall:odd_goods trade.store cyberfall:test_town/house_125/safe trade.money 350 trade.fence true trade.pays 0.4 trade.asks 1.4
+cyberfall:town_office_woman walker_22 at 907.60 1013.50 yaw 225 above 0.27 day.routine cyberfall:wanderer day.home cyberfall:test_town/house_104/bed_6 day.work cyberfall:test_town/corner_17 day.leisure cyberfall:test_town/house_137/drink_6 day.stroll cyberfall:test_town/corner_6 temper.faction cyberfall:household_d_104
+cyberfall:town_office_man walker_23 at 921.50 1121.60 yaw 45 above 0.27 day.routine cyberfall:wanderer day.home cyberfall:test_town/house_104/bed_7 day.work cyberfall:test_town/corner_18 day.leisure cyberfall:test_town/house_137/drink_7 day.stroll cyberfall:test_town/corner_16 temper.faction cyberfall:household_d_104
+cyberfall:town_doctor walker_24 at 909.80 1109.70 yaw 225 above 0.27 day.routine cyberfall:wanderer day.home cyberfall:test_town/house_104/bed_8 day.work cyberfall:test_town/corner_15 day.leisure cyberfall:test_town/house_137/drink_8 day.stroll cyberfall:test_town/corner_14
+cyberfall:sergeant officer_1 at 1037.70 1046.00 yaw 225 above 0.27
+cyberfall:officer officer_2 at 1010.50 1002.00 yaw 45 above 0.27
+inside cyberfall:block_1
+    storey ground level 0.14 height 4.1 floor cyberfall:room_floor_tiles walls cyberfall:room_stucco ceiling cyberfall:room_stucco
+        marker behind_bar at -0.30 1.05 yaw 180
+        room bar_1 -5.750 0.075 5.750 0.075 5.750 7.750 -5.750 7.750 floor cyberfall:room_floor_boards walls cyberfall:room_brick ceiling cyberfall:room_dark_ceiling
+        room flat_2 -3.000 -7.750 5.750 -7.750 5.750 -0.075 -3.000 -0.075 floor cyberfall:room_floor_boards walls cyberfall:room_blue_walls ceiling cyberfall:room_stucco
+        room hall_3 -5.750 -7.750 -3.150 -7.750 -3.150 -0.075 -5.750 -0.075 floor cyberfall:room_floor_tiles walls cyberfall:room_stucco ceiling cyberfall:room_stucco
+        opening at -3.075 -0.975
+        opening at -4.850 0.000
+        cyberfall:bar_counter_1 at -2.09 1.82 yaw 0
+        cyberfall:bar_stool_1 drink_1 at -3.39 2.58 yaw 180
+        cyberfall:bar_stool_1 drink_2 at -2.54 2.58 yaw 180
+        cyberfall:bar_stool_1 drink_3 at -1.64 2.58 yaw 180
+        cyberfall:bar_stool_1 drink_4 at -0.79 2.58 yaw 180
+        cyberfall:radio_2 at -2.15 1.68 yaw 180 above 1.08
+        cyberfall:bar_counter_1 at 1.45 1.82 yaw 0
+        cyberfall:bar_stool_1 drink_5 at 0.15 2.58 yaw 180
+        cyberfall:bar_stool_1 drink_6 at 1.00 2.58 yaw 180
+        cyberfall:bar_stool_1 drink_7 at 1.90 2.58 yaw 180
+        cyberfall:bar_stool_1 drink_8 at 2.75 2.58 yaw 180
+        cyberfall:radio_2 at 1.32 1.68 yaw 180 above 1.08
+        cyberfall:wall_shelf_1 at -2.95 0.30 yaw 0
+        cyberfall:wall_shelf_2 at -1.09 0.30 yaw 0
+        cyberfall:wall_shelf_1 at 0.77 0.30 yaw 0
+        cyberfall:wall_shelf_2 at 2.63 0.30 yaw 0
+        cyberfall:pendant_lamp_1 at -2.88 3.91 above 3.08
+        cyberfall:pendant_lamp_1 at 2.88 3.91 above 3.08
+        cyberfall:old_sofa_1 at 5.15 -4.22 yaw 270
+        cyberfall:terminal_1 at 5.59 -2.60 yaw 270
+        cyberfall:old_bed_1 bed_1 at -2.38 -3.31 yaw 180
+        cyberfall:old_bed_1 bed_2 at 5.13 -1.18 yaw 180 seat.side 1
+        cyberfall:diner_table_2 at 1.38 -3.91 yaw 0
+        cyberfall:bar_stool_1 at 1.07 -3.29 yaw 0
+        cyberfall:bar_stool_1 at 1.73 -4.53 yaw 0
+        cyberfall:pendant_lamp_1 at -0.81 -5.83 above 3.08
+        cyberfall:pendant_lamp_1 at -0.81 -1.99 above 3.08
+        cyberfall:pendant_lamp_1 at 3.56 -5.83 above 3.08
+        cyberfall:pendant_lamp_1 at 3.56 -1.99 above 3.08
+        cyberfall:pendant_lamp_1 at -4.45 -5.83 above 3.08
+        cyberfall:pendant_lamp_1 at -4.45 -1.99 above 3.08
+        cyberfall:steel_stairs_1 at -5.10 -1.30
+        hatch at -5.07 -5.00 width 1.3 depth 3.38
+        cyberfall:shop_door shop_door_1 at 2.710 7.940 yaw 0
+        cyberfall:shop_door shop_door_1_other at 5.290 7.940 yaw 180
+    storey floor_1 level 4.65 height 2.55 floor cyberfall:room_floor_boards walls cyberfall:room_stucco ceiling cyberfall:room_stucco
+        room landing_1_0 -5.750 -7.750 -3.150 -7.750 -3.150 7.750 -5.750 7.750 walls cyberfall:room_stucco
+        room flat_1_1 -3.000 0.075 5.750 0.075 5.750 7.750 -3.000 7.750 walls cyberfall:room_plaster
+        opening at -3.075 1.2 width 1.3 height 2.02
+        cyberfall:street_door flat_door_1_1 at -3.075 1.840 yaw 90
+        room flat_1_2 -3.000 -7.750 5.750 -7.750 5.750 -0.075 -3.000 -0.075 walls cyberfall:room_plaster
+        opening at -3.075 -1.2 width 1.3 height 2.02
+        cyberfall:street_door flat_door_1_2 at -3.075 -0.560 yaw 90
+        cyberfall:pendant_lamp_1 at -3.75 -4.0 above 1.53
+        cyberfall:pendant_lamp_1 at -3.75 1.0 above 1.53
+        cyberfall:pendant_lamp_1 at -3.75 5.0 above 1.53
+        cyberfall:steel_locker_1 at -0.73 0.33 yaw 0
+        cyberfall:old_sofa_1 at 1.27 0.67 yaw 0
+        cyberfall:wall_shelf_1 at 3.69 0.30 yaw 0
+        cyberfall:old_sofa_1 at -2.40 3.60 yaw 90
+        cyberfall:terminal_1 at -2.84 5.22 yaw 90
+        cyberfall:old_bed_1 bed_3 at -2.38 6.65 yaw 180
+        cyberfall:old_bed_1 bed_4 at 5.13 4.51 yaw 180 seat.side 1
+        cyberfall:diner_table_2 at 1.38 3.91 yaw 0
+        cyberfall:bar_stool_1 at 1.07 4.53 yaw 0
+        cyberfall:bar_stool_1 at 1.73 3.29 yaw 0
+        cyberfall:steel_locker_1 at -2.23 -7.49 yaw 0
+        cyberfall:old_sofa_1 at -0.23 -7.15 yaw 0
+        cyberfall:old_sofa_1 at -2.40 -4.22 yaw 90
+        cyberfall:terminal_1 at -2.84 -2.60 yaw 90
+        cyberfall:old_bed_1 bed_5 at 5.13 -3.31 yaw 180 seat.side 1
+        cyberfall:diner_table_2 at 1.38 -3.91 yaw 0
+        cyberfall:bar_stool_1 at 1.07 -3.29 yaw 0
+        cyberfall:bar_stool_1 at 1.73 -4.53 yaw 0
+        cyberfall:pendant_lamp_1 at -0.81 -5.83 above 1.53
+        cyberfall:pendant_lamp_1 at -0.81 -1.99 above 1.53
+        cyberfall:pendant_lamp_1 at 3.56 -5.83 above 1.53
+        cyberfall:pendant_lamp_1 at 3.56 -1.99 above 1.53
+        cyberfall:steel_stairs_2 at -5.10 6.60
+        hatch at -5.07 4.35 width 1.3 depth 3.70
+    storey floor_2 level 7.65 height 2.55 floor cyberfall:room_floor_boards walls cyberfall:room_stucco ceiling cyberfall:room_stucco
+        room landing_2_0 -5.750 -7.750 -3.150 -7.750 -3.150 7.750 -5.750 7.750 walls cyberfall:room_stucco
+        room flat_2_1 -3.000 0.075 5.750 0.075 5.750 7.750 -3.000 7.750 walls cyberfall:room_plaster
+        opening at -3.075 1.2 width 1.3 height 2.02
+        cyberfall:street_door flat_door_2_1 at -3.075 1.840 yaw 90
+        room flat_2_2 -3.000 -7.750 5.750 -7.750 5.750 -0.075 -3.000 -0.075 walls cyberfall:room_red_walls
+        opening at -3.075 -1.2 width 1.3 height 2.02
+        cyberfall:street_door flat_door_2_2 at -3.075 -0.560 yaw 90
+        cyberfall:pendant_lamp_1 at -3.75 -4.0 above 1.53
+        cyberfall:pendant_lamp_1 at -3.75 1.0 above 1.53
+        cyberfall:pendant_lamp_1 at -3.75 5.0 above 1.53
+        cyberfall:steel_locker_1 at -0.73 0.33 yaw 0
+        cyberfall:old_sofa_1 at 1.27 0.67 yaw 0
+        cyberfall:wall_shelf_1 at 3.69 0.30 yaw 0
+        cyberfall:old_sofa_1 at -2.40 3.60 yaw 90
+        cyberfall:terminal_1 at -2.84 5.22 yaw 90
+        cyberfall:old_bed_1 bed_6 at -2.38 6.65 yaw 180
+        cyberfall:old_bed_1 bed_7 at 5.13 4.51 yaw 180 seat.side 1
+        cyberfall:diner_table_2 at 1.38 3.91 yaw 0
+        cyberfall:bar_stool_1 at 1.07 4.53 yaw 0
+        cyberfall:bar_stool_1 at 1.73 3.29 yaw 0
+        cyberfall:steel_locker_1 at -2.23 -7.49 yaw 0
+        cyberfall:old_sofa_1 at -0.23 -7.15 yaw 0
+        cyberfall:old_sofa_1 at -2.40 -4.22 yaw 90
+        cyberfall:terminal_1 at -2.84 -2.60 yaw 90
+        cyberfall:old_bed_1 bed_8 at 5.13 -3.31 yaw 180 seat.side 1
+        cyberfall:diner_table_2 at 1.38 -3.91 yaw 0
+        cyberfall:bar_stool_1 at 1.07 -3.29 yaw 0
+        cyberfall:bar_stool_1 at 1.73 -4.53 yaw 0
+        cyberfall:pendant_lamp_1 at -0.81 -5.83 above 1.53
+        cyberfall:pendant_lamp_1 at -0.81 -1.99 above 1.53
+        cyberfall:pendant_lamp_1 at 3.56 -5.83 above 1.53
+        cyberfall:pendant_lamp_1 at 3.56 -1.99 above 1.53
+
+inside cyberfall:block_4
+    storey ground level 0.14 height 3.6 floor cyberfall:room_floor_tiles walls cyberfall:room_stucco ceiling cyberfall:room_stucco
+        marker behind_bar at -4.30 -0.95 yaw 180
+        marker counter at 6.00 1.45 yaw 0
+        base:strongbox safe at 7.40 1.45 yaw 270 lock.level 60 container.contents cyberfall:empty_safe
+        room bar_1 -9.750 -1.925 1.925 -1.925 1.925 5.750 -9.750 5.750 floor cyberfall:room_floor_boards walls cyberfall:room_red_walls ceiling cyberfall:room_dark_ceiling
+        room shop_2 2.075 -1.925 9.750 -1.925 9.750 5.750 2.075 5.750 floor cyberfall:room_floor_tiles walls cyberfall:room_stucco ceiling cyberfall:room_stucco
+        room flat_3 -9.750 -5.750 1.925 -5.750 1.925 -2.075 -9.750 -2.075 floor cyberfall:room_floor_boards walls cyberfall:room_blue_walls ceiling cyberfall:room_stucco
+        room workshop_4 2.075 -5.750 9.750 -5.750 9.750 -2.075 2.075 -2.075 floor cyberfall:room_tread_plate walls cyberfall:room_brick ceiling cyberfall:room_concrete
+        opening at -8.850 -2.000
+        opening at 8.850 -2.000
+        cyberfall:street_door door_1 at 8.640 -5.940 yaw 180
+        cyberfall:street_door door_2 at 0.640 -5.940 yaw 180
+        cyberfall:street_door door_3 at -3.360 -5.940 yaw 180
+        cyberfall:street_door door_4 at -7.360 -5.940 yaw 180
+        cyberfall:street_door door_5 at -4.640 5.940 yaw 0
+        cyberfall:street_door door_6 at -0.640 5.940 yaw 0
+        cyberfall:street_door door_7 at 3.360 5.940 yaw 0
+        cyberfall:street_door door_8 at 7.360 5.940 yaw 0
+        cyberfall:street_door door_9 at 9.940 4.640 yaw 90
+        cyberfall:street_door door_10 at 9.940 0.640 yaw 90
+        cyberfall:bar_counter_1 at -6.09 -0.18 yaw 0
+        cyberfall:bar_stool_1 drink_1 at -7.39 0.57 yaw 180
+        cyberfall:bar_stool_1 drink_2 at -6.54 0.57 yaw 180
+        cyberfall:bar_stool_1 drink_3 at -5.64 0.57 yaw 180
+        cyberfall:bar_stool_1 drink_4 at -4.79 0.57 yaw 180
+        cyberfall:radio_1 at -6.57 -0.32 yaw 180 above 1.08
+        cyberfall:bar_counter_1 at -2.55 -0.18 yaw 0
+        cyberfall:bar_stool_1 drink_5 at -3.85 0.57 yaw 180
+        cyberfall:bar_stool_1 drink_6 at -3.00 0.57 yaw 180
+        cyberfall:bar_stool_1 drink_7 at -2.10 0.57 yaw 180
+        cyberfall:bar_stool_1 drink_8 at -1.25 0.57 yaw 180
+        cyberfall:radio_2 at -3.16 -0.32 yaw 180 above 1.08
+        cyberfall:wall_shelf_1 at -6.95 -1.70 yaw 0
+        cyberfall:wall_shelf_2 at -5.09 -1.70 yaw 0
+        cyberfall:wall_shelf_1 at -3.23 -1.70 yaw 0
+        cyberfall:wall_shelf_2 at -1.37 -1.70 yaw 0
+        cyberfall:wall_shelf_1 at 0.49 -1.70 yaw 0
+        cyberfall:booth_bench_1 at 1.21 0.69 yaw 0
+        cyberfall:diner_table_2 at 1.21 1.47 yaw 0
+        cyberfall:booth_bench_1 at 1.21 2.25 yaw 180
+        cyberfall:diner_table_2 at -9.03 2.67 yaw 0
+        cyberfall:booth_bench_1 at -9.03 3.45 yaw 180
+        cyberfall:vending_1 at -5.82 5.44 yaw 180
+        cyberfall:kiosk_1 at -2.75 5.49 yaw 180
+        cyberfall:pendant_lamp_1 at -6.83 1.91 above 2.58
+        cyberfall:pendant_lamp_1 at -0.99 1.91 above 2.58
+        cyberfall:wall_shelf_1 at 2.97 -1.70 yaw 0
+        cyberfall:wall_shelf_2 at 4.83 -1.70 yaw 0
+        cyberfall:wall_shelf_1 at 6.69 -1.70 yaw 0
+        cyberfall:vending_1 at 2.39 -0.90 yaw 90
+        cyberfall:vending_2 at 2.39 0.10 yaw 90
+        cyberfall:vending_4 at 2.41 1.12 yaw 90
+        cyberfall:wall_shelf_2 at 9.52 1.97 yaw 270
+        cyberfall:wall_shelf_2 at 4.47 0.68 yaw 0
+        cyberfall:wall_shelf_1 at 4.47 0.25 yaw 180
+        cyberfall:wall_shelf_2 at 4.47 2.67 yaw 0
+        cyberfall:wall_shelf_1 at 4.47 2.24 yaw 180
+        cyberfall:wall_shelf_1 at 7.38 2.67 yaw 0
+        cyberfall:wall_shelf_1 at 7.38 2.24 yaw 180
+        cyberfall:ceiling_tube_1 at 3.99 -0.01 above 3.50
+        cyberfall:ceiling_tube_1 at 3.99 3.83 above 3.50
+        cyberfall:ceiling_tube_1 at 7.83 -0.01 above 3.50
+        cyberfall:ceiling_tube_1 at 7.83 3.83 above 3.50
+        cyberfall:steel_locker_1 at -6.48 -5.49 yaw 0
+        cyberfall:old_sofa_1 at -1.98 -5.15 yaw 0
+        cyberfall:old_bed_1 at 1.31 -3.18 yaw 180
+        cyberfall:pendant_lamp_1 at -6.83 -3.91 above 2.58
+        cyberfall:pendant_lamp_1 at -0.99 -3.91 above 2.58
+        cyberfall:rack_1 at 2.33 -5.49 yaw 0
+        cyberfall:rack_2 at 2.98 -5.51 yaw 0
+        cyberfall:rack_4 at 3.63 -5.48 yaw 0
+        cyberfall:computer_2 at 4.13 -5.50 yaw 0
+        cyberfall:rack_1 at 4.63 -5.49 yaw 0
+        cyberfall:rack_2 at 5.27 -5.51 yaw 0
+        cyberfall:rack_4 at 5.92 -5.48 yaw 0
+        cyberfall:computer_2 at 6.43 -5.50 yaw 0
+        cyberfall:rack_1 at 9.17 -5.49 yaw 0
+        cyberfall:steel_locker_1 at 9.49 -4.63 yaw 270
+        cyberfall:rack_2 at 9.51 -3.73 yaw 270
+        cyberfall:terminal_1 at 2.24 -4.35 yaw 90
+        cyberfall:wall_shelf_2 at 2.30 -3.11 yaw 90
+        cyberfall:shop_door shop_door_1 at -9.940 -1.290 yaw 270
+        cyberfall:shop_door shop_door_1_other at -9.940 1.290 yaw 90
+
+inside cyberfall:block_5
+    storey ground level 0.14 height 3.6 floor cyberfall:room_floor_tiles walls cyberfall:room_stucco ceiling cyberfall:room_stucco
+        marker behind_bar at -6.30 1.05 yaw 180
+        marker till at 5.90 6.75 yaw 0
+        base:strongbox safe at 7.90 7.10 yaw 180 lock.level 60 container.contents cyberfall:empty_safe
+        room bar_1 -11.750 0.075 -0.075 0.075 -0.075 7.750 -11.750 7.750 floor cyberfall:room_floor_boards walls cyberfall:room_red_walls ceiling cyberfall:room_dark_ceiling
+        room shop_2 0.075 0.075 11.750 0.075 11.750 7.750 0.075 7.750 floor cyberfall:room_floor_tiles walls cyberfall:room_blue_walls ceiling cyberfall:room_stucco
+        room flat_3 -11.750 -7.750 -0.075 -7.750 -0.075 -0.075 -11.750 -0.075 floor cyberfall:room_floor_boards walls cyberfall:room_blue_walls ceiling cyberfall:room_stucco
+        room flat_4 0.075 -7.750 11.750 -7.750 11.750 -0.075 0.075 -0.075 floor cyberfall:room_floor_boards walls cyberfall:room_plaster ceiling cyberfall:room_stucco
+        opening at -10.850 0.000
+        opening at 10.850 0.000
+        cyberfall:street_door door_1 at -2.640 7.940 yaw 0
+        cyberfall:bar_counter_1 at -8.09 1.82 yaw 0
+        cyberfall:bar_stool_1 at -9.39 2.58 yaw 76
+        cyberfall:bar_stool_1 at -8.54 2.58 yaw 70
+        cyberfall:bar_stool_1 at -7.64 2.58 yaw 22
+        cyberfall:bar_stool_1 at -6.79 2.58 yaw 5
+        cyberfall:radio_1 at -8.86 1.68 yaw 180 above 1.08
+        cyberfall:bar_counter_1 at -4.55 1.82 yaw 0
+        cyberfall:bar_stool_1 at -5.85 2.58 yaw 42
+        cyberfall:bar_stool_1 at -5.00 2.58 yaw 22
+        cyberfall:bar_stool_1 at -4.10 2.58 yaw 49
+        cyberfall:bar_stool_1 at -3.25 2.58 yaw 52
+        cyberfall:radio_1 at -4.09 1.68 yaw 180 above 1.08
+        cyberfall:wall_shelf_1 at -8.95 0.30 yaw 0
+        cyberfall:wall_shelf_2 at -7.09 0.30 yaw 0
+        cyberfall:wall_shelf_1 at -5.23 0.30 yaw 0
+        cyberfall:wall_shelf_2 at -3.37 0.30 yaw 0
+        cyberfall:wall_shelf_1 at -1.51 0.30 yaw 0
+        cyberfall:booth_bench_1 at -0.79 2.70 yaw 0
+        cyberfall:diner_table_2 at -0.79 3.48 yaw 0
+        cyberfall:booth_bench_1 at -0.79 4.25 yaw 180
+        cyberfall:vending_1 at -8.07 7.44 yaw 180
+        cyberfall:kiosk_1 at -4.00 7.49 yaw 180
+        cyberfall:pendant_lamp_1 at -8.83 3.91 above 2.58
+        cyberfall:pendant_lamp_1 at -2.99 3.91 above 2.58
+        cyberfall:wall_shelf_1 at 1.22 0.30 yaw 0
+        cyberfall:wall_shelf_2 at 3.08 0.30 yaw 0
+        cyberfall:wall_shelf_1 at 4.94 0.30 yaw 0
+        cyberfall:wall_shelf_2 at 6.80 0.30 yaw 0
+        cyberfall:wall_shelf_1 at 8.66 0.30 yaw 0
+        cyberfall:wall_shelf_2 at 2.48 2.68 yaw 0
+        cyberfall:wall_shelf_1 at 2.48 2.25 yaw 180
+        cyberfall:wall_shelf_1 at 5.38 2.68 yaw 0
+        cyberfall:wall_shelf_1 at 5.38 2.25 yaw 180
+        cyberfall:wall_shelf_2 at 8.28 2.68 yaw 0
+        cyberfall:wall_shelf_1 at 8.28 2.25 yaw 180
+        cyberfall:wall_shelf_1 at 2.48 4.67 yaw 0
+        cyberfall:wall_shelf_1 at 2.48 4.25 yaw 180
+        cyberfall:wall_shelf_1 at 5.38 4.67 yaw 0
+        cyberfall:wall_shelf_1 at 5.38 4.25 yaw 180
+        cyberfall:wall_shelf_1 at 8.28 4.67 yaw 0
+        cyberfall:wall_shelf_1 at 8.28 4.25 yaw 180
+        cyberfall:bar_counter_1 at 5.91 5.85 yaw 180
+        cyberfall:computer_1 at 6.51 5.95 yaw 0 above 1.08
+        cyberfall:ceiling_tube_1 at 2.99 1.99 above 3.50
+        cyberfall:ceiling_tube_1 at 2.99 5.83 above 3.50
+        cyberfall:ceiling_tube_1 at 8.83 1.99 above 3.50
+        cyberfall:ceiling_tube_1 at 8.83 5.83 above 3.50
+        cyberfall:old_sofa_1 at -11.15 -3.22 yaw 90
+        cyberfall:terminal_1 at -11.59 -1.60 yaw 90
+        cyberfall:old_bed_1 at -0.69 -3.31 yaw 180
+        cyberfall:diner_table_2 at -5.91 -3.91 yaw 0
+        cyberfall:bar_stool_1 at -6.21 -3.29 yaw 0
+        cyberfall:bar_stool_1 at -5.56 -4.53 yaw 0
+        cyberfall:pendant_lamp_1 at -8.83 -5.83 above 2.58
+        cyberfall:pendant_lamp_1 at -8.83 -1.99 above 2.58
+        cyberfall:pendant_lamp_1 at -2.99 -5.83 above 2.58
+        cyberfall:pendant_lamp_1 at -2.99 -1.99 above 2.58
+        cyberfall:steel_locker_1 at 8.09 -7.49 yaw 0
+        cyberfall:old_sofa_1 at 11.15 -3.22 yaw 270
+        cyberfall:terminal_1 at 11.59 -1.60 yaw 270
+        cyberfall:old_bed_1 at 0.69 -3.31 yaw 180
+        cyberfall:diner_table_2 at 5.91 -3.91 yaw 0
+        cyberfall:bar_stool_1 at 5.61 -3.29 yaw 0
+        cyberfall:bar_stool_1 at 6.26 -4.53 yaw 0
+        cyberfall:pendant_lamp_1 at 2.99 -5.83 above 2.58
+        cyberfall:pendant_lamp_1 at 2.99 -1.99 above 2.58
+        cyberfall:pendant_lamp_1 at 8.83 -5.83 above 2.58
+        cyberfall:pendant_lamp_1 at 8.83 -1.99 above 2.58
+        cyberfall:shop_door shop_door_1 at -8.710 -7.940 yaw 180
+        cyberfall:shop_door shop_door_1_other at -11.290 -7.940 yaw 0
+        cyberfall:shop_door shop_door_2 at -11.940 -7.290 yaw 270
+        cyberfall:shop_door shop_door_2_other at -11.940 -4.710 yaw 90
+        cyberfall:shop_door shop_door_3 at -11.940 0.710 yaw 270
+        cyberfall:shop_door shop_door_3_other at -11.940 3.290 yaw 90
+        cyberfall:shop_door shop_door_4 at -11.940 4.710 yaw 270
+        cyberfall:shop_door shop_door_4_other at -11.940 7.290 yaw 90
+        cyberfall:shop_door shop_door_5 at -0.710 -7.940 yaw 180
+        cyberfall:shop_door shop_door_5_other at -3.290 -7.940 yaw 0
+        cyberfall:shop_door shop_door_6 at -7.290 7.940 yaw 0
+        cyberfall:shop_door shop_door_6_other at -4.710 7.940 yaw 180
+        cyberfall:shop_door shop_door_7 at -11.290 7.940 yaw 0
+        cyberfall:shop_door shop_door_7_other at -8.710 7.940 yaw 180
+        cyberfall:shop_door shop_door_8 at 3.290 -7.940 yaw 180
+        cyberfall:shop_door shop_door_8_other at 0.710 -7.940 yaw 0
+        cyberfall:shop_door shop_door_9 at 11.940 -4.710 yaw 90
+        cyberfall:shop_door shop_door_9_other at 11.940 -7.290 yaw 270
+        cyberfall:shop_door shop_door_10 at 11.940 3.290 yaw 90
+        cyberfall:shop_door shop_door_10_other at 11.940 0.710 yaw 270
+        cyberfall:shop_door shop_door_11 at 11.940 7.290 yaw 90
+        cyberfall:shop_door shop_door_11_other at 11.940 4.710 yaw 270
+        cyberfall:shop_door shop_door_12 at 7.290 -7.940 yaw 180
+        cyberfall:shop_door shop_door_12_other at 4.710 -7.940 yaw 0
+
+inside cyberfall:block_7
+    storey ground level 0.14 height 3.6 floor cyberfall:room_floor_tiles walls cyberfall:room_stucco ceiling cyberfall:room_stucco
+        room bar_1 -7.750 2.075 -0.075 2.075 -0.075 9.750 -7.750 9.750 floor cyberfall:room_floor_boards walls cyberfall:room_red_walls ceiling cyberfall:room_dark_ceiling
+        room bar_2 0.075 2.075 7.750 2.075 7.750 9.750 0.075 9.750 floor cyberfall:room_floor_boards walls cyberfall:room_brick ceiling cyberfall:room_dark_ceiling
+        room flat_3 -7.750 -1.925 -0.075 -1.925 -0.075 1.925 -7.750 1.925 floor cyberfall:room_floor_boards walls cyberfall:room_blue_walls ceiling cyberfall:room_stucco
+        room workshop_4 0.075 -1.925 7.750 -1.925 7.750 1.925 0.075 1.925 floor cyberfall:room_tread_plate walls cyberfall:room_brick ceiling cyberfall:room_concrete
+        room flat_5 -7.750 -9.750 -0.075 -9.750 -0.075 -2.075 -7.750 -2.075 floor cyberfall:room_floor_boards walls cyberfall:room_brick ceiling cyberfall:room_stucco
+        room flat_6 0.075 -9.750 7.750 -9.750 7.750 -2.075 0.075 -2.075 floor cyberfall:room_floor_boards walls cyberfall:room_brick ceiling cyberfall:room_stucco
+        opening at -6.850 2.000
+        opening at 6.850 2.000
+        opening at -6.850 -2.000
+        opening at 6.850 -2.000
+        cyberfall:street_door door_1 at 6.640 -9.940 yaw 180
+        cyberfall:street_door door_2 at -1.360 -9.940 yaw 180
+        cyberfall:street_door door_3 at -6.640 9.940 yaw 0
+        cyberfall:street_door door_4 at 1.360 9.940 yaw 0
+        cyberfall:street_door door_5 at 7.940 8.640 yaw 90
+        cyberfall:street_door door_6 at 7.940 0.640 yaw 90
+        cyberfall:street_door door_7 at -7.940 -8.640 yaw 270
+        cyberfall:street_door door_8 at -7.940 -0.640 yaw 270
+        cyberfall:street_door door_9 at -7.940 7.360 yaw 270
+        cyberfall:bar_counter_1 at -4.09 3.83 yaw 0
+        cyberfall:bar_stool_1 at -5.39 4.58 yaw 22
+        cyberfall:bar_stool_1 at -4.54 4.58 yaw 50
+        cyberfall:bar_stool_1 at -3.64 4.58 yaw 5
+        cyberfall:bar_stool_1 at -2.79 4.58 yaw 51
+        cyberfall:radio_1 at -3.83 3.68 yaw 180 above 1.08
+        cyberfall:wall_shelf_1 at -4.95 2.30 yaw 0
+        cyberfall:wall_shelf_2 at -3.09 2.30 yaw 0
+        cyberfall:wall_shelf_1 at -1.23 2.30 yaw 0
+        cyberfall:booth_bench_1 at -0.79 4.69 yaw 0
+        cyberfall:diner_table_1 at -0.79 5.47 yaw 0
+        cyberfall:booth_bench_1 at -0.79 6.25 yaw 180
+        cyberfall:booth_bench_1 at -0.79 7.09 yaw 0
+        cyberfall:diner_table_2 at -0.79 7.88 yaw 0
+        cyberfall:booth_bench_1 at -0.79 8.65 yaw 180
+        cyberfall:vending_1 at -4.57 9.44 yaw 180
+        cyberfall:kiosk_1 at -3.75 9.49 yaw 180
+        cyberfall:pendant_lamp_1 at -3.91 5.91 above 2.58
+        cyberfall:bar_counter_1 at 1.93 3.83 yaw 0
+        cyberfall:bar_stool_1 at 0.63 4.58 yaw 88
+        cyberfall:bar_stool_1 at 1.48 4.58 yaw 4
+        cyberfall:bar_stool_1 at 2.38 4.58 yaw 77
+        cyberfall:bar_stool_1 at 3.23 4.58 yaw 26
+        cyberfall:radio_1 at 2.02 3.68 yaw 180 above 1.08
+        cyberfall:wall_shelf_1 at 1.07 2.30 yaw 0
+        cyberfall:wall_shelf_2 at 2.93 2.30 yaw 0
+        cyberfall:wall_shelf_1 at 4.79 2.30 yaw 0
+        cyberfall:booth_bench_1 at 7.03 4.69 yaw 0
+        cyberfall:diner_table_2 at 7.03 5.47 yaw 0
+        cyberfall:booth_bench_1 at 7.03 6.25 yaw 180
+        cyberfall:booth_bench_1 at 0.79 5.29 yaw 0
+        cyberfall:diner_table_1 at 0.79 6.07 yaw 0
+        cyberfall:booth_bench_1 at 0.79 6.85 yaw 180
+        cyberfall:vending_1 at 3.50 9.44 yaw 180
+        cyberfall:pendant_lamp_1 at 3.91 5.91 above 2.58
+        cyberfall:steel_locker_1 at -5.48 -1.67 yaw 0
+        cyberfall:old_sofa_1 at -3.48 -1.33 yaw 0
+        cyberfall:wall_shelf_1 at -1.06 -1.70 yaw 0
+        cyberfall:old_bed_1 at -0.69 0.60 yaw 180
+        cyberfall:pendant_lamp_1 at -5.83 0.00 above 2.58
+        cyberfall:pendant_lamp_1 at -1.99 0.00 above 2.58
+        cyberfall:rack_1 at 0.33 -1.67 yaw 0
+        cyberfall:rack_2 at 0.98 -1.68 yaw 0
+        cyberfall:rack_4 at 1.63 -1.65 yaw 0
+        cyberfall:computer_2 at 2.13 -1.68 yaw 0
+        cyberfall:rack_1 at 2.63 -1.67 yaw 0
+        cyberfall:rack_2 at 3.27 -1.68 yaw 0
+        cyberfall:rack_4 at 3.92 -1.65 yaw 0
+        cyberfall:computer_2 at 4.43 -1.68 yaw 0
+        cyberfall:rack_1 at 4.92 -1.67 yaw 0
+        cyberfall:rack_2 at 5.57 -1.68 yaw 0
+        cyberfall:terminal_1 at 0.24 -0.53 yaw 90
+        cyberfall:wall_shelf_2 at 0.30 0.72 yaw 90
+        cyberfall:ceiling_tube_1 at 1.99 0.00 above 3.50
+        cyberfall:ceiling_tube_1 at 5.83 0.00 above 3.50
+        cyberfall:steel_locker_1 at -6.98 -9.49 yaw 0
+        cyberfall:old_sofa_1 at -4.98 -9.15 yaw 0
+        cyberfall:old_sofa_1 at -7.15 -5.97 yaw 90
+        cyberfall:terminal_1 at -7.59 -4.35 yaw 90
+        cyberfall:old_bed_1 at -0.69 -5.31 yaw 180
+        cyberfall:diner_table_2 at -3.91 -5.91 yaw 0
+        cyberfall:bar_stool_1 at -4.21 -5.29 yaw 0
+        cyberfall:bar_stool_1 at -3.56 -6.53 yaw 0
+        cyberfall:pendant_lamp_1 at -5.83 -7.83 above 2.58
+        cyberfall:pendant_lamp_1 at -5.83 -3.99 above 2.58
+        cyberfall:pendant_lamp_1 at -1.99 -7.83 above 2.58
+        cyberfall:pendant_lamp_1 at -1.99 -3.99 above 2.58
+        cyberfall:steel_locker_1 at 0.84 -9.49 yaw 0
+        cyberfall:old_sofa_1 at 2.84 -9.15 yaw 0
+        cyberfall:old_bed_1 at 0.69 -5.31 yaw 180
+        cyberfall:diner_table_2 at 3.91 -5.91 yaw 0
+        cyberfall:bar_stool_1 at 3.61 -5.29 yaw 0
+        cyberfall:bar_stool_1 at 4.26 -6.53 yaw 0
+        cyberfall:pendant_lamp_1 at 1.99 -7.83 above 2.58
+        cyberfall:pendant_lamp_1 at 1.99 -3.99 above 2.58
+        cyberfall:pendant_lamp_1 at 5.83 -7.83 above 2.58
+        cyberfall:pendant_lamp_1 at 5.83 -3.99 above 2.58
+        cyberfall:shop_door shop_door_1 at -7.940 2.710 yaw 270
+        cyberfall:shop_door shop_door_1_other at -7.940 5.290 yaw 90
+        cyberfall:shop_door shop_door_2 at 7.940 -2.710 yaw 90
+        cyberfall:shop_door shop_door_2_other at 7.940 -5.290 yaw 270
+
+inside cyberfall:block_8
+    storey ground level 0.14 height 3.6 floor cyberfall:room_floor_tiles walls cyberfall:room_stucco ceiling cyberfall:room_stucco
+        marker behind_bar at -6.30 1.05 yaw 180
+        marker till at 5.90 6.75 yaw 0
+        base:strongbox safe at 7.90 7.10 yaw 180 lock.level 60 container.contents cyberfall:empty_safe
+        marker bench_1 at -6.80 -3.05 yaw 0
+        marker bench_2 at -5.00 -3.05 yaw 0
+        marker bench_3 at 5.00 -3.05 yaw 0
+        marker bench_4 at 6.80 -3.05 yaw 0
+        room bar_1 -11.750 0.075 -0.075 0.075 -0.075 7.750 -11.750 7.750 floor cyberfall:room_floor_boards walls cyberfall:room_brick ceiling cyberfall:room_dark_ceiling
+        room shop_2 0.075 0.075 11.750 0.075 11.750 7.750 0.075 7.750 floor cyberfall:room_floor_tiles walls cyberfall:room_stucco ceiling cyberfall:room_stucco
+        room workshop_3 -11.750 -7.750 -0.075 -7.750 -0.075 -0.075 -11.750 -0.075 floor cyberfall:room_tread_plate walls cyberfall:room_brick ceiling cyberfall:room_concrete
+        room workshop_4 0.075 -7.750 11.750 -7.750 11.750 -0.075 0.075 -0.075 floor cyberfall:room_tread_plate walls cyberfall:room_brick ceiling cyberfall:room_concrete
+        opening at -10.850 0.000
+        opening at 10.850 0.000
+        cyberfall:street_door door_1 at 10.640 -7.940 yaw 180
+        cyberfall:street_door door_2 at -1.360 -7.940 yaw 180
+        cyberfall:street_door door_3 at -9.360 -7.940 yaw 180
+        cyberfall:street_door door_4 at 11.940 6.640 yaw 90
+        cyberfall:street_door door_5 at 11.940 -1.360 yaw 90
+        cyberfall:street_door door_6 at -11.940 -6.640 yaw 270
+        cyberfall:street_door door_7 at -11.940 1.360 yaw 270
+        cyberfall:street_door door_8 at -11.940 5.360 yaw 270
+        cyberfall:bar_counter_1 at -8.09 1.82 yaw 0
+        cyberfall:bar_stool_1 drink_1 at -9.39 2.58 yaw 180
+        cyberfall:bar_stool_1 drink_2 at -8.54 2.58 yaw 180
+        cyberfall:bar_stool_1 drink_3 at -7.64 2.58 yaw 180
+        cyberfall:bar_stool_1 drink_4 at -6.79 2.58 yaw 180
+        cyberfall:computer_1 at -8.56 1.68 yaw 180 above 1.08
+        cyberfall:bar_counter_1 at -4.55 1.82 yaw 0
+        cyberfall:bar_stool_1 drink_5 at -5.85 2.58 yaw 180
+        cyberfall:bar_stool_1 drink_6 at -5.00 2.58 yaw 180
+        cyberfall:bar_stool_1 drink_7 at -4.10 2.58 yaw 180
+        cyberfall:bar_stool_1 drink_8 at -3.25 2.58 yaw 180
+        cyberfall:radio_2 at -5.36 1.68 yaw 180 above 1.08
+        cyberfall:wall_shelf_1 at -8.95 0.30 yaw 0
+        cyberfall:wall_shelf_2 at -7.09 0.30 yaw 0
+        cyberfall:wall_shelf_1 at -5.23 0.30 yaw 0
+        cyberfall:wall_shelf_2 at -3.37 0.30 yaw 0
+        cyberfall:wall_shelf_1 at -1.51 0.30 yaw 0
+        cyberfall:booth_bench_1 at -0.79 2.70 yaw 0
+        cyberfall:diner_table_1 at -0.79 3.48 yaw 0
+        cyberfall:booth_bench_1 at -0.79 4.25 yaw 180
+        cyberfall:pendant_lamp_1 at -8.83 3.91 above 2.58
+        cyberfall:pendant_lamp_1 at -2.99 3.91 above 2.58
+        cyberfall:wall_shelf_1 at 1.22 0.30 yaw 0
+        cyberfall:wall_shelf_2 at 3.08 0.30 yaw 0
+        cyberfall:wall_shelf_1 at 4.94 0.30 yaw 0
+        cyberfall:wall_shelf_2 at 6.80 0.30 yaw 0
+        cyberfall:wall_shelf_1 at 8.66 0.30 yaw 0
+        cyberfall:vending_1 at 0.39 1.10 yaw 90
+        cyberfall:vending_2 at 0.39 2.10 yaw 90
+        cyberfall:vending_4 at 0.41 3.12 yaw 90
+        cyberfall:wall_shelf_2 at 11.52 2.47 yaw 270
+        cyberfall:wall_shelf_2 at 2.48 2.68 yaw 0
+        cyberfall:wall_shelf_1 at 2.48 2.25 yaw 180
+        cyberfall:wall_shelf_1 at 5.38 2.68 yaw 0
+        cyberfall:wall_shelf_2 at 5.38 2.25 yaw 180
+        cyberfall:wall_shelf_1 at 8.28 2.68 yaw 0
+        cyberfall:wall_shelf_1 at 8.28 2.25 yaw 180
+        cyberfall:wall_shelf_2 at 2.48 4.67 yaw 0
+        cyberfall:wall_shelf_1 at 2.48 4.25 yaw 180
+        cyberfall:wall_shelf_1 at 5.38 4.67 yaw 0
+        cyberfall:wall_shelf_1 at 5.38 4.25 yaw 180
+        cyberfall:wall_shelf_1 at 8.28 4.67 yaw 0
+        cyberfall:wall_shelf_2 at 8.28 4.25 yaw 180
+        cyberfall:bar_counter_1 at 5.91 5.85 yaw 180
+        cyberfall:computer_1 at 6.51 5.95 yaw 0 above 1.08
+        cyberfall:ceiling_tube_1 at 2.99 1.99 above 3.50
+        cyberfall:ceiling_tube_1 at 2.99 5.83 above 3.50
+        cyberfall:ceiling_tube_1 at 8.83 1.99 above 3.50
+        cyberfall:ceiling_tube_1 at 8.83 5.83 above 3.50
+        cyberfall:rack_1 at -11.49 -7.49 yaw 0
+        cyberfall:rack_2 at -8.85 -7.51 yaw 0
+        cyberfall:rack_4 at -8.20 -7.48 yaw 0
+        cyberfall:computer_2 at -7.69 -7.50 yaw 0
+        cyberfall:rack_1 at -7.20 -7.49 yaw 0
+        cyberfall:rack_2 at -6.55 -7.51 yaw 0
+        cyberfall:rack_4 at -5.90 -7.48 yaw 0
+        cyberfall:computer_2 at -5.40 -7.50 yaw 0
+        cyberfall:rack_1 at -4.90 -7.49 yaw 0
+        cyberfall:rack_2 at -4.26 -7.51 yaw 0
+        cyberfall:rack_4 at -3.61 -7.48 yaw 0
+        cyberfall:computer_2 at -3.11 -7.50 yaw 0
+        cyberfall:rack_1 at -0.86 -7.49 yaw 0
+        cyberfall:steel_locker_1 at -0.33 -6.63 yaw 270
+        cyberfall:rack_2 at -0.32 -5.73 yaw 270
+        cyberfall:terminal_2 at -0.23 -5.09 yaw 270
+        cyberfall:steel_locker_1 at -0.33 -4.27 yaw 270
+        cyberfall:rack_2 at -0.32 -3.36 yaw 270
+        cyberfall:terminal_2 at -0.23 -2.73 yaw 270
+        cyberfall:steel_locker_1 at -0.33 -1.91 yaw 270
+        cyberfall:rack_2 at -0.32 -1.00 yaw 270
+        cyberfall:terminal_2 at -0.23 -0.37 yaw 270
+        cyberfall:terminal_1 at -11.59 -4.85 yaw 90
+        cyberfall:wall_shelf_2 at -11.52 -3.61 yaw 90
+        cyberfall:rack_4 at -11.48 -2.29 yaw 90
+        cyberfall:terminal_1 at -11.59 -1.68 yaw 90
+        cyberfall:bar_counter_1 at -5.91 -3.91 yaw 0
+        cyberfall:ceiling_tube_1 at -9.80 -5.83 above 3.50
+        cyberfall:ceiling_tube_1 at -9.80 -1.99 above 3.50
+        cyberfall:ceiling_tube_1 at -5.91 -5.83 above 3.50
+        cyberfall:ceiling_tube_1 at -5.91 -1.99 above 3.50
+        cyberfall:ceiling_tube_1 at -2.02 -5.83 above 3.50
+        cyberfall:ceiling_tube_1 at -2.02 -1.99 above 3.50
+        cyberfall:rack_1 at 3.83 -7.49 yaw 0
+        cyberfall:rack_2 at 4.48 -7.51 yaw 0
+        cyberfall:rack_4 at 5.13 -7.48 yaw 0
+        cyberfall:computer_2 at 5.63 -7.50 yaw 0
+        cyberfall:rack_1 at 6.13 -7.49 yaw 0
+        cyberfall:rack_2 at 6.77 -7.51 yaw 0
+        cyberfall:rack_4 at 7.42 -7.48 yaw 0
+        cyberfall:computer_2 at 7.93 -7.50 yaw 0
+        cyberfall:rack_1 at 8.42 -7.49 yaw 0
+        cyberfall:rack_2 at 11.32 -7.51 yaw 0
+        cyberfall:steel_locker_1 at 11.49 -6.63 yaw 270
+        cyberfall:rack_2 at 11.51 -5.73 yaw 270
+        cyberfall:terminal_2 at 11.59 -5.09 yaw 270
+        cyberfall:steel_locker_1 at 11.49 -4.27 yaw 270
+        cyberfall:rack_2 at 11.51 -3.36 yaw 270
+        cyberfall:terminal_1 at 0.24 -6.35 yaw 90
+        cyberfall:wall_shelf_2 at 0.30 -5.11 yaw 90
+        cyberfall:rack_4 at 0.35 -3.79 yaw 90
+        cyberfall:terminal_1 at 0.24 -3.18 yaw 90
+        cyberfall:wall_shelf_2 at 0.30 -1.93 yaw 90
+        cyberfall:rack_4 at 0.35 -0.62 yaw 90
+        cyberfall:bar_counter_1 at 5.91 -3.91 yaw 0
+        cyberfall:ceiling_tube_1 at 2.02 -5.83 above 3.50
+        cyberfall:ceiling_tube_1 at 2.02 -1.99 above 3.50
+        cyberfall:ceiling_tube_1 at 5.91 -5.83 above 3.50
+        cyberfall:ceiling_tube_1 at 5.91 -1.99 above 3.50
+        cyberfall:ceiling_tube_1 at 9.80 -5.83 above 3.50
+        cyberfall:ceiling_tube_1 at 9.80 -1.99 above 3.50
+        cyberfall:shop_door shop_door_1 at -3.290 7.940 yaw 0
+        cyberfall:shop_door shop_door_1_other at -0.710 7.940 yaw 180
+        cyberfall:shop_door shop_door_2 at 3.290 -7.940 yaw 180
+        cyberfall:shop_door shop_door_2_other at 0.710 -7.940 yaw 0
+
+inside cyberfall:block_10
+    storey ground level 0.14 height 3.6 floor cyberfall:room_floor_tiles walls cyberfall:room_stucco ceiling cyberfall:room_stucco
+        room bar_1 -5.750 2.075 5.750 2.075 5.750 9.750 -5.750 9.750 floor cyberfall:room_floor_boards walls cyberfall:room_brick ceiling cyberfall:room_dark_ceiling
+        room flat_2 -5.750 -1.925 5.750 -1.925 5.750 1.925 -5.750 1.925 floor cyberfall:room_floor_boards walls cyberfall:room_brick ceiling cyberfall:room_stucco
+        room flat_3 -5.750 -9.750 5.750 -9.750 5.750 -2.075 -5.750 -2.075 floor cyberfall:room_floor_boards walls cyberfall:room_plaster ceiling cyberfall:room_stucco
+        opening at -4.850 2.000
+        opening at -4.850 -2.000
+        cyberfall:street_door door_1 at -5.940 3.360 yaw 270
+        cyberfall:bar_counter_1 at -2.09 3.83 yaw 0
+        cyberfall:bar_stool_1 at -3.39 4.58 yaw 19
+        cyberfall:bar_stool_1 at -2.54 4.58 yaw 73
+        cyberfall:bar_stool_1 at -1.64 4.58 yaw 74
+        cyberfall:bar_stool_1 at -0.79 4.58 yaw 59
+        cyberfall:radio_1 at -3.02 3.68 yaw 180 above 1.08
+        cyberfall:bar_counter_1 at 1.45 3.83 yaw 0
+        cyberfall:bar_stool_1 at 0.15 4.58 yaw 44
+        cyberfall:bar_stool_1 at 1.00 4.58 yaw 7
+        cyberfall:bar_stool_1 at 1.90 4.58 yaw 86
+        cyberfall:bar_stool_1 at 2.75 4.58 yaw 67
+        cyberfall:radio_2 at 0.54 3.68 yaw 180 above 1.08
+        cyberfall:wall_shelf_1 at -2.95 2.30 yaw 0
+        cyberfall:wall_shelf_2 at -1.09 2.30 yaw 0
+        cyberfall:wall_shelf_1 at 0.77 2.30 yaw 0
+        cyberfall:wall_shelf_2 at 2.63 2.30 yaw 0
+        cyberfall:vending_1 at -1.82 9.44 yaw 180
+        cyberfall:kiosk_1 at -1.00 9.49 yaw 180
+        cyberfall:pendant_lamp_1 at -2.88 5.91 above 2.58
+        cyberfall:pendant_lamp_1 at 2.88 5.91 above 2.58
+        cyberfall:steel_locker_1 at -3.48 -1.67 yaw 0
+        cyberfall:old_sofa_1 at -1.48 -1.33 yaw 0
+        cyberfall:wall_shelf_1 at 0.94 -1.70 yaw 0
+        cyberfall:pendant_lamp_1 at -2.88 0.00 above 2.58
+        cyberfall:pendant_lamp_1 at 2.88 0.00 above 2.58
+        cyberfall:steel_locker_1 at 2.02 -9.49 yaw 0
+        cyberfall:old_sofa_1 at 4.02 -9.15 yaw 0
+        cyberfall:old_sofa_1 at -5.15 -6.22 yaw 90
+        cyberfall:terminal_1 at -5.59 -4.60 yaw 90
+        cyberfall:old_bed_1 at 5.13 -5.31 yaw 180
+        cyberfall:diner_table_2 at 0.00 -5.91 yaw 0
+        cyberfall:bar_stool_1 at -0.30 -5.29 yaw 0
+        cyberfall:bar_stool_1 at 0.35 -6.53 yaw 0
+        cyberfall:pendant_lamp_1 at -2.88 -7.83 above 2.58
+        cyberfall:pendant_lamp_1 at -2.88 -3.99 above 2.58
+        cyberfall:pendant_lamp_1 at 2.88 -7.83 above 2.58
+        cyberfall:pendant_lamp_1 at 2.88 -3.99 above 2.58
+        cyberfall:shop_door shop_door_1 at 5.940 1.290 yaw 90
+        cyberfall:shop_door shop_door_1_other at 5.940 -1.290 yaw 270
+        cyberfall:shop_door shop_door_2 at 5.940 5.290 yaw 90
+        cyberfall:shop_door shop_door_2_other at 5.940 2.710 yaw 270
+        cyberfall:shop_door shop_door_3 at 5.940 9.290 yaw 90
+        cyberfall:shop_door shop_door_3_other at 5.940 6.710 yaw 270
+
+inside cyberfall:block_12
+    storey ground level 0.14 height 3.6 floor cyberfall:room_floor_tiles walls cyberfall:room_stucco ceiling cyberfall:room_stucco
+        room shop_1 -7.750 0.075 -0.075 0.075 -0.075 7.750 -7.750 7.750 floor cyberfall:room_floor_tiles walls cyberfall:room_blue_walls ceiling cyberfall:room_stucco
+        room shop_2 0.075 0.075 7.750 0.075 7.750 7.750 0.075 7.750 floor cyberfall:room_floor_tiles walls cyberfall:room_blue_walls ceiling cyberfall:room_stucco
+        room flat_3 -7.750 -7.750 -0.075 -7.750 -0.075 -0.075 -7.750 -0.075 floor cyberfall:room_floor_boards walls cyberfall:room_brick ceiling cyberfall:room_stucco
+        room flat_4 0.075 -7.750 7.750 -7.750 7.750 -0.075 0.075 -0.075 floor cyberfall:room_floor_boards walls cyberfall:room_brick ceiling cyberfall:room_stucco
+        opening at -6.850 0.000
+        opening at 6.850 0.000
+        cyberfall:street_door door_1 at 7.940 -1.360 yaw 90
+        cyberfall:wall_shelf_1 at -5.10 0.30 yaw 0
+        cyberfall:wall_shelf_2 at -3.24 0.30 yaw 0
+        cyberfall:wall_shelf_1 at -1.38 0.30 yaw 0
+        cyberfall:wall_shelf_2 at -0.30 1.47 yaw 270
+        cyberfall:wall_shelf_1 at -0.30 3.33 yaw 270
+        cyberfall:wall_shelf_2 at -0.30 5.19 yaw 270
+        cyberfall:wall_shelf_1 at -5.35 2.68 yaw 0
+        cyberfall:wall_shelf_2 at -5.35 2.25 yaw 180
+        cyberfall:wall_shelf_2 at -2.45 2.68 yaw 0
+        cyberfall:wall_shelf_2 at -2.45 2.25 yaw 180
+        cyberfall:wall_shelf_2 at -5.35 4.67 yaw 0
+        cyberfall:wall_shelf_1 at -5.35 4.25 yaw 180
+        cyberfall:wall_shelf_1 at -2.45 4.67 yaw 0
+        cyberfall:wall_shelf_1 at -2.45 4.25 yaw 180
+        cyberfall:bar_counter_1 at -3.91 5.85 yaw 180
+        cyberfall:computer_1 at -3.31 5.95 yaw 0 above 1.08
+        cyberfall:ceiling_tube_1 at -5.83 1.99 above 3.50
+        cyberfall:ceiling_tube_1 at -5.83 5.83 above 3.50
+        cyberfall:ceiling_tube_1 at -1.99 1.99 above 3.50
+        cyberfall:ceiling_tube_1 at -1.99 5.83 above 3.50
+        cyberfall:wall_shelf_1 at 1.22 0.30 yaw 0
+        cyberfall:wall_shelf_2 at 3.08 0.30 yaw 0
+        cyberfall:wall_shelf_1 at 4.94 0.30 yaw 0
+        cyberfall:wall_shelf_2 at 2.48 2.68 yaw 0
+        cyberfall:wall_shelf_1 at 2.48 2.25 yaw 180
+        cyberfall:wall_shelf_1 at 2.48 4.67 yaw 0
+        cyberfall:wall_shelf_1 at 2.48 4.25 yaw 180
+        cyberfall:wall_shelf_2 at 5.38 4.67 yaw 0
+        cyberfall:wall_shelf_2 at 5.38 4.25 yaw 180
+        cyberfall:bar_counter_1 at 3.91 5.85 yaw 180
+        cyberfall:computer_1 at 4.51 5.95 yaw 0 above 1.08
+        cyberfall:ceiling_tube_1 at 1.99 1.99 above 3.50
+        cyberfall:ceiling_tube_1 at 1.99 5.83 above 3.50
+        cyberfall:ceiling_tube_1 at 5.83 1.99 above 3.50
+        cyberfall:ceiling_tube_1 at 5.83 5.83 above 3.50
+        cyberfall:old_sofa_1 at -7.15 -4.22 yaw 90
+        cyberfall:terminal_1 at -7.59 -2.60 yaw 90
+        cyberfall:old_bed_1 at -0.69 -3.31 yaw 180
+        cyberfall:diner_table_2 at -3.91 -3.91 yaw 0
+        cyberfall:bar_stool_1 at -4.21 -3.29 yaw 0
+        cyberfall:bar_stool_1 at -3.56 -4.53 yaw 0
+        cyberfall:pendant_lamp_1 at -5.83 -5.83 above 2.58
+        cyberfall:pendant_lamp_1 at -5.83 -1.99 above 2.58
+        cyberfall:pendant_lamp_1 at -1.99 -5.83 above 2.58
+        cyberfall:pendant_lamp_1 at -1.99 -1.99 above 2.58
+        cyberfall:old_sofa_1 at 7.15 -4.22 yaw 270
+        cyberfall:old_bed_1 at 0.69 -3.31 yaw 180
+        cyberfall:diner_table_2 at 3.91 -3.91 yaw 0
+        cyberfall:bar_stool_1 at 3.61 -3.29 yaw 0
+        cyberfall:bar_stool_1 at 4.26 -4.53 yaw 0
+        cyberfall:shop_door shop_door_1 at 7.940 3.290 yaw 90
+        cyberfall:shop_door shop_door_1_other at 7.940 0.710 yaw 270

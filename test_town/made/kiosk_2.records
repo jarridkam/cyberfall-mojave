@@ -1,0 +1,11 @@
+# Made by the workbench from kiosk_2. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:kiosk_2 prototype
+    name      = "Kiosk 2"
+    mesh      = "kiosk_2"
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "box"

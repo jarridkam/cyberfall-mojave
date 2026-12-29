@@ -1,0 +1,53 @@
+inside cyberfall:test_town/house_55
+    storey ground level 0.14 height 4.1 floor cyberfall:room_floor_tiles walls cyberfall:room_stucco ceiling cyberfall:room_stucco
+        cyberfall:flat_a_55 at -1.00 -3.90
+    storey floor_1 level 4.65 height 2.55 floor cyberfall:room_floor_boards walls cyberfall:room_stucco ceiling cyberfall:room_stucco
+        cyberfall:flat_b_55 at 1.00 3.90
+        cyberfall:flat_c_55 at 1.00 -3.90
+    storey floor_2 level 7.65 height 2.55 floor cyberfall:room_floor_boards walls cyberfall:room_stucco ceiling cyberfall:room_stucco
+        cyberfall:flat_d_55 at 1.00 3.90
+        cyberfall:flat_e_55 at 1.00 -3.90
+
+inside cyberfall:test_town/house_56
+    storey ground level 0.14 height 3.6 floor cyberfall:room_floor_tiles walls cyberfall:room_stucco ceiling cyberfall:room_stucco
+        cyberfall:bar_56 at -4.30 -0.95
+        cyberfall:shop_56 at 5.90 2.00
+
+inside cyberfall:test_town/house_65
+    storey ground level 0.14 height 3.6 floor cyberfall:room_floor_tiles walls cyberfall:room_stucco ceiling cyberfall:room_stucco
+        cyberfall:shop_65 at 5.90 6.75
+
+inside cyberfall:test_town/house_90
+    storey ground level 0.14 height 4.1 floor cyberfall:room_floor_tiles walls cyberfall:room_stucco ceiling cyberfall:room_stucco
+        cyberfall:bar_90 at -0.30 1.05
+        cyberfall:flat_a_90 at -1.00 -3.90
+    storey floor_1 level 4.65 height 2.55 floor cyberfall:room_floor_boards walls cyberfall:room_stucco ceiling cyberfall:room_stucco
+        cyberfall:flat_b_90 at 1.00 3.90
+        cyberfall:flat_c_90 at 1.00 -3.90
+    storey floor_2 level 7.65 height 2.55 floor cyberfall:room_floor_boards walls cyberfall:room_stucco ceiling cyberfall:room_stucco
+        cyberfall:flat_d_90 at 1.00 3.90
+        cyberfall:flat_e_90 at 1.00 -3.90
+
+inside cyberfall:test_town/house_94
+    storey ground level 0.14 height 3.6 floor cyberfall:room_floor_tiles walls cyberfall:room_stucco ceiling cyberfall:room_stucco
+        cyberfall:bar_94 at -4.30 -0.95
+        cyberfall:shop_94 at 5.90 2.00
+
+inside cyberfall:test_town/house_104
+    storey ground level 0.14 height 4.1 floor cyberfall:room_floor_tiles walls cyberfall:room_stucco ceiling cyberfall:room_stucco
+        cyberfall:flat_a_104 at -1.00 -3.90
+    storey floor_1 level 4.65 height 2.55 floor cyberfall:room_floor_boards walls cyberfall:room_stucco ceiling cyberfall:room_stucco
+        cyberfall:flat_b_104 at 1.00 3.90
+        cyberfall:flat_c_104 at 1.00 -3.90
+    storey floor_2 level 7.65 height 2.55 floor cyberfall:room_floor_boards walls cyberfall:room_stucco ceiling cyberfall:room_stucco
+        cyberfall:flat_d_104 at 1.00 3.90
+        cyberfall:flat_e_104 at 1.00 -3.90
+
+inside cyberfall:test_town/house_125
+    storey ground level 0.14 height 3.6 floor cyberfall:room_floor_tiles walls cyberfall:room_stucco ceiling cyberfall:room_stucco
+        cyberfall:shop_125 at 5.90 6.75
+
+inside cyberfall:test_town/house_137
+    storey ground level 0.14 height 3.6 floor cyberfall:room_floor_tiles walls cyberfall:room_stucco ceiling cyberfall:room_stucco
+        cyberfall:bar_137 at -6.30 1.05
+        cyberfall:shop_137 at 5.90 6.75

@@ -1,0 +1,23 @@
+# Made by the workbench from lowrider_1. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:lowrider_1 prototype
+    name      = "Lowrider 1"
+    mesh      = "lowrider_1"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"
+
+    lamp light
+        offset_x      = 0
+        offset_y      = 1.2376
+        offset_z      = -0.1194
+        red           = 1
+        green         = 0.72
+        blue          = 0.42
+        candela       = 40
+        source_radius = 0.004
+        flicker       = 0

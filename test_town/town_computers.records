@@ -1,0 +1,112 @@
+patch base:skills
+    hacking = cyberfall:hacking
+    mending = cyberfall:repair
+
+patch cyberfall:computer_1
+    name = "Computer"
+
+    computer
+        files = cyberfall:street_mail
+        level = 10
+
+patch cyberfall:computer_2
+    name = "Computer"
+
+    computer
+        files = cyberfall:street_mail
+        level = 20
+
+patch cyberfall:terminal_1
+    name = "Terminal"
+
+    computer
+        files = cyberfall:street_mail
+        level = 25
+
+patch cyberfall:terminal_2
+    name = "Terminal"
+
+    computer
+        files = cyberfall:street_mail
+        level = 40
+
+patch cyberfall:vending_1
+    name = "Vending Machine"
+
+    container
+
+    trade
+        stock = cyberfall:machine_goods
+        money = 0
+        buys  = "none"
+
+    fault
+        broken = false
+
+patch cyberfall:vending_2
+    name = "Vending Machine"
+
+    container
+
+    trade
+        stock = cyberfall:machine_goods
+        money = 0
+        buys  = "none"
+
+    fault
+        broken = false
+
+file_list cyberfall:street_mail "OasisOS"
+    file rent
+        title = "Rent"
+        from  = "House Management"
+        text  = "The rent is due on the first, as it has been every month since the house was built. The lift will be repaired when all of you have paid."
+        order = 1
+
+    file riders
+        title = "Riders on the south road"
+        from  = "Oasis PD"
+        text  = "Do not go south of the last houses after dark. If you must, do not go alone. Report anybody in a rider's clothes to the officer at the crossing."
+        order = 2
+
+    file machines
+        title = "Machines out of order"
+        from  = "Supply Office"
+        text  = "Machines on the street are filled every day. A broken one is not ours to mend. Whoever has the parts and knows how may do it."
+        order = 3
+
+file_list cyberfall:gun_shop_files "Till"
+    file ledger
+        title = "Ledger"
+        text  = "Two pistols to the officer. Ninety rounds to nobody. Do not write names down again."
+        order = 1
+
+    file safe
+        title = "Safe"
+        text  = "The keypad sticks, so I had the safe wired to this computer. Nobody would look here."
+        order = 2
+
+loot_list cyberfall:machine_goods
+    name = "Machine Goods"
+
+    loot bandage
+        item       = base:bandage
+        count      = 1
+        count_most = 3
+
+    loot parts
+        item       = base:spare_parts
+        count      = 1
+        count_most = 2
+
+record cyberfall:shop_spare_parts loot
+    list       = cyberfall:general_goods
+    item       = base:spare_parts
+    count      = 2
+    count_most = 6
+
+record cyberfall:gun_spare_parts loot
+    list       = cyberfall:gun_goods
+    item       = base:spare_parts
+    count      = 1
+    count_most = 4

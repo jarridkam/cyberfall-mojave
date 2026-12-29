@@ -1,0 +1,99 @@
+faction cyberfall:residents "Residents"
+    about = "Everybody who sleeps and works in this town."
+    law   = cyberfall:police
+
+faction cyberfall:police "Oasis PD"
+    about   = "They keep to the crossings and answer when a resident calls."
+    attack  = 20
+    law     = cyberfall:police
+    release = "cyberfall:new_town/let_out"
+
+    relation residents
+        toward  = cyberfall:residents
+        feeling = 60
+
+character cyberfall:officer
+    name       = "Officer"
+    look       = human_looks:guard
+    animations = human_sets:man
+
+    health
+        most   = 80
+        armour = 4
+
+    hands
+        bare = base:fists
+
+    temper
+        nerve   = 0.1
+        faction = cyberfall:police
+
+    container
+        loot_list pockets
+            loot gun
+                item = cyberfall:my_sidearm
+
+            loot rounds
+                item  = cyberfall:pistol_ammo
+                count = 24
+
+character cyberfall:sergeant
+    name       = "Sergeant"
+    look       = human_looks:town_sergeant
+    animations = human_sets:man
+
+    health
+        most   = 100
+        armour = 4
+
+    hands
+        bare = base:fists
+
+    temper
+        nerve   = 0.1
+        faction = cyberfall:police
+
+    container
+        loot_list pockets
+            loot gun
+                item = cyberfall:my_sidearm
+
+            loot rounds
+                item  = cyberfall:pistol_ammo
+                count = 24
+
+faction cyberfall:household_a_90
+    hidden = true
+    within = cyberfall:residents
+
+faction cyberfall:household_b_90
+    hidden = true
+    within = cyberfall:residents
+
+faction cyberfall:household_d_90
+    hidden = true
+    within = cyberfall:residents
+
+faction cyberfall:household_a_55
+    hidden = true
+    within = cyberfall:residents
+
+faction cyberfall:household_b_55
+    hidden = true
+    within = cyberfall:residents
+
+faction cyberfall:household_d_55
+    hidden = true
+    within = cyberfall:residents
+
+faction cyberfall:household_a_104
+    hidden = true
+    within = cyberfall:residents
+
+faction cyberfall:household_b_104
+    hidden = true
+    within = cyberfall:residents
+
+faction cyberfall:household_d_104
+    hidden = true
+    within = cyberfall:residents

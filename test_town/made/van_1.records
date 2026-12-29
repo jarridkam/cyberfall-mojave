@@ -1,0 +1,23 @@
+# Made by the workbench from van_1. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:van_1 prototype
+    name      = "Van 1"
+    mesh      = "van_1"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "box"
+
+    lamp light
+        offset_x      = 0
+        offset_y      = 1.9471
+        offset_z      = -0.6722
+        red           = 1
+        green         = 0.72
+        blue          = 0.42
+        candela       = 40
+        source_radius = 0.004
+        flicker       = 0

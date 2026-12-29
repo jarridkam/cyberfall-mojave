@@ -1,0 +1,12 @@
+# Made by the workbench from wall_shelf_1. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:wall_shelf_1 prototype
+    name      = "Wall Shelf 1"
+    mesh      = "wall_shelf_1"
+    surface   = base:wood
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "box"

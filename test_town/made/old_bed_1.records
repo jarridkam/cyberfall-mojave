@@ -1,0 +1,12 @@
+# Made by the workbench from old_bed_1. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:old_bed_1 prototype
+    name      = "Old Bed 1"
+    mesh      = "old_bed_1"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"

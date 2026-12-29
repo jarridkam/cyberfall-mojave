@@ -1,0 +1,11 @@
+# Made by the workbench from block_1. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:block_1 prototype
+    name      = "Block 1"
+    mesh      = "block_1"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "box"

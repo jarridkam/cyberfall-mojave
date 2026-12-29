@@ -1,0 +1,12 @@
+# Made by the workbench from plant_3. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:plant_3 prototype
+    name      = "Plant 3"
+    mesh      = "plant_3"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"

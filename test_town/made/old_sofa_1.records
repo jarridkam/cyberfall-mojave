@@ -1,0 +1,11 @@
+# Made by the workbench from old_sofa_1. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:old_sofa_1 prototype
+    name      = "Old Sofa 1"
+    mesh      = "old_sofa_1"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"

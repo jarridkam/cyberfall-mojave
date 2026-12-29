@@ -1,0 +1,7 @@
+scene cyberfall:test_town
+
+cyberfall:vending_2 broken_machine at 1012.20 980.80 yaw 90.0 fault.broken true fault.level 15 fault.parts 1
+
+inside cyberfall:test_town/house_65
+    storey ground level 0.14 height 3.6 floor cyberfall:room_floor_tiles walls cyberfall:room_stucco ceiling cyberfall:room_stucco
+        cyberfall:computer_1 till_computer at 5.10 5.95 yaw 0 above 1.08 computer.files cyberfall:gun_shop_files computer.level 30 computer.opens cyberfall:test_town/house_65/safe

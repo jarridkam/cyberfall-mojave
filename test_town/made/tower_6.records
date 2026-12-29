@@ -1,0 +1,11 @@
+# Made by the workbench from tower_6. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:tower_6 prototype
+    name      = "Tower 6"
+    mesh      = "tower_6"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"

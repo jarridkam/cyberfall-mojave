@@ -1,0 +1,11 @@
+# Made by the workbench from computer_2. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:computer_2 prototype
+    name      = "Computer 2"
+    mesh      = "computer_2"
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "box"

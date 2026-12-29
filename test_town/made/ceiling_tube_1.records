@@ -1,0 +1,11 @@
+# Made by the workbench from ceiling_tube_1. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:ceiling_tube_1 prototype
+    name      = "Ceiling Tube 1"
+    mesh      = "ceiling_tube_1"
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "box"

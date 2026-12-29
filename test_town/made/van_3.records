@@ -1,0 +1,14 @@
+# Made by the workbench from van_3. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:van_3 prototype
+    name      = "Van 3"
+    mesh      = "van_3"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "box"
+
+    container

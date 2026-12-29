@@ -1,0 +1,23 @@
+# Made by the workbench from city_car_1. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:city_car_1 prototype
+    name      = "City Car 1"
+    mesh      = "city_car_1"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"
+
+    lamp light
+        offset_x      = 0
+        offset_y      = 1.378
+        offset_z      = -0.5734
+        red           = 1
+        green         = 0.72
+        blue          = 0.42
+        candela       = 40
+        source_radius = 0.004
+        flicker       = 0

@@ -1,0 +1,11 @@
+# Made by the workbench from vending_1. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:vending_1 prototype
+    name      = "Vending 1"
+    mesh      = "vending_1"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "box"

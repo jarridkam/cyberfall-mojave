@@ -1,0 +1,593 @@
+terrain_layer cyberfall:desert_sand
+    texture = "terrain_dirt"
+    order   = 0
+    tiling  = 5
+    red     = 1.35
+    green   = 1.12
+    blue    = 0.86
+    biome   = "desert"
+
+terrain_layer cyberfall:desert_rock
+    texture        = "terrain_rock"
+    order          = 1
+    tiling         = 9
+    red            = 1.25
+    green          = 0.95
+    blue           = 0.75
+    steepness_from = 0.2
+    steepness_to   = 0.42
+    biome          = "desert"
+
+scene cyberfall:test_town
+    name                = "Test Town"
+    scatter             = 0
+    size                = 2048
+    biome               = "desert"
+    base_height         = 40
+    relief              = 12
+    wavelength          = 420
+    mountain_height     = 320
+    mountain_wavelength = 760
+    valley_radius       = 420
+    spawn_x             = 1024
+    spawn_z             = 1212
+    spawn_yaw           = 0
+    hour                = 10
+    day_minutes         = 48
+
+patch cyberfall:block_1
+    collision = "mesh"
+
+patch cyberfall:block_2
+    collision = "mesh"
+
+patch cyberfall:block_3
+    collision = "mesh"
+
+patch cyberfall:block_4
+    collision = "mesh"
+
+patch cyberfall:block_5
+    collision = "mesh"
+
+patch cyberfall:block_6
+    collision = "mesh"
+
+patch cyberfall:block_7
+    collision = "mesh"
+
+patch cyberfall:block_8
+    collision = "mesh"
+
+patch cyberfall:block_9
+    collision = "mesh"
+
+patch cyberfall:block_10
+    collision = "mesh"
+
+patch cyberfall:block_11
+    collision = "mesh"
+
+patch cyberfall:block_12
+    collision = "mesh"
+
+patch cyberfall:tower_1
+    collision = "mesh"
+
+patch cyberfall:tower_2
+    collision = "mesh"
+
+patch cyberfall:tower_3
+    collision = "mesh"
+
+patch cyberfall:tower_4
+    collision = "mesh"
+
+patch cyberfall:tower_5
+    collision = "mesh"
+
+patch cyberfall:tower_6
+    collision = "mesh"
+
+patch cyberfall:tower_7
+    collision = "mesh"
+
+patch cyberfall:tower_8
+    collision = "mesh"
+
+patch cyberfall:lowrider_1
+    collision = "box"
+
+patch cyberfall:lowrider_3
+    collision = "box"
+
+patch cyberfall:wedge_1
+    collision = "box"
+
+patch cyberfall:wedge_3
+    collision = "box"
+
+patch cyberfall:pickup_1
+    collision = "box"
+
+patch cyberfall:pickup_3
+    collision = "box"
+
+patch cyberfall:van_1
+    collision = "box"
+
+patch cyberfall:van_3
+    collision = "box"
+
+patch cyberfall:buggy_1
+    collision = "box"
+
+patch cyberfall:buggy_3
+    collision = "box"
+
+patch cyberfall:taxi_1
+    collision = "box"
+
+patch cyberfall:taxi_3
+    collision = "box"
+
+patch cyberfall:hauler_1
+    collision = "box"
+
+patch cyberfall:hauler_3
+    collision = "box"
+
+patch cyberfall:city_car_1
+    collision = "box"
+
+patch cyberfall:city_car_3
+    collision = "box"
+
+patch cyberfall:plant_1
+    collision = "box"
+
+patch cyberfall:plant_3
+    collision = "box"
+
+patch cyberfall:plant_4
+    collision = "box"
+
+patch cyberfall:plant_5
+    collision = "box"
+
+patch cyberfall:computer_1
+    layer         = 1
+    draw_distance = 2
+    item
+        value  = 120
+        weight = 6
+
+patch cyberfall:computer_2
+    layer         = 1
+    draw_distance = 2
+
+patch cyberfall:kiosk_1
+    layer         = 1
+    draw_distance = 2
+
+patch cyberfall:kiosk_2
+    layer         = 1
+    draw_distance = 2
+
+patch cyberfall:kiosk_4
+    layer         = 1
+    draw_distance = 2
+
+patch cyberfall:rack_1
+    layer         = 1
+    draw_distance = 2
+
+patch cyberfall:rack_2
+    layer         = 1
+    draw_distance = 2
+
+patch cyberfall:rack_4
+    layer         = 1
+    draw_distance = 2
+
+patch cyberfall:radio_1
+    layer         = 1
+    draw_distance = 2
+
+patch cyberfall:radio_2
+    layer         = 1
+    draw_distance = 2
+    item
+        value  = 20
+        weight = 2
+
+patch cyberfall:terminal_1
+    layer         = 1
+    draw_distance = 2
+
+patch cyberfall:terminal_2
+    layer         = 1
+    draw_distance = 2
+
+patch cyberfall:vending_1
+    layer         = 1
+    draw_distance = 2
+
+patch cyberfall:vending_2
+    layer         = 1
+    draw_distance = 2
+
+patch cyberfall:vending_4
+    layer         = 1
+    draw_distance = 2
+
+finish cyberfall:room_floor_tiles
+    texture = "room_floor_tiles"
+    tiling  = 2.0
+    red     = 1.5
+    green   = 1.4
+    blue    = 1.3
+    surface = base:stone
+
+finish cyberfall:room_stucco
+    texture = "room_white_stucco"
+    tiling  = 2.5
+    red     = 0.95
+    green   = 0.95
+    blue    = 0.95
+    surface = base:stone
+
+finish cyberfall:room_plaster
+    texture = "room_damaged_plaster"
+    tiling  = 2.5
+    red     = 0.95
+    green   = 0.95
+    blue    = 0.95
+    surface = base:stone
+
+finish cyberfall:room_brick
+    texture = "room_old_brick"
+    tiling  = 2.2
+    red     = 0.95
+    green   = 0.95
+    blue    = 0.95
+    surface = base:stone
+
+finish cyberfall:room_concrete
+    texture = "room_cast_concrete"
+    tiling  = 3.0
+    red     = 0.95
+    green   = 0.95
+    blue    = 0.95
+    surface = base:stone
+
+finish cyberfall:room_floor_boards
+    texture = "room_weathered_planks"
+    tiling  = 2.0
+    red     = 1.5
+    green   = 1.4
+    blue    = 1.3
+    surface = base:wood
+
+finish cyberfall:room_red_walls
+    texture = "room_red_plaster"
+    tiling  = 2.5
+    red     = 0.95
+    green   = 0.95
+    blue    = 0.95
+    surface = base:stone
+
+finish cyberfall:room_blue_walls
+    texture = "room_blue_plaster"
+    tiling  = 2.5
+    red     = 0.95
+    green   = 0.95
+    blue    = 0.95
+    surface = base:stone
+
+finish cyberfall:room_dark_ceiling
+    texture = "room_damaged_plaster"
+    tiling  = 2.5
+    red     = 0.35
+    green   = 0.3
+    blue    = 0.28
+    surface = base:stone
+
+finish cyberfall:room_tread_plate
+    texture = "room_tread_plate"
+    tiling  = 1.6
+    red     = 1.5
+    green   = 1.4
+    blue    = 1.3
+    surface = base:metal
+
+patch cyberfall:bar_stool_1
+    seat
+        height = 0.73
+        front  = -0.77
+
+patch cyberfall:old_bed_1
+    seat
+        lies   = true
+        height = 0.62
+        ahead  = 0.02
+        front  = 0
+        side   = -1
+
+patch cyberfall:old_sofa_1
+    seat
+        height  = 0.36
+        ahead   = 0
+        places  = 3
+        spacing = 0.65
+        front   = 0.75
+
+patch cyberfall:booth_bench_1
+    seat
+        height  = 0.44
+        ahead   = 0.05
+        places  = 2
+        spacing = 0.6
+        table   = true
+        front   = 0
+        side    = 1.2
+
+extend day
+    stroll : object
+
+routine cyberfall:worker
+    name    = "Worker"
+    minutes = 20
+
+    task sleep
+        hour  = 23
+        place = "home"
+
+    task morning
+        hour      = 8
+        place     = "work"
+        animation = "work"
+
+    task lunch
+        hour      = 12.5
+        place     = "leisure"
+        animation = "chat"
+
+    task afternoon
+        hour      = 14
+        place     = "work"
+        animation = "work"
+
+    task evening
+        hour      = 18.5
+        place     = "leisure"
+        animation = "chat"
+
+routine cyberfall:barkeeper
+    name    = "Barkeeper"
+    minutes = 10
+
+    task shift
+        hour      = 11
+        place     = "work"
+        animation = "work"
+
+    task sleep
+        hour  = 1.5
+        place = "home"
+
+routine cyberfall:wanderer
+    name    = "Wanderer"
+    minutes = 40
+
+    task sleep
+        hour  = 23.5
+        place = "home"
+
+    task street
+        hour  = 9
+        place = "work"
+
+    task noon
+        hour      = 12
+        place     = "leisure"
+        animation = "chat"
+
+    task round
+        hour  = 15
+        place = "stroll"
+
+    task evening
+        hour      = 19.5
+        place     = "leisure"
+        animation = "explain"
+
+character cyberfall:walker_man
+    name       = "Passer-by"
+    look       = human_looks:collector
+    animations = human_sets:man
+
+    day
+
+    health
+        most = 60
+
+    hands
+        bare = base:fists
+
+    temper
+        nerve   = 0.4
+        faction = cyberfall:residents
+
+    container
+
+character cyberfall:walker_woman
+    name       = "Passer-by"
+    look       = human_looks:plain
+    animations = human_sets:woman
+
+    day
+
+    health
+        most = 60
+
+    hands
+        bare = base:fists
+
+    temper
+        nerve   = 0.4
+        faction = cyberfall:residents
+
+    container
+
+record cyberfall:street_door prototype
+    name      = "Door"
+    mesh      = "street_door"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    shade     = 0
+    collision = "box"
+
+    door
+
+    sound_of_event opening
+        event = base:opened
+        sound = sound:door_opens
+
+    sound_of_event closing
+        event = base:closed
+        sound = sound:door_shuts
+
+record cyberfall:shop_door prototype
+    name      = "Door"
+    mesh      = "shop_door"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    shade     = 0
+    collision = "box"
+
+    door
+
+    sound_of_event opening
+        event = base:opened
+        sound = sound:door_opens
+
+    sound_of_event closing
+        event = base:closed
+        sound = sound:door_shuts
+
+patch cyberfall:bar_counter_1
+    layer         = 1
+    draw_distance = 2
+
+patch cyberfall:bar_stool_1
+    layer         = 1
+    draw_distance = 2
+
+patch cyberfall:booth_bench_1
+    layer         = 1
+    draw_distance = 2
+
+patch cyberfall:ceiling_tube_1
+    layer         = 1
+    draw_distance = 2
+
+patch cyberfall:diner_table_1
+    layer         = 1
+    draw_distance = 2
+
+patch cyberfall:diner_table_2
+    layer         = 1
+    draw_distance = 2
+
+patch cyberfall:old_bed_1
+    layer         = 1
+    draw_distance = 2
+
+patch cyberfall:old_sofa_1
+    layer         = 1
+    draw_distance = 2
+
+patch cyberfall:pendant_lamp_1
+    layer         = 1
+    draw_distance = 2
+
+patch cyberfall:wall_shelf_1
+    layer         = 1
+    draw_distance = 2
+
+    container
+        contents = cyberfall:shelf_goods
+
+patch cyberfall:wall_shelf_2
+    layer         = 1
+    draw_distance = 2
+
+    container
+        contents = cyberfall:shelf_goods
+
+patch cyberfall:city_car_1/light
+    flame = false
+
+patch cyberfall:hauler_1/light
+    flame = false
+
+patch cyberfall:lowrider_1/light
+    flame = false
+
+patch cyberfall:pickup_1/light
+    flame = false
+
+patch cyberfall:taxi_1/light
+    flame = false
+
+patch cyberfall:van_1/light
+    flame = false
+
+patch cyberfall:wedge_1/light
+    flame = false
+
+patch cyberfall:pendant_lamp_1
+    lamp bulb
+        offset_y = 0
+        red      = 1
+        green    = 0.66
+        blue     = 0.32
+        candela  = 80
+        reach    = 8
+        casts    = true
+        flame    = false
+
+patch cyberfall:ceiling_tube_1
+    lamp tubes
+        offset_y      = -0.04
+        red           = 1
+        green         = 0.93
+        blue          = 0.80
+        candela       = 110
+        reach         = 8.5
+        casts         = true
+        flame         = false
+        source_radius = 0.3
+
+patch cyberfall:pendant_lamp_1
+    collision = "none"
+
+loot_list cyberfall:shelf_goods
+    loot wraps
+        item       = base:bandage
+        count      = 1
+        count_most = 3
+        chance     = 0.5
+
+    loot rounds
+        item       = cyberfall:pistol_ammo
+        count      = 6
+        count_most = 18
+        chance     = 0.3
+
+    loot picks
+        item   = base:lockpick
+        chance = 0.3

@@ -1,0 +1,170 @@
+patch cyberfall:bar_counter_1
+    group = "Furniture"
+
+patch cyberfall:bar_stool_1
+    group = "Furniture"
+
+patch cyberfall:booth_bench_1
+    group = "Furniture"
+
+patch cyberfall:buggy_1
+    group = "Cars"
+
+patch cyberfall:buggy_3
+    group = "Cars"
+
+patch cyberfall:city_car_1
+    group = "Cars"
+
+patch cyberfall:city_car_3
+    group = "Cars"
+
+patch cyberfall:diner_table_1
+    group = "Furniture"
+
+patch cyberfall:diner_table_2
+    group = "Furniture"
+
+patch cyberfall:hauler_1
+    group = "Cars"
+
+patch cyberfall:hauler_3
+    group = "Cars"
+
+patch cyberfall:kiosk_1
+    group = "Street Stands"
+
+patch cyberfall:kiosk_2
+    group = "Street Stands"
+
+patch cyberfall:kiosk_4
+    group = "Street Stands"
+
+patch cyberfall:lowrider_1
+    group = "Cars"
+
+patch cyberfall:lowrider_3
+    group = "Cars"
+
+patch cyberfall:old_bed_1
+    group = "Furniture"
+
+patch cyberfall:old_sofa_1
+    group = "Furniture"
+
+patch cyberfall:pickup_1
+    group = "Cars"
+
+patch cyberfall:pickup_3
+    group = "Cars"
+
+patch cyberfall:plant_1
+    group = "Plants"
+
+patch cyberfall:plant_3
+    group = "Plants"
+
+patch cyberfall:plant_4
+    group = "Plants"
+
+patch cyberfall:plant_5
+    group = "Plants"
+
+patch cyberfall:rack_1
+    group = "Furniture"
+
+patch cyberfall:rack_2
+    group = "Furniture"
+
+patch cyberfall:rack_4
+    group = "Furniture"
+
+patch cyberfall:steel_locker_1
+    group = "Furniture"
+
+patch cyberfall:taxi_1
+    group = "Cars"
+
+patch cyberfall:taxi_3
+    group = "Cars"
+
+patch cyberfall:van_1
+    group = "Cars"
+
+patch cyberfall:van_3
+    group = "Cars"
+
+patch cyberfall:vending_1
+    group = "Street Stands"
+
+patch cyberfall:vending_2
+    group = "Street Stands"
+
+patch cyberfall:vending_4
+    group = "Street Stands"
+
+patch cyberfall:wall_shelf_1
+    group = "Furniture"
+
+patch cyberfall:wall_shelf_2
+    group = "Furniture"
+
+patch cyberfall:wedge_1
+    group = "Cars"
+
+patch cyberfall:wedge_3
+    group = "Cars"
+
+patch cyberfall:alley
+    group = "Roads"
+
+patch cyberfall:street
+    group = "Roads"
+
+patch cyberfall:avenue
+    group = "Roads"
+
+patch cyberfall:boulevard
+    group = "Roads"
+
+patch cyberfall:freeway
+    group = "Roads"
+
+patch cyberfall:ramp
+    group = "Roads"
+
+patch cyberfall:block_1
+    group = "Houses"
+
+patch cyberfall:block_2
+    group = "Houses"
+
+patch cyberfall:block_3
+    group = "Houses"
+
+patch cyberfall:block_4
+    group = "Houses"
+
+patch cyberfall:block_5
+    group = "Houses"
+
+patch cyberfall:block_6
+    group = "Houses"
+
+patch cyberfall:block_7
+    group = "Houses"
+
+patch cyberfall:block_8
+    group = "Houses"
+
+patch cyberfall:block_9
+    group = "Houses"
+
+patch cyberfall:block_10
+    group = "Houses"
+
+patch cyberfall:block_11
+    group = "Houses"
+
+patch cyberfall:block_12
+    group = "Houses"

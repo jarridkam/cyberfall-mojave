@@ -1,0 +1,14 @@
+# Made by the workbench from hauler_3. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:hauler_3 prototype
+    name      = "Hauler 3"
+    mesh      = "hauler_3"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"
+
+    container

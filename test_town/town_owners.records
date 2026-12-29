@@ -1,0 +1,137 @@
+location_kind cyberfall:bars "Bars"
+
+location_kind cyberfall:shops "Shops"
+
+location_kind cyberfall:homes "Homes"
+
+location cyberfall:house_55 "House 55"
+    kind   = cyberfall:homes
+    at     = cyberfall:test_town/house_55
+    radius = 0
+
+location cyberfall:house_90 "House 90"
+    kind   = cyberfall:homes
+    at     = cyberfall:test_town/house_90
+    radius = 0
+
+location cyberfall:house_104 "House 104"
+    kind   = cyberfall:homes
+    at     = cyberfall:test_town/house_104
+    radius = 0
+
+location cyberfall:flat_a_55
+    within  = cyberfall:house_55
+    hidden  = true
+    faction = cyberfall:household_a_55
+
+location cyberfall:flat_b_55
+    within  = cyberfall:house_55
+    hidden  = true
+    faction = cyberfall:household_b_55
+
+location cyberfall:flat_c_55
+    within  = cyberfall:house_55
+    hidden  = true
+    owner   = cyberfall:test_town/walker_13
+
+location cyberfall:flat_d_55
+    within  = cyberfall:house_55
+    hidden  = true
+    faction = cyberfall:household_d_55
+
+location cyberfall:flat_e_55
+    within  = cyberfall:house_55
+    hidden  = true
+    owner   = cyberfall:test_town/walker_16
+
+location cyberfall:bar_56 "Asteroid Blues"
+    kind   = cyberfall:bars
+    owner  = cyberfall:test_town/walker_9
+
+location cyberfall:shop_56 "General Goods"
+    kind   = cyberfall:shops
+    owner  = cyberfall:test_town/walker_10
+
+location cyberfall:shop_65 "Gun Shop"
+    kind   = cyberfall:shops
+    owner  = cyberfall:test_town/walker_13
+
+location cyberfall:bar_90 "Matt's Bar"
+    kind   = cyberfall:bars
+    within = cyberfall:house_90
+    owner  = cyberfall:test_town/walker_1
+
+location cyberfall:flat_a_90
+    within  = cyberfall:house_90
+    hidden  = true
+    faction = cyberfall:household_a_90
+
+location cyberfall:flat_b_90
+    within  = cyberfall:house_90
+    hidden  = true
+    faction = cyberfall:household_b_90
+
+location cyberfall:flat_c_90
+    within  = cyberfall:house_90
+    hidden  = true
+    owner   = cyberfall:test_town/walker_5
+
+location cyberfall:flat_d_90
+    within  = cyberfall:house_90
+    hidden  = true
+    faction = cyberfall:household_d_90
+
+location cyberfall:flat_e_90
+    within  = cyberfall:house_90
+    hidden  = true
+    owner   = cyberfall:test_town/walker_8
+
+location cyberfall:bar_94 "Static Cactus"
+    kind   = cyberfall:bars
+    owner  = cyberfall:test_town/walker_2
+
+location cyberfall:shop_94 "Tailor's Shop"
+    kind   = cyberfall:shops
+    owner  = cyberfall:test_town/walker_5
+
+location cyberfall:flat_a_104
+    within  = cyberfall:house_104
+    hidden  = true
+    faction = cyberfall:household_a_104
+
+location cyberfall:flat_b_104
+    within  = cyberfall:house_104
+    hidden  = true
+    faction = cyberfall:household_b_104
+
+location cyberfall:flat_c_104
+    within  = cyberfall:house_104
+    hidden  = true
+    owner   = cyberfall:test_town/walker_21
+
+location cyberfall:flat_d_104
+    within  = cyberfall:house_104
+    hidden  = true
+    faction = cyberfall:household_d_104
+
+location cyberfall:flat_e_104
+    within  = cyberfall:house_104
+    hidden  = true
+    owner   = cyberfall:test_town/walker_24
+
+location cyberfall:shop_125 "Pawn Shop"
+    kind   = cyberfall:shops
+    hidden = true
+    owner  = cyberfall:test_town/walker_21
+
+location cyberfall:bar_137 "Neon Spur"
+    kind   = cyberfall:bars
+    owner  = cyberfall:test_town/walker_17
+
+location cyberfall:shop_137 "Corner Store"
+    kind   = cyberfall:shops
+    owner  = cyberfall:test_town/walker_18
+
+patch cyberfall:steel_locker_1
+    container
+        contents = cyberfall:locker_clothes

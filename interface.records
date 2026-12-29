@@ -1,0 +1,109 @@
+font cyberfall:font_speech
+    face  = "Share Tech Mono"
+    share = 0.023
+
+font cyberfall:font_tag
+    face  = "Share Tech Mono"
+    share = 0.017
+    bold  = true
+
+font cyberfall:font_reply
+    face  = "Share Tech Mono"
+    share = 0.02
+
+font cyberfall:font_small
+    face  = "Share Tech Mono"
+    share = 0.016
+    bold  = true
+
+font cyberfall:font_label
+    face  = "Share Tech Mono"
+    share = 0.026
+    bold  = true
+
+font cyberfall:font_name
+    face  = "Share Tech Mono"
+    share = 0.042
+    bold  = true
+
+patch base:talk
+    letters      = 70
+    close_height = 0.76
+    face_at      = 0.25
+
+patch base:interface
+    face  = "Share Tech Mono"
+    share = 0.0215
+
+patch base:headline
+    face  = "Share Tech Mono"
+    share = 0.05
+
+font cyberfall:font_big
+    face  = "Share Tech Mono"
+    share = 0.034
+
+font cyberfall:font_mid
+    face  = "Share Tech Mono"
+    share = 0.022
+
+font cyberfall:font_page
+    face  = "Share Tech Mono"
+    share = 0.0195
+
+font cyberfall:font_title
+    face  = "Share Tech Mono"
+    share = 0.105
+
+font cyberfall:font_menu
+    face  = "Share Tech Mono"
+    share = 0.036
+
+font cyberfall:font_terminal
+    face  = "Share Tech Mono"
+    share = 0.024
+
+patch base:menu_up
+    keys = "w up"
+
+patch base:menu_down
+    keys = "s down"
+
+patch base:menu_left
+    keys = "a left"
+
+patch base:menu_right
+    keys = "d right"
+
+patch base:menu_select
+    keys = "e enter space"
+
+patch base:menu_back
+    keys = "escape backspace"
+
+patch base:menu_action
+    keys = "x"
+
+patch base:menu_action_secondary
+    keys = "z"
+
+patch base:menu_action_three
+    keys = "f"
+
+patch base:menu_action_four
+    keys = "r"
+
+patch base:character_sheet
+    keys = "tab k"
+
+patch base:inventory
+    keys = "i"
+
+patch base:journal
+    keys = "j"
+
+patch base:villagers
+    hidden = true
+
+patch base:bandits
+    hidden = true

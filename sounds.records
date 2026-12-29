@@ -1,0 +1,79 @@
+patch sound:door_opens
+    clips = "door_opens"
+
+patch sound:door_shuts
+    clips = "door_shuts"
+
+sound cyberfall:city_traffic
+    clips         = "city_traffic"
+    bus           = sound:ambient
+    volume        = 88
+    volume_spread = 4
+    pitch_spread  = 1.5
+    near          = 3
+    limit         = 3
+
+ambience cyberfall:day_traffic
+    sound     = cyberfall:city_traffic
+    scene     = cyberfall:new_town
+    every     = 9
+    chance    = 0.8
+    from_hour = 6
+    to_hour   = 23
+    nearest   = 70
+    farthest  = 170
+    height    = 3
+    most_rain = 100
+    most_wind = 100
+
+ambience cyberfall:night_traffic
+    sound     = cyberfall:city_traffic
+    scene     = cyberfall:new_town
+    every     = 24
+    chance    = 0.7
+    from_hour = 23
+    to_hour   = 6
+    nearest   = 80
+    farthest  = 180
+    height    = 3
+    most_rain = 100
+    most_wind = 100
+
+sound cyberfall:revolver_shot
+    clips         = "revolver_shot"
+    bus           = sound:effects
+    volume        = 125
+    volume_spread = 1
+    pitch_spread  = 0.7
+    limit         = 8
+    priority      = 3
+
+sound cyberfall:magnum_shot
+    clips         = "magnum_shot"
+    bus           = sound:effects
+    volume        = 128
+    volume_spread = 1
+    pitch_spread  = 0.7
+    limit         = 8
+    priority      = 3
+
+sound cyberfall:smg_shot
+    clips         = "smg_shot"
+    bus           = sound:effects
+    volume        = 122
+    volume_spread = 1
+    pitch_spread  = 0.7
+    limit         = 8
+    priority      = 3
+
+patch cyberfall:mesa_snub_handling
+    sound = cyberfall:revolver_shot
+
+patch cyberfall:saguaro_magnum_handling
+    sound = cyberfall:magnum_shot
+
+patch cyberfall:coral_smg_handling
+    sound = cyberfall:smg_shot
+
+patch cyberfall:jackrabbit_smg_handling
+    sound = cyberfall:smg_shot

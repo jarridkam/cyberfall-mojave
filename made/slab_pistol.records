@@ -1,0 +1,66 @@
+# Made by the workbench from slab_pistol. Changes here are lost: write a patch in a file of your own.
+
+grip cyberfall:slab_pistol_grip
+    x      = -0.0271
+    y      = 0.0178
+    z      = -0.0716
+    roll   = 90
+    length = 0.2284
+    sight  = 0.0751
+
+handling cyberfall:slab_pistol_handling
+    kind           = "shot"
+    damage_type    = base:bullet
+    reach          = 68.7956
+    seconds        = 0.1948
+    raise_seconds  = 0.353
+    heard          = 60
+    force          = 1
+    hold_ahead     = 0.42
+    hold_tip       = 0
+    block_share    = 0.5
+    automatic      = false
+    jolt_back      = 0.0437
+    jolt_tip       = 6.79
+    shake          = 0.485
+    rise           = 1.261
+    side           = 0.3395
+    pellets        = 1
+    magazine       = 22
+    reload_seconds = 1.25
+    spread         = 1.8672
+    aim_spread     = 0.2054
+    move_spread    = 1.5871
+    shot_spread    = 0.9336
+    aim_zoom       = 1.15
+    aim_seconds    = 0.1712
+    fade_from      = 22.7025
+    flash          = base:muzzle_flash
+    smoke          = base:muzzle_smoke
+    tracer         = base:tracer
+    sound          = cyberfall:pistol_shot
+    sound_empty    = sound:gun_empty
+    sound_reload   = sound:magazine_out
+    sound_loaded   = sound:magazine_in
+    sound_drawn    = sound:weapon_drawn
+
+record cyberfall:slab_pistol prototype
+    name      = "Slab Pistol"
+    mesh      = "slab_pistol"
+    surface   = base:metal
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+    item
+        value  = 175
+        weight = 2.06
+
+    weapon
+        handling   = cyberfall:slab_pistol_handling
+        grip       = cyberfall:slab_pistol_grip
+        damage     = 25.1759
+        ammunition = cyberfall:pistol_ammo

@@ -1,0 +1,66 @@
+# Made by the workbench from salt_flat_rifle. Changes here are lost: write a patch in a file of your own.
+
+grip cyberfall:salt_flat_rifle_grip
+    x      = -0.0333
+    y      = 0.0519
+    z      = -0.0747
+    roll   = 90
+    length = 0.6073
+    sight  = 0.1006
+
+handling cyberfall:salt_flat_rifle_handling
+    kind           = "shot"
+    damage_type    = base:bullet
+    reach          = 260
+    seconds        = 0.0952
+    raise_seconds  = 0.489
+    heard          = 90
+    force          = 1.3601
+    hold_ahead     = 0.42
+    hold_tip       = 0
+    block_share    = 0.5
+    automatic      = true
+    jolt_back      = 0.0455
+    jolt_tip       = 7.071
+    shake          = 0.5051
+    rise           = 1.3132
+    side           = 0.3536
+    pellets        = 1
+    magazine       = 90
+    reload_seconds = 3.85
+    spread         = 0.05
+    aim_spread     = 0.0055
+    move_spread    = 0.0425
+    shot_spread    = 0.025
+    aim_zoom       = 5
+    aim_seconds    = 0.2256
+    fade_from      = 85.8
+    flash          = base:muzzle_flash
+    smoke          = base:muzzle_smoke
+    tracer         = base:tracer
+    sound          = cyberfall:rifle_shot
+    sound_empty    = sound:gun_empty
+    sound_reload   = sound:magazine_out
+    sound_loaded   = sound:magazine_in
+    sound_drawn    = sound:weapon_drawn
+
+record cyberfall:salt_flat_rifle prototype
+    name      = "Salt Flat Rifle"
+    mesh      = "salt_flat_rifle"
+    surface   = base:metal
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+    item
+        value  = 710
+        weight = 4.78
+
+    weapon
+        handling   = cyberfall:salt_flat_rifle_handling
+        grip       = cyberfall:salt_flat_rifle_grip
+        damage     = 41
+        ammunition = cyberfall:rifle_ammo

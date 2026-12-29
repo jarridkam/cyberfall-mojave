@@ -1,0 +1,66 @@
+# Made by the workbench from my_sidearm. Changes here are lost: write a patch in a file of your own.
+
+grip cyberfall:my_sidearm_grip
+    x      = -0.0282
+    y      = 0.0168
+    z      = -0.066
+    roll   = 90
+    length = 0.16
+    sight  = 0.069
+
+handling cyberfall:my_sidearm_handling
+    kind           = "shot"
+    damage_type    = base:bullet
+    reach          = 63.224
+    seconds        = 0.1798
+    raise_seconds  = 0.298
+    heard          = 60
+    force          = 1.0724
+    hold_ahead     = 0.42
+    hold_tip       = 0
+    block_share    = 0.5
+    automatic      = false
+    jolt_back      = 0.0447
+    jolt_tip       = 6.9467
+    shake          = 0.4962
+    rise           = 1.2901
+    side           = 0.3473
+    pellets        = 1
+    magazine       = 8
+    reload_seconds = 1.25
+    spread         = 1.6007
+    aim_spread     = 0.1761
+    move_spread    = 1.3606
+    shot_spread    = 0.8003
+    aim_zoom       = 1.15
+    aim_seconds    = 0.1492
+    fade_from      = 20.8639
+    flash          = base:muzzle_flash
+    smoke          = base:muzzle_smoke
+    tracer         = base:tracer
+    sound          = cyberfall:pistol_shot
+    sound_empty    = sound:gun_empty
+    sound_reload   = sound:magazine_out
+    sound_loaded   = sound:magazine_in
+    sound_drawn    = sound:weapon_drawn
+
+record cyberfall:my_sidearm prototype
+    name      = "My Sidearm"
+    mesh      = "my_sidearm"
+    surface   = base:metal
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+    item
+        value  = 195
+        weight = 0.96
+
+    weapon
+        handling   = cyberfall:my_sidearm_handling
+        grip       = cyberfall:my_sidearm_grip
+        damage     = 23.0645
+        ammunition = cyberfall:pistol_ammo

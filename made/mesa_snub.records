@@ -1,0 +1,66 @@
+# Made by the workbench from mesa_snub. Changes here are lost: write a patch in a file of your own.
+
+grip cyberfall:mesa_snub_grip
+    x      = -0.0264
+    y      = 0.0182
+    z      = -0.0325
+    roll   = 90
+    length = 0.1406
+    sight  = 0.0888
+
+handling cyberfall:mesa_snub_handling
+    kind           = "shot"
+    damage_type    = base:bullet
+    reach          = 90
+    seconds        = 0.4167
+    raise_seconds  = 0.2875
+    heard          = 60
+    force          = 1.4142
+    hold_ahead     = 0.42
+    hold_tip       = 0
+    block_share    = 0.5
+    automatic      = false
+    jolt_back      = 0.0569
+    jolt_tip       = 8.8495
+    shake          = 0.6321
+    rise           = 1.6435
+    side           = 0.4425
+    pellets        = 1
+    magazine       = 14
+    reload_seconds = 1.25
+    spread         = 1.71
+    aim_spread     = 0.1881
+    move_spread    = 1.4535
+    shot_spread    = 0.855
+    aim_zoom       = 1.15
+    aim_seconds    = 0.145
+    fade_from      = 29.7
+    flash          = base:muzzle_flash
+    smoke          = base:muzzle_smoke
+    tracer         = base:tracer
+    sound          = cyberfall:pistol_shot
+    sound_empty    = sound:gun_empty
+    sound_reload   = sound:magazine_out
+    sound_loaded   = sound:magazine_in
+    sound_drawn    = sound:weapon_drawn
+
+record cyberfall:mesa_snub prototype
+    name      = "Mesa Snub"
+    mesh      = "mesa_snub"
+    surface   = base:metal
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+    item
+        value  = 120
+        weight = 0.75
+
+    weapon
+        handling   = cyberfall:mesa_snub_handling
+        grip       = cyberfall:mesa_snub_grip
+        damage     = 46.6
+        ammunition = cyberfall:pistol_ammo

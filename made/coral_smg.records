@@ -1,0 +1,66 @@
+# Made by the workbench from coral_smg. Changes here are lost: write a patch in a file of your own.
+
+grip cyberfall:coral_smg_grip
+    x      = -0.0346
+    y      = 0.0175
+    z      = -0.0776
+    roll   = 90
+    length = 0.3627
+    sight  = 0.1114
+
+handling cyberfall:coral_smg_handling
+    kind           = "shot"
+    damage_type    = base:bullet
+    reach          = 135
+    seconds        = 0.0714
+    raise_seconds  = 0.349
+    heard          = 55
+    force          = 0.8367
+    hold_ahead     = 0.42
+    hold_tip       = 0
+    block_share    = 0.5
+    automatic      = true
+    jolt_back      = 0.0376
+    jolt_tip       = 5.8566
+    shake          = 0.4183
+    rise           = 1.0877
+    side           = 0.2928
+    pellets        = 1
+    magazine       = 24
+    reload_seconds = 1.5
+    spread         = 1.25
+    aim_spread     = 0.1375
+    move_spread    = 1.0625
+    shot_spread    = 0.625
+    aim_zoom       = 1.4
+    aim_seconds    = 0.1696
+    fade_from      = 44.55
+    flash          = base:muzzle_flash
+    smoke          = base:muzzle_smoke
+    tracer         = base:tracer
+    sound          = cyberfall:pistol_shot
+    sound_empty    = sound:gun_empty
+    sound_reload   = sound:magazine_out
+    sound_loaded   = sound:magazine_in
+    sound_drawn    = sound:weapon_drawn
+
+record cyberfall:coral_smg prototype
+    name      = "Coral Smg"
+    mesh      = "coral_smg"
+    surface   = base:metal
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+    item
+        value  = 200
+        weight = 1.98
+
+    weapon
+        handling   = cyberfall:coral_smg_handling
+        grip       = cyberfall:coral_smg_grip
+        damage     = 15.5
+        ammunition = cyberfall:pistol_ammo

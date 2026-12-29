@@ -1,0 +1,222 @@
+# Made by the workbench from shared.records. Changes here are lost: write a patch in a file of your own.
+
+loot_list cyberfall:ammo_box_contents
+    name = "Ammunition"
+
+    loot pistol
+        item       = cyberfall:pistol_ammo
+        count      = 24
+        count_most = 48
+
+    loot shell
+        item       = cyberfall:shell_ammo
+        count      = 8
+        count_most = 20
+
+    loot rifle
+        item       = cyberfall:rifle_ammo
+        count      = 20
+        count_most = 60
+
+    loot cell
+        item       = cyberfall:cell_ammo
+        count      = 15
+        count_most = 40
+
+sound cyberfall:pistol_shot
+    clips         = "pistol_shot"
+    bus           = sound:effects
+    volume        = 124
+    volume_spread = 1
+    pitch_spread  = 0.7
+    limit         = 8
+    priority      = 3
+
+sound cyberfall:rifle_shot
+    clips         = "rifle_shot"
+    bus           = sound:effects
+    volume        = 128
+    volume_spread = 1
+    pitch_spread  = 0.7
+    limit         = 8
+    priority      = 3
+
+sound cyberfall:shell_shot
+    clips         = "shell_shot"
+    bus           = sound:effects
+    volume        = 127
+    volume_spread = 1
+    pitch_spread  = 0.7
+    limit         = 8
+    priority      = 3
+
+sound cyberfall:quiet_shot
+    clips         = "quiet_shot"
+    bus           = sound:effects
+    volume        = 94
+    volume_spread = 1
+    pitch_spread  = 0.7
+    limit         = 8
+    priority      = 3
+
+sound cyberfall:cell_shot
+    clips         = "cell_shot"
+    bus           = sound:effects
+    volume        = 112
+    volume_spread = 1
+    pitch_spread  = 0.5
+    limit         = 8
+    priority      = 3
+
+made_sound made:rifle_shot
+    takes   = 5
+    seconds = 1.5
+    drive   = 3.4
+
+    made_part blast
+        kind  = "blast"
+        level = 1
+        decay = 0.0005
+        high  = 20000
+
+    made_part ground
+        kind  = "blast"
+        level = 0.6
+        decay = 0.0006500000000000001
+        high  = 5000
+        times = "0.0045"
+
+    made_part gas
+        kind  = "noise"
+        level = 0.5
+        high  = 4200
+        decay = 0.007
+
+    made_part weight
+        kind    = "thump"
+        level   = 0.26
+        pitches = "110 46"
+        fall    = 0.02
+        decay   = 0.045
+
+    made_part tail
+        kind  = "noise"
+        level = 0.1
+        high  = 600
+        decay = 0.22
+        times = "0.015"
+
+    made_part echoes
+        kind   = "noise"
+        level  = 1
+        high   = 1500
+        decay  = 0.02
+        times  = "0.08 0.13 0.19 0.26 0.35 0.47 0.62"
+        shares = "0.05 0.045 0.038 0.03 0.024 0.017 0.01"
+
+made_sound made:shell_shot
+    takes   = 5
+    seconds = 1.6
+    drive   = 3.6
+
+    made_part blast
+        kind  = "blast"
+        level = 1
+        decay = 0.0008
+        high  = 14000
+
+    made_part ground
+        kind  = "blast"
+        level = 0.6
+        decay = 0.0010400000000000001
+        high  = 5000
+        times = "0.0045"
+
+    made_part gas
+        kind  = "noise"
+        level = 0.6
+        high  = 2600
+        decay = 0.012
+
+    made_part weight
+        kind    = "thump"
+        level   = 0.4
+        pitches = "95 38"
+        fall    = 0.02
+        decay   = 0.07
+
+    made_part tail
+        kind  = "noise"
+        level = 0.12
+        high  = 600
+        decay = 0.24
+        times = "0.015"
+
+    made_part echoes
+        kind   = "noise"
+        level  = 1
+        high   = 1500
+        decay  = 0.02
+        times  = "0.08 0.13 0.19 0.26 0.35 0.47 0.62"
+        shares = "0.05 0.045 0.038 0.03 0.024 0.017 0.01"
+
+made_sound made:quiet_shot
+    takes   = 5
+    seconds = 0.4
+    drive   = 1.4
+
+    made_part puff
+        kind  = "noise"
+        level = 1
+        low   = 200
+        high  = 2600
+        decay = 0.014
+
+    made_part weight
+        kind    = "thump"
+        level   = 0.4
+        pitches = "190 80"
+        fall    = 0.01
+        decay   = 0.02
+
+    made_part action
+        kind  = "noise"
+        level = 0.3
+        low   = 2500
+        high  = 9000
+        decay = 0.004
+        times = "0.05"
+
+made_sound made:cell_shot
+    takes   = 5
+    seconds = 0.7
+    drive   = 1.8
+
+    made_part zap
+        kind    = "thump"
+        level   = 0.8
+        pitches = "2400 160"
+        fall    = 0.05
+        decay   = 0.09
+
+    made_part snap
+        kind  = "noise"
+        level = 0.7
+        low   = 2000
+        high  = 15000
+        decay = 0.005
+
+    made_part hum
+        kind    = "thump"
+        level   = 0.4
+        pitches = "240 90"
+        fall    = 0.08
+        decay   = 0.12
+
+    made_part sizzle
+        kind  = "noise"
+        level = 0.15
+        low   = 3000
+        high  = 12000
+        decay = 0.08
+        times = "0.02"

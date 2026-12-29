@@ -1,0 +1,97 @@
+# Made by the workbench from static_rifle. Changes here are lost: write a patch in a file of your own.
+
+grip cyberfall:static_rifle_grip
+    x      = -0.0346
+    y      = 0.0182
+    z      = -0.114
+    roll   = 90
+    length = 0.3966
+    sight  = 0.1114
+
+emitter cyberfall:static_rifle_flash
+    look       = "spark"
+    count      = 6
+    life       = 0.07
+    velocity_y = 1.2
+    scatter    = 0.6
+    size_from  = 0.03
+    size_to    = 0.06
+    fade_in    = 0
+    stretch    = 0.02
+    glow       = 12
+    red        = 1
+    green      = 0.05
+    blue       = 0.03
+    wind       = 0
+    reach      = 200
+
+emitter cyberfall:static_rifle_beam
+    look       = "spark"
+    count      = 1
+    life       = 0.4
+    life_spread = 0
+    size_from  = 0.022
+    size_to    = 0.022
+    stretch    = 0.009
+    glow       = 26
+    red        = 1
+    green      = 0.05
+    blue       = 0.03
+    wind       = 0
+    reach      = 200
+
+handling cyberfall:static_rifle_handling
+    kind           = "shot"
+    damage_type    = base:bullet
+    reach          = 120
+    seconds        = 0.2658
+    raise_seconds  = 0.3625
+    heard          = 27
+    force          = 1.3038
+    hold_ahead     = 0.42
+    hold_tip       = 0
+    block_share    = 0.5
+    automatic      = false
+    jolt_back      = 0.005
+    jolt_tip       = 0.7781
+    shake          = 0.0556
+    rise           = 0.1445
+    side           = 0.0389
+    pellets        = 1
+    magazine       = 8
+    reload_seconds = 1.5
+    spread         = 0.72
+    aim_spread     = 0.0792
+    move_spread    = 0.612
+    shot_spread    = 0.36
+    aim_zoom       = 1.4
+    aim_seconds    = 0.175
+    fade_from      = 39.6
+    flash          = cyberfall:static_rifle_flash
+    tracer         = cyberfall:static_rifle_beam
+    sound          = cyberfall:cell_shot
+    sound_empty    = sound:gun_empty
+    sound_reload   = sound:magazine_out
+    sound_loaded   = sound:magazine_in
+    sound_drawn    = sound:weapon_drawn
+
+record cyberfall:static_rifle prototype
+    name      = "Static Rifle"
+    mesh      = "static_rifle"
+    surface   = base:metal
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+    item
+        value  = 235
+        weight = 2.25
+
+    weapon
+        handling   = cyberfall:static_rifle_handling
+        grip       = cyberfall:static_rifle_grip
+        damage     = 35.2
+        ammunition = cyberfall:cell_ammo

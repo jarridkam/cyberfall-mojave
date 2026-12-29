@@ -1,0 +1,66 @@
+# Made by the workbench from gila_shotgun. Changes here are lost: write a patch in a file of your own.
+
+grip cyberfall:gila_shotgun_grip
+    x      = -0.0265
+    y      = 0.0247
+    z      = -0.0711
+    roll   = 90
+    length = 0.5216
+    sight  = 0.0908
+
+handling cyberfall:gila_shotgun_handling
+    kind           = "shot"
+    damage_type    = base:bullet
+    reach          = 195
+    seconds        = 0.5201
+    raise_seconds  = 0.4595
+    heard          = 95
+    force          = 0.5
+    hold_ahead     = 0.42
+    hold_tip       = 0
+    block_share    = 0.5
+    automatic      = false
+    jolt_back      = 0.1046
+    jolt_tip       = 16.2665
+    shake          = 1.1619
+    rise           = 3.0209
+    side           = 0.8133
+    pellets        = 9
+    magazine       = 15
+    reload_seconds = 2.35
+    spread         = 5.14
+    aim_spread     = 3.855
+    move_spread    = 4.369
+    shot_spread    = 2.57
+    aim_zoom       = 1.4
+    aim_seconds    = 0.2138
+    fade_from      = 64.35
+    flash          = base:muzzle_flash
+    smoke          = base:muzzle_smoke
+    tracer         = base:tracer
+    sound          = cyberfall:shell_shot
+    sound_empty    = sound:gun_empty
+    sound_reload   = sound:magazine_out
+    sound_loaded   = sound:magazine_in
+    sound_drawn    = sound:weapon_drawn
+
+record cyberfall:gila_shotgun prototype
+    name      = "Gila Shotgun"
+    mesh      = "gila_shotgun"
+    surface   = base:metal
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+    item
+        value  = 395
+        weight = 4.19
+
+    weapon
+        handling   = cyberfall:gila_shotgun_handling
+        grip       = cyberfall:gila_shotgun_grip
+        damage     = 16.3
+        ammunition = cyberfall:shell_ammo

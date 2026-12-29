@@ -1,0 +1,66 @@
+# Made by the workbench from border_carbine. Changes here are lost: write a patch in a file of your own.
+
+grip cyberfall:border_carbine_grip
+    x      = -0.0333
+    y      = 0.0519
+    z      = -0.0747
+    roll   = 90
+    length = 0.6073
+    sight  = 0.1162
+
+handling cyberfall:border_carbine_handling
+    kind           = "shot"
+    damage_type    = base:bullet
+    reach          = 260
+    seconds        = 0.0952
+    raise_seconds  = 0.442
+    heard          = 90
+    force          = 1.3601
+    hold_ahead     = 0.42
+    hold_tip       = 0
+    block_share    = 0.5
+    automatic      = true
+    jolt_back      = 0.0612
+    jolt_tip       = 9.521
+    shake          = 0.6801
+    rise           = 1.7682
+    side           = 0.4761
+    pellets        = 1
+    magazine       = 90
+    reload_seconds = 3.85
+    spread         = 0.65
+    aim_spread     = 0.0715
+    move_spread    = 0.5525
+    shot_spread    = 0.325
+    aim_zoom       = 1.15
+    aim_seconds    = 0.2068
+    fade_from      = 85.8
+    flash          = base:muzzle_flash
+    smoke          = base:muzzle_smoke
+    tracer         = base:tracer
+    sound          = cyberfall:rifle_shot
+    sound_empty    = sound:gun_empty
+    sound_reload   = sound:magazine_out
+    sound_loaded   = sound:magazine_in
+    sound_drawn    = sound:weapon_drawn
+
+record cyberfall:border_carbine prototype
+    name      = "Border Carbine"
+    mesh      = "border_carbine"
+    surface   = base:metal
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+    item
+        value  = 405
+        weight = 3.84
+
+    weapon
+        handling   = cyberfall:border_carbine_handling
+        grip       = cyberfall:border_carbine_grip
+        damage     = 41
+        ammunition = cyberfall:rifle_ammo

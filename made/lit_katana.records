@@ -1,0 +1,47 @@
+# Made by the workbench from lit_katana. Changes here are lost: write a patch in a file of your own.
+
+grip cyberfall:lit_katana_grip
+    x      = 0
+    y      = 0.011
+    z      = 0
+    pitch  = -90
+    roll   = 90
+    length = 0.9043
+
+handling cyberfall:lit_katana_handling
+    kind           = "swing"
+    damage_type    = base:blade
+    reach          = 1.95
+    seconds        = 0.4393
+    raise_seconds  = 0.2775
+    heard          = 10
+    force          = 0.8
+    hold_ahead     = 0.42
+    hold_tip       = 34
+    block_share    = 0.35
+    shake          = 0.355
+    arc            = 104.255
+    hit_from       = 0.0879
+    hit_until      = 0.2284
+    hard_seconds   = 0.7468
+    sound          = sound:blade_air
+    sound_drawn    = sound:blade_drawn
+
+record cyberfall:lit_katana prototype
+    name      = "Lit Katana"
+    mesh      = "lit_katana"
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+    item
+        value  = 240
+        weight = 0.55
+
+    weapon
+        handling   = cyberfall:lit_katana_handling
+        grip       = cyberfall:lit_katana_grip
+        damage     = 38.8001

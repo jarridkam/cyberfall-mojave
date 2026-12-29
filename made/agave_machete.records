@@ -1,0 +1,48 @@
+# Made by the workbench from agave_machete. Changes here are lost: write a patch in a file of your own.
+
+grip cyberfall:agave_machete_grip
+    x      = 0
+    y      = 0.025
+    z      = 0
+    pitch  = -90
+    roll   = 90
+    length = 0.5156
+
+handling cyberfall:agave_machete_handling
+    kind           = "swing"
+    damage_type    = base:blade
+    reach          = 1.57
+    seconds        = 0.6679
+    raise_seconds  = 0.2765
+    heard          = 10
+    force          = 0.8
+    hold_ahead     = 0.42
+    hold_tip       = 34
+    block_share    = 0.57
+    shake          = 0.353
+    arc            = 80.9367
+    hit_from       = 0.1336
+    hit_until      = 0.3473
+    hard_seconds   = 1.1354
+    sound          = sound:blade_air
+    sound_drawn    = sound:blade_drawn
+
+record cyberfall:agave_machete prototype
+    name      = "Agave Machete"
+    mesh      = "agave_machete"
+    surface   = base:metal
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+    item
+        value  = 80
+        weight = 0.53
+
+    weapon
+        handling   = cyberfall:agave_machete_handling
+        grip       = cyberfall:agave_machete_grip
+        damage     = 28.9296

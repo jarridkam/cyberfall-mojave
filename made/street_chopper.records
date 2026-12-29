@@ -1,0 +1,48 @@
+# Made by the workbench from street_chopper. Changes here are lost: write a patch in a file of your own.
+
+grip cyberfall:street_chopper_grip
+    x      = 0
+    y      = 0.01
+    z      = 0
+    pitch  = -90
+    roll   = 90
+    length = 0.5153
+
+handling cyberfall:street_chopper_handling
+    kind           = "swing"
+    damage_type    = base:blade
+    reach          = 1.57
+    seconds        = 0.63
+    raise_seconds  = 0.27
+    heard          = 10
+    force          = 0.8
+    hold_ahead     = 0.42
+    hold_tip       = 34
+    block_share    = 0.35
+    shake          = 0.34
+    arc            = 80.92
+    hit_from       = 0.126
+    hit_until      = 0.3276
+    hard_seconds   = 1.0709
+    sound          = sound:blade_air
+    sound_drawn    = sound:blade_drawn
+
+record cyberfall:street_chopper prototype
+    name      = "Street Chopper"
+    mesh      = "street_chopper"
+    surface   = base:metal
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+    item
+        value  = 85
+        weight = 0.4
+
+    weapon
+        handling   = cyberfall:street_chopper_handling
+        grip       = cyberfall:street_chopper_grip
+        damage     = 30.0426

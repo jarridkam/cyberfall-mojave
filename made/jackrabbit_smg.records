@@ -1,0 +1,66 @@
+# Made by the workbench from jackrabbit_smg. Changes here are lost: write a patch in a file of your own.
+
+grip cyberfall:jackrabbit_smg_grip
+    x      = -0.0346
+    y      = 0.0175
+    z      = -0.0776
+    roll   = 90
+    length = 0.3627
+    sight  = 0.1114
+
+handling cyberfall:jackrabbit_smg_handling
+    kind           = "shot"
+    damage_type    = base:bullet
+    reach          = 135
+    seconds        = 0.0714
+    raise_seconds  = 0.353
+    heard          = 55
+    force          = 0.8367
+    hold_ahead     = 0.42
+    hold_tip       = 0
+    block_share    = 0.5
+    automatic      = true
+    jolt_back      = 0.0298
+    jolt_tip       = 4.6316
+    shake          = 0.3308
+    rise           = 0.8602
+    side           = 0.2316
+    pellets        = 1
+    magazine       = 24
+    reload_seconds = 1.5
+    spread         = 1.05
+    aim_spread     = 0.1155
+    move_spread    = 0.8925
+    shot_spread    = 0.525
+    aim_zoom       = 1.4
+    aim_seconds    = 0.1712
+    fade_from      = 44.55
+    flash          = base:muzzle_flash
+    smoke          = base:muzzle_smoke
+    tracer         = base:tracer
+    sound          = cyberfall:pistol_shot
+    sound_empty    = sound:gun_empty
+    sound_reload   = sound:magazine_out
+    sound_loaded   = sound:magazine_in
+    sound_drawn    = sound:weapon_drawn
+
+record cyberfall:jackrabbit_smg prototype
+    name      = "Jackrabbit Smg"
+    mesh      = "jackrabbit_smg"
+    surface   = base:metal
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+    item
+        value  = 200
+        weight = 2.06
+
+    weapon
+        handling   = cyberfall:jackrabbit_smg_handling
+        grip       = cyberfall:jackrabbit_smg_grip
+        damage     = 15.5
+        ammunition = cyberfall:pistol_ammo

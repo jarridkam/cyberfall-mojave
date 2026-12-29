@@ -1,0 +1,48 @@
+# Made by the workbench from pit_viper. Changes here are lost: write a patch in a file of your own.
+
+grip cyberfall:pit_viper_grip
+    x      = 0
+    y      = 0.015
+    z      = 0
+    pitch  = -90
+    roll   = 90
+    length = 0.3208
+
+handling cyberfall:pit_viper_handling
+    kind           = "swing"
+    damage_type    = base:blade
+    reach          = 1.37
+    seconds        = 0.3767
+    raise_seconds  = 0.26
+    heard          = 10
+    force          = 0.8
+    hold_ahead     = 0.42
+    hold_tip       = 34
+    block_share    = 0.35
+    shake          = 0.32
+    arc            = 69.2452
+    hit_from       = 0.0753
+    hit_until      = 0.1959
+    hard_seconds   = 0.6404
+    sound          = sound:blade_air
+    sound_drawn    = sound:blade_drawn
+
+record cyberfall:pit_viper prototype
+    name      = "Pit Viper"
+    mesh      = "pit_viper"
+    surface   = base:metal
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+    item
+        value  = 85
+        weight = 0.2
+
+    weapon
+        handling   = cyberfall:pit_viper_handling
+        grip       = cyberfall:pit_viper_grip
+        damage     = 21.2575

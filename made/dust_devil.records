@@ -1,0 +1,96 @@
+# Made by the workbench from dust_devil. Changes here are lost: write a patch in a file of your own.
+
+grip cyberfall:dust_devil_grip
+    x      = -0.028
+    y      = 0.0303
+    z      = -0.0619
+    roll   = 90
+    length = 0.2813
+    sight  = 0.1038
+
+emitter cyberfall:dust_devil_flash
+    look       = "spark"
+    count      = 6
+    life       = 0.07
+    velocity_y = 1.2
+    scatter    = 0.6
+    size_from  = 0.03
+    size_to    = 0.06
+    fade_in    = 0
+    stretch    = 0.02
+    glow       = 12
+    red        = 1
+    green      = 0.45
+    blue       = 0.06
+    wind       = 0
+    reach      = 200
+
+emitter cyberfall:dust_devil_beam
+    look       = "spark"
+    count      = 1
+    life       = 0.4
+    life_spread = 0
+    size_from  = 0.022
+    size_to    = 0.022
+    stretch    = 0.009
+    glow       = 26
+    red        = 1
+    green      = 0.45
+    blue       = 0.06
+    wind       = 0
+    reach      = 200
+
+handling cyberfall:dust_devil_handling
+    kind           = "shot"
+    damage_type    = base:bullet
+    reach          = 125
+    seconds        = 0.2729
+    raise_seconds  = 0.281
+    heard          = 32
+    force          = 1.245
+    hold_ahead     = 0.42
+    hold_tip       = 0
+    block_share    = 0.5
+    automatic      = false
+    jolt_back      = 0.0168
+    jolt_tip       = 2.6145
+    shake          = 0.1867
+    rise           = 0.4855
+    side           = 0.1307
+    pellets        = 1
+    magazine       = 8
+    reload_seconds = 1.45
+    spread         = 0.91
+    aim_spread     = 0.1001
+    move_spread    = 0.7735
+    shot_spread    = 0.455
+    aim_zoom       = 1.15
+    aim_seconds    = 0.1424
+    fade_from      = 41.25
+    flash          = cyberfall:dust_devil_flash
+    tracer         = cyberfall:dust_devil_beam
+    sound          = cyberfall:cell_shot
+    sound_empty    = sound:gun_empty
+    sound_reload   = sound:magazine_out
+    sound_loaded   = sound:magazine_in
+    sound_drawn    = sound:weapon_drawn
+
+record cyberfall:dust_devil prototype
+    name      = "Dust Devil"
+    mesh      = "dust_devil"
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+    item
+        value  = 220
+        weight = 0.62
+
+    weapon
+        handling   = cyberfall:dust_devil_handling
+        grip       = cyberfall:dust_devil_grip
+        damage     = 35.3
+        ammunition = cyberfall:cell_ammo

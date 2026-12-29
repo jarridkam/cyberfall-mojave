@@ -1,0 +1,48 @@
+# Made by the workbench from red_cord_katana. Changes here are lost: write a patch in a file of your own.
+
+grip cyberfall:red_cord_katana_grip
+    x      = 0
+    y      = 0.0385
+    z      = 0
+    pitch  = -90
+    roll   = 90
+    length = 0.9819
+
+handling cyberfall:red_cord_katana_handling
+    kind           = "swing"
+    damage_type    = base:blade
+    reach          = 2.03
+    seconds        = 0.4923
+    raise_seconds  = 0.278
+    heard          = 10
+    force          = 0.8
+    hold_ahead     = 0.42
+    hold_tip       = 34
+    block_share    = 0.47
+    shake          = 0.356
+    arc            = 108.9152
+    hit_from       = 0.0985
+    hit_until      = 0.256
+    hard_seconds   = 0.8369
+    sound          = sound:blade_air
+    sound_drawn    = sound:blade_drawn
+
+record cyberfall:red_cord_katana prototype
+    name      = "Red Cord Katana"
+    mesh      = "red_cord_katana"
+    surface   = base:metal
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+    item
+        value  = 135
+        weight = 0.56
+
+    weapon
+        handling   = cyberfall:red_cord_katana_handling
+        grip       = cyberfall:red_cord_katana_grip
+        damage     = 34.0558

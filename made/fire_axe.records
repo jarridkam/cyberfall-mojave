@@ -1,0 +1,48 @@
+# Made by the workbench from fire_axe. Changes here are lost: write a patch in a file of your own.
+
+grip cyberfall:fire_axe_grip
+    x      = 0
+    y      = 0.015
+    z      = 0
+    pitch  = -90
+    roll   = 90
+    length = 0.3153
+
+handling cyberfall:fire_axe_handling
+    kind           = "swing"
+    damage_type    = base:blade
+    reach          = 1.37
+    seconds        = 0.8752
+    raise_seconds  = 0.2925
+    heard          = 10
+    force          = 1.8
+    hold_ahead     = 0.42
+    hold_tip       = 34
+    block_share    = 0.25
+    shake          = 0.385
+    arc            = 68.9167
+    hit_from       = 0.175
+    hit_until      = 0.4551
+    hard_seconds   = 1.4878
+    sound          = sound:blade_air
+    sound_drawn    = sound:blade_drawn
+
+record cyberfall:fire_axe prototype
+    name      = "Fire Axe"
+    mesh      = "fire_axe"
+    surface   = base:metal
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+    item
+        value  = 80
+        weight = 0.85
+
+    weapon
+        handling   = cyberfall:fire_axe_handling
+        grip       = cyberfall:fire_axe_grip
+        damage     = 40

@@ -1,0 +1,48 @@
+# Made by the workbench from saint_sword. Changes here are lost: write a patch in a file of your own.
+
+grip cyberfall:saint_sword_grip
+    x      = 0
+    y      = 0.038
+    z      = 0
+    pitch  = -90
+    roll   = 90
+    length = 0.9414
+
+handling cyberfall:saint_sword_handling
+    kind           = "swing"
+    damage_type    = base:blade
+    reach          = 1.99
+    seconds        = 0.4917
+    raise_seconds  = 0.2815
+    heard          = 10
+    force          = 0.8
+    hold_ahead     = 0.42
+    hold_tip       = 34
+    block_share    = 0.47
+    shake          = 0.363
+    arc            = 106.4864
+    hit_from       = 0.0983
+    hit_until      = 0.2557
+    hard_seconds   = 0.8359
+    sound          = sound:blade_air
+    sound_drawn    = sound:blade_drawn
+
+record cyberfall:saint_sword prototype
+    name      = "Saint Sword"
+    mesh      = "saint_sword"
+    surface   = base:metal
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+    item
+        value  = 130
+        weight = 0.63
+
+    weapon
+        handling   = cyberfall:saint_sword_handling
+        grip       = cyberfall:saint_sword_grip
+        damage     = 33.8984

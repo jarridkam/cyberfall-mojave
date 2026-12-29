@@ -1,0 +1,66 @@
+# Made by the workbench from quiet_nine. Changes here are lost: write a patch in a file of your own.
+
+grip cyberfall:quiet_nine_grip
+    x      = -0.029
+    y      = 0.02
+    z      = -0.0596
+    roll   = 90
+    length = 0.2653
+    sight  = 0.0799
+
+handling cyberfall:quiet_nine_handling
+    kind           = "shot"
+    damage_type    = base:bullet
+    reach          = 64.6421
+    seconds        = 0.1901
+    raise_seconds  = 0.3045
+    heard          = 14
+    force          = 1.0724
+    hold_ahead     = 0.42
+    hold_tip       = 0
+    block_share    = 0.5
+    automatic      = false
+    jolt_back      = 0.0483
+    jolt_tip       = 7.5067
+    shake          = 0.5362
+    rise           = 1.3941
+    side           = 0.3753
+    pellets        = 1
+    magazine       = 8
+    reload_seconds = 1.2
+    spread         = 1.2221
+    aim_spread     = 0.1344
+    move_spread    = 1.0388
+    shot_spread    = 0.6111
+    aim_zoom       = 1.4
+    aim_seconds    = 0.1518
+    fade_from      = 21.3319
+    flash          = base:muzzle_flash
+    smoke          = base:muzzle_smoke
+    tracer         = base:tracer
+    sound          = cyberfall:quiet_shot
+    sound_empty    = sound:gun_empty
+    sound_reload   = sound:magazine_out
+    sound_loaded   = sound:magazine_in
+    sound_drawn    = sound:weapon_drawn
+
+record cyberfall:quiet_nine prototype
+    name      = "Quiet Nine"
+    mesh      = "quiet_nine"
+    surface   = base:metal
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+    item
+        value  = 275
+        weight = 1.09
+
+    weapon
+        handling   = cyberfall:quiet_nine_handling
+        grip       = cyberfall:quiet_nine_grip
+        damage     = 21.0928
+        ammunition = cyberfall:pistol_ammo

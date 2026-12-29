@@ -1,0 +1,97 @@
+# Made by the workbench from sunstroke. Changes here are lost: write a patch in a file of your own.
+
+grip cyberfall:sunstroke_grip
+    x      = -0.0288
+    y      = 0.02
+    z      = -0.0638
+    roll   = 90
+    length = 0.272
+    sight  = 0.1122
+
+emitter cyberfall:sunstroke_flash
+    look       = "spark"
+    count      = 6
+    life       = 0.07
+    velocity_y = 1.2
+    scatter    = 0.6
+    size_from  = 0.03
+    size_to    = 0.06
+    fade_in    = 0
+    stretch    = 0.02
+    glow       = 12
+    red        = 0.3597
+    green      = 1
+    blue       = 0.8056
+    wind       = 0
+    reach      = 200
+
+emitter cyberfall:sunstroke_beam
+    look       = "spark"
+    count      = 1
+    life       = 0.4
+    life_spread = 0
+    size_from  = 0.022
+    size_to    = 0.022
+    stretch    = 0.009
+    glow       = 26
+    red        = 0.3597
+    green      = 1
+    blue       = 0.8056
+    wind       = 0
+    reach      = 200
+
+handling cyberfall:sunstroke_handling
+    kind           = "shot"
+    damage_type    = base:bullet
+    reach          = 95
+    seconds        = 0.3518
+    raise_seconds  = 0.3385
+    heard          = 40
+    force          = 1.3229
+    hold_ahead     = 0.42
+    hold_tip       = 0
+    block_share    = 0.5
+    automatic      = false
+    jolt_back      = 0.0089
+    jolt_tip       = 1.378
+    shake          = 0.0984
+    rise           = 0.2559
+    side           = 0.0689
+    pellets        = 1
+    magazine       = 14
+    reload_seconds = 1.5
+    spread         = 1.39
+    aim_spread     = 0.1529
+    move_spread    = 1.1815
+    shot_spread    = 0.695
+    aim_zoom       = 1.95
+    aim_seconds    = 0.1654
+    fade_from      = 31.35
+    flash          = cyberfall:sunstroke_flash
+    tracer         = cyberfall:sunstroke_beam
+    sound          = cyberfall:cell_shot
+    sound_empty    = sound:gun_empty
+    sound_reload   = sound:magazine_out
+    sound_loaded   = sound:magazine_in
+    sound_drawn    = sound:weapon_drawn
+
+record cyberfall:sunstroke prototype
+    name      = "Sunstroke"
+    mesh      = "sunstroke"
+    surface   = base:metal
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+    item
+        value  = 310
+        weight = 1.77
+
+    weapon
+        handling   = cyberfall:sunstroke_handling
+        grip       = cyberfall:sunstroke_grip
+        damage     = 35.7
+        ammunition = cyberfall:cell_ammo

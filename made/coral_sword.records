@@ -1,0 +1,48 @@
+# Made by the workbench from coral_sword. Changes here are lost: write a patch in a file of your own.
+
+grip cyberfall:coral_sword_grip
+    x      = 0
+    y      = 0.0169
+    z      = 0
+    pitch  = -90
+    roll   = 90
+    length = 0.9774
+
+handling cyberfall:coral_sword_handling
+    kind           = "swing"
+    damage_type    = base:blade
+    reach          = 2.03
+    seconds        = 0.4917
+    raise_seconds  = 0.3015
+    heard          = 10
+    force          = 0.8
+    hold_ahead     = 0.42
+    hold_tip       = 34
+    block_share    = 0.55
+    shake          = 0.403
+    arc            = 108.6464
+    hit_from       = 0.0983
+    hit_until      = 0.2557
+    hard_seconds   = 0.8359
+    sound          = sound:blade_air
+    sound_drawn    = sound:blade_drawn
+
+record cyberfall:coral_sword prototype
+    name      = "Coral Sword"
+    mesh      = "coral_sword"
+    surface   = base:metal
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+    item
+        value  = 260
+        weight = 1.03
+
+    weapon
+        handling   = cyberfall:coral_sword_handling
+        grip       = cyberfall:coral_sword_grip
+        damage     = 49.316

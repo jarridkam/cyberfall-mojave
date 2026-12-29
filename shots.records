@@ -1,0 +1,72 @@
+patch cyberfall:slab_pistol_handling
+    shell = base:casing
+
+patch cyberfall:my_sidearm_handling
+    shell = base:casing
+
+patch cyberfall:turquoise_nine_handling
+    shell = base:casing
+
+patch cyberfall:quiet_nine_handling
+    shell = base:casing
+    light = cyberfall:quiet_light
+
+patch cyberfall:coral_smg_handling
+    shell = base:casing
+
+patch cyberfall:jackrabbit_smg_handling
+    shell = base:casing
+
+patch cyberfall:border_carbine_handling
+    shell = base:casing
+
+patch cyberfall:salt_flat_rifle_handling
+    shell = base:casing
+
+patch cyberfall:gila_shotgun_handling
+    shell = base:casing
+
+patch cyberfall:dust_devil_handling
+    light = cyberfall:amber_beam_light
+
+patch cyberfall:static_rifle_handling
+    light = cyberfall:red_beam_light
+
+patch cyberfall:sunstroke_handling
+    light = cyberfall:green_beam_light
+
+lamp cyberfall:quiet_light
+    red     = 1
+    green   = 0.62
+    blue    = 0.28
+    candela = 25
+    reach   = 5
+    flame   = false
+    flicker = 0
+
+lamp cyberfall:amber_beam_light
+    red     = 1
+    green   = 0.45
+    blue    = 0.06
+    candela = 200
+    reach   = 12
+    flame   = false
+    flicker = 0
+
+lamp cyberfall:red_beam_light
+    red     = 1
+    green   = 0.05
+    blue    = 0.03
+    candela = 200
+    reach   = 12
+    flame   = false
+    flicker = 0
+
+lamp cyberfall:green_beam_light
+    red     = 0.36
+    green   = 1
+    blue    = 0.81
+    candela = 200
+    reach   = 12
+    flame   = false
+    flicker = 0

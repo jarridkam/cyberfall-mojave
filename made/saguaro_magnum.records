@@ -1,0 +1,66 @@
+# Made by the workbench from saguaro_magnum. Changes here are lost: write a patch in a file of your own.
+
+grip cyberfall:saguaro_magnum_grip
+    x      = -0.0252
+    y      = 0.0214
+    z      = -0.033
+    roll   = 90
+    length = 0.2359
+    sight  = 0.0852
+
+handling cyberfall:saguaro_magnum_handling
+    kind           = "shot"
+    damage_type    = base:bullet
+    reach          = 135
+    seconds        = 0.4167
+    raise_seconds  = 0.306
+    heard          = 60
+    force          = 1.3229
+    hold_ahead     = 0.42
+    hold_tip       = 0
+    block_share    = 0.5
+    automatic      = false
+    jolt_back      = 0.0595
+    jolt_tip       = 9.2601
+    shake          = 0.6614
+    rise           = 1.7197
+    side           = 0.463
+    pellets        = 1
+    magazine       = 15
+    reload_seconds = 1.25
+    spread         = 1.55
+    aim_spread     = 0.1705
+    move_spread    = 1.3175
+    shot_spread    = 0.775
+    aim_zoom       = 1.15
+    aim_seconds    = 0.1524
+    fade_from      = 44.55
+    flash          = base:muzzle_flash
+    smoke          = base:muzzle_smoke
+    tracer         = base:tracer
+    sound          = cyberfall:pistol_shot
+    sound_empty    = sound:gun_empty
+    sound_reload   = sound:magazine_out
+    sound_loaded   = sound:magazine_in
+    sound_drawn    = sound:weapon_drawn
+
+record cyberfall:saguaro_magnum prototype
+    name      = "Saguaro Magnum"
+    mesh      = "saguaro_magnum"
+    surface   = base:metal
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+    item
+        value  = 155
+        weight = 1.12
+
+    weapon
+        handling   = cyberfall:saguaro_magnum_handling
+        grip       = cyberfall:saguaro_magnum_grip
+        damage     = 42.5
+        ammunition = cyberfall:pistol_ammo

@@ -1,0 +1,239 @@
+attribute cyberfall:strength "Strength"
+    about = "How hard you hit and how much you can take."
+    order = 1
+
+    influence melee
+        skill = cyberfall:melee
+        each  = 0.2
+
+    influence unarmed
+        skill = cyberfall:unarmed
+        each  = 0.2
+
+    influence own_health
+        gives = bonus:health
+        each  = 0.2
+
+attribute cyberfall:intelligence "Intelligence"
+    about = "You learn faster, and it helps with computers, machines and medicine."
+    order = 2
+
+    influence hacking
+        skill = cyberfall:hacking
+        each  = 0.2
+
+    influence medical
+        skill = cyberfall:medical
+        each  = 0.2
+
+    influence repair
+        skill = cyberfall:repair
+        each  = 0.2
+
+    influence own_learning
+        gives = bonus:learning
+        each  = 0.01
+
+attribute cyberfall:willpower "Willpower"
+    about = "Holding your nerve while others lose theirs."
+    order = 3
+
+    influence stealth
+        skill = cyberfall:stealth
+        each  = 0.1
+
+    influence medical
+        skill = cyberfall:medical
+        each  = 0.1
+
+attribute cyberfall:agility "Agility"
+    about = "Steady hands and quiet feet."
+    order = 4
+
+    influence guns
+        skill = cyberfall:guns
+        each  = 0.2
+
+    influence energy_guns
+        skill = cyberfall:energy_guns
+        each  = 0.2
+
+    influence security
+        skill = cyberfall:security
+        each  = 0.2
+
+    influence stealth
+        skill = cyberfall:stealth
+        each  = 0.2
+
+attribute cyberfall:endurance "Endurance"
+    about = "How much punishment you can take, and for how long you run."
+    order = 5
+
+    influence athletics
+        skill = cyberfall:athletics
+        each  = 0.2
+
+    influence own_health
+        gives = bonus:health
+        each  = 0.6
+
+attribute cyberfall:personality "Personality"
+    about = "People like you, tell you more and ask for less."
+    order = 6
+
+    influence streetwise
+        skill = cyberfall:streetwise
+        each  = 0.2
+
+    influence barter
+        skill = cyberfall:barter
+        each  = 0.2
+
+attribute cyberfall:speed "Speed"
+    about = "How fast you move."
+    order = 7
+
+    influence athletics
+        skill = cyberfall:athletics
+        each  = 0.1
+
+    influence own_speed
+        gives = bonus:speed
+        each  = 0.0035
+
+attribute cyberfall:luck "Luck"
+    about = "A little of everything."
+    order = 8
+
+    influence guns
+        skill = cyberfall:guns
+        each  = 0.05
+
+    influence energy_guns
+        skill = cyberfall:energy_guns
+        each  = 0.05
+
+    influence security
+        skill = cyberfall:security
+        each  = 0.05
+
+    influence melee
+        skill = cyberfall:melee
+        each  = 0.05
+
+    influence unarmed
+        skill = cyberfall:unarmed
+        each  = 0.05
+
+    influence stealth
+        skill = cyberfall:stealth
+        each  = 0.05
+
+    influence streetwise
+        skill = cyberfall:streetwise
+        each  = 0.05
+
+    influence hacking
+        skill = cyberfall:hacking
+        each  = 0.05
+
+    influence medical
+        skill = cyberfall:medical
+        each  = 0.05
+
+    influence repair
+        skill = cyberfall:repair
+        each  = 0.05
+
+    influence athletics
+        skill = cyberfall:athletics
+        each  = 0.05
+
+    influence barter
+        skill = cyberfall:barter
+        each  = 0.05
+
+skill cyberfall:guns "Guns"
+    about   = "Damage with pistols and everything else that fires bullets. Practised by hitting people."
+    order   = 1
+    initial = 25
+
+skill cyberfall:energy_guns "Energy Guns"
+    about   = "Damage with lasers and other energy weapons. Practised by hitting people."
+    order   = 2
+    initial = 0
+
+skill cyberfall:melee "Melee"
+    about   = "Damage with blades, clubs and anything else you swing. Practised by hitting people."
+    order   = 3
+    initial = 0
+
+skill cyberfall:unarmed "Unarmed"
+    about   = "Damage with your fists. Practised by hitting people."
+    order   = 4
+    initial = 0
+
+skill cyberfall:stealth "Stealth"
+    about   = "How close you can crouch past people before they notice. Practised by not being noticed."
+    order   = 5
+    initial = 15
+
+skill cyberfall:streetwise "Streetwise"
+    about   = "Knowing how the city works. Used when you talk to people."
+    order   = 7
+    initial = 20
+
+skill cyberfall:security "Security"
+    about   = "Opening locks and safes without their key. Practised by doing it."
+    order   = 6
+    initial = 15
+
+skill cyberfall:hacking "Hacking"
+    about   = "Getting into computers without their password. Practised by doing it."
+    order   = 8
+    initial = 15
+
+skill cyberfall:medical "Medical"
+    about   = "How much medicine heals. Practised by healing."
+    order   = 9
+    initial = 0
+
+skill cyberfall:repair "Repair"
+    about   = "Fixing weapons and machines. Practised by doing it."
+    order   = 10
+    initial = 15
+
+skill cyberfall:athletics "Athletics"
+    about   = "How fast you run. Practised by running."
+    order   = 11
+    initial = 20
+
+skill cyberfall:barter "Barter"
+    about   = "Better prices when you buy and sell. Practised by trading."
+    order   = 12
+    initial = 0
+
+patch base:speech
+    hidden = true
+
+patch base:lockpicking
+    hidden = true
+
+patch base:skills
+    sneaking   = cyberfall:stealth
+    running    = cyberfall:athletics
+    bargaining = cyberfall:barter
+    healing    = cyberfall:medical
+    shooting   = cyberfall:guns
+    striking   = cyberfall:melee
+
+patch base:fist_handling
+    skill = cyberfall:unarmed
+
+patch base:player
+    health
+        most = 84
+
+    lockpicking
+        skill = cyberfall:security

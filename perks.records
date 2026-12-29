@@ -1,0 +1,159 @@
+perk cyberfall:night_shift "Night Shift"
+    about = "Between eight in the evening and six in the morning your Stealth is 20 higher and hits hurt you less."
+    order = 1
+
+    influence dark
+        skill = cyberfall:stealth
+        each  = 20
+        when  = hour 20 to 6
+
+    influence skin
+        gives = bonus:toughness
+        each  = 2
+        when  = hour 20 to 6
+
+perk cyberfall:paid_attention "Paid Attention"
+    about = "You learn a quarter faster from everything you do, and every level gives two more points."
+    order = 2
+    needs = attribute cyberfall:intelligence >= 60
+
+    influence lessons
+        gives = bonus:learning
+        each  = 0.25
+
+    influence points
+        gives = bonus:level_points
+        each  = 2
+
+perk cyberfall:cheap_shot "Cheap Shot"
+    about = "Twice the damage against anybody who does not know yet that there is a fight."
+    order = 3
+    needs = skill cyberfall:stealth >= 30
+
+    influence blow
+        gives = bonus:ambush
+        each  = 1
+
+perk cyberfall:last_call "Last Call"
+    about = "Below a third of your health you hit half again as hard and move a fifth faster."
+    order = 4
+    needs = level >= 4
+
+    influence anger
+        gives = bonus:damage
+        each  = 0.5
+        when  = health < 33
+
+    influence legs
+        gives = bonus:speed
+        each  = 0.2
+        when  = health < 33
+
+perk cyberfall:prize_fighter "Prize Fighter"
+    about = "Your bare fists do as much as most weapons: 80 percent more damage without anything in your hands."
+    order = 5
+    needs = skill cyberfall:unarmed >= 30
+
+    influence fists
+        gives = bonus:damage
+        each  = 0.8
+        when  = using cyberfall:unarmed
+
+perk cyberfall:roofer "Roofer"
+    about = "You know how to land. No fall hurts you."
+    order = 6
+    needs = skill cyberfall:athletics >= 40
+
+    influence knees
+        gives = bonus:soft_landing
+        each  = 1
+
+perk cyberfall:storm_walker "Storm Walker"
+    about = "In the rain nobody looks up: crouching, you are seen from half as far, and your weapons are heard half as far."
+    order = 7
+    needs = skill cyberfall:stealth >= 35
+
+    influence steps
+        gives = bonus:quiet_steps
+        each  = 0.5
+        when  = rain > 0
+
+    influence shots
+        gives = bonus:quiet_weapons
+        each  = 0.5
+        when  = rain > 0
+
+perk cyberfall:third_guess "Third Guess"
+    about = "Three more tries at every password."
+    order = 8
+    needs = skill cyberfall:hacking >= 30
+
+    influence tries
+        gives = bonus:password_tries
+        each  = 3
+
+perk cyberfall:feather_touch "Feather Touch"
+    about = "A lockpick lasts three times as long under strain."
+    order = 9
+    needs = skill cyberfall:security >= 30
+
+    influence picks
+        gives = bonus:steady_picks
+        each  = 2
+
+perk cyberfall:night_nurse "Night Nurse"
+    about = "Everything you take to get better heals half as much again."
+    order = 10
+    needs = skill cyberfall:medical >= 30
+
+    influence medicine
+        gives = bonus:healing
+        each  = 0.5
+
+perk cyberfall:gunsmith "Gunsmith"
+    about = "Weapons no longer wear in your hands, and one repair mends twice as much."
+    order = 11
+    needs = skill cyberfall:repair >= 50
+
+    influence care
+        gives = bonus:weapon_care
+        each  = 1
+
+    influence mending
+        gives = bonus:mending
+        each  = 1
+
+perk cyberfall:known_face "Known Face"
+    about = "Once a day an officer who stops you tears up what you owe, as long as it is no more than 200."
+    order = 12
+    needs = skill cyberfall:streetwise >= 40
+
+perk cyberfall:honest_eyes "Honest Eyes"
+    about = "People let you pass with four times as much before they get angry about a theft, and fines are a third smaller."
+    order = 13
+    needs = skill cyberfall:streetwise >= 30 and attribute cyberfall:personality >= 55
+
+    influence excuses
+        gives = bonus:excuses
+        each  = 75
+
+    influence fines
+        gives = bonus:fines
+        each  = 0.33
+
+perk cyberfall:regular "Regular"
+    about = "Everybody who trades gives you a tenth better prices, a fifth after dark."
+    order = 14
+    needs = skill cyberfall:barter >= 30
+
+    influence prices
+        gives = bonus:bargaining
+        each  = 0.1
+
+    influence late
+        gives = bonus:bargaining
+        each  = 0.1
+        when  = hour 20 to 6
+
+fact cyberfall:let_off_day
+    initial = -1

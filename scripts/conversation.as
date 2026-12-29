@@ -13,12 +13,14 @@ float  typed       = 0;
 float  since       = 0;
 uint   top_thing   = 0;
 int    clicked     = -1;
+int    opened      = -1;
 int    turns       = 0;
 bool   was_active  = false;
 bool   lists       = false;
 bool   looks_back  = false;
 string last_line   = "";
 string last_check  = "";
+string remembered  = "\n";
 
 float u       = 0;
 float left    = 0;
@@ -51,15 +53,76 @@ bool IsSaid()
     return rules.letters <= 0 || typed >= float(Dialogue::line.length);
 }
 
-void FinishPick(bool picked, string check)
+string Recalled(string question)
+{
+    int found = remembered.Find("\n" + question + "\t");
+    return found < 0 ? "" : remembered.Part(found + question.length + 2, remembered.Find("\n", found + 1) - found - int(question.length) - 2);
+}
+
+void Remember(string question, string answer)
+{
+    int found = remembered.Find("\n" + question + "\t");
+    remembered = "\n" + question + "\t" + answer + (found < 0 ? remembered : remembered.Part(0, found) + remembered.Part(remembered.Find("\n", found + 1)));
+}
+
+uint InBox(uint index)
+{
+    string question = Dialogue::Option(index);
+    string group    = Recalled(question);
+    string name     = Recalled(question + " " + group);
+    int    first    = -1;
+    for (uint thing = 0; thing < Dialogue::AskCount(index); thing++)
+    {
+        if (Dialogue::AskGroup(index, thing) == group)
+        {
+            if (Dialogue::AskName(index, thing) == name)
+            {
+                return thing;
+            }
+            first = first < 0 ? int(thing) : first;
+        }
+    }
+    return first < 0 ? 0 : uint(first);
+}
+
+void PutInBox(uint thing)
+{
+    string group = Dialogue::AskGroup(highlighted, thing);
+    Remember(Dialogue::Option(highlighted), group);
+    Remember(Dialogue::Option(highlighted) + " " + group, Dialogue::AskName(highlighted, thing));
+    lists = false;
+    Sound::Play("sound:tick");
+}
+
+void OpenList(uint index)
+{
+    highlighted = index;
+    chosen      = InBox(index);
+    lists       = true;
+    Input::RestPointer();
+    Sound::Play("sound:tick");
+}
+
+uint OptionCalled(string words)
+{
+    for (uint index = 0; index < Dialogue::option_count; index++)
+    {
+        if (Dialogue::Option(index) == words)
+        {
+            return index;
+        }
+    }
+    return 0;
+}
+
+void FinishPick(bool picked, string said, string check)
 {
     if (!picked)
     {
         return;
     }
     Sound::Play("sound:confirm");
-    highlighted = 0;
-    chosen      = 0;
+    highlighted = OptionCalled(said);
     lists       = false;
     last_check  = check;
     if (Dialogue::marked.exists)
@@ -75,18 +138,11 @@ void Choose(uint index)
         highlighted = index;
         Sound::Play("sound:tick");
     }
-    else if (Dialogue::AskCount(index) != 0)
-    {
-        chosen      = index == highlighted ? chosen : 0;
-        highlighted = index;
-        lists       = true;
-        Input::RestPointer();
-        Sound::Play("sound:tick");
-    }
     else
     {
+        string said  = Dialogue::Option(index);
         string check = Dialogue::Check(index);
-        FinishPick(Dialogue::Pick(index), check);
+        FinishPick(Dialogue::AskCount(index) != 0 ? Dialogue::Pick(index, InBox(index)) : Dialogue::Pick(index), said, check);
     }
 }
 
@@ -127,7 +183,9 @@ void TurnSubject(bool onward)
     {
         return;
     }
-    chosen = onward ? GroupEnd(chosen) % count : GroupStart((GroupStart(chosen) + count - 1) % count);
+    uint now = lists ? chosen : InBox(highlighted);
+    Remember(Dialogue::Option(highlighted), Dialogue::AskGroup(highlighted, onward ? GroupEnd(now) % count : (GroupStart(now) + count - 1) % count));
+    chosen = InBox(highlighted);
     Sound::Play("sound:tick");
 }
 
@@ -145,14 +203,13 @@ void MoveMark(bool down)
         return;
     }
     highlighted = Moved(highlighted, Dialogue::option_count, down);
-    chosen      = 0;
 }
 
 void Select()
 {
     if (lists)
     {
-        FinishPick(Dialogue::Pick(highlighted, chosen), "");
+        PutInBox(chosen);
     }
     else if (!IsSaid())
     {
@@ -214,7 +271,14 @@ void OnActionPressed(Content::Action action)
     {
         if (action == "base:quickslot" + number && number <= Dialogue::option_count)
         {
-            Choose(number - 1);
+            if (Dialogue::AskCount(number - 1) != 0 && !Dialogue::IsLocked(number - 1))
+            {
+                OpenList(number - 1);
+            }
+            else
+            {
+                Choose(number - 1);
+            }
         }
     }
 }
@@ -318,8 +382,10 @@ float OptionHeight(uint index, float width)
 
 void DrawBox(uint index, float x, float y, float width, float height, bool live)
 {
-    uint   thing = live ? chosen : 0;
+    uint   thing = InBox(index);
     string group = Dialogue::AskGroup(index, thing).upper;
+    bool   open  = live && lists;
+    bool   aimed = !lists && !Message::is_open && Input::IsOver(x, y, width, height);
     Ui::font = "cyberfall:font_small";
     float tab    = Ui::TextWidth(group) + u * 14;
     float middle = y + height * 0.5;
@@ -328,12 +394,16 @@ void DrawBox(uint index, float x, float y, float width, float height, bool live)
     {
         turns = Input::pointer_x < x + u * 1.5 + tab * 0.5 ? -1 : 1;
     }
-    Ui::Cut(x, y, width, height, u * 2, live && lists ? 0x081a0af2 : 0x050f08e6);
+    else if (Input::IsClicked(x, y, width, height))
+    {
+        opened = int(index);
+    }
+    Ui::Cut(x, y, width, height, u * 2, aimed ? 0x0d3314e6 : open ? 0x081a0af2 : 0x050f08e6);
     if (live)
     {
         Ui::Outline(x - 1.5, y - 1.5, width + 3, height + 3, u * 2, 4, Ui::Faded(cactus, 0.18));
     }
-    Ui::Outline(x, y, width, height, u * 2, 1.2, live ? cactus : Ui::Faded(pink_text, 0.55));
+    Ui::Outline(x, y, width, height, u * 2, aimed ? 2 : 1.2, live ? cactus : Ui::Faded(pink_text, 0.55));
     Ui::Rectangle(x + u * 1.5, y + u * 1.5, tab, height - u * 3, live ? 0x33144dd9 : 0x33144d8c);
     Ui::Line(x + u * 5.5, middle - height * 0.14, x + u * 3.5, middle, 1.5, arrow);
     Ui::Line(x + u * 3.5, middle, x + u * 5.5, middle + height * 0.14, 1.5, arrow);
@@ -548,8 +618,9 @@ void DrawTone(float x, float y, float width, float height, string words, uint co
 
 string Keys()
 {
-    return Ui::Key("base:menu_up") + Ui::Key("base:menu_down") + " " + Ui::Key("base:menu_select") + " 1-9   "
-         + (Dialogue::AskCount(highlighted) != 0 ? Ui::Key("base:menu_left") + Ui::Key("base:menu_right") + " SUBJECT   " : "")
+    bool asks = Dialogue::AskCount(highlighted) != 0 && !Dialogue::IsLocked(highlighted);
+    return Ui::Key("base:menu_up") + Ui::Key("base:menu_down") + " " + Ui::Key("base:menu_select") + (!asks ? " 1-9   " : lists ? " TAKE   " : " ASK   " + Ui::Key("base:quickslot" + (highlighted + 1)) + " LIST   ")
+         + (asks ? Ui::Key("base:menu_left") + Ui::Key("base:menu_right") + " SUBJECT   " : "")
          + Ui::Key("base:talk_tone") + " TONE   " + Ui::Key("base:talk_history") + " LOG   " + Ui::Key("base:menu_back") + (lists || looks_back ? " BACK" : " LEAVE");
 }
 
@@ -593,13 +664,14 @@ void DrawList()
     if (Input::IsClicked(box_x - inner, y, box_w + inner * 2, height))
     {
         clicked = -1;
+        opened  = -1;
         turns   = 0;
         if (Input::pointer_y < y + inner + head)
         {
             turns = Input::pointer_x < box_x + box_w * 0.25 ? -1 : 1;
         }
     }
-    else if (Input::WasPressed("base:menu_click") && clicked < 0 && turns == 0 && TakesClicks())
+    else if (Input::WasPressed("base:menu_click") && clicked < 0 && turns == 0 && Input::pointer_y < bottom && TakesClicks())
     {
         lists = false;
     }
@@ -625,9 +697,9 @@ void DrawList()
         }
         Ui::Text(box_x + u * 5, row + (item - Ui::line_height) * 0.5, Fitted(Dialogue::AskName(highlighted, thing), box_w - u * 10), thing == chosen ? cactus : pink_pale);
     }
-    if (picks >= 0 && TakesClicks())
+    if (picks >= 0 && !Message::is_open)
     {
-        Select();
+        PutInBox(uint(picks));
     }
 }
 
@@ -648,13 +720,17 @@ void AnswerClick()
     }
     else if (TakesClicks() && turns != 0)
     {
-        chosen      = clicked < 0 || uint(clicked) == highlighted ? chosen : 0;
+        lists       = lists && (clicked < 0 || uint(clicked) == highlighted);
         highlighted = clicked < 0 ? highlighted : uint(clicked);
         TurnSubject(turns > 0);
     }
-    else if (TakesClicks() && clicked >= 0 && lists && uint(clicked) == highlighted)
+    else if (TakesClicks() && opened >= 0 && lists && uint(opened) == highlighted)
     {
         lists = false;
+    }
+    else if (TakesClicks() && opened >= 0)
+    {
+        OpenList(uint(opened));
     }
     else if (TakesClicks() && clicked >= 0)
     {
@@ -753,6 +829,7 @@ void OnUpdate(float seconds)
     LayOut();
     lit     = 0;
     clicked = -1;
+    opened  = -1;
     turns   = 0;
     if (Dialogue::is_active && looks_back)
     {

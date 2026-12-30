@@ -1,0 +1,563 @@
+part interior
+    style    : text   = "faceted"
+    heading "Surfaces"
+    panel    : finish
+    second   : finish
+    trim     : finish
+    accent   : finish
+    gloss    : finish
+    heading "Lines and Light"
+    inlay    : finish
+    line     : finish
+    light    : finish
+    cool     : finish
+    glow     : finish
+    heading "Lamps"
+    lamp     : prototype
+    corner   : prototype
+    heading "Measures"
+    every    : number = 2.4 m
+    slant    : number = 0.5 m
+
+finish cyberfall:inside_ink
+    red       = 0.022
+    green     = 0.026
+    blue      = 0.034
+    roughness = 0.7
+    surface   = base:metal
+    paint     = true
+
+finish cyberfall:inside_graphite
+    red       = 0.07
+    green     = 0.075
+    blue      = 0.085
+    roughness = 0.42
+    metalness = 0.3
+    surface   = base:metal
+    paint     = true
+
+finish cyberfall:inside_petrol
+    red       = 0.035
+    green     = 0.17
+    blue      = 0.2
+    roughness = 0.4
+    surface   = base:metal
+    paint     = true
+
+finish cyberfall:inside_bone
+    red       = 0.62
+    green     = 0.54
+    blue      = 0.41
+    roughness = 0.45
+    surface   = base:metal
+    paint     = true
+
+finish cyberfall:inside_ember
+    red       = 0.5
+    green     = 0.13
+    blue      = 0.035
+    roughness = 0.42
+    surface   = base:metal
+    paint     = true
+
+finish cyberfall:inside_brass
+    red       = 0.78
+    green     = 0.5
+    blue      = 0.2
+    roughness = 0.34
+    metalness = 0.5
+    surface   = base:metal
+    paint     = true
+
+finish cyberfall:inside_clay
+    red       = 0.42
+    green     = 0.15
+    blue      = 0.075
+    roughness = 0.75
+    surface   = base:stone
+    paint     = true
+
+finish cyberfall:inside_turquoise
+    red       = 0.04
+    green     = 0.42
+    blue      = 0.38
+    roughness = 0.4
+    surface   = base:metal
+    paint     = true
+
+finish cyberfall:inside_gloss_floor
+    red       = 0.03
+    green     = 0.034
+    blue      = 0.042
+    roughness = 0.16
+    surface   = base:stone
+    paint     = true
+
+finish cyberfall:inside_dark_floor
+    red       = 0.1
+    green     = 0.1
+    blue      = 0.11
+    roughness = 0.4
+    surface   = base:stone
+    paint     = true
+
+finish cyberfall:inside_warm_light
+    red       = 1
+    green     = 0.7
+    blue      = 0.4
+    glow      = 240
+    paint     = true
+
+finish cyberfall:inside_white_light
+    red       = 1
+    green     = 0.9
+    blue      = 0.76
+    glow      = 420
+    paint     = true
+
+finish cyberfall:inside_cyan_light
+    red       = 0.2
+    green     = 0.9
+    blue      = 1
+    glow      = 240
+    paint     = true
+
+finish cyberfall:inside_pink_light
+    red       = 1
+    green     = 0.16
+    blue      = 0.5
+    glow      = 240
+    paint     = true
+
+prototype cyberfall:ceiling_glow
+    copy_of   = base:ceiling_light
+    name      = "Ceiling Glow"
+    mesh      = "light_seed"
+
+    lamp tube
+        offset_y      = -0.3
+        red           = 1
+        green         = 0.84
+        blue          = 0.62
+        candela       = 110
+        reach         = 9
+        source_radius = 0.3
+
+prototype cyberfall:edge_glow
+    copy_of   = base:ceiling_light
+    name      = "Edge Glow"
+    mesh      = "light_seed"
+
+    lamp tube
+        offset_y      = -0.1
+        red           = 0.25
+        green         = 0.9
+        blue          = 1
+        candela       = 13
+        reach         = 5
+        source_radius = 0.2
+
+finish cyberfall:inside_steel
+    red       = 0.24
+    green     = 0.25
+    blue      = 0.27
+    roughness = 0.36
+    metalness = 0.5
+    surface   = base:metal
+    paint     = true
+
+finish cyberfall:inside_violet
+    red       = 0.1
+    green     = 0.06
+    blue      = 0.2
+    roughness = 0.35
+    surface   = base:metal
+    paint     = true
+
+finish cyberfall:inside_umber
+    red       = 0.1
+    green     = 0.055
+    blue      = 0.035
+    roughness = 0.5
+    surface   = base:metal
+    paint     = true
+
+finish cyberfall:inside_sand
+    red       = 0.6
+    green     = 0.4
+    blue      = 0.24
+    roughness = 0.6
+    surface   = base:stone
+    paint     = true
+
+finish cyberfall:inside_warm_floor
+    red       = 0.34
+    green     = 0.22
+    blue      = 0.14
+    roughness = 0.42
+    surface   = base:stone
+    paint     = true
+
+finish cyberfall:inside_rust_floor
+    red       = 0.2
+    green     = 0.075
+    blue      = 0.04
+    roughness = 0.2
+    surface   = base:stone
+    paint     = true
+
+finish cyberfall:inside_amber_light
+    red       = 1
+    green     = 0.5
+    blue      = 0.12
+    glow      = 260
+    paint     = true
+
+finish cyberfall:inside_cool_light
+    red       = 0.62
+    green     = 0.84
+    blue      = 1
+    glow      = 380
+    paint     = true
+
+prototype cyberfall:amber_glow
+    copy_of   = base:ceiling_light
+    name      = "Amber Glow"
+    mesh      = "light_seed"
+
+    lamp tube
+        offset_y      = -0.3
+        red           = 1
+        green         = 0.62
+        blue          = 0.28
+        candela       = 100
+        reach         = 9
+        source_radius = 0.3
+
+prototype cyberfall:amber_seed
+    copy_of   = base:ceiling_light
+    name      = "Amber Edge Glow"
+    mesh      = "light_seed"
+
+    lamp tube
+        offset_y      = -0.1
+        red           = 1
+        green         = 0.5
+        blue          = 0.15
+        candela       = 13
+        reach         = 5
+        source_radius = 0.3
+
+prototype cyberfall:night_glow
+    copy_of   = base:ceiling_light
+    name      = "Night Glow"
+    mesh      = "light_seed"
+
+    lamp tube
+        offset_y      = -0.3
+        red           = 0.62
+        green         = 0.66
+        blue          = 1
+        candela       = 70
+        reach         = 9
+        source_radius = 0.3
+
+finish cyberfall:inside_plum
+    red       = 0.17
+    green     = 0.035
+    blue      = 0.085
+    roughness = 0.36
+    surface   = base:metal
+    paint     = true
+
+finish cyberfall:inside_leather
+    red       = 0.24
+    green     = 0.11
+    blue      = 0.055
+    roughness = 0.5
+    surface   = base:metal
+    paint     = true
+
+finish cyberfall:inside_night_blue
+    red       = 0.03
+    green     = 0.07
+    blue      = 0.17
+    roughness = 0.36
+    surface   = base:metal
+    paint     = true
+
+room_look cyberfall:faceted_petrol
+    name    = "Faceted, Petrol"
+    group   = "Faceted"
+    about   = "Cut plates between slanted ribs, a line of light at the crown"
+    floor   = cyberfall:inside_dark_floor
+    walls   = cyberfall:inside_ink
+    ceiling = cyberfall:inside_ink
+
+    interior
+        style  = "faceted"
+        panel  = cyberfall:inside_petrol
+        second = cyberfall:inside_bone
+        trim   = cyberfall:inside_graphite
+        accent = cyberfall:inside_ember
+        gloss  = cyberfall:inside_gloss_floor
+        inlay  = cyberfall:inside_brass
+        line   = cyberfall:inside_turquoise
+        light  = cyberfall:inside_warm_light
+        cool   = cyberfall:inside_cyan_light
+        glow   = cyberfall:inside_white_light
+        lamp   = cyberfall:ceiling_glow
+        corner = cyberfall:edge_glow
+
+room_look cyberfall:ribbed_amber
+    name    = "Ribbed, Amber"
+    group   = "Ribbed"
+    about   = "Close ribs under a slanted vault, like the inside of a hull"
+    floor   = cyberfall:inside_dark_floor
+    walls   = cyberfall:inside_ink
+    ceiling = cyberfall:inside_ink
+
+    interior
+        style  = "ribbed"
+        panel  = cyberfall:inside_graphite
+        second = cyberfall:inside_steel
+        trim   = cyberfall:inside_ink
+        accent = cyberfall:inside_ember
+        gloss  = cyberfall:inside_gloss_floor
+        inlay  = cyberfall:inside_brass
+        line   = cyberfall:inside_ember
+        light  = cyberfall:inside_amber_light
+        cool   = cyberfall:inside_amber_light
+        glow   = cyberfall:inside_white_light
+        lamp   = cyberfall:amber_glow
+        corner = cyberfall:amber_seed
+
+room_look cyberfall:crystal_night
+    name    = "Crystal, Night"
+    group   = "Crystal"
+    about   = "Walls and ceiling of folded triangles with light in the seams"
+    floor   = cyberfall:inside_dark_floor
+    walls   = cyberfall:inside_ink
+    ceiling = cyberfall:inside_ink
+
+    interior
+        style  = "crystal"
+        panel  = cyberfall:inside_violet
+        second = cyberfall:inside_graphite
+        trim   = cyberfall:inside_ink
+        accent = cyberfall:inside_petrol
+        gloss  = cyberfall:inside_gloss_floor
+        inlay  = cyberfall:inside_pink_light
+        line   = cyberfall:inside_graphite
+        light  = cyberfall:inside_pink_light
+        cool   = cyberfall:inside_cyan_light
+        glow   = cyberfall:inside_cool_light
+        lamp   = cyberfall:night_glow
+        corner = cyberfall:edge_glow
+
+room_look cyberfall:hive_bone
+    name    = "Hive, Bone"
+    group   = "Hive"
+    about   = "A ceiling of hexagons, pointed panels over fine fins"
+    floor   = cyberfall:inside_dark_floor
+    walls   = cyberfall:inside_graphite
+    ceiling = cyberfall:inside_graphite
+
+    interior
+        style  = "hive"
+        panel  = cyberfall:inside_bone
+        second = cyberfall:inside_ember
+        trim   = cyberfall:inside_graphite
+        accent = cyberfall:inside_petrol
+        gloss  = cyberfall:inside_gloss_floor
+        inlay  = cyberfall:inside_ember
+        line   = cyberfall:inside_turquoise
+        light  = cyberfall:inside_warm_light
+        cool   = cyberfall:inside_cyan_light
+        glow   = cyberfall:inside_white_light
+        lamp   = cyberfall:ceiling_glow
+        corner = cyberfall:edge_glow
+
+room_look cyberfall:stripes_sunset
+    name    = "Stripes, Sunset"
+    group   = "Stripes"
+    about   = "Three bands of colour that climb over the doors and up a wall"
+    floor   = cyberfall:inside_warm_floor
+    walls   = cyberfall:inside_bone
+    ceiling = cyberfall:inside_bone
+
+    interior
+        style  = "stripes"
+        panel  = cyberfall:inside_bone
+        second = cyberfall:inside_sand
+        trim   = cyberfall:inside_umber
+        accent = cyberfall:inside_ember
+        gloss  = cyberfall:inside_rust_floor
+        inlay  = cyberfall:inside_brass
+        line   = cyberfall:inside_petrol
+        light  = cyberfall:inside_warm_light
+        cool   = cyberfall:inside_warm_light
+        glow   = cyberfall:inside_white_light
+        lamp   = cyberfall:ceiling_glow
+        corner = cyberfall:edge_glow
+
+room_look cyberfall:oasis_hall
+    name    = "Stepped, Clay"
+    group   = "Stepped"
+    about   = "Stepped forms in clay, bone and turquoise"
+    floor   = cyberfall:inside_warm_floor
+    walls   = cyberfall:inside_bone
+    ceiling = cyberfall:inside_bone
+
+    interior
+        style  = "stepped"
+        panel  = cyberfall:inside_bone
+        second = cyberfall:inside_sand
+        trim   = cyberfall:inside_umber
+        accent = cyberfall:inside_clay
+        gloss  = cyberfall:inside_rust_floor
+        inlay  = cyberfall:inside_turquoise
+        line   = cyberfall:inside_turquoise
+        light  = cyberfall:inside_warm_light
+        cool   = cyberfall:inside_cyan_light
+        glow   = cyberfall:inside_white_light
+        lamp   = cyberfall:ceiling_glow
+        corner = cyberfall:edge_glow
+
+room_look cyberfall:faceted_bone
+    name    = "Faceted, Bone"
+    group   = "Faceted"
+    about   = "Bright and clean, for offices and clinics"
+    floor   = cyberfall:inside_dark_floor
+    walls   = cyberfall:inside_graphite
+    ceiling = cyberfall:inside_graphite
+
+    interior
+        style  = "faceted"
+        panel  = cyberfall:inside_bone
+        second = cyberfall:inside_steel
+        trim   = cyberfall:inside_graphite
+        accent = cyberfall:inside_turquoise
+        gloss  = cyberfall:inside_gloss_floor
+        inlay  = cyberfall:inside_brass
+        line   = cyberfall:inside_ember
+        light  = cyberfall:inside_cyan_light
+        cool   = cyberfall:inside_cyan_light
+        glow   = cyberfall:inside_white_light
+        lamp   = cyberfall:ceiling_glow
+        corner = cyberfall:edge_glow
+
+room_look cyberfall:faceted_ember
+    name    = "Faceted, Ember"
+    group   = "Faceted"
+    about   = "Warm and dark, for bars and hotel rooms"
+    floor   = cyberfall:inside_dark_floor
+    walls   = cyberfall:inside_ink
+    ceiling = cyberfall:inside_ink
+
+    interior
+        style  = "faceted"
+        panel  = cyberfall:inside_ember
+        second = cyberfall:inside_leather
+        trim   = cyberfall:inside_umber
+        accent = cyberfall:inside_clay
+        gloss  = cyberfall:inside_rust_floor
+        inlay  = cyberfall:inside_brass
+        line   = cyberfall:inside_brass
+        light  = cyberfall:inside_amber_light
+        cool   = cyberfall:inside_amber_light
+        glow   = cyberfall:inside_white_light
+        lamp   = cyberfall:amber_glow
+        corner = cyberfall:amber_seed
+
+room_look cyberfall:ribbed_cyan
+    name    = "Ribbed, Cyan"
+    group   = "Ribbed"
+    about   = "Steel ribs and cold light, for laboratories and long passages"
+    floor   = cyberfall:inside_dark_floor
+    walls   = cyberfall:inside_graphite
+    ceiling = cyberfall:inside_graphite
+
+    interior
+        style  = "ribbed"
+        panel  = cyberfall:inside_steel
+        second = cyberfall:inside_bone
+        trim   = cyberfall:inside_graphite
+        accent = cyberfall:inside_ember
+        gloss  = cyberfall:inside_gloss_floor
+        inlay  = cyberfall:inside_steel
+        line   = cyberfall:inside_cyan_light
+        light  = cyberfall:inside_cyan_light
+        cool   = cyberfall:inside_cyan_light
+        glow   = cyberfall:inside_cool_light
+        lamp   = cyberfall:ceiling_glow
+        corner = cyberfall:edge_glow
+
+room_look cyberfall:crystal_dawn
+    name    = "Crystal, Dawn"
+    group   = "Crystal"
+    about   = "Folded triangles in plum and ember, for lounges"
+    floor   = cyberfall:inside_dark_floor
+    walls   = cyberfall:inside_ink
+    ceiling = cyberfall:inside_ink
+
+    interior
+        style  = "crystal"
+        panel  = cyberfall:inside_plum
+        second = cyberfall:inside_leather
+        trim   = cyberfall:inside_umber
+        accent = cyberfall:inside_ember
+        gloss  = cyberfall:inside_rust_floor
+        inlay  = cyberfall:inside_brass
+        line   = cyberfall:inside_umber
+        light  = cyberfall:inside_amber_light
+        cool   = cyberfall:inside_pink_light
+        glow   = cyberfall:inside_white_light
+        lamp   = cyberfall:amber_glow
+        corner = cyberfall:amber_seed
+
+room_look cyberfall:hive_night
+    name    = "Hive, Night"
+    group   = "Hive"
+    about   = "Dark hexagons with cold light, for control rooms"
+    floor   = cyberfall:inside_dark_floor
+    walls   = cyberfall:inside_ink
+    ceiling = cyberfall:inside_ink
+
+    interior
+        style  = "hive"
+        panel  = cyberfall:inside_night_blue
+        second = cyberfall:inside_steel
+        trim   = cyberfall:inside_graphite
+        accent = cyberfall:inside_ember
+        gloss  = cyberfall:inside_gloss_floor
+        inlay  = cyberfall:inside_turquoise
+        line   = cyberfall:inside_cyan_light
+        light  = cyberfall:inside_cyan_light
+        cool   = cyberfall:inside_cyan_light
+        glow   = cyberfall:inside_cool_light
+        lamp   = cyberfall:night_glow
+        corner = cyberfall:edge_glow
+
+room_look cyberfall:stripes_night
+    name    = "Stripes, Night"
+    group   = "Stripes"
+    about   = "Dark walls with bands of pink, violet and light"
+    floor   = cyberfall:inside_dark_floor
+    walls   = cyberfall:inside_ink
+    ceiling = cyberfall:inside_ink
+
+    interior
+        style  = "stripes"
+        panel  = cyberfall:inside_ink
+        second = cyberfall:inside_graphite
+        trim   = cyberfall:inside_graphite
+        accent = cyberfall:inside_plum
+        gloss  = cyberfall:inside_gloss_floor
+        inlay  = cyberfall:inside_pink_light
+        line   = cyberfall:inside_cyan_light
+        light  = cyberfall:inside_cyan_light
+        cool   = cyberfall:inside_cyan_light
+        glow   = cyberfall:inside_cool_light
+        lamp   = cyberfall:night_glow
+        corner = cyberfall:edge_glow

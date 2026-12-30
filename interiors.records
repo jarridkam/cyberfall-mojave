@@ -151,6 +151,14 @@ prototype cyberfall:ceiling_glow
         reach         = 9
         halo          = false
         source_radius = 0.3
+        length        = 1.4
+
+prototype cyberfall:round_glow
+    copy_of = cyberfall:ceiling_glow
+    name    = "Round Glow"
+
+    lamp tube
+        length = 0
 
 prototype cyberfall:edge_glow
     copy_of   = base:ceiling_light
@@ -244,6 +252,7 @@ prototype cyberfall:amber_glow
         reach         = 9
         halo          = false
         source_radius = 0.3
+        length        = 1.4
 
 prototype cyberfall:bar_glow
     copy_of   = base:ceiling_light
@@ -259,6 +268,7 @@ prototype cyberfall:bar_glow
         reach         = 8
         halo          = false
         source_radius = 0.3
+        length        = 1.4
 
 prototype cyberfall:amber_seed
     copy_of   = base:ceiling_light
@@ -403,7 +413,7 @@ room_look cyberfall:hive_bone
         light  = cyberfall:inside_warm_light
         cool   = cyberfall:inside_cyan_light
         glow   = cyberfall:inside_white_light
-        lamp   = cyberfall:ceiling_glow
+        lamp   = cyberfall:round_glow
         corner = cyberfall:edge_glow
 
 room_look cyberfall:stripes_sunset
@@ -449,7 +459,7 @@ room_look cyberfall:oasis_hall
         light  = cyberfall:inside_warm_light
         cool   = cyberfall:inside_cyan_light
         glow   = cyberfall:inside_white_light
-        lamp   = cyberfall:ceiling_glow
+        lamp   = cyberfall:round_glow
         corner = cyberfall:edge_glow
 
 room_look cyberfall:faceted_bone

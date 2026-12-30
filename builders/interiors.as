@@ -66,7 +66,7 @@ float AlongAt(Room here, RoomSide wall, float at)
     return wall.Along(wall.is_long ? here.Ceiling().Position(at, 0) : here.Ceiling().Position(0, at));
 }
 
-void HangLamps(Part::Interior given, Room here, float ahead)
+void HangLamps(Part::Interior given, Room here, float ahead, float turn = 0)
 {
     RoomSide ceiling = here.Ceiling();
     int      across  = PartsOf(here.width, 4.2f * Widened(here));
@@ -79,7 +79,7 @@ void HangLamps(Part::Interior given, Room here, float ahead)
             float up    = here.depth * (row + 0.5f) / deep;
             if (ceiling.IsFree(along - 0.2f, up - 0.2f, 0.4f, 0.4f))
             {
-                ceiling.Place(given.lamp, along, up, ahead);
+                ceiling.Place(given.lamp, along, up, ahead, turn);
             }
         }
     }
@@ -283,7 +283,7 @@ void BuildFaceted(Part::Interior given, Room here)
         DressFacetedWall(given, here, here.Wall(index), index, index == accent);
     }
     DressFacetedCeiling(given, here);
-    HangLamps(given, here, 0.13f);
+    HangLamps(given, here, 0.13f, 90);
     AddFloorField(given, here, 0.42f, here.depth * 0.22f);
     AddFloorChevrons(given, here);
 }

@@ -10,7 +10,7 @@ void AddWindows(Part::Plated given, BuildingWall here, float along, float width,
         for (int pane = 0; pane < panes; ++pane)
         {
             bool shines = here.Chance(seed * 131 + level * 17 + pane) < given.lit;
-            here.Panel(shines ? here.Chance(seed + level * 5 + pane * 3) < 0.7f ? given.lit_glass : given.dim_glass : given.glass, along + 0.25f + pane * wide + 0.08f, up, wide - 0.16f, tall, 0.04f);
+            here.Window(shines ? here.Chance(seed + level * 5 + pane * 3) < 0.7f ? given.lit_glass : given.dim_glass : given.glass, along + 0.25f + pane * wide + 0.08f, up, wide - 0.16f, tall, 0.04f);
         }
         here.Box(given.trim, along + 0.15f, up - 0.22f, width - 0.3f, 0.2f, 0.32f);
         here.Box(given.trim, along + 0.15f, up + tall, width - 0.3f, 0.14f, 0.18f);
@@ -58,6 +58,7 @@ void BuildPlated(Part::Plated given, BuildingWall here)
     {
         return;
     }
+    here.storey = given.storey;
     int   columns = int(here.width / given.bay) < 1 ? 1 : int(here.width / given.bay);
     float width   = here.width / columns;
     float field   = given.storey * given.collar;

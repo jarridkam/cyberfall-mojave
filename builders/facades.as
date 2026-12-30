@@ -3,6 +3,7 @@ void BuildFacade(Part::Facade given, BuildingWall here)
     int   bays    = int(here.width / given.bay);
     float spacing = bays < 1 ? here.width : here.width / bays;
     int   first   = int(here.base / given.floor) + 1;
+    here.storey   = given.floor;
 
     for (int level = first; level * given.floor - here.base < here.height - 0.4f; ++level)
     {
@@ -13,7 +14,7 @@ void BuildFacade(Part::Facade given, BuildingWall here)
         {
             if (here.Chance(level * 64 + bay) < given.lit)
             {
-                here.Panel(here.Chance(level * 64 + bay + 7919) < 0.75f ? "cyberfall:window_warm" : "cyberfall:window_cool", bay * spacing + 0.2f, up + 0.3f, spacing - 0.4f, given.floor - 0.7f);
+                here.Window(here.Chance(level * 64 + bay + 7919) < 0.75f ? "cyberfall:window_warm" : "cyberfall:window_cool", bay * spacing + 0.2f, up + 0.3f, spacing - 0.4f, given.floor - 0.7f);
             }
             if (given.balconies && (level + bay) % 2 == 0)
             {

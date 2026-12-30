@@ -1,0 +1,116 @@
+record cyberfall:entrance prototype
+    copy_of = base:entrance
+    name    = "Street Entrance"
+
+    entrance
+        leaf       = cyberfall:building_door
+        stair_leaf = cyberfall:building_door
+        back_leaf  = cyberfall:back_door
+        lift       = cyberfall:lift
+        floor      = cyberfall:room_concrete
+        walls      = cyberfall:hull_grey
+        ceiling    = cyberfall:hull_black
+
+record cyberfall:shop_entrance prototype
+    copy_of = base:shop_entrance
+    name    = "Shop Entrance"
+
+    entrance
+        leaf       = cyberfall:shop_door
+        stair_leaf = cyberfall:building_door
+        back_leaf  = cyberfall:back_door
+        lift       = cyberfall:lift
+        floor      = cyberfall:room_floor_tiles
+        walls      = cyberfall:room_concrete
+        ceiling    = cyberfall:room_dark_ceiling
+
+record cyberfall:lift prototype
+    copy_of = base:lift
+    name    = "Elevator"
+
+record cyberfall:building_door prototype
+    copy_of = cyberfall:motel_leaf
+    name    = "Door"
+
+    lock
+        locked = false
+
+record cyberfall:back_door prototype
+    copy_of = cyberfall:motel_leaf
+    name    = "Back Door"
+
+    lock
+        locked = true
+        level  = 35
+
+patch cyberfall:olive_radio
+    stand_in = "radio"
+
+patch cyberfall:orange_radio
+    stand_in = "radio"
+
+patch cyberfall:nineties_stereo
+    stand_in = "radio"
+
+patch cyberfall:teal_terminal
+    stand_in = "terminal"
+
+patch cyberfall:cream_terminal
+    stand_in = "terminal"
+
+patch cyberfall:small_computer
+    stand_in = "computer"
+
+patch cyberfall:tower_computer
+    stand_in = "computer"
+
+patch cyberfall:pink_phone
+    stand_in = "phone"
+
+patch cyberfall:eighties_phone
+    stand_in = "phone"
+
+patch cyberfall:cantina_bar_stool
+    stand_in = "bar stool"
+
+patch cyberfall:cantina_stool
+    stand_in = "bar stool"
+
+patch cyberfall:cold_drink_machine
+    stand_in = "vending machine"
+
+patch cyberfall:snack_machine
+    stand_in = "vending machine"
+
+patch cyberfall:blue_crate
+    stand_in = "crate"
+
+patch cyberfall:red_crate
+    stand_in = "crate"
+
+patch cyberfall:soda_can
+    stand_in = "small drink"
+
+patch cyberfall:coffee_cup
+    stand_in = "small drink"
+
+patch cyberfall:standing_bottle
+    stand_in = "bottle"
+
+patch cyberfall:eighties_lamp
+    stand_in = "table lamp"
+
+patch cyberfall:plain_lamp
+    stand_in = "table lamp"
+
+patch cyberfall:nineties_fridge
+    stand_in = "fridge"
+
+patch cyberfall:motel_fridge
+    stand_in = "fridge"
+
+patch cyberfall:motel_television
+    stand_in = "television"
+
+patch cyberfall:eighties_television
+    stand_in = "television"

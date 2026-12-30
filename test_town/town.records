@@ -2,9 +2,9 @@ terrain_layer cyberfall:desert_sand
     texture = "terrain_dirt"
     order   = 0
     tiling  = 5
-    red     = 1.35
-    green   = 1.12
-    blue    = 0.86
+    red     = 1.45
+    green   = 1.02
+    blue    = 0.92
     biome   = "desert"
 
 terrain_layer cyberfall:desert_rock

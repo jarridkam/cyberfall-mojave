@@ -68,6 +68,7 @@ finish cyberfall:verge
     texture = "terrain_grass"
     tiling  = 3
     surface = base:grass
+    hides_repeat = true
 
 finish cyberfall:old_asphalt
     texture = "road_asphalt_cracked"

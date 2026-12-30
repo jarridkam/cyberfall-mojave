@@ -227,7 +227,8 @@ strand cyberfall:glass_walk
     group = "Between Buildings"
     broad = 2.4
     tall  = 2.7
-    reach = 40
+    reach = 60
+    walkable = true
     glass_walk
         steel = cyberfall:hung_steel
         floor = cyberfall:hung_trim
@@ -238,9 +239,10 @@ strand cyberfall:glass_walk
 strand cyberfall:machine_deck
     name  = "Machine Deck"
     group = "Between Buildings"
-    broad = 3
+    broad = 3.6
     tall  = 2.2
     reach = 34
+    walkable = true
     juts  = 2.4
     machine_deck
         steel   = cyberfall:hung_steel
@@ -274,6 +276,7 @@ strand cyberfall:plank_walk
     broad = 1.3
     tall  = 2
     reach = 14
+    walkable = true
     plank_walk
         boards = cyberfall:sheet_plywood
         poles  = cyberfall:pipe_rust

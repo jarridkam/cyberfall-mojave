@@ -102,6 +102,7 @@ finish cyberfall:tube_glass
     red       = 0.015
     green     = 0.025
     blue      = 0.035
+    clear     = 0.5
     roughness = 0.12
     surface   = base:stone
 
@@ -201,7 +202,8 @@ strand cyberfall:light_tube
     group = "Between Buildings"
     broad = 2.8
     tall  = 2.9
-    reach = 40
+    reach = 60
+    walkable = true
     light_tube
         hull  = cyberfall:hull_black
         glass = cyberfall:tube_glass
@@ -270,9 +272,10 @@ strand cyberfall:lit_canopy
 strand cyberfall:titan_bridge
     name  = "News Bridge, Titan Tech"
     group = "Between Buildings"
-    broad = 1.8
-    tall  = 2.6
-    reach = 40
+    broad = 2.4
+    tall  = 3
+    reach = 60
+    walkable = true
     news_bridge
         hull  = cyberfall:hull_black
         frame = cyberfall:hull_grey
@@ -283,9 +286,10 @@ strand cyberfall:titan_bridge
 strand cyberfall:slice_bridge
     name  = "News Bridge, Slice Foods"
     group = "Between Buildings"
-    broad = 1.8
-    tall  = 2.6
-    reach = 40
+    broad = 2.4
+    tall  = 3
+    reach = 60
+    walkable = true
     news_bridge
         hull  = cyberfall:hull_black
         frame = cyberfall:hull_red
@@ -296,9 +300,10 @@ strand cyberfall:slice_bridge
 strand cyberfall:helix_bridge
     name  = "News Bridge, Helix Biotech"
     group = "Between Buildings"
-    broad = 1.8
-    tall  = 2.6
-    reach = 40
+    broad = 2.4
+    tall  = 3
+    reach = 60
+    walkable = true
     news_bridge
         hull  = cyberfall:hull_black
         frame = cyberfall:hull_teal
@@ -311,7 +316,7 @@ strand cyberfall:power_trunk
     group = "Between Buildings"
     broad = 2.8
     tall  = 1.9
-    reach = 40
+    reach = 60
     power_trunk
         duct  = cyberfall:hull_grey
         paint = cyberfall:hull_yellow

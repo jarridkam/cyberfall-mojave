@@ -367,23 +367,43 @@ void BuildPlankWalk(Part::PlankWalk given, Strand path)
     }
 }
 
+void AddFrame(Strand path, Content::Finish finish, float from, float to, float wide, float tall, float thickness)
+{
+    path.Box(finish, from, to, 0, -0.02f - thickness, wide + 2 * thickness, thickness);
+    path.Box(finish, from, to, 0, tall, wide + 2 * thickness, thickness);
+    path.Box(finish, from, to, -(wide + thickness) * 0.5f, -0.02f, thickness, tall + 0.02f);
+    path.Box(finish, from, to, (wide + thickness) * 0.5f, -0.02f, thickness, tall + 0.02f);
+}
+
+void AddSlant(Strand path, Content::Finish finish, float from, float to, float side, float up, float next_side, float next_up, float thickness)
+{
+    Vector3 across = path.Level(from, next_side, next_up) - path.Level(from, side, up);
+    path.Beam(finish, path.Level(from, (side + next_side) * 0.5f, (up + next_up) * 0.5f), path.Level(to, (side + next_side) * 0.5f, (up + next_up) * 0.5f), thickness, across.length, across);
+}
+
 void BuildLightTube(Part::LightTube given, Strand path)
 {
     float half = path.broad * 0.5f;
     float cut  = Math::Minimum(path.broad, path.tall) * 0.27f;
+    float foot = cut * 0.45f;
     int   ribs = int(Math::Clamped(Math::Round(path.length / given.rib), 2, 48));
     float gap  = path.length / ribs;
 
-    path.Box(given.glass, 0, path.length, 0, 0, path.broad, path.tall, cut);
-    path.Box(given.hull, 0, path.length, 0, -0.34f, path.broad * 0.5f, 0.5f, 0.14f);
-    path.Box(given.hull, 0, path.length, 0, path.tall - 0.1f, path.broad * 0.5f, 0.3f, 0.1f);
-    for (int rib = 1; rib < ribs; ++rib)
-    {
-        path.Box(given.hull, gap * rib - 0.1f, gap * rib + 0.1f, 0, -0.12f, path.broad + 0.24f, path.tall + 0.24f, cut + 0.08f);
-    }
+    path.Box(given.hull, 0, path.length, 0, -0.3f, path.broad - 2 * foot, 0.3f);
+    path.Box(given.hull, 0, path.length, 0, path.tall, path.broad - 2 * cut, 0.2f);
     for (int edge = -1; edge <= 1; edge += 2)
     {
-        path.Box(given.hull, 0, path.length, edge * half, path.tall * 0.36f, 0.16f, 0.26f, 0.05f);
+        AddSlant(path, given.hull, 0, path.length, edge * (half - foot), -0.02f, edge * half, foot, 0.05f);
+        path.Box(given.glass, 0, path.length, edge * half, foot, 0.05f, path.tall - cut - foot);
+        AddSlant(path, given.glass, 0, path.length, edge * half, path.tall - cut, edge * (half - cut), path.tall, 0.05f);
+        path.Box(given.hull, 0, path.length, edge * half, path.tall * 0.36f, 0.16f, 0.2f, 0.05f);
+        path.Box(given.light, 1.2f, path.length - 1.2f, edge * (half - cut + 0.04f), path.tall - 0.07f, 0.07f, 0.05f);
+        for (int rib = 1; rib < ribs; ++rib)
+        {
+            AddSlant(path, given.hull, gap * rib - 0.1f, gap * rib + 0.1f, edge * (half - foot), -0.05f, edge * (half + 0.05f), foot, 0.16f);
+            path.Box(given.hull, gap * rib - 0.1f, gap * rib + 0.1f, edge * (half + 0.05f), foot, 0.16f, path.tall - cut - foot);
+            AddSlant(path, given.hull, gap * rib - 0.1f, gap * rib + 0.1f, edge * (half + 0.05f), path.tall - cut, edge * (half - cut), path.tall + 0.05f, 0.16f);
+        }
         for (int rib = 0; rib < ribs; ++rib)
         {
             float from = gap * rib + 0.24f;
@@ -394,23 +414,22 @@ void BuildLightTube(Part::LightTube given, Strand path)
                 continue;
             }
             float ends = draw < 0.55f ? from + (to - from) * 0.45f : to;
-            path.Box(given.light, from, ends, edge * (half + 0.03f), path.tall * 0.36f + 0.36f, 0.05f, 0.07f);
+            path.Box(given.light, from, ends, edge * (half + 0.05f), path.tall * 0.36f + 0.36f, 0.05f, 0.07f);
             if (draw > 0.7f)
             {
-                path.Box(given.light, from, from + 0.07f, edge * (half + 0.03f), path.tall * 0.36f + 0.36f, 0.05f, 0.42f);
+                path.Box(given.light, from, from + 0.07f, edge * (half + 0.05f), path.tall * 0.36f + 0.36f, 0.05f, 0.42f);
             }
-            path.Beam(given.light, path.Level(from, edge * (half - cut * 0.5f), path.tall - cut * 0.5f), path.Level(from + (to - from) * 0.6f, edge * (half - cut * 0.5f), path.tall - cut * 0.5f), 0.09f, 0.06f, path.Level(from, edge, 1) - path.Level(from));
         }
     }
     for (int end = 0; end < 2; ++end)
     {
         float wall = end * path.length;
         float into = end == 0 ? 1.0f : -1.0f;
-        path.Box(given.hull, wall, wall + into * 0.9f, 0, -0.3f, path.broad + 0.7f, path.tall + 0.6f, cut + 0.2f);
-        path.Box(given.light, wall + into * 0.9f, wall + into * 0.96f, 0, -0.2f, path.broad + 0.46f, path.tall + 0.4f, cut + 0.14f);
-        path.Box(given.hull, wall + into * 0.96f, wall + into * 1.2f, 0, -0.24f, path.broad + 0.56f, path.tall + 0.48f, cut + 0.16f);
+        AddFrame(path, given.hull, Math::Minimum(wall, wall + into * 0.9f), Math::Maximum(wall, wall + into * 0.9f), path.broad - 0.1f, path.tall, 0.4f);
+        AddFrame(path, given.light, Math::Minimum(wall + into * 0.9f, wall + into * 0.96f), Math::Maximum(wall + into * 0.9f, wall + into * 0.96f), path.broad - 0.06f, path.tall + 0.03f, 0.26f);
+        AddFrame(path, given.hull, Math::Minimum(wall + into * 0.96f, wall + into * 1.2f), Math::Maximum(wall + into * 0.96f, wall + into * 1.2f), path.broad - 0.06f, path.tall, 0.32f);
     }
-    path.Place(given.lamp, path.Level(path.length * 0.5f, 0, -0.38f), path.Yaw(0));
+    path.Place(given.lamp, path.Level(path.length * 0.5f, 0, -0.34f), path.Yaw(0));
 }
 
 void AddLouvres(Strand path, Content::Finish paint, Content::Finish hull, float at, float side, float up, float width, float height)
@@ -599,24 +618,28 @@ void BuildNewsBridge(Part::NewsBridge given, Strand path)
     float wide   = free / boards;
     Vector3 side = path.Level(0, 1) - path.Level(0);
 
-    path.Box(given.hull, 0, path.length, 0, 0.1f, path.broad - 0.3f, path.tall - 0.2f);
-    path.Box(given.frame, 0, path.length, 0, -0.12f, path.broad + 0.4f, low + 0.17f, Math::Minimum(low * 0.45f, 0.22f));
-    path.Box(given.frame, 0, path.length, 0, path.tall - low - 0.05f, path.broad + 0.4f, low + 0.15f, Math::Minimum(low * 0.45f, 0.22f));
-    path.Box(given.light, 0.5f, path.length - 0.5f, 0, -0.17f, path.broad * 0.5f, 0.07f);
-    for (int board = 0; board < boards; ++board)
+    path.Box(given.frame, 0, path.length, 0, -0.3f, path.broad + 0.4f, 0.3f);
+    path.Box(given.frame, 0, path.length, 0, path.tall, path.broad + 0.4f, 0.24f);
+    path.Box(given.light, 0.5f, path.length - 0.5f, 0, -0.35f, path.broad * 0.5f, 0.07f);
+    path.Box(given.light, 1, path.length - 1, 0, path.tall - 0.05f, 0.12f, 0.05f);
+    for (int edge = -1; edge <= 1; edge += 2)
     {
-        float middle = 0.7f + wide * (board + 0.5f);
-        path.Beam(given.words, path.Level(middle, 0, low + given.band), path.Level(middle, 0, low), wide - 0.3f, path.broad, side);
-    }
-    for (int post = 0; post <= boards; ++post)
-    {
-        path.Box(given.frame, 0.7f + wide * post - 0.15f, 0.7f + wide * post + 0.15f, 0, 0, path.broad + 0.24f, path.tall, 0.08f);
+        path.Box(given.frame, 0, path.length, edge * (half + 0.08f), 0, 0.16f, low);
+        path.Box(given.frame, 0, path.length, edge * (half + 0.08f), path.tall - low, 0.16f, low);
+        path.Box(given.hull, 0, path.length, edge * (half + 0.03f), low, 0.06f, given.band);
+        for (int board = 0; board < boards; ++board)
+        {
+            float middle = 0.7f + wide * (board + 0.5f);
+            path.Beam(given.words, path.Level(middle, edge * (half + 0.09f), low + given.band), path.Level(middle, edge * (half + 0.09f), low), wide - 0.3f, 0.06f, side);
+        }
+        for (int post = 0; post <= boards; ++post)
+        {
+            path.Box(given.frame, 0.7f + wide * post - 0.15f, 0.7f + wide * post + 0.15f, edge * (half + 0.1f), 0, 0.2f, path.tall, 0.04f);
+        }
     }
     for (int end = 0; end < 2; ++end)
     {
-        float wall = end * path.length;
-        float into = end == 0 ? 1.0f : -1.0f;
-        path.Box(given.hull, wall, wall + into * 0.75f, 0, -0.4f, path.broad + 0.8f, path.tall + 0.8f, 0.25f);
+        AddFrame(path, given.hull, end == 0 ? 0.0f : path.length - 0.75f, end == 0 ? 0.75f : path.length, path.broad - 0.06f, path.tall, 0.45f);
     }
     int arms = int(Math::Clamped(path.length / 3.2f, 1, 16));
     for (int arm = 0; arm < arms; ++arm)
@@ -624,12 +647,12 @@ void BuildNewsBridge(Part::NewsBridge given, Strand path)
         float at = path.length * (arm + 0.5f) / arms;
         for (int edge = -1; edge <= 1; edge += 2)
         {
-            path.Beam(given.hull, path.Level(at, edge * half * 0.5f, path.tall + 0.05f), path.Level(at, edge * (half + 0.75f), path.tall + 0.55f), 0.07f, 0.07f);
+            path.Beam(given.hull, path.Level(at, edge * half * 0.5f, path.tall + 0.2f), path.Level(at, edge * (half + 0.75f), path.tall + 0.55f), 0.07f, 0.07f);
             path.Box(given.hull, at - 0.28f, at + 0.28f, edge * (half + 0.75f), path.tall + 0.42f, 0.24f, 0.2f, 0.05f);
             path.Box(given.light, at - 0.22f, at + 0.22f, edge * (half + 0.72f), path.tall + 0.4f, 0.14f, 0.03f);
         }
     }
-    path.Place(given.lamp, path.Level(path.length * 0.5f, 0, -0.3f), path.Yaw(0));
+    path.Place(given.lamp, path.Level(path.length * 0.5f, 0, -0.42f), path.Yaw(0));
 }
 
 void BuildPowerTrunk(Part::PowerTrunk given, Strand path)

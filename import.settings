@@ -1,7 +1,3 @@
-southwest_hand_bare_fist_left triangles 1500 hollow at 0 -0.303 level -0.2 width 0.4 depth 0.4 height 0.4
-southwest_hand_bare_fist_right triangles 1500 hollow at 0 -0.303 level -0.2 width 0.4 depth 0.4 height 0.4
-southwest_hand_bare_grip_right triangles 1500 hollow at 0 -0.303 level -0.2 width 0.4 depth 0.4 height 0.4
-southwest_hand_bare_trigger_right triangles 1500 hollow at 0 -0.303 level -0.2 width 0.4 depth 0.4 height 0.4
 southwest_hand_fingerless_fist_left triangles 1500 hollow at 0 -0.303 level -0.2 width 0.4 depth 0.4 height 0.4
 southwest_hand_fingerless_fist_right triangles 1500 hollow at 0 -0.303 level -0.2 width 0.4 depth 0.4 height 0.4
 southwest_hand_fingerless_grip_right triangles 1500 hollow at 0 -0.303 level -0.2 width 0.4 depth 0.4 height 0.4

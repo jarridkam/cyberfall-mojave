@@ -1,0 +1,11 @@
+patch cyberfall:bars
+    icon = "icon_bottle"
+
+patch cyberfall:shops
+    icon = "icon_credits"
+
+patch cyberfall:homes
+    icon = "icon_character"
+
+patch cyberfall:offices
+    icon = "icon_terminal"

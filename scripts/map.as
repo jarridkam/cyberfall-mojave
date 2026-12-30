@@ -1,33 +1,30 @@
-#include "salvage.as"
+#include "oasis.as"
 
-const float margin      = 48;
-const float head        = 86;
-const float foot        = 72;
 const float closest     = 120;
 const float still       = 6;
 const float touch       = 16;
 const float slide_speed = 0.6;
-const uint  behind      = 0x000000d9;
-const uint  sand        = 0xffd999ff;
-const uint  label       = 0x08050de6;
+const uint  sand        = 0xebd3a8ff;
+const uint  label       = 0x0d0a09d0;
+const uint  map_page    = 5;
 
 bool    is_open   = false;
 bool    is_held   = false;
 bool    is_placed = false;
 Vector3 middle;
-float   span      = 900;
+float   span      = 420;
 float   pointer_x = 0;
 float   pointer_y = 0;
 float   dragged   = 0;
 
 float BoxWidth()
 {
-    return Ui::width - margin * 2;
+    return PageWide() * 0.76;
 }
 
 float BoxHeight()
 {
-    return Ui::height - head - foot;
+    return PageTall();
 }
 
 float MetresPerPixel()
@@ -37,17 +34,23 @@ float MetresPerPixel()
 
 float Across(Vector3 place)
 {
-    return margin + BoxWidth() * 0.5 + (place.x - middle.x) / MetresPerPixel();
+    return PageLeft() + BoxWidth() * 0.5 + (place.x - middle.x) / MetresPerPixel();
 }
 
 float Down(Vector3 place)
 {
-    return head + BoxHeight() * 0.5 + (place.z - middle.z) / MetresPerPixel();
+    return PageTop() + BoxHeight() * 0.5 + (place.z - middle.z) / MetresPerPixel();
 }
 
 Vector3 PlaceAt(float x, float y)
 {
-    return Vector3(middle.x + (x - margin - BoxWidth() * 0.5) * MetresPerPixel(), 0, middle.z + (y - head - BoxHeight() * 0.5) * MetresPerPixel());
+    return Vector3(middle.x + (x - PageLeft() - BoxWidth() * 0.5) * MetresPerPixel(), 0, middle.z + (y - PageTop() - BoxHeight() * 0.5) * MetresPerPixel());
+}
+
+void Leave(uint page)
+{
+    SetMap(false);
+    Event::Send("cyberfall:open_page", player, player, page);
 }
 
 void ShowPlayer()
@@ -100,6 +103,10 @@ void OnActionPressed(Content::Action action)
     {
         ShowPlayer();
     }
+    else if (is_open && (action == "base:inventory" || action == "base:journal" || action == "base:character_sheet"))
+    {
+        Leave(action == "base:inventory" ? 2 : action == "base:journal" ? 3 : 0);
+    }
 }
 
 void OnActionReleased(Content::Action action)
@@ -142,13 +149,13 @@ bool IsFollowed(Map::Mark mark)
 
 bool IsInBox(float x, float y)
 {
-    return x >= margin && x <= margin + BoxWidth() && y >= head && y <= head + BoxHeight();
+    return x >= PageLeft() && x <= PageLeft() + BoxWidth() && y >= PageTop() && y <= PageTop() + BoxHeight();
 }
 
 void DrawLabel(float x, float y, string words, uint colour)
 {
     float width = Ui::TextWidth(words) + 16;
-    float left  = Math::Clamped(x - width * 0.5, margin, margin + BoxWidth() - width);
+    float left  = Math::Clamped(x - width * 0.5, PageLeft(), PageLeft() + BoxWidth() - width);
     Ui::Rounded(left, y, width, Ui::line_height + 6, 4, 1, label);
     Ui::Text(left + 8, y + 3, words, colour);
 }
@@ -160,7 +167,7 @@ void DrawArea(Map::Mark mark)
     float reach = mark.radius / MetresPerPixel();
     if (reach > touch && IsInBox(x - reach, y - reach) && IsInBox(x + reach, y + reach))
     {
-        Ui::Rounded(x - reach, y - reach, reach * 2, reach * 2, reach, 1, Ui::Faded(pink, 0.14));
+        Ui::Rounded(x - reach, y - reach, reach * 2, reach * 2, reach, 1, Ui::Faded(rose, 0.14));
     }
 }
 
@@ -168,9 +175,9 @@ void DrawMark(Map::Mark mark)
 {
     float x      = Across(mark.position);
     float y      = Down(mark.position);
-    float held_x = Math::Clamped(x, margin + touch, margin + BoxWidth() - touch);
-    float held_y = Math::Clamped(y, head + touch, head + BoxHeight() - touch);
-    uint  colour = mark.is_waypoint ? cactus : mark.is_quest ? pink : Ui::Faded(sand, mark.is_discovered ? 1 : 0.5);
+    float held_x = Math::Clamped(x, PageLeft() + touch, PageLeft() + BoxWidth() - touch);
+    float held_y = Math::Clamped(y, PageTop() + touch, PageTop() + BoxHeight() - touch);
+    uint  colour = mark.is_waypoint ? lime : mark.is_quest ? rose : Ui::Faded(sand, mark.is_discovered ? 1 : 0.5);
     float size   = IsFollowed(mark) ? 30 : 26;
     if (!IsInBox(x, y))
     {
@@ -195,7 +202,7 @@ void DrawPlayer()
     if (IsInBox(x, y))
     {
         Ui::Picture(Map::player_icon, x - 15, y - 15, 32, 32, 0x000000c0, Map::is_elsewhere ? 0 : Map::heading);
-        Ui::Picture(Map::player_icon, x - 15, y - 15, 30, 30, 0xffffffff, Map::is_elsewhere ? 0 : Map::heading);
+        Ui::Picture(Map::player_icon, x - 15, y - 15, 30, 30, lime, Map::is_elsewhere ? 0 : Map::heading);
     }
 }
 
@@ -213,7 +220,7 @@ void DrawPointed()
     }
     if (pointed.is_place || IsFollowed(pointed) || pointed.is_note)
     {
-        DrawLabel(pointer_x, pointer_y + 24, (pointed.is_waypoint ? "Your mark" : pointed.is_discovered ? pointed.title : "Undiscovered") + "   " + Math::Round(pointed.distance) + " m", pointed.is_waypoint ? cactus : IsFollowed(pointed) ? pink : sand);
+        DrawLabel(pointer_x, pointer_y + 24, (pointed.is_waypoint ? "Your mark" : pointed.is_discovered ? pointed.title : "Undiscovered") + "   " + Math::Round(pointed.distance) + " m", pointed.is_waypoint ? lime : IsFollowed(pointed) ? rose : sand);
     }
 }
 
@@ -225,24 +232,93 @@ void DrawScale()
         metres *= metres / MetresPerPixel() * 2 >= 70 ? 2 : metres / MetresPerPixel() * 5 >= 70 ? 5 : 10;
     }
     float length = metres / MetresPerPixel();
-    float left   = margin + BoxWidth() - length - 20;
-    float bottom = head + BoxHeight() - 18;
+    float left   = PageLeft() + BoxWidth() - length - 20;
+    float bottom = PageTop() + BoxHeight() - 18;
     Ui::Rounded(left - 12, bottom - Ui::line_height - 10, length + 24, Ui::line_height + 20, 4, 1, label);
     Ui::Text(left + (length - Ui::TextWidth("" + Math::Round(metres) + " m")) * 0.5, bottom - Ui::line_height - 5, "" + Math::Round(metres) + " m", sand);
-    Ui::Rectangle(left, bottom, length, 2, pink);
+    Ui::Rectangle(left, bottom, length, 2, copper);
+}
+
+string KindShown(Map::Mark mark)
+{
+    return mark.is_quest ? "Quest" : mark.is_waypoint ? "Your mark" : mark.location.kind.exists ? mark.location.kind.name : "Place";
+}
+
+string FarShown(Map::Mark mark)
+{
+    return mark.distance < 1000 ? "" + Math::Round(mark.distance) + " m" : Text::Fixed(mark.distance / 1000, 1) + " km";
+}
+
+Map::Mark Destination()
+{
+    Map::Mark found;
+    foreach (Map::Mark mark : Map::marks)
+    {
+        if (mark.is_waypoint || (mark.is_quest && !found.is_waypoint && (!found.is_quest || mark.distance < found.distance)))
+        {
+            found = mark;
+        }
+    }
+    return found;
+}
+
+void DrawDestination(float x, float y, float width, float height)
+{
+    float     u    = Unit();
+    Map::Mark goal = Destination();
+    Box(x, y, width, height);
+    float row = Head(x + u * 7, y + u * 5, width - u * 14, "Destination");
+    if (!IsFollowed(goal))
+    {
+        Words(x + u * 7, row, width - u * 14, "None. Click the map to set a mark, or follow a quest in the journal.", faint);
+        return;
+    }
+    if (goal.is_quest)
+    {
+        row = Words(x + u * 7, row, width - u * 14, Quest::Title(Quest::followed), lime) + u * 3;
+    }
+    row = Words(x + u * 7, row, width - u * 14, goal.is_waypoint ? "Your mark" : goal.title) + u * 4;
+    Pair(x + u * 7, row, width - u * 14, "Distance", FarShown(goal));
+}
+
+float DrawLegendRow(float x, float y, string picture, string words, uint colour)
+{
+    float u = Unit();
+    Ui::Picture(picture, x, y, u * 11, u * 11, colour);
+    Ui::font = "cyberfall:font_page";
+    Ui::Text(x + u * 17, y + u * 5.5 - Ui::line_height * 0.5, words, cream);
+    return y + u * 15;
+}
+
+void DrawLegend(float x, float y, float width, float height)
+{
+    float u = Unit();
+    Box(x, y, width, height);
+    float row = Head(x + u * 7, y + u * 5, width - u * 14, "Legend") + u;
+    x += u * 8;
+    row = DrawLegendRow(x, row, Map::player_icon,        "You",           lime);
+    row = DrawLegendRow(x, row, Map::quest_icon,         "Followed quest", rose);
+    row = DrawLegendRow(x, row, "map_waypoint",          "Your mark",     lime);
+    foreach (auto kind : Content::every_location_kind)
+    {
+        if (kind.icon.StartsWith("icon_") && row + u * 30 < y + height)
+        {
+            row = DrawLegendRow(x, row, kind.icon, kind.name, sand);
+        }
+    }
+    Ui::Rectangle(x, row + u * 1.5, u * 11, u * 8, 0x6b412aff);
+    Ui::Text(x + u * 17, row + u * 5.5 - Ui::line_height * 0.5, "Building", cream);
 }
 
 void DrawMap()
 {
-    string help = "DRAG TO MOVE   WHEEL TO ZOOM   CLICK TO SET OR CLEAR YOUR MARK   " + KeysOf("base:menu_select") + " FIND YOURSELF   " + KeysOf("base:map") + " CLOSE";
-    Ui::Rectangle(0, 0, Ui::width, Ui::height, behind);
-    Panel(margin - 14, head - 48, BoxWidth() + 28, BoxHeight() + 48 + foot - 6, 10);
-    GlowingCentered(Ui::width * 0.5, head - Ui::line_height - 8, Map::scene.name.upper, pink_text);
-    if (Quest::followed.exists)
-    {
-        TextRight(margin + BoxWidth() - 8, head - Ui::line_height - 8, Quest::Title(Quest::followed).upper, cactus);
-    }
-    Map::Draw(margin, head, BoxWidth(), BoxHeight(), middle, span);
+    float u     = Unit();
+    float side  = PageLeft() + BoxWidth() + u * 4;
+    float width = PageWide() - BoxWidth() - u * 4;
+    Shell(player.name, "Level " + Player::level);
+    Ui::font = "cyberfall:font_terminal";
+    PageNote(Map::scene.name.upper, rose);
+    Map::Draw(PageLeft(), PageTop(), BoxWidth(), BoxHeight(), middle, span);
     foreach (Map::Mark mark : Map::marks)
     {
         if (mark.is_quest)
@@ -256,9 +332,21 @@ void DrawMap()
     }
     DrawPlayer();
     DrawScale();
-    DrawPointed();
-    Ui::font = "cyberfall:font_page";
-    Ui::Help((Ui::width - Ui::TextWidth(help)) * 0.5, head + BoxHeight() + 14, help, pink_text_dim, cactus);
+    Ui::Outline(PageLeft(), PageTop(), BoxWidth(), BoxHeight(), 0, Hair() * 1.6, copper);
+    DrawDestination(side, PageTop(), width, PageTall() * 0.32);
+    DrawLegend(side, PageTop() + PageTall() * 0.32 + u * 4, width, PageTall() * 0.68 - u * 4);
+    ShellFoot("", "DRAG MOVE   WHEEL ZOOM   CLICK SET MARK   " + KeysOf("base:menu_select") + " FIND YOURSELF   " + KeysOf("base:menu_back") + " BACK");
+    uint goes = PageTabs(map_page);
+    if (goes != map_page)
+    {
+        Sound::Play("sound:tick");
+        Leave(goes);
+        return;
+    }
+    if (IsInBox(pointer_x, pointer_y))
+    {
+        DrawPointed();
+    }
 }
 
 void OnUpdate(float seconds)

@@ -123,3 +123,24 @@ patch base:map_rules
     notice = 90
 
 event cyberfall:open_page
+
+patch base:map_look
+    low_red      = 0.15
+    low_green    = 0.094
+    low_blue     = 0.064
+    high_red     = 0.33
+    high_green   = 0.20
+    high_blue    = 0.13
+    line_red     = 0.84
+    line_green   = 0.50
+    line_blue    = 0.28
+    beyond_red   = 0.05
+    beyond_green = 0.04
+    beyond_blue  = 0.035
+    lines        = 0.22
+
+patch base:buildings
+    red     = 0.42
+    green   = 0.255
+    blue    = 0.165
+    outline = 0.6

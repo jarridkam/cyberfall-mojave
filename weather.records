@@ -32,3 +32,7 @@ forecast cyberfall:new_town_rain
     weather = base:rain
     weight  = 1
     hours   = 3
+
+patch base:sky_look
+    moon_size = 6.5
+    sun_size  = 2.2

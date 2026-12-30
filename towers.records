@@ -121,6 +121,7 @@ mass cyberfall:blue_tower
     roof  = cyberfall:concrete
     under = cyberfall:steel
     inner = cyberfall:steel
+    surround = cyberfall:machine_bay
     facade
         signs = 2
 
@@ -130,6 +131,7 @@ mass cyberfall:dark_tower
     roof  = cyberfall:concrete
     under = cyberfall:steel
     inner = cyberfall:steel
+    surround = cyberfall:machine_bay
     facade
         balconies = true
         fins      = false
@@ -142,6 +144,7 @@ mass cyberfall:teal_tower
     roof  = cyberfall:concrete
     under = cyberfall:steel
     inner = cyberfall:steel
+    surround = cyberfall:machine_bay
     facade
         fins   = false
         signs  = 3
@@ -152,6 +155,7 @@ mass cyberfall:gold_tower
     roof  = cyberfall:concrete
     under = cyberfall:steel
     inner = cyberfall:steel
+    surround = cyberfall:machine_bay
     facade
         bay    = 2.6
         lit    = 0.1
@@ -162,6 +166,7 @@ mass cyberfall:metal_block
     roof  = cyberfall:concrete
     under = cyberfall:steel
     inner = cyberfall:steel
+    surround = cyberfall:machine_bay
     facade
         fins   = false
         lit    = 0

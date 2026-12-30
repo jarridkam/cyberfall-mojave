@@ -1,0 +1,44 @@
+part mounting
+    style   : text   = "bolted"
+    frame   : number = 0.2 m
+    depth   : number = 0.22 m
+    dark    : finish
+    glow    : finish
+
+surround cyberfall:bolted_plate
+    name   = "Bolted Plate"
+    margin = 0.5
+    second = cyberfall:hull_black
+    mounting
+        style = "bolted"
+        dark  = cyberfall:hull_black
+
+surround cyberfall:machine_bay
+    name   = "Machine Bay"
+    margin = 0.8
+    main   = cyberfall:hull_grey
+    second = cyberfall:hull_black
+    mounting
+        style = "bay"
+        depth = 0.6
+        dark  = cyberfall:hull_black
+        glow  = cyberfall:edge_amber
+
+surround cyberfall:ribbed_collar
+    name   = "Ribbed Collar"
+    margin = 0.7
+    second = cyberfall:hull_black
+    mounting
+        style = "ribbed"
+        depth = 0.4
+        dark  = cyberfall:hull_black
+
+surround cyberfall:lit_frame
+    name   = "Lit Frame"
+    margin = 0.5
+    main   = cyberfall:hull_black
+    second = cyberfall:hull_grey
+    mounting
+        style = "lit"
+        dark  = cyberfall:hull_black
+        glow  = cyberfall:edge_cyan

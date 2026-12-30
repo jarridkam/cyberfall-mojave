@@ -97,6 +97,7 @@ mass cyberfall:black_plate
     roof  = cyberfall:hull_grey
     under = cyberfall:hull_black
     inner = cyberfall:hull_grey
+    surround = cyberfall:bolted_plate
     plated
         second    = cyberfall:hull_grey
         trim      = cyberfall:hull_black
@@ -112,6 +113,7 @@ mass cyberfall:yellow_plate
     roof  = cyberfall:hull_grey
     under = cyberfall:hull_black
     inner = cyberfall:hull_grey
+    surround = cyberfall:bolted_plate
     plated
         second    = cyberfall:hull_yellow
         trim      = cyberfall:hull_black
@@ -127,6 +129,7 @@ mass cyberfall:teal_plate
     roof  = cyberfall:hull_grey
     under = cyberfall:hull_black
     inner = cyberfall:hull_grey
+    surround = cyberfall:bolted_plate
     plated
         second    = cyberfall:hull_teal
         trim      = cyberfall:hull_black
@@ -144,6 +147,7 @@ mass cyberfall:red_plate
     roof  = cyberfall:hull_grey
     under = cyberfall:hull_black
     inner = cyberfall:hull_grey
+    surround = cyberfall:bolted_plate
     plated
         second    = cyberfall:hull_red
         trim      = cyberfall:hull_black
@@ -160,6 +164,7 @@ mass cyberfall:desert_plate
     roof  = cyberfall:hull_grey
     under = cyberfall:hull_black
     inner = cyberfall:hull_grey
+    surround = cyberfall:bolted_plate
     plated
         second    = cyberfall:hull_turquoise
         trim      = cyberfall:hull_clay
@@ -176,6 +181,7 @@ mass cyberfall:clay_plate
     roof  = cyberfall:hull_grey
     under = cyberfall:hull_black
     inner = cyberfall:hull_grey
+    surround = cyberfall:bolted_plate
     plated
         second    = cyberfall:hull_bone
         trim      = cyberfall:hull_black

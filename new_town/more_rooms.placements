@@ -150,8 +150,8 @@ inside cyberfall:cocktail_bar
         cyberfall:shop_leaf_slim front_door at 0.725 7.961 yaw 0
         cyberfall:shop_leaf_wide side_door at -5.961 4.315 yaw 270
         cyberfall:shop_leaf_slim yard_door at 1.685 -7.961 yaw 180
-        room bar -5.749 -1 5.749 -1 5.749 7.749 -5.749 7.749
-        room dance -5.749 -7.749 5.749 -7.749 5.749 -1.15 -5.749 -1.15 floor cyberfall:club_floor walls cyberfall:club_walls
+        room bar -5.749 -1 5.749 -1 5.749 7.749 -5.749 7.749 look cyberfall:faceted_ember
+        room dance -5.749 -7.749 5.749 -7.749 5.749 -1.15 -5.749 -1.15 look cyberfall:crystal_night floor cyberfall:club_floor
         opening at -0.6 -1.075 width 5 height 3.4
         cyberfall:eighties_bar counter_1 at 3.90 5.30 yaw 270
         cyberfall:eighties_bar counter_2 at 3.90 2.90 yaw 270
@@ -199,10 +199,6 @@ inside cyberfall:cocktail_bar
         marker music at 5.00 -4.45 yaw 270
         cyberfall:velvet_sofa at -3.60 -7.22 yaw 0
         cyberfall:velvet_sofa at 3.40 -7.22 yaw 0
-        cyberfall:club_lamp_pink at -3.0 -4.4 above 3.35
-        cyberfall:club_lamp_pink at 2.2 -6.0 above 3.35
-        cyberfall:club_lamp_blue at 0.0 -2.6 above 3.35
-        cyberfall:club_lamp_blue at 0.0 -6.4 above 3.35
 
 inside cyberfall:skull_tower
     storey ground level 0.140 height 4.20 floor cyberfall:room_concrete walls cyberfall:room_brick ceiling cyberfall:room_dark_ceiling
@@ -534,11 +530,11 @@ inside cyberfall:mirror_tower
         cyberfall:shop_leaf_wide front_door at 8.295 9.961 yaw 0
         cyberfall:shop_leaf_wide avenue_door at 9.961 -0.305 yaw 90
         cyberfall:house_leaf_green yard_door at -3.465 -9.971 yaw 180
-        room lobby -2 -4 9.749 -4 9.749 9.749 -2 9.749
+        room lobby -2 -4 9.749 -4 9.749 9.749 -2 9.749 look cyberfall:faceted_petrol
         room office -9.749 2 -2.15 2 -2.15 9.749 -9.749 9.749 floor cyberfall:room_floor_boards walls cyberfall:room_stucco ceiling cyberfall:room_stucco
         room meeting -9.749 -4 -2.15 -4 -2.15 1.85 -9.749 1.85 floor cyberfall:room_floor_boards walls cyberfall:corpo_walls
         room records -9.749 -9.749 -2.15 -9.749 -2.15 -4.15 -9.749 -4.15 floor cyberfall:room_concrete walls cyberfall:room_concrete ceiling cyberfall:room_concrete
-        room lifts -2 -9.749 9.749 -9.749 9.749 -4.15 -2 -4.15
+        room lifts -2 -9.749 9.749 -9.749 9.749 -4.15 -2 -4.15 look cyberfall:faceted_petrol
         opening at -2.075 7.4 width 1.2 height 2.4
         opening at -2.075 -2.2 width 1.6 height 2.4
         opening at 3.9 -4.075 width 2.6 height 2.9
@@ -563,12 +559,6 @@ inside cyberfall:mirror_tower
         cyberfall:kiosk rates at 8.10 -3.70 yaw 0
         cyberfall:kiosk at 7.20 -3.70 yaw 0
         cyberfall:cream_terminal at 0.60 2.45 yaw 270 above 1.07
-        cyberfall:office_lamp at 2.0 1.4 above 4.07
-        cyberfall:office_lamp at 2.2 6.6 above 4.07
-        cyberfall:office_lamp at 6.5 3.9 above 4.07
-        cyberfall:office_lamp at 6.5 -1.6 above 4.07
-        cyberfall:office_lamp at 8.4 8.4 above 4.07
-        cyberfall:office_lamp at 1.0 -2.0 above 4.07
         cyberfall:tech_desk at -7.6 5.75 yaw 0
         cyberfall:tech_chair at -7.6 6.470000000000001 yaw 180
         cyberfall:tech_desk at -7.6 5.050000000000001 yaw 180
@@ -633,8 +623,6 @@ inside cyberfall:mirror_tower
         cyberfall:traffic_cabinet at 4.80 -9.42 yaw 0
         cyberfall:bar_poster at 9.74 -7.6 yaw 270 above 1.55
         cyberfall:bar_poster at -1.99 -8.6 yaw 90 above 1.55
-        cyberfall:office_lamp at 1.0 -7.0 above 4.07
-        cyberfall:office_lamp at 6.6 -7.0 above 4.07
 
 inside cyberfall:black_mirror_tower
     storey ground level 0.140 height 4.20 floor cyberfall:corpo_floor walls cyberfall:corpo_walls ceiling cyberfall:corpo_walls
@@ -1096,9 +1084,9 @@ inside cyberfall:new_town/clinic anew
         cyberfall:house_leaf_green front_door at 1.465 7.971 yaw 0
         cyberfall:shop_leaf_wide glass_door at 6.295 7.961 yaw 0
         cyberfall:house_leaf_green yard_door at -5.465 -7.971 yaw 180
-        room waiting 0.5 1.2 7.747 1.2 7.747 7.747 0.5 7.747
-        room treatment -7.747 1.2 0.35 1.2 0.35 7.747 -7.747 7.747 walls cyberfall:room_blue_walls
-        room ward -3.2 -7.747 7.747 -7.747 7.747 1.05 -3.2 1.05 walls cyberfall:room_plaster
+        room waiting 0.5 1.2 7.747 1.2 7.747 7.747 0.5 7.747 look cyberfall:faceted_bone
+        room treatment -7.747 1.2 0.35 1.2 0.35 7.747 -7.747 7.747 look cyberfall:ribbed_cyan
+        room ward -3.2 -7.747 7.747 -7.747 7.747 1.05 -3.2 1.05 look cyberfall:faceted_bone
         room store -7.747 -7.747 -3.35 -7.747 -3.35 1.05 -7.747 1.05 floor cyberfall:room_concrete walls cyberfall:room_concrete
         opening at 0.425 5.6 width 1.2 height 2.4
         opening at 4.8 1.125 width 1.4 height 2.4
@@ -1116,9 +1104,6 @@ inside cyberfall:new_town/clinic anew
         cyberfall:bar_poster at 3.4 1.21 yaw 0 above 1.55
         cyberfall:bar_poster at 0.51 2.0 yaw 90 above 1.55
         cyberfall:bar_poster at 0.51 7.2 yaw 90 above 1.55
-        cyberfall:office_lamp at 2.6 4.6 above 4.07
-        cyberfall:office_lamp at 5.8 3.0 above 4.07
-        cyberfall:office_lamp at 5.4 6.4 above 4.07
         cyberfall:motel_bed table at -4.60 5.60 yaw 0
         cyberfall:server_rack at -6.10 7.36 yaw 180
         cyberfall:tech_desk at -2.20 7.38 yaw 180
@@ -1131,9 +1116,6 @@ inside cyberfall:new_town/clinic anew
         cyberfall:motel_dresser at -2.40 1.50 yaw 0
         cyberfall:bar_poster at -0.6 1.21 yaw 0 above 1.55
         cyberfall:bar_poster at -7.74 6.6 yaw 90 above 1.55
-        cyberfall:office_lamp at -4.6 4.4 above 4.07
-        cyberfall:office_lamp at -1.6 4.4 above 4.07
-        cyberfall:office_lamp at -4.6 6.8 above 4.07
         cyberfall:motel_bed bed_1 at -1.90 -6.62 yaw 0
         cyberfall:motel_bed bed_2 at 0.70 -6.62 yaw 0
         cyberfall:motel_bed bed_3 at 3.30 -6.62 yaw 0
@@ -1148,10 +1130,6 @@ inside cyberfall:new_town/clinic anew
         cyberfall:bar_poster at -3.19 -4.4 yaw 90 above 1.55
         cyberfall:bar_poster at 7.74 -5.0 yaw 270 above 1.55
         cyberfall:bar_poster at 1.0 1.04 yaw 180 above 1.55
-        cyberfall:office_lamp at -0.8 -4.4 above 4.07
-        cyberfall:office_lamp at 4.4 -4.4 above 4.07
-        cyberfall:office_lamp at -0.8 -0.8 above 4.07
-        cyberfall:office_lamp at 4.4 -0.8 above 4.07
         cyberfall:store_rack at -7.52 -4.40 yaw 90
         cyberfall:store_rack at -7.52 -3.50 yaw 90
         cyberfall:store_rack at -7.52 -2.60 yaw 90

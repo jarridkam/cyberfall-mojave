@@ -176,9 +176,14 @@ void AddCrown(Part::Interior given, Room here, Content::Finish slope)
     crown.Run();
 }
 
+bool HasOwnFloor(Room here)
+{
+    return !(here.floor_finish == here.record.floor);
+}
+
 void AddFloorField(Part::Interior given, Room here, float border, float cut)
 {
-    if (here.width < 2 * border + 0.4f || here.depth < 2 * border + 0.4f)
+    if (HasOwnFloor(here) || here.width < 2 * border + 0.4f || here.depth < 2 * border + 0.4f)
     {
         return;
     }
@@ -285,6 +290,10 @@ void BuildFaceted(Part::Interior given, Room here)
 
 void AddFloorChevrons(Part::Interior given, Room here)
 {
+    if (HasOwnFloor(here))
+    {
+        return;
+    }
     Outline line = here.Floor().Outline();
     float   half = here.depth * 0.5f - 0.46f;
     float   cut  = here.depth * 0.22f;
@@ -683,6 +692,10 @@ void AddCeilingLight(Part::Interior given, RoomSide ceiling, float first_along, 
 
 void AddFloorShards(Part::Interior given, Room here)
 {
+    if (HasOwnFloor(here))
+    {
+        return;
+    }
     Outline line   = here.Floor().Outline();
     float   border = 0.3f;
     int     across = PartsOf(here.width - 2 * border, given.every * 1.3f * Widened(here));
@@ -725,6 +738,15 @@ void BuildHive(Part::Interior given, Room here)
     AddHexagons(given, here, here.Ceiling(), 0.62f * Widened(here));
     HangLamps(given, here, 0.13f);
     AddFloorField(given, here, 0.36f, 0.5f);
+    AddFloorRing(given, here);
+}
+
+void AddFloorRing(Part::Interior given, Room here)
+{
+    if (HasOwnFloor(here))
+    {
+        return;
+    }
     float   size = Least(here.depth, here.width) * 0.2f;
     Outline ring = here.Floor().Outline();
     ring.Ring(here.width * 0.5f, here.depth * 0.5f, size, 6);
@@ -1096,6 +1118,10 @@ void AddSkyline(Outline shape, float left, float right, float foot, float size, 
 
 void AddZigzag(Part::Interior given, Room here)
 {
+    if (HasOwnFloor(here))
+    {
+        return;
+    }
     Outline line = here.Floor().Outline();
     for (int side = 0; side < 2; ++side)
     {

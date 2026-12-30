@@ -93,6 +93,14 @@ finish cyberfall:inside_gloss_floor
     surface   = base:stone
     paint     = true
 
+finish cyberfall:inside_pale_floor
+    red       = 0.44
+    green     = 0.42
+    blue      = 0.38
+    roughness = 0.24
+    surface   = base:stone
+    paint     = true
+
 finish cyberfall:inside_dark_floor
     red       = 0.1
     green     = 0.1
@@ -141,6 +149,7 @@ prototype cyberfall:ceiling_glow
         blue          = 0.62
         candela       = 110
         reach         = 9
+        halo          = false
         source_radius = 0.3
 
 prototype cyberfall:edge_glow
@@ -155,6 +164,7 @@ prototype cyberfall:edge_glow
         blue          = 1
         candela       = 13
         reach         = 5
+        halo          = false
         source_radius = 0.2
 
 finish cyberfall:inside_steel
@@ -232,6 +242,22 @@ prototype cyberfall:amber_glow
         blue          = 0.28
         candela       = 100
         reach         = 9
+        halo          = false
+        source_radius = 0.3
+
+prototype cyberfall:bar_glow
+    copy_of   = base:ceiling_light
+    name      = "Bar Glow"
+    mesh      = "light_seed"
+
+    lamp tube
+        offset_y      = -0.3
+        red           = 1
+        green         = 0.55
+        blue          = 0.22
+        candela       = 28
+        reach         = 8
+        halo          = false
         source_radius = 0.3
 
 prototype cyberfall:amber_seed
@@ -246,6 +272,7 @@ prototype cyberfall:amber_seed
         blue          = 0.15
         candela       = 13
         reach         = 5
+        halo          = false
         source_radius = 0.3
 
 prototype cyberfall:night_glow
@@ -260,6 +287,7 @@ prototype cyberfall:night_glow
         blue          = 1
         candela       = 70
         reach         = 9
+        halo          = false
         source_radius = 0.3
 
 finish cyberfall:inside_plum
@@ -438,7 +466,7 @@ room_look cyberfall:faceted_bone
         second = cyberfall:inside_steel
         trim   = cyberfall:inside_graphite
         accent = cyberfall:inside_turquoise
-        gloss  = cyberfall:inside_gloss_floor
+        gloss  = cyberfall:inside_pale_floor
         inlay  = cyberfall:inside_brass
         line   = cyberfall:inside_ember
         light  = cyberfall:inside_cyan_light
@@ -457,8 +485,8 @@ room_look cyberfall:faceted_ember
 
     interior
         style  = "faceted"
-        panel  = cyberfall:inside_ember
-        second = cyberfall:inside_leather
+        panel  = cyberfall:inside_leather
+        second = cyberfall:inside_ember
         trim   = cyberfall:inside_umber
         accent = cyberfall:inside_clay
         gloss  = cyberfall:inside_rust_floor
@@ -467,7 +495,7 @@ room_look cyberfall:faceted_ember
         light  = cyberfall:inside_amber_light
         cool   = cyberfall:inside_amber_light
         glow   = cyberfall:inside_white_light
-        lamp   = cyberfall:amber_glow
+        lamp   = cyberfall:bar_glow
         corner = cyberfall:amber_seed
 
 room_look cyberfall:ribbed_cyan

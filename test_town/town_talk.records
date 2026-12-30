@@ -54,6 +54,12 @@ people cyberfall:townsfolk "Townsfolk"
         line "[asked] is [way]."
         unknown line "[asked]? [Could not tell you. | Never been there. | Ask somebody who gets around more.]"
 
+    topic happened "Did anything happen here?"
+        importance = 7
+        subject    = "happened"
+        condition  = "speaker has news and liking >= -20"
+        line "[news]"
+
     topic who "Do you know [asked]?"
         importance = 4
         subject    = "who"
@@ -88,6 +94,12 @@ people cyberfall:town_residents "Residents"
         importance = 3
         condition  = liking <= -20
         line "I have nothing to say to you."
+
+    topic hello_news
+        kind       = greeting
+        importance = 4
+        condition  = "speaker has news and news >= 45 and liking > -20"
+        line "[news]"
 
     topic work "What do you do?"
         importance = 3
@@ -232,6 +244,12 @@ people cyberfall:barkeepers "Barkeepers"
     topic hello
         kind = greeting
         line "[visits > 0 ? The usual? : Sit wherever you like.]"
+
+    topic hello_news
+        kind       = greeting
+        importance = 4
+        condition  = "speaker has news and news >= 45 and liking > -20"
+        line "[news]"
 
     topic work "How is business?"
         importance = 3

@@ -1,0 +1,156 @@
+news cyberfall:killing
+    about      = "Somebody of the town died."
+    event      = base:died
+    condition  = "speaker in cyberfall:town_residents or speaker in cyberfall:town_police"
+    reach      = 40
+    spreads    = 1
+    found      = 4
+    importance = 90
+    fades      = 36
+
+    report saw_player
+        text      = "I saw what you did to [who]. Everybody who asks me will hear it."
+        condition = "news saw and news player"
+    report saw_culprit
+        text      = "It was [culprit]. I stood right there, and [who] just fell."
+        condition = "news saw"
+    report saw_death
+        text      = "I was there when [who] died. I would rather not talk about it."
+        condition = "news saw and not news player"
+    report heard_player
+        text      = "They say you killed [who]. I would not stay long, if I were you."
+        condition = "news heard and news player"
+    report heard_player_place
+        text      = "[who] is dead, and people say your name when they talk about it."
+        condition = "news heard and news player"
+    report heard_culprit
+        text      = "[culprit] killed [who]. There are people who saw it."
+        condition = "news heard"
+    report heard_place
+        text      = "[who] was killed near [where]. People lock their doors earlier now."
+        condition = "news heard and not news player"
+    report found
+        text      = "They found [who] dead. It must have happened [when], and nobody saw a thing."
+        condition = "news unsure"
+    report found_work
+        text      = "[who] is dead, and nobody knows who did it. It is quiet at [who work] now."
+        condition = "news unsure"
+    report found_silent
+        text      = "Somebody killed [who]. Or nobody wants to say who it was."
+        condition = "news unsure"
+
+news cyberfall:theft
+    about      = "Something was stolen in town."
+    event      = base:stolen
+    least      = 10
+    gathers    = 12
+    at_doer    = true
+    quiet      = true
+    reach      = 12
+    spreads    = 4
+    found      = 10
+    importance = 40
+    fades      = 30
+
+    report saw_own
+        text      = "That was mine, what you took. [worth] credits. I can count."
+        condition = "news saw and news own"
+    report saw_player
+        text      = "I saw you help yourself at [where]. Do not think nobody looks."
+        condition = "news saw and not news own"
+    report saw_worth
+        text      = "Nice haul [when]. [worth] credits, I would guess. I was watching."
+        condition = "news saw and not news own"
+    report heard_own
+        text      = "They told me it was you who went through my things."
+        condition = "news heard and news own"
+    report heard_player
+        text      = "Hands where I can see them. People talk about you."
+        condition = "news heard and not news own"
+    report heard_owner
+        text      = "[who] wants to know where those things went. I hear you could answer that."
+        condition = "news heard and not news own"
+    report missing_own
+        text      = "Somebody went through my things. [worth] credits gone, and nobody saw anything."
+        condition = "news unsure and news own"
+    report missing_place
+        text      = "Things go missing at [where]. Nobody knows who takes them."
+        condition = "news unsure and not news own"
+    report missing_owner
+        text      = "[who] is missing something. Lock your door, that is all I say."
+        condition = "news unsure and not news own"
+
+news cyberfall:arrest
+    about      = "Somebody of the town was locked up."
+    event      = base:left_town
+    condition  = "in_state cyberfall:town_life/locked_up"
+    reach      = 0
+    found      = 1
+    importance = 55
+    fades      = 72
+
+    report picked_up
+        text = "They picked up [who] [when]. It went very quickly."
+    report asked
+        text = "If you were looking for [who], ask at the station. They took [who] in."
+    report home
+        text = "Nobody opens at [who home]. They locked up [who] [when]."
+    report job
+        text = "They arrested the [who job]. [who], yes. I would not have thought it."
+    report long
+        text = "[who] got locked up. Nobody can say for how long."
+
+news cyberfall:fine
+    about      = "The player settled with the police."
+    event      = base:fined
+    at_doer    = true
+    reach      = 25
+    spreads    = 5
+    found      = -1
+    importance = 35
+    fades      = 30
+
+    report saw
+        text      = "I saw you with the officer [when]. That did not look cheap."
+        condition = "news saw and not news own"
+    report saw_let_go
+        text      = "So they let you go again. I thought they would keep you."
+        condition = "news saw and not news own"
+    report heard
+        text      = "They say you had to pay [worth] credits. Happens to all of us."
+        condition = "news heard and not news own"
+    report heard_police
+        text      = "I hear you and the police know each other now."
+        condition = "news heard and not news own"
+
+news cyberfall:job_done
+    about      = "The player finished a job for somebody."
+    event      = base:helped
+    own        = true
+    reach      = 0
+    spreads    = 5
+    found      = -1
+    importance = 45
+    fades      = 48
+
+    report own_thanks
+        text      = "I have not forgotten what you did for me."
+        condition = "news own"
+    report own_sleep
+        text      = "I sleep better since you helped me. I tell everybody who wants to hear it."
+        condition = "news own"
+    report own_again
+        text      = "There you are. Without you I would still be in that mess."
+        condition = "news own"
+    report heard_right
+        text      = "You are the one who helped [who], right? Good of you."
+        condition = "news heard"
+    report heard_well
+        text      = "[who] speaks well of you. That does not happen often."
+        condition = "news heard"
+    report heard_finished
+        text      = "I hear you took a job from [who] and finished it. Most people only take them."
+        condition = "news heard"
+    report heard_paid
+        text      = "[who] paid you [worth] credits, they say. Fair, if you ask me."
+        condition = "news heard and news >= 1"

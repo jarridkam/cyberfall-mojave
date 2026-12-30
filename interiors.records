@@ -402,9 +402,9 @@ room_look cyberfall:stripes_sunset
         corner = cyberfall:edge_glow
 
 room_look cyberfall:oasis_hall
-    name    = "Stepped, Clay"
-    group   = "Stepped"
-    about   = "Stepped forms in clay, bone and turquoise"
+    name    = "City of Oasis"
+    group   = "Oasis"
+    about   = "For what the city owns: stepped forms in clay, bone and turquoise"
     floor   = cyberfall:inside_warm_floor
     walls   = cyberfall:inside_bone
     ceiling = cyberfall:inside_bone

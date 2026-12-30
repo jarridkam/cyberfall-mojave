@@ -1,4 +1,4 @@
-#include "salvage.as"
+#include "oasis.as"
 
 string Answers()
 {
@@ -20,22 +20,21 @@ void DrawMessage()
     float row     = (Ui::height - height) * 0.5;
     if (!is_dark)
     {
-        Panel(left, row, width, height, u * 5);
+        Popup(left, row, width, height);
     }
     row += u * 16;
     if (titled > 0)
     {
         Ui::font = "cyberfall:font_label";
-        GlowingCentered(Ui::width * 0.5, row, Message::title.upper, pink_text);
+        Ui::Text((Ui::width - Ui::TextWidth(Message::title)) * 0.5, row, Message::title.upper, rose);
         Ui::font = "cyberfall:font_speech";
         row += titled;
     }
-    row += Ui::Wrapped(left + u * 20 + Math::Maximum((width - u * 40 - Ui::TextWidth(Message::text)) * 0.5, 0), row, width - u * 40, Message::text, cactus) + u * 9;
+    row += Ui::Wrapped(left + u * 20 + Math::Maximum((width - u * 40 - Ui::TextWidth(Message::text)) * 0.5, 0), row, width - u * 40, Message::text, cream) + u * 9;
     if (Message::is_waiting && asked > 0)
     {
         Ui::font = "cyberfall:font_page";
-        GlowingCentered(Ui::width * 0.5, row, Answers(), pink_text);
-        Ui::Help((Ui::width - Ui::TextWidth(Answers())) * 0.5, row, Answers(), pink_text, cactus);
+        Ui::Help((Ui::width - Ui::TextWidth(Answers())) * 0.5, row, Answers(), lime, cream);
         if (Message::cancel == "" && Input::IsClicked(left, (Ui::height - height) * 0.5, width, height))
         {
             Input::Press("base:menu_select");

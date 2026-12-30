@@ -1,4 +1,4 @@
-#include "salvage.as"
+#include "oasis.as"
 
 const uint  choice_count = 3;
 const float quiet_for    = 0.6;
@@ -100,14 +100,12 @@ void OnUpdate(float seconds)
     float height = said + Ui::line_height + (tall + u * 1.8) * choice_count + inner * 2 + u * 28;
     float row    = Ui::height * 0.95 - height;
     bool  answers = false;
-    lit = 0;
-    Panel(left, row, width, height, u * 5);
-    Lamp(left + u * 1.5, row + height * 0.5, u * 1.6, u * 9);
+    Popup(left, row, width, height);
     row += inner;
-    Glowing(left + inner, row, Law::officer.name.upper, pink_text);
+    Ui::Text(left + inner, row, Law::officer.name.upper, rose);
     row += Ui::line_height + u * 4;
     Ui::font = "cyberfall:font_speech";
-    row += GlowingWrapped(left + inner, row, width - inner * 2, Demand(), cactus) + u * 7;
+    row += Ui::Wrapped(left + inner, row, width - inner * 2, Demand(), cream) + u * 7;
     for (uint index = 0; index < choice_count; index++)
     {
         if (Input::IsOver(left + inner, row, width - inner * 2, tall))
@@ -120,13 +118,14 @@ void OnUpdate(float seconds)
             answers = true;
         }
         bool live = index == chosen && IsPossible(index);
-        Slot(left + inner, row, width - inner * 2, tall, live, !IsPossible(index));
+        Ui::Cut(left + inner, row, width - inner * 2, tall, u * 2, live ? cyan_deep : espresso_low);
+        Ui::Outline(left + inner, row, width - inner * 2, tall, u * 2, Hair() * 1.2, live ? cyan : IsPossible(index) ? copper : switched_off);
         Ui::font = "cyberfall:font_reply";
-        Ui::Text(left + inner + u * 14, row + (tall - Ui::line_height) * 0.5, "[" + (index + 1) + "] " + LabelOf(index), !IsPossible(index) ? shut_grey : live ? cactus : pink_pale);
+        Ui::Text(left + inner + u * 7, row + (tall - Ui::line_height) * 0.5, "[" + (index + 1) + "] " + LabelOf(index), !IsPossible(index) ? switched_off : live ? 0xffffffff : cream);
         row += tall + u * 1.8;
     }
     Ui::font = "cyberfall:font_page";
-    Ui::Text(left + inner, row + u * 3, KeysOf("base:menu_up", "base:menu_down") + " CHOOSE   " + KeysOf("base:menu_select") + " OR 1-3 SELECT", pink_text_dim);
+    Ui::Text(left + inner, row + u * 3, KeysOf("base:menu_up", "base:menu_down") + " CHOOSE   " + KeysOf("base:menu_select") + " OR 1-3 SELECT", rose);
     if (answers)
     {
         Answer(chosen);

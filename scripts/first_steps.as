@@ -1,4 +1,4 @@
-#include "salvage.as"
+#include "oasis.as"
 
 const uint  walking     = 0;
 const uint  interacting = 1;
@@ -39,7 +39,7 @@ void OnActionPressed(Content::Action action)
 
 void OnUpdate(float seconds)
 {
-    if (Step() >= all_steps || Input::is_paused || Input::menu_open || Dialogue::is_active || player.is_down || Player::vehicle.exists)
+    if (Step() >= all_steps || IsBusy() || Player::vehicle.exists)
     {
         return;
     }
@@ -60,6 +60,6 @@ void OnUpdate(float seconds)
     string words = Words(Step());
     float  half  = Ui::TextWidth(words) * 0.5 + Unit() * 8;
     float  y     = Ui::height * 0.885;
-    Ui::Rounded(Ui::width * 0.5 - half, y - Unit() * 3, half * 2, Ui::line_height + Unit() * 6, 6, 1, Ui::Faded(0x000000a0, shown));
-    Ui::Centered(Ui::width * 0.5, y, words, Ui::Faded(is_done ? green : cactus, shown));
+    Chip(Ui::width * 0.5 - half, y - Unit() * 3, half * 2, Ui::line_height + Unit() * 6, shown);
+    Ui::Text((Ui::width - Ui::TextWidth(words)) * 0.5, y, words, Ui::Faded(is_done ? lime : cream, shown));
 }

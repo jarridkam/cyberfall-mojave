@@ -60,6 +60,14 @@ font cyberfall:font_menu
     face  = "Share Tech Mono"
     share = 0.036
 
+font cyberfall:font_screen
+    face  = "Share Tech Mono"
+    share = 0.031
+
+font cyberfall:font_screen_text
+    face  = "Share Tech Mono"
+    share = 0.026
+
 font cyberfall:font_terminal
     face  = "Share Tech Mono"
     share = 0.024
@@ -113,3 +121,5 @@ fact cyberfall:first_steps
 
 patch base:map_rules
     notice = 90
+
+event cyberfall:open_page

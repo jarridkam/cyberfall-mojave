@@ -1,4 +1,4 @@
-#include "salvage.as"
+#include "oasis.as"
 
 const float half_view     = 80;
 const float fading        = 18;
@@ -8,10 +8,9 @@ const float covering      = 28;
 const float storey        = 3.5;
 const float worth_known   = 200;
 const float worth_unknown = 70;
-const uint  ground        = 0x0000008c;
 
-const uint sand  = 0xffd999ff;
-const uint north = 0xff594dff;
+const uint sand  = 0xe8deccff;
+const uint north = 0x71f184ff;
 
 bool IsFollowed(Map::Mark mark)
 {
@@ -30,7 +29,7 @@ float StripTall()
 
 float StripWidth()
 {
-    return Math::Clamped(Ui::height * 0.68, 300, Ui::width * 0.6);
+    return Math::Clamped(Ui::height * 0.56, 300, Ui::width * 0.4);
 }
 
 float ShareOf(float turn)
@@ -92,7 +91,7 @@ void DrawMark(Map::Mark mark, float top)
     float turn   = Math::TurnBetween(Map::heading, mark.bearing);
     float middle = top + StripTall() * 0.5;
     float size   = IsFollowed(mark) ? 24 : Math::Mix(22, 15, Math::Minimum(mark.distance / nearly_far, 1));
-    uint  colour = IsFollowed(mark) ? cactus : Ui::Faded(pink_pale, (mark.is_discovered ? 0.95 : 0.45) * ShareOf(turn));
+    uint  colour = IsFollowed(mark) ? (mark.is_waypoint ? lime : rose) : Ui::Faded(amber, (mark.is_discovered ? 0.95 : 0.45) * ShareOf(turn));
     if (Math::Absolute(turn) > half_view)
     {
         if (IsFollowed(mark))
@@ -120,13 +119,12 @@ string CaptionOf(Map::Mark mark)
 
 void DrawCompass()
 {
-    float     top     = Ui::height * 0.012;
+    float     top     = Ui::height * 0.03;
     float     width   = StripWidth();
     float     nearest = aim;
     Map::Mark aimed;
-    Ui::Rectangle((Ui::width - width) * 0.5 - 30, top, width + 60, StripTall(), ground);
-    Ui::Rectangle((Ui::width - width) * 0.5 - 30, top + StripTall(), width + 60, 1, Ui::Faded(sand, 0.35));
-    Ui::Rectangle(Ui::width * 0.5 - 1, top, 2, StripTall(), 0xffffffe6);
+    Chip((Ui::width - width) * 0.5 - 30, top, width + 60, StripTall());
+    Ui::Rectangle(Ui::width * 0.5 - 1, top + StripTall() - 5, 2, 8, lime);
     DrawDirections(top);
     foreach (Map::Mark mark : Map::around)
     {
@@ -144,13 +142,13 @@ void DrawCompass()
     }
     if (nearest < aim)
     {
-        Ui::Centered(Ui::width * 0.5, top + StripTall() + 6, CaptionOf(aimed).upper, IsFollowed(aimed) ? cactus : sand);
+        Ui::Centered(Ui::width * 0.5, top + StripTall() + 6, CaptionOf(aimed).upper, IsFollowed(aimed) ? lime : sand);
     }
 }
 
 void OnUpdate()
 {
-    if (!Input::is_paused && !Input::menu_open && !Dialogue::is_active && !player.is_down)
+    if (!IsBusy())
     {
         DrawCompass();
     }

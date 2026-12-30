@@ -1,12 +1,4 @@
-#include "salvage.as"
-
-const uint brass     = 0x292129ff;
-const uint dark_edge = 0xa84585ff;
-const uint plug      = 0x524538ff;
-const uint rim       = 0x998059ff;
-const uint keyway    = 0x0d0a0aff;
-const uint clean     = 0xd9d9e6ff;
-const uint tension   = 0xbfbfccff;
+#include "oasis.as"
 
 const double full_turn   = 90;
 const double pin_spacing = 7.5;
@@ -176,37 +168,47 @@ void Release(float seconds)
     }
 }
 
-void Ray(float x, float y, float degrees, float from, float to, float thickness, uint colour)
+void DrawPart(string name, float x, float y, float size, double turn, uint colour = 0xffffffff)
 {
-    Ui::Line(x + Math::Sin(degrees) * from, y - Math::Cos(degrees) * from, x + Math::Sin(degrees) * to, y - Math::Cos(degrees) * to, thickness, colour);
-}
-
-void Disc(float x, float y, float radius, uint colour)
-{
-    Ui::Rounded(x - radius, y - radius, radius * 2, radius * 2, radius, 1, colour);
+    Ui::Picture(name, x - size * 0.5, y - size * 0.5, size, size, colour, turn);
 }
 
 void DrawLock(Part::Lock lock)
 {
-    float  x       = Ui::width * 0.5;
-    float  y       = Ui::height * 0.46;
-    float  radius  = Ui::height * 0.2;
+    float  u       = Unit();
+    float  width   = Math::Minimum(Ui::width * 0.8, Ui::height * 1.02);
+    float  height  = Ui::height * 0.74;
+    float  x       = (Ui::width - width) * 0.5;
+    float  y       = Ui::height * 0.12;
+    float  size    = Ui::height * 0.52;
+    float  middle  = x + u * 12 + size * 0.5;
+    float  centre  = y + u * 36 + size * 0.5;
+    float  side    = x + size + u * 24;
+    float  wide    = width - size - u * 36;
     float  shaking = strains ? 1.6 * Math::Sin(wear * 9170) : 0;
     string help    = "MOUSE OR " + KeysOf("base:menu_left", "base:menu_right") + " MOVE THE PICK   " + KeysOf("base:menu_select") + " HOLD TO TURN   " + KeysOf("base:menu_back") + " LEAVE";
-    Veil(0.7);
-    Disc(x, y, radius * 1.25, dark_edge);
-    Disc(x, y, radius * 1.23, brass);
-    Disc(x, y, radius, rim);
-    Disc(x, y, radius * 0.97, plug);
-    Ray(x, y, turned,          radius * -0.30, radius * 0.30, radius * 0.08,  keyway);
-    Ray(x, y, turned + 180,    radius * 0.18,  radius * 1.6,  radius * 0.045,  tension);
-    Ray(x, y, angle + shaking, radius * 0.25,  radius * 1.6,  radius * 0.04,  Mixed(clean, 0xff4d4dff, float(Math::Clamped(wear, 0, 1))));
-    Ui::font = "cyberfall:font_label";
-    GlowingCentered(x, Ui::height * 0.05, (target.name + "   -   LOCK: " + TitleOf(lock.level)).upper, pink_pale);
-    Ui::font = "cyberfall:font_mid";
-    GlowingCentered(x, Ui::height * 0.1, (player.lockpicking.skill.name + " " + SkillNow() + "   -   LOCKPICKS " + PicksLeft()).upper, cactus);
-    Ui::font = "cyberfall:font_page";
-    Ui::Text(x - Ui::TextWidth(help) * 0.5, Ui::height * 0.93, help, pink_text_dim);
+    Popup(x, y, width, height);
+    Box(x + u * 7, y + u * 7, width - u * 14, u * 22);
+    Icon("lock", x + u * 13, y + u * 12, u * 12, amber);
+    Ui::font = "cyberfall:font_terminal";
+    Ui::Text(x + u * 31, y + u * 18 - Ui::line_height * 0.5, Fitted(target.name.upper, width * 0.6), rose);
+    TextRight(x + width - u * 14, y + u * 18 - Ui::line_height * 0.5, TitleOf(lock.level).upper, amber);
+    DrawPart("lock_housing",       middle, centre, size,               0);
+    DrawPart("lock_rotor",         middle, centre, size * 264.0 / 420, turned);
+    DrawPart("lock_torque_handle", middle, centre, size,               turned);
+    DrawPart("lock_probe",         middle, centre, size,               angle + shaking, Mixed(0xffffffff, 0xff5a4aff, float(Math::Clamped(wear, 0, 1))));
+    float row = Head(side, centre - size * 0.44, wide, "Cylinder");
+    Bar(side, row + u, wide, u * 8, turned / full_turn, amber);
+    row = Head(side, row + u * 20, wide, "This pick");
+    Bar(side, row + u, wide, u * 8, 1 - wear, wear > 0.6 ? danger : lime);
+    row = Head(side, row + u * 20, wide, "Status");
+    Ui::font = "cyberfall:font_terminal";
+    Ui::Text(side, row, strains ? "STUCK" : turned > 0 ? "TURNING" : "STEADY", strains ? danger : lime);
+    row = Pair(side, row + u * 24, wide, player.lockpicking.skill.name, "" + SkillNow());
+    Pair(side, row, wide, "Lockpicks", "" + PicksLeft());
+    Box(x + u * 7, y + height - u * 27, width - u * 14, u * 20);
+    Ui::font = "cyberfall:font_small";
+    Ui::Text(x + (width - Ui::TextWidth(help)) * 0.5, y + height - u * 17 - Ui::line_height * 0.5, help, rose);
 }
 
 void OnUpdate(float seconds)

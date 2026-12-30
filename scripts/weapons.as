@@ -1,4 +1,4 @@
-#include "salvage.as"
+#include "oasis.as"
 
 const uint grey  = 0x9aa2abff;
 const uint track = 0x0000008c;
@@ -19,7 +19,7 @@ void OnHurt(Part::Health health, Object attacker, Combat::Hit hit)
     victim_left = 3;
     mark_left   = hit.deadly ? 0.25 : 0.12;
     mark_size   = hit.factor >= 1.5 ? 1.5 : 1;
-    mark_colour = hit.deadly ? pink : hit.armour * 2 > hit.damage ? grey : Ui::white;
+    mark_colour = hit.deadly ? danger : hit.armour * 2 > hit.damage ? grey : Ui::white;
 }
 
 void OnSceneOpened()
@@ -65,9 +65,9 @@ void DrawMarks()
     }
     if (victim_left > 0 && victim.health.exists)
     {
-        Ui::Centered(x, y + 62, victim.name.upper, pink_pale);
+        Ui::Centered(x, y + 62, victim.name.upper, cream);
         Ui::Rectangle(x - 70, y + 66 + Ui::line_height, 140, 3, track);
-        Ui::Rectangle(x - 70, y + 66 + Ui::line_height, 140 * Math::Maximum(1 - victim.health.lost / (victim.health.most + victim.health.bonus), 0), 3, pink);
+        Ui::Rectangle(x - 70, y + 66 + Ui::line_height, 140 * Math::Maximum(1 - victim.health.lost / (victim.health.most + victim.health.bonus), 0), 3, danger);
     }
 }
 
@@ -78,20 +78,28 @@ void DrawAmmunition(Content::Handling handling)
     {
         return;
     }
-    if (handling.magazine > 0 && weapon.ammunition.exists)
+    float u      = Unit();
+    float width  = Math::Minimum(Ui::width * 0.2, Ui::height * 0.36);
+    float height = Ui::height * 0.1;
+    float x      = Ui::width * 0.978 - width;
+    float y      = Ui::height * 0.965 - height;
+    bool  shoots = handling.magazine > 0 && weapon.ammunition.exists;
+    float drawn  = shoots && !IsLong(player.held.prototype) ? height * 1.06 : width * 0.46;
+    Chip(x, y, width, height);
+    Ui::Picture("outline_" + player.held.prototype.mesh, x + u * 5 + (width * 0.46 - drawn) * 0.5, y + (height - drawn) * 0.5, drawn, drawn, lime);
+    if (shoots)
     {
-        string rounds = (handling.magazine - weapon.spent) + " / " + player.items.Count(weapon.ammunition);
         Ui::font = "cyberfall:font_big";
-        Glowing(Ui::width * 0.98 - Ui::TextWidth(rounds), Ui::height * 0.965 - Ui::line_height, rounds, weapon.spent >= handling.magazine ? pink : cactus);
+        TextRight(x + width - u * 7, y + u * 6, (handling.magazine - weapon.spent) + " / " + player.items.Count(weapon.ammunition), weapon.spent >= handling.magazine ? danger : lime);
     }
-    string worn = weapon.wear < 0.005 ? player.held.name.upper : player.held.name.upper + "  " + Math::Floor((1 - weapon.wear) * 100 + 0.5) + "%";
-    Ui::font = "cyberfall:font_page";
-    Ui::Shadowed(Ui::width * 0.98 - Ui::TextWidth(worn), Ui::height * 0.965 - Ui::height * 0.034 - Ui::line_height * 1.5, worn, weapon.wear > Content::RepairRules("base:repairs").worn_from ? pink : pink_pale);
+    Ui::font = "cyberfall:font_small";
+    TextRight(x + width - u * 7, y + height - Ui::line_height - u * 5, Fitted(player.held.name, width * 0.48), cream);
+    TextRight(x + width - u * 7, y + height - Ui::line_height * 2 - u * 6, weapon.wear < 0.005 || shoots ? "" : Math::Floor((1 - weapon.wear) * 100 + 0.5) + "%", amber);
 }
 
 void OnUpdate(float seconds)
 {
-    if (Input::is_paused || Input::menu_open || Dialogue::is_active || player.is_down || Player::is_free_camera)
+    if (IsBusy() || Player::is_free_camera)
     {
         return;
     }

@@ -37,7 +37,7 @@ inside cyberfall:new_town/mirador
         marker counter_2 at -1.20 -7.60 yaw 90
         cyberfall:small_computer at -0.15 -7.10 yaw 90 above 1.07
         cyberfall:eighties_phone at -0.10 -8.10 yaw 90 above 1.07
-        cyberfall:praetorian_plaque desk_plaque at -1.98 -7.79 yaw 90 above 1.26 scale 0.8
+        cyberfall:praetorian_plaque desk_plaque at -1.98 -8.00 yaw 90 above 1.26 scale 0.8
         cyberfall:stair_rail_long rail_1 at 4.00 -7.84 yaw 0
         cyberfall:stair_rail_short rail_2 at 2.24 -8.55 yaw 90
         cyberfall:velvet_sofa visitors at 8.55 -6.00 yaw 270

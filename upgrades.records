@@ -1,0 +1,375 @@
+record cyberfall:night_eyes prototype
+    name      = "Titan Designer Night Eyes"
+    mesh      = "gun_case"
+    surface   = base:metal
+    layer     = 1
+    scatter   = 0
+    collision = "box"
+
+    item
+        value  = 1400
+        weight = 0.3
+
+    implant
+        about = "Both eyes replaced. You see in the dark. Bright light and the flash of a shot at night blind you."
+        slot  = "eyes"
+        power = 2
+
+        influence sight
+            gives = bonus:night_sight
+            each  = 5
+
+        influence glare
+            gives = bonus:glare
+            each  = 1
+
+record cyberfall:night_eyes_basic prototype
+    copy_of = cyberfall:night_eyes
+    name    = "Titan Tech Night Eyes"
+
+    item
+        value = 600
+
+    implant
+        power = 3
+        shock = 0.12
+        damp  = 0.5
+
+record cyberfall:night_eyes_copy prototype
+    copy_of = cyberfall:night_eyes
+    name    = "Knock-off Night Eyes"
+
+    item
+        value = 220
+
+    implant
+        power = 4
+        shock = 0.35
+        damp  = 2
+
+record cyberfall:jump_legs prototype
+    name      = "Titan Designer Jump Legs"
+    mesh      = "gun_case"
+    surface   = base:metal
+    layer     = 1
+    scatter   = 0
+    collision = "box"
+
+    item
+        value  = 1600
+        weight = 9
+
+    implant
+        about = "Rams from calf to heel. Hold the jump key and you clear more than four metres, enough for a balcony, and falls hurt less. Everybody near hears you land, unless you crouch."
+        slot  = "legs"
+        power = 3
+
+        influence rams
+            gives = bonus:jump
+            each  = 4
+
+        influence knees
+            gives = bonus:soft_landing
+            each  = 0.6
+
+        influence thud
+            gives = bonus:loud_landing
+            each  = 18
+
+record cyberfall:jump_legs_basic prototype
+    copy_of = cyberfall:jump_legs
+    name    = "Titan Tech Jump Legs"
+
+    item
+        value = 700
+
+    implant
+        power = 4
+        shock = 0.12
+        damp  = 0.5
+
+record cyberfall:jump_legs_copy prototype
+    copy_of = cyberfall:jump_legs
+    name    = "Knock-off Jump Legs"
+
+    item
+        value = 260
+
+    implant
+        power = 5
+        shock = 0.35
+        damp  = 2
+
+record cyberfall:brawler_arm prototype
+    name      = "Titan Designer Brawler Arm"
+    mesh      = "gun_case"
+    surface   = base:metal
+    layer     = 1
+    scatter   = 0
+    collision = "box"
+
+    item
+        value  = 1500
+        weight = 7
+
+    implant
+        about = "Two rams across the elbow. You break locks open, loudly, and hit far harder. Your aim shakes and lockpicks break sooner. Crouch to pick a lock instead."
+        slot  = "arms"
+        power = 3
+
+        influence break_open
+            gives = bonus:force
+            each  = 60
+
+        influence fist
+            gives = bonus:damage
+            each  = 1
+            when  = using cyberfall:unarmed
+
+        influence blade
+            gives = bonus:damage
+            each  = 0.4
+            when  = using cyberfall:melee
+
+        influence shaking
+            gives = bonus:steady_aim
+            each  = -0.6
+
+        influence clumsy
+            gives = bonus:steady_picks
+            each  = -0.4
+
+record cyberfall:brawler_arm_basic prototype
+    copy_of = cyberfall:brawler_arm
+    name    = "Titan Tech Brawler Arm"
+
+    item
+        value = 650
+
+    implant
+        power = 4
+        shock = 0.12
+        damp  = 0.5
+
+record cyberfall:brawler_arm_copy prototype
+    copy_of = cyberfall:brawler_arm
+    name    = "Knock-off Brawler Arm"
+
+    item
+        value = 240
+
+    implant
+        power = 5
+        shock = 0.35
+        damp  = 2
+
+record cyberfall:spine_column prototype
+    name      = "Titan Designer Spine Column"
+    mesh      = "gun_case"
+    surface   = base:metal
+    layer     = 1
+    scatter   = 0
+    collision = "box"
+
+    item
+        value  = 2400
+        weight = 2
+
+    implant
+        about = "A second nerve cord in copper. Switch it on and the world crawls for six seconds. Afterwards it is you who crawls."
+        slot  = "spine"
+        power = 4
+        runs  = 6
+        tires = 4
+        rests = 40
+
+        influence slow
+            gives  = bonus:slow_time
+            each   = 0.7
+            during = "running"
+
+        influence heavy
+            gives  = bonus:speed
+            each   = -0.45
+            during = "after"
+
+record cyberfall:spine_column_basic prototype
+    copy_of = cyberfall:spine_column
+    name    = "Titan Tech Spine Column"
+
+    item
+        value = 1100
+
+    implant
+        power = 5
+        shock = 0.12
+        damp  = 0.5
+        rests = 60
+
+record cyberfall:spine_column_copy prototype
+    copy_of = cyberfall:spine_column
+    name    = "Knock-off Spine Column"
+
+    item
+        value = 400
+
+    implant
+        power = 6
+        shock = 0.35
+        damp  = 2
+        rests = 60
+
+record cyberfall:power_cells prototype
+    name      = "Titan Designer Power Cells"
+    mesh      = "gun_case"
+    surface   = base:metal
+    layer     = 1
+    scatter   = 0
+    collision = "box"
+
+    item
+        value  = 1000
+        weight = 4
+
+    implant
+        about = "Four cells under the ribs, for everything else that is built in. They give 4 power. When they fail, so does whatever they feed."
+        slot  = "chest"
+        power = 0
+
+        influence cells
+            gives = bonus:power
+            each  = 4
+
+record cyberfall:power_cells_basic prototype
+    copy_of = cyberfall:power_cells
+    name    = "Titan Tech Power Cells"
+
+    item
+        value = 420
+
+    implant
+        about = "Four cells under the ribs, for everything else that is built in. They give 3 power. When they fail, so does whatever they feed."
+        shock = 0.12
+        damp  = 0.5
+
+        influence cells
+            each = 3
+
+record cyberfall:power_cells_copy prototype
+    copy_of = cyberfall:power_cells
+    name    = "Knock-off Power Cells"
+
+    item
+        value = 150
+
+    implant
+        about = "Four cells under the ribs, for everything else that is built in. They give 2 power. When they fail, so does whatever they feed."
+        shock = 0.35
+        damp  = 2
+
+        influence cells
+            each = 2
+
+patch base:player
+    sockets
+        power = 10
+
+message cyberfall:operation
+    look  = "black"
+    text  = "You come round on the table. Everything hurts."
+    fade  = 1.2
+    hours = 4
+
+patch cyberfall:nurse
+    surgeon
+        fee     = 120
+        table   = cyberfall:new_town/clinic/table
+        message = cyberfall:operation
+
+    trade
+        buys = "remedy implant"
+
+patch cyberfall:clinic_goods
+    loot eyes
+        item = cyberfall:night_eyes_basic
+
+    loot legs
+        item = cyberfall:jump_legs_basic
+
+    loot arm
+        item = cyberfall:brawler_arm_basic
+
+    loot spine
+        item   = cyberfall:spine_column_basic
+        chance = 0.6
+
+    loot cells
+        item = cyberfall:power_cells_basic
+
+    loot best_eyes
+        item   = cyberfall:night_eyes
+        chance = 0.25
+
+    loot best_legs
+        item   = cyberfall:jump_legs
+        chance = 0.25
+
+    loot best_arm
+        item   = cyberfall:brawler_arm
+        chance = 0.25
+
+    loot best_spine
+        item   = cyberfall:spine_column
+        chance = 0.25
+
+    loot best_cells
+        item   = cyberfall:power_cells
+        chance = 0.25
+
+patch cyberfall:odd_goods
+    loot eyes
+        item   = cyberfall:night_eyes_copy
+        chance = 0.5
+
+    loot legs
+        item   = cyberfall:jump_legs_copy
+        chance = 0.5
+
+    loot arm
+        item   = cyberfall:brawler_arm_copy
+        chance = 0.5
+
+    loot spine
+        item   = cyberfall:spine_column_copy
+        chance = 0.35
+
+    loot cells
+        item   = cyberfall:power_cells_copy
+        chance = 0.5
+
+patch cyberfall:town_residents
+    topic hello_eyes
+        kind       = greeting
+        importance = 2
+        condition  = "fitted cyberfall:night_eyes and hour 20 to 6 and liking > -20"
+        line "[Your eyes light up in the dark, did you know that? | Do not look at me with those. What is it? | New eyes. My brother had those, before the rain got in.]"
+
+    topic hello_failing
+        kind       = greeting
+        importance = 3
+        condition  = "glitching and liking > -20"
+        line "[You are twitching. Is that supposed to happen? | Something in you is smoking. See the clinic.]"
+
+    topic cyberware "Where would you have something built in?"
+        importance = 2
+        subject    = "cyberware"
+        condition  = not fitting
+        liking     = 1
+        line "[The clinic does it, and it holds. The pawnbroker has cheaper ones, and those do not. | Titan Tech, if you have to work with it. Anything cheaper stops in the rain.]"
+
+patch cyberfall:town_police
+    topic hello_arm
+        kind       = greeting
+        importance = 2
+        condition  = "fitted cyberfall:brawler_arm and bounty cyberfall:police == 0"
+        line "[Nice arm. Keep it off other people's doors. | I know what that arm is for. Do not make me write it down.]"

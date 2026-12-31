@@ -532,7 +532,7 @@ string Percent(double share)
 
 bool IsInUse(uint index)
 {
-    return player.items[index].prototype.garment.exists ? Inventory::IsWorn(index) : player.items[index].prototype.weapon.exists && player.held.exists && player.held.name == player.items[index].prototype.name;
+    return Implant::IsFitted(index) ? true : player.items[index].prototype.garment.exists ? Inventory::IsWorn(index) : player.items[index].prototype.weapon.exists && player.held.exists && player.held.name == player.items[index].prototype.name;
 }
 
 string UseWords(Content::Prototype kind, bool is_on)
@@ -569,6 +569,13 @@ void DrawItem(float x, float y, float width, float height, uint index)
             row = Pair(x, row, inner, "Loaded", (handling.magazine - (stack.thing.exists ? stack.thing.weapon.spent : 0)) + " / " + handling.magazine);
         }
         row = Pair(x, row, inner, "Condition", Percent(1 - stack.wear), stack.wear > Content::RepairRules("base:repairs").worn_from ? danger : lime);
+    }
+    if (kind.implant.exists)
+    {
+        row = Pair(x, row, inner, "Place", kind.implant.slot.upper);
+        row = Pair(x, row, inner, "Draws", kind.implant.power + " of " + Text::Fixed(Implant::power, 0));
+        row = Pair(x, row, inner, "Condition", Percent(1 - stack.wear), stack.wear > 0.5 ? danger : lime);
+        row = Pair(x, row, inner, IsInUse(index) ? "Built in" : "A doctor builds it in", "");
     }
     Ui::font = "cyberfall:font_mid";
     if ((kind.weapon.exists || kind.garment.exists || kind.remedy.exists) && Button(x, y + height - u * 26, inner, u * 20, KeysOf("base:menu_select") + " " + UseWords(kind, IsInUse(index)), true, !kind.weapon.exists || !IsInUse(index)))

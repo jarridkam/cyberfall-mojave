@@ -1,0 +1,44 @@
+# Made by the workbench from skyway_civic. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:skyway_civic prototype
+    name      = "Skyway Civic"
+    mesh      = "skyway_civic"
+    layer     = 0
+    scatter   = 0
+    shade     = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"
+
+record cyberfall:skyway_civic_end prototype
+    name      = "Skyway Civic End"
+    mesh      = "skyway_civic_end"
+    layer     = 0
+    scatter   = 0
+    shade     = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"
+
+strand cyberfall:skyway_civic_way
+    name = "Skyway Civic"
+    group = "Skyways"
+    broad = 4
+    tall = 2.9
+    reach = 60
+    walkable = true
+    sky_pieces
+        piece = cyberfall:skyway_civic
+        length = 4
+        collar = cyberfall:skyway_civic_end
+
+curve cyberfall:skyway_civic_line
+    name = "Skyway Civic"
+    bend = 7
+    repeated
+        piece  = cyberfall:skyway_civic
+        length = 4
+        stiff  = true
+        ending = cyberfall:skyway_civic_end

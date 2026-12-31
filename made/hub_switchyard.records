@@ -1,0 +1,13 @@
+# Made by the workbench from hub_switchyard. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:hub_switchyard prototype
+    name      = "Hub Switchyard"
+    mesh      = "hub_switchyard"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    shade     = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"

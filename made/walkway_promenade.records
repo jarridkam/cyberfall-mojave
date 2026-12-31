@@ -1,0 +1,61 @@
+# Made by the workbench from walkway_promenade. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:walkway_promenade prototype
+    name      = "Walkway Promenade"
+    mesh      = "walkway_promenade"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"
+
+record cyberfall:walkway_promenade_head prototype
+    name      = "Walkway Promenade Head"
+    mesh      = "walkway_promenade_head"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"
+
+record cyberfall:walkway_promenade_shaft prototype
+    name      = "Walkway Promenade Shaft"
+    mesh      = "walkway_promenade_shaft"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"
+
+record cyberfall:walkway_promenade_foot prototype
+    name      = "Walkway Promenade Foot"
+    mesh      = "walkway_promenade_foot"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"
+
+support cyberfall:walkway_promenade_pylon
+    name = "Walkway Promenade Pylon"
+    head = cyberfall:walkway_promenade_head
+    shaft = cyberfall:walkway_promenade_shaft
+    foot = cyberfall:walkway_promenade_foot
+    head_tall = 2.1
+    shaft_tall = 4
+    radius = 1.1178
+
+curve cyberfall:walkway_promenade_line
+    name = "Walkway Promenade"
+    bend = 13
+    repeated
+        piece  = cyberfall:walkway_promenade
+        length = 8
+        stiff  = false
+        support = cyberfall:walkway_promenade_pylon
+        support_every = 24
+        support_under = 1.2904

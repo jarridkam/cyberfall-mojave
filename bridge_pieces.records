@@ -1,0 +1,25 @@
+part sky_pieces
+    piece         : prototype
+    length        : number    = 4 m
+    collar        : prototype
+    collar_length : number    = 2.6 m
+    lamp          : prototype = cyberfall:way_lamp
+    lamp_every    : number    = 8 m
+
+record cyberfall:way_lamp prototype
+    name      = "Lamp in a Skyway"
+    mesh      = "light_seed"
+    layer     = 1
+    scatter   = 0
+    shade     = 0
+    collision = "none"
+    lamp tube
+        red           = 0.82
+        green         = 0.92
+        blue          = 1
+        candela       = 9
+        reach         = 7
+        source_radius = 0.2
+        flame         = false
+        halo          = false
+        casts         = true

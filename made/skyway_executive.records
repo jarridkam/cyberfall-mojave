@@ -1,0 +1,44 @@
+# Made by the workbench from skyway_executive. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:skyway_executive prototype
+    name      = "Skyway Executive"
+    mesh      = "skyway_executive"
+    layer     = 0
+    scatter   = 0
+    shade     = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"
+
+record cyberfall:skyway_executive_end prototype
+    name      = "Skyway Executive End"
+    mesh      = "skyway_executive_end"
+    layer     = 0
+    scatter   = 0
+    shade     = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"
+
+strand cyberfall:skyway_executive_way
+    name = "Skyway Executive"
+    group = "Skyways"
+    broad = 4
+    tall = 2.9
+    reach = 60
+    walkable = true
+    sky_pieces
+        piece = cyberfall:skyway_executive
+        length = 4
+        collar = cyberfall:skyway_executive_end
+
+curve cyberfall:skyway_executive_line
+    name = "Skyway Executive"
+    bend = 7
+    repeated
+        piece  = cyberfall:skyway_executive
+        length = 4
+        stiff  = true
+        ending = cyberfall:skyway_executive_end

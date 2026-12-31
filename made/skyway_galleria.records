@@ -1,0 +1,45 @@
+# Made by the workbench from skyway_galleria. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:skyway_galleria prototype
+    name      = "Skyway Galleria"
+    mesh      = "skyway_galleria"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    shade     = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"
+
+record cyberfall:skyway_galleria_end prototype
+    name      = "Skyway Galleria End"
+    mesh      = "skyway_galleria_end"
+    layer     = 0
+    scatter   = 0
+    shade     = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"
+
+strand cyberfall:skyway_galleria_way
+    name = "Skyway Galleria"
+    group = "Skyways"
+    broad = 4
+    tall = 3
+    reach = 60
+    walkable = true
+    sky_pieces
+        piece = cyberfall:skyway_galleria
+        length = 4
+        collar = cyberfall:skyway_galleria_end
+
+curve cyberfall:skyway_galleria_line
+    name = "Skyway Galleria"
+    bend = 10
+    repeated
+        piece  = cyberfall:skyway_galleria
+        length = 4
+        stiff  = true
+        ending = cyberfall:skyway_galleria_end

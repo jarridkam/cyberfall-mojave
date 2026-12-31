@@ -1,0 +1,19 @@
+# Made by the workbench from walkway_arcade. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:walkway_arcade prototype
+    name      = "Walkway Arcade"
+    mesh      = "walkway_arcade"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"
+
+curve cyberfall:walkway_arcade_line
+    name = "Walkway Arcade"
+    bend = 10
+    repeated
+        piece  = cyberfall:walkway_arcade
+        length = 8
+        stiff  = false

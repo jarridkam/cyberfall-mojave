@@ -1,0 +1,46 @@
+# Made by the workbench from walkway_catwalk. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:walkway_catwalk prototype
+    name      = "Walkway Catwalk"
+    mesh      = "walkway_catwalk"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    shade     = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"
+
+record cyberfall:walkway_catwalk_end prototype
+    name      = "Walkway Catwalk End"
+    mesh      = "walkway_catwalk_end"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    shade     = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"
+
+strand cyberfall:walkway_catwalk_way
+    name = "Walkway Catwalk"
+    group = "Skyways"
+    broad = 2.2
+    tall = 2.7
+    reach = 60
+    walkable = true
+    sky_pieces
+        piece = cyberfall:walkway_catwalk
+        length = 4
+        collar = cyberfall:walkway_catwalk_end
+
+curve cyberfall:walkway_catwalk_line
+    name = "Walkway Catwalk"
+    bend = 4
+    repeated
+        piece  = cyberfall:walkway_catwalk
+        length = 4
+        stiff  = false
+        ending = cyberfall:walkway_catwalk_end

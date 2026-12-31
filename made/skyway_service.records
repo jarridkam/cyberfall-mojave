@@ -1,0 +1,45 @@
+# Made by the workbench from skyway_service. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:skyway_service prototype
+    name      = "Skyway Service"
+    mesh      = "skyway_service"
+    layer     = 0
+    scatter   = 0
+    shade     = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"
+
+record cyberfall:skyway_service_end prototype
+    name      = "Skyway Service End"
+    mesh      = "skyway_service_end"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    shade     = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"
+
+strand cyberfall:skyway_service_way
+    name = "Skyway Service"
+    group = "Skyways"
+    broad = 4
+    tall = 2.9
+    reach = 60
+    walkable = true
+    sky_pieces
+        piece = cyberfall:skyway_service
+        length = 4
+        collar = cyberfall:skyway_service_end
+
+curve cyberfall:skyway_service_line
+    name = "Skyway Service"
+    bend = 7
+    repeated
+        piece  = cyberfall:skyway_service
+        length = 4
+        stiff  = true
+        ending = cyberfall:skyway_service_end

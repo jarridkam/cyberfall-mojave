@@ -1,0 +1,45 @@
+# Made by the workbench from walkway_suspended. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:walkway_suspended prototype
+    name      = "Walkway Suspended"
+    mesh      = "walkway_suspended"
+    layer     = 0
+    scatter   = 0
+    shade     = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"
+
+record cyberfall:walkway_suspended_end prototype
+    name      = "Walkway Suspended End"
+    mesh      = "walkway_suspended_end"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    shade     = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"
+
+strand cyberfall:walkway_suspended_way
+    name = "Walkway Suspended"
+    group = "Skyways"
+    broad = 2.5
+    tall = 2.5
+    reach = 60
+    walkable = true
+    sky_pieces
+        piece = cyberfall:walkway_suspended
+        length = 8
+        collar = cyberfall:walkway_suspended_end
+
+curve cyberfall:walkway_suspended_line
+    name = "Walkway Suspended"
+    bend = 8
+    repeated
+        piece  = cyberfall:walkway_suspended
+        length = 8
+        stiff  = false
+        ending = cyberfall:walkway_suspended_end

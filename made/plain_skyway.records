@@ -1,0 +1,44 @@
+# Made by the workbench from plain_skyway. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:plain_skyway prototype
+    name      = "Plain Skyway"
+    mesh      = "plain_skyway"
+    layer     = 0
+    scatter   = 0
+    shade     = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"
+
+record cyberfall:plain_skyway_end prototype
+    name      = "Plain Skyway End"
+    mesh      = "plain_skyway_end"
+    layer     = 0
+    scatter   = 0
+    shade     = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"
+
+strand cyberfall:plain_skyway_way
+    name = "Plain Skyway"
+    group = "Skyways"
+    broad = 4
+    tall = 2.9
+    reach = 60
+    walkable = true
+    sky_pieces
+        piece = cyberfall:plain_skyway
+        length = 4
+        collar = cyberfall:plain_skyway_end
+
+curve cyberfall:plain_skyway_line
+    name = "Plain Skyway"
+    bend = 7
+    repeated
+        piece  = cyberfall:plain_skyway
+        length = 4
+        stiff  = true
+        ending = cyberfall:plain_skyway_end

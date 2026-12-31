@@ -1,0 +1,67 @@
+patch cyberfall:plain_glass_lit
+    texture  = ""
+    lit      = ""
+    glow     = 160
+    red      = 1
+    green    = 1
+    blue     = 1
+    shader   = "room_window"
+    settings = "wide 3 high 3.5 light 0.55 empty 0.15"
+
+patch cyberfall:plain_glass_dim
+    texture  = ""
+    lit      = ""
+    glow     = 160
+    red      = 1
+    green    = 1
+    blue     = 1
+    shader   = "room_window"
+    settings = "wide 3 high 3.5 light 0.4 empty 0.3"
+
+patch cyberfall:window_warm
+    texture  = ""
+    lit      = ""
+    glow     = 160
+    red      = 1
+    green    = 1
+    blue     = 1
+    shader   = "room_window"
+    settings = "wide 4 high 3.5 light 0.55 empty 0.15"
+
+patch cyberfall:window_cool
+    texture  = ""
+    lit      = ""
+    glow     = 160
+    red      = 1
+    green    = 1
+    blue     = 1
+    shader   = "room_window"
+    settings = "wide 4 high 3.5 light 0.45 empty 0.25"
+
+patch cyberfall:hung_pane_lit
+    texture  = ""
+    lit      = ""
+    glow     = 160
+    red      = 1
+    green    = 1
+    blue     = 1
+    shader   = "room_window"
+    settings = "wide 2.4 high 3 light 0.5 empty 0.15"
+
+patch cyberfall:hung_pane_dim
+    texture  = ""
+    lit      = ""
+    glow     = 160
+    red      = 1
+    green    = 1
+    blue     = 1
+    shader   = "room_window"
+    settings = "wide 2.4 high 3 light 0.35 empty 0.25"
+
+finish cyberfall:evening_room
+    red      = 1
+    green    = 1
+    blue     = 1
+    glow     = 160
+    shader   = "room_window"
+    settings = "wide 2.6 high 3 light 2.6 empty 0 blinds 0.5 upright 1"

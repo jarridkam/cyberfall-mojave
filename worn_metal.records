@@ -1,0 +1,75 @@
+patch cyberfall:hung_plates
+    shader   = "worn_metal"
+    settings = "sand 0.5 runs 0.25 scuffs 0.7 chips 0.25 uneven 0.6 shine 0.9 plate 1.7"
+
+patch cyberfall:hung_trim
+    shader   = "worn_metal"
+    settings = "sand 0.5 runs 0.25 scuffs 0.7 chips 0.25 uneven 0.6 shine 0.9 plate 1.7"
+
+patch cyberfall:hung_ochre
+    shader   = "worn_metal"
+    settings = "sand 0.5 runs 0.25 scuffs 0.7 chips 0.25 uneven 0.6 shine 0.9 plate 1.7"
+
+patch cyberfall:hull_black
+    shader   = "worn_metal"
+    settings = "sand 0.5 runs 0.25 scuffs 0.7 chips 0.25 uneven 0.6 shine 0.9 plate 1.7"
+
+patch cyberfall:hull_grey
+    shader   = "worn_metal"
+    settings = "sand 0.5 runs 0.25 scuffs 0.7 chips 0.25 uneven 0.6 shine 0.9 plate 1.7"
+
+patch cyberfall:hull_yellow
+    shader   = "worn_metal"
+    settings = "sand 0.5 runs 0.25 scuffs 0.7 chips 0.25 uneven 0.6 shine 0.9 plate 1.7"
+
+patch cyberfall:hull_teal
+    shader   = "worn_metal"
+    settings = "sand 0.5 runs 0.25 scuffs 0.7 chips 0.25 uneven 0.6 shine 0.9 plate 1.7"
+
+patch cyberfall:hull_red
+    shader   = "worn_metal"
+    settings = "sand 0.5 runs 0.25 scuffs 0.7 chips 0.25 uneven 0.6 shine 0.9 plate 1.7"
+
+patch cyberfall:guideway_steel
+    shader   = "worn_metal"
+    settings = "sand 0.5 runs 0.25 scuffs 0.7 chips 0.25 uneven 0.6 shine 0.8 plate 1.2"
+
+patch cyberfall:hull_sand
+    shader   = "worn_metal"
+    settings = "sand 0.5 runs 0.25 scuffs 0.7 chips 0.25 uneven 0.6 shine 0.9 plate 1.7"
+
+patch cyberfall:hull_clay
+    shader   = "worn_metal"
+    settings = "sand 0.5 runs 0.25 scuffs 0.7 chips 0.25 uneven 0.6 shine 0.9 plate 1.7"
+
+patch cyberfall:hull_turquoise
+    shader   = "worn_metal"
+    settings = "sand 0.5 runs 0.25 scuffs 0.7 chips 0.25 uneven 0.6 shine 0.9 plate 1.7"
+
+patch cyberfall:hull_bone
+    shader   = "worn_metal"
+    settings = "sand 0.5 runs 0.25 scuffs 0.7 chips 0.25 uneven 0.6 shine 0.9 plate 1.7"
+
+patch cyberfall:guideway_concrete
+    shader   = "worn_metal"
+    settings = "sand 0.5 runs 0.6 scuffs 0.25 chips 0 uneven 0.35 shine 0.05 plate 3.2"
+
+patch cyberfall:guideway_rib
+    shader   = "worn_metal"
+    settings = "sand 0.5 runs 0.6 scuffs 0.25 chips 0 uneven 0.35 shine 0.05 plate 3.2"
+
+patch cyberfall:guideway_purple
+    shader   = "worn_metal"
+    settings = "sand 0.5 runs 0.6 scuffs 0.5 chips 0.35 uneven 0.35 shine 0.5 plate 3.2"
+
+finish cyberfall:weathered_metal
+    roughness = 0.6
+    surface   = base:metal
+    shader    = "worn_metal"
+    settings  = "sand 0.5 runs 0.4 scuffs 0.6 chips 0.12 uneven 0.7 shine 0.8 plate 3 upright 1"
+
+finish cyberfall:weathered_stone
+    roughness = 0.9
+    surface   = base:stone
+    shader    = "worn_metal"
+    settings  = "sand 0.55 runs 0.7 scuffs 0.15 chips 0 uneven 0.06 shine 0.05 plate 8 upright 1"

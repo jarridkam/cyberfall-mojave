@@ -1,0 +1,58 @@
+// Metal or concrete that has stood in the desert: sand on ledges, runs below seams, scuffs, chips and plates that shine unevenly.
+slider sand    = 0.5 from 0 to 1
+slider runs    = 0.5 from 0 to 1
+slider scuffs  = 0.5 from 0 to 1
+slider chips   = 0.3 from 0 to 1
+slider uneven  = 0.6 from 0 to 1
+slider shine   = 0.6 from 0 to 1
+slider plate   = 1.7 from 0.4 to 8
+slider upright = 0 from 0 to 1
+
+float scratches(vec2 at, float turn, float seed)
+{
+    vec2 turned = vec2(at.x * cos(turn) - at.y * sin(turn), at.x * sin(turn) + at.y * cos(turn));
+    return smoothstep(0.86, 0.95, noise(vec2(turned.x * 1.6, turned.y * 95.0) + seed));
+}
+
+void surface(spot here, inout look shown)
+{
+    float turn   = round(atan(here.normal.x, here.normal.z) * 2.546479) / 2.546479;
+    vec2  placed = abs(here.normal.y) > 0.8 ? here.world.xz : vec2(here.world.x * cos(turn) - here.world.z * sin(turn), here.world.y);
+    vec2  at     = upright > 0.5 ? placed : here.metres;
+    float close  = smoothstep(45.0, 12.0, here.distance);
+    float near   = smoothstep(9.0, 2.5, here.distance);
+    vec2  own    = floor(at / plate);
+    vec2  inside = fract(at / plate);
+    float broad  = noise(at * 0.55 + 5.0);
+    float mid    = noise(at * 2.3 + 17.0);
+    float fine   = close > 0.0 ? mix(0.5, noise(at * 23.0), close) : 0.5;
+    float level  = clamp(here.normal.y, 0.0, 1.0);
+    float tone   = (random(own + 3.0) - 0.5) * uneven;
+
+    float under  = (1.0 - inside.y) * plate;
+    float streak = noise(vec2(at.x * 6.0, own.y * 7.0 + at.y * 0.3));
+    float column = streak * (0.35 + 0.65 * mid);
+    float run    = runs * (0.35 + 1.3 * smoothstep(0.4, 0.65, broad)) * smoothstep(0.30, 0.55, column) * exp(-under * (1.6 - broad)) * (1.0 - level);
+
+    float edge   = min(min(inside.x, 1.0 - inside.x), min(inside.y, 1.0 - inside.y)) * plate;
+    float chip   = step(1.0 - chips * 0.55 * exp(-edge * 14.0) - chips * 0.10, mid * 0.62 + fine * 0.38) * mix(0.5, 1.0, close);
+    float scuff  = near > 0.0 && scuffs > 0.0 ? scuffs * near * smoothstep(0.42, 0.62, mid) * clamp(scratches(at, 0.35, 0.0) + scratches(at, 2.1, 9.0) * 0.7, 0.0, 1.0) : 0.0;
+    float rubbed = scuffs * smoothstep(0.52, 0.78, broad * 0.6 + mid * 0.4);
+
+    float drift   = broad * 0.55 + streak * 0.45;
+    float settled = sand * smoothstep(0.35, 0.9, level + (broad - 0.5) * 0.7);
+    float lying   = sand * exp(-inside.y * plate * 7.0) * (0.35 + 0.65 * mid);
+    float film    = sand * 0.42 * smoothstep(0.38, 0.8, drift) * (0.6 + 0.4 * broad);
+    float dust    = clamp(max(settled, max(lying, film) * (1.0 - level)) * (0.8 + 0.4 * fine), 0.0, 0.94);
+
+    vec3  paint   = shown.color * (1.0 + tone * 0.55);
+    paint         = mix(paint, vec3(dot(paint, vec3(0.3, 0.6, 0.1))) * 1.12, rubbed * 0.35);
+    paint         = mix(paint, mix(paint * 0.45, vec3(0.13, 0.055, 0.024), 0.55), clamp(run * 0.9, 0.0, 0.8));
+    paint         = mix(paint, vec3(0.30, 0.29, 0.28), chip * 0.85);
+    paint         = mix(paint, paint * 1.5 + 0.045, scuff);
+    shown.color   = mix(paint, vec3(0.43, 0.29, 0.17) * (0.85 + 0.3 * fine), dust);
+
+    float smooth_ = shine * (0.85 + tone * 0.9) * (1.0 - rubbed * 0.55) * (1.0 - run * 0.8);
+    shown.roughness = mix(clamp(0.86 - smooth_ * 0.72 - chip * 0.1 + scuff * 0.2, 0.16, 0.95), 0.95, dust);
+    shown.metalness = clamp(mix(max(shown.metalness, 0.18 * shine), 0.9, chip), 0.0, 1.0) * (1.0 - dust) * (1.0 - run);
+}

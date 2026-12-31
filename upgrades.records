@@ -102,7 +102,7 @@ record cyberfall:jump_legs_copy prototype
 
 record cyberfall:brawler_arm prototype
     name      = "Titan Designer Brawler Arm"
-    mesh      = "gun_case"
+    mesh      = "human_player_southwest_drifter_brawler_loose"
     surface   = base:metal
     layer     = 1
     scatter   = 0
@@ -139,6 +139,29 @@ record cyberfall:brawler_arm prototype
             gives = bonus:steady_picks
             each  = -0.4
 
+        refit hand
+            bare    = human_hands:brawler_arm_hero_fist
+            other   = human_hands:brawler_arm_hero_left_fist
+            grip    = human_hands:brawler_arm_hero_grip
+            trigger = human_hands:brawler_arm_hero_trigger
+            hands   = human_hands:brawler_arm_hero_both
+
+        refit gloves
+            over    = human_player:southwest_drifter_gloves
+            bare    = human_player:southwest_drifter_brawler_fist
+            other   = human_player:southwest_drifter_brawler_left_fist
+            grip    = human_player:southwest_drifter_brawler_grip
+            trigger = human_player:southwest_drifter_brawler_trigger
+            hands   = human_player:southwest_drifter_brawler_hands
+
+        refit drifter
+            over      = human_player:southwest_drifter_outfit
+            picture   = "human_player_southwest_drifter_brawler_picture"
+            arm       = human_player:southwest_drifter_brawler_sleeve_right
+            other_arm = human_player:southwest_drifter_brawler_sleeve_left
+            body      = human_player:southwest_drifter_brawler_body
+            whole     = human_player:southwest_drifter_brawler_person
+
 record cyberfall:brawler_arm_basic prototype
     copy_of = cyberfall:brawler_arm
     name    = "Titan Tech Brawler Arm"
@@ -162,6 +185,37 @@ record cyberfall:brawler_arm_copy prototype
         power = 5
         shock = 0.35
         damp  = 2
+
+record cyberfall:brawler_arm_old prototype
+    copy_of = cyberfall:brawler_arm
+    name    = "Old Brawler Arm"
+
+    item
+        value = 120
+
+    implant
+        about = "Two rams across the elbow, and both have seen better days. You break weak locks open, loudly, and hit harder. Your aim shakes a little and lockpicks break sooner. Crouch to pick a lock instead."
+        shock = 0.12
+        damp  = 0.5
+
+        influence break_open
+            each = 25
+
+        influence fist
+            each = 0.4
+
+        influence blade
+            each = 0.15
+
+        influence shaking
+            each = -0.2
+
+        influence clumsy
+            each = -0.15
+
+record cyberfall:own_arm loot
+    list = base:player/container/pockets
+    item = cyberfall:brawler_arm_old
 
 record cyberfall:spine_column prototype
     name      = "Titan Designer Spine Column"
@@ -371,5 +425,6 @@ patch cyberfall:town_police
     topic hello_arm
         kind       = greeting
         importance = 2
+        single_use = true
         condition  = "fitted cyberfall:brawler_arm and bounty cyberfall:police == 0"
         line "[Nice arm. Keep it off other people's doors. | I know what that arm is for. Do not make me write it down.]"

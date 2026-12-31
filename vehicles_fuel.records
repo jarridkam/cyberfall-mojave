@@ -1,0 +1,177 @@
+# Gasoline: how much each kind of car holds and drinks, what it is worth, locks and alarms.
+
+patch base:light_car
+    tank   = 35
+    thirst = 1.3
+
+patch base:sports_car
+    tank   = 55
+    thirst = 2.4
+
+patch base:small_car
+    tank   = 35
+    thirst = 1.2
+
+patch base:saloon
+    tank   = 50
+    thirst = 1.7
+
+patch base:truck
+    tank   = 120
+    thirst = 4
+
+patch base:van
+    tank   = 70
+    thirst = 2.3
+
+patch cyberfall:lowrider_handling
+    tank   = 60
+    thirst = 2.1
+
+patch cyberfall:pickup_handling
+    tank   = 65
+    thirst = 2.2
+
+patch base:fuel
+    fuel_value = 4
+
+patch cyberfall:buggy
+    lock
+        locked = false
+
+    alarm
+        armed = false
+
+patch cyberfall:chrome_wedge
+    lock
+        locked = false
+
+    alarm
+        armed = false
+
+patch cyberfall:city_car
+    lock
+        locked = false
+
+    alarm
+        armed = false
+
+patch cyberfall:coyote_coupe
+    lock
+        locked = false
+
+    alarm
+        armed = false
+
+patch cyberfall:desert_cabrio
+    lock
+        locked = false
+
+    alarm
+        armed = false
+
+patch cyberfall:dune_buggy
+    lock
+        locked = false
+
+    alarm
+        armed = false
+
+patch cyberfall:hauler
+    lock
+        locked = false
+
+    alarm
+        armed = false
+
+patch cyberfall:lowrider
+    lock
+        locked = false
+
+    alarm
+        armed = false
+
+patch cyberfall:mesa_wagon
+    lock
+        locked = false
+
+    alarm
+        armed = false
+
+patch cyberfall:mint_lowrider
+    lock
+        locked = false
+
+    alarm
+        armed = false
+
+patch cyberfall:night_cab
+    lock
+        locked = false
+
+    alarm
+        armed = false
+
+patch cyberfall:patrol_car
+    lock
+        locked = false
+
+    alarm
+        armed = false
+
+patch cyberfall:pickup
+    lock
+        locked = false
+
+    alarm
+        armed = false
+
+patch cyberfall:rancho_pickup
+    lock
+        locked = false
+
+    alarm
+        armed = false
+
+patch cyberfall:sundown_lowrider
+    lock
+        locked = false
+
+    alarm
+        armed = false
+
+patch cyberfall:taxi
+    lock
+        locked = false
+
+    alarm
+        armed = false
+
+patch cyberfall:van
+    lock
+        locked = false
+
+    alarm
+        armed = false
+
+patch cyberfall:water_van
+    lock
+        locked = false
+
+    alarm
+        armed = false
+
+patch cyberfall:wedge
+    lock
+        locked = false
+
+    alarm
+        armed = false
+
+patch cyberfall:work_pickup
+    lock
+        locked = false
+
+    alarm
+        armed = false
+

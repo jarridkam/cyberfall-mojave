@@ -15,6 +15,17 @@ string SpeedShown()
     return "" + int(Math::Absolute(Player::vehicle_speed) * (Content::VehicleRules("base:vehicles").miles ? 2.237 : 3.6) + 0.5);
 }
 
+void DrawFuel(float left, float top, float width, float height)
+{
+    float share = float(Fuel::Share(Player::vehicle));
+    if (share < 0)
+    {
+        return;
+    }
+    Ui::Rectangle(left, top, width, height, Ui::Faded(cream, 0.2));
+    Ui::Rectangle(left, top, width * share, height, share < 0.1 ? danger : amber);
+}
+
 void OnUpdate(float seconds)
 {
     if (!Player::vehicle.exists)
@@ -34,6 +45,7 @@ void OnUpdate(float seconds)
     float  x          = Ui::width * 0.978 - width;
     float  y          = Ui::height * 0.965 - height;
     Chip(x, y, width, height);
+    DrawFuel(x + u * 7, y + height - u * 4, width - u * 14, u * 1.6);
     Ui::font = "cyberfall:font_page";
     TextRight(x + width - u * 7, y + (height - Ui::line_height) * 0.5 + u * 2, unit_shown, cream);
     float edge = x + width - u * 12 - Ui::TextWidth(unit_shown);

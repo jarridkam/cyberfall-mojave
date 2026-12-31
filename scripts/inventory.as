@@ -75,7 +75,7 @@ void MendChosen()
 
 string WearMark(ItemStack stack)
 {
-    return stack.wear < 0.005 ? "" : "  " + Math::Floor((1 - stack.wear) * 100 + 0.5) + "%";
+    return Fuel::Share(stack.thing) >= 0 ? "  " + Fuel::Shown(Fuel::Amount(stack.thing)) : stack.wear < 0.005 ? "" : "  " + Math::Floor((1 - stack.wear) * 100 + 0.5) + "%";
 }
 
 void TurnTo(bool own)

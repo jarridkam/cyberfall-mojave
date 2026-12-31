@@ -1,0 +1,1047 @@
+finish cyberfall:street_pink
+    texture = "paint_worn"
+    normal  = "road_asphalt_normal"
+    tiling  = 2.1
+    red     = 0.75
+    green   = 0.1
+    blue    = 0.26
+    surface = base:stone
+    paint   = true
+
+finish cyberfall:street_purple
+    texture = "paint_worn"
+    normal  = "road_asphalt_normal"
+    tiling  = 2.1
+    red     = 0.33
+    green   = 0.12
+    blue    = 0.46
+    surface = base:stone
+    paint   = true
+
+finish cyberfall:street_orange
+    texture = "paint_worn"
+    normal  = "road_asphalt_normal"
+    tiling  = 2.1
+    red     = 0.82
+    green   = 0.27
+    blue    = 0.04
+    surface = base:stone
+    paint   = true
+
+finish cyberfall:street_cream
+    texture = "paint_worn"
+    normal  = "road_asphalt_normal"
+    tiling  = 2.1
+    red     = 0.8
+    green   = 0.68
+    blue    = 0.5
+    surface = base:stone
+    paint   = true
+
+finish cyberfall:street_teal
+    texture = "paint_worn"
+    normal  = "road_asphalt_normal"
+    tiling  = 2.1
+    red     = 0.05
+    green   = 0.3
+    blue    = 0.3
+    surface = base:stone
+    paint   = true
+
+finish cyberfall:kerb_red
+    texture = "paint_worn"
+    normal  = "road_concrete_normal"
+    tiling  = 2.1
+    red     = 0.55
+    green   = 0.075
+    blue    = 0.035
+    surface = base:stone
+    paint   = true
+
+finish cyberfall:street_asphalt
+    texture = "road_asphalt_worn"
+    normal  = "road_asphalt_worn_normal"
+    tiling  = 4
+    red     = 0.36
+    green   = 0.315
+    blue    = 0.3
+    surface = base:stone
+    paint   = true
+
+finish cyberfall:street_slabs
+    texture = "street_walk"
+    normal  = "street_walk_normal"
+    tiling  = 3.2
+    red     = 1
+    green   = 1
+    blue    = 1
+    surface = base:stone
+    paint   = true
+
+finish cyberfall:street_gravel
+    texture      = "street_rocks"
+    normal       = "street_rocks_normal"
+    tiling       = 1.5
+    red          = 1
+    green        = 1
+    blue         = 1
+    surface      = base:stone
+    paint        = true
+    hides_repeat = true
+
+finish cyberfall:teal_metal
+    texture   = "teal_metal"
+    normal    = "teal_metal_normal"
+    tiling    = 2
+    red       = 1
+    green     = 1
+    blue      = 1
+    surface   = base:metal
+    paint     = true
+    roughness = 0.6
+
+finish cyberfall:wall_terracotta
+    texture  = "wall_painted"
+    normal   = "wall_painted_normal"
+    tiling   = 2.6
+    red      = 0.95
+    green    = 0.17
+    blue     = 0.07
+    surface  = base:stone
+    paint    = true
+    shader   = "worn_metal"
+    settings = "sand 0.6 runs 0.6 scuffs 0.25 chips 0.1 uneven 0.25 shine 0.05 plate 3.2"
+
+finish cyberfall:wall_crimson
+    texture  = "wall_painted"
+    normal   = "wall_painted_normal"
+    tiling   = 2.6
+    red      = 0.85
+    green    = 0.1
+    blue     = 0.12
+    surface  = base:stone
+    paint    = true
+    shader   = "worn_metal"
+    settings = "sand 0.6 runs 0.6 scuffs 0.25 chips 0.1 uneven 0.25 shine 0.05 plate 3.2"
+
+finish cyberfall:wall_cream
+    texture  = "wall_painted"
+    normal   = "wall_painted_normal"
+    tiling   = 2.6
+    red      = 1.5
+    green    = 1.15
+    blue     = 0.75
+    surface  = base:stone
+    paint    = true
+    shader   = "worn_metal"
+    settings = "sand 0.6 runs 0.6 scuffs 0.25 chips 0.1 uneven 0.25 shine 0.05 plate 3.2"
+
+finish cyberfall:wall_teal
+    texture  = "wall_painted"
+    normal   = "wall_painted_normal"
+    tiling   = 2.6
+    red      = 0.1
+    green    = 0.56
+    blue     = 0.53
+    surface  = base:stone
+    paint    = true
+    shader   = "worn_metal"
+    settings = "sand 0.6 runs 0.6 scuffs 0.25 chips 0.1 uneven 0.25 shine 0.05 plate 3.2"
+
+finish cyberfall:wall_yellow
+    texture  = "wall_painted"
+    normal   = "wall_painted_normal"
+    tiling   = 2.6
+    red      = 1.5
+    green    = 0.68
+    blue     = 0.13
+    surface  = base:stone
+    paint    = true
+    shader   = "worn_metal"
+    settings = "sand 0.6 runs 0.6 scuffs 0.25 chips 0.1 uneven 0.25 shine 0.05 plate 3.2"
+
+finish cyberfall:wall_plum
+    texture  = "wall_painted"
+    normal   = "wall_painted_normal"
+    tiling   = 2.6
+    red      = 0.34
+    green    = 0.1
+    blue     = 0.38
+    surface  = base:stone
+    paint    = true
+    shader   = "worn_metal"
+    settings = "sand 0.6 runs 0.6 scuffs 0.25 chips 0.1 uneven 0.25 shine 0.05 plate 3.2"
+
+finish cyberfall:raw_concrete
+    texture  = "wall_concrete"
+    normal   = "wall_concrete_normal"
+    tiling   = 2.6
+    red      = 1
+    green    = 1
+    blue     = 1
+    surface  = base:stone
+    paint    = true
+    shader   = "worn_metal"
+    settings = "sand 0.6 runs 0.6 scuffs 0.25 chips 0.1 uneven 0.25 shine 0.05 plate 3.2"
+
+finish cyberfall:cooler_cream
+    texture  = "wall_painted"
+    normal   = "wall_painted_normal"
+    tiling   = 2.6
+    red      = 1.2
+    green    = 1.05
+    blue     = 0.85
+    surface  = base:stone
+    paint    = true
+    shader   = "worn_metal"
+    settings = "sand 0.6 runs 0.6 scuffs 0.25 chips 0.1 uneven 0.25 shine 0.05 plate 3.2"
+
+finish cyberfall:dark_panel
+    texture   = "wall_plates"
+    normal    = "wall_plates_normal"
+    tiling    = 3.5
+    red       = 1.12
+    green     = 0.9
+    blue      = 0.8
+    surface   = base:metal
+    paint     = true
+    roughness = 0.75
+
+finish cyberfall:dark_trim
+    texture   = "wall_plates"
+    normal    = "wall_plates_normal"
+    tiling    = 3.5
+    red       = 0.62
+    green     = 0.48
+    blue      = 0.42
+    surface   = base:metal
+    paint     = true
+    roughness = 0.7
+
+finish cyberfall:rail_yellow
+    texture   = "sheet_plates"
+    tiling    = 3.4
+    red       = 3.6
+    green     = 1.55
+    blue      = 0.1
+    surface   = base:metal
+    paint     = true
+    roughness = 0.5
+
+finish cyberfall:lamp_warm
+    tiling  = 1
+    red     = 1
+    green   = 0.72
+    blue    = 0.36
+    surface = base:stone
+    paint   = true
+    glow    = 420
+
+finish cyberfall:curtained_room
+    tiling   = 1
+    red      = 1
+    green    = 0.5
+    blue     = 0.17
+    surface  = base:stone
+    paint    = true
+    glow     = 160
+    shader   = "room_window"
+    settings = "wide 2.6 high 3 light 2.2 empty 0.05 blinds 0.7 upright 1"
+
+finish cyberfall:store_room
+    tiling   = 1
+    red      = 1
+    green    = 0.7
+    blue     = 0.38
+    surface  = base:stone
+    paint    = true
+    glow     = 160
+    shader   = "room_window"
+    settings = "wide 4 high 3 light 1.8 empty 0 blinds 0 upright 1"
+
+finish cyberfall:road_hatching
+    texture = "paint_hatch"
+    cutout  = 0.5
+    red     = 0.82
+    green   = 0.27
+    blue    = 0.04
+
+finish cyberfall:road_shield
+    texture = "paint_shield"
+    cutout  = 0.5
+    red     = 0.8
+    green   = 0.68
+    blue    = 0.5
+
+finish cyberfall:mural_mesa
+    texture   = "mural_mesa"
+    roughness = 0.9
+
+finish cyberfall:mural_woman
+    texture   = "mural_woman"
+    roughness = 0.9
+
+finish cyberfall:mural_band
+    texture   = "mural_band"
+    roughness = 0.9
+
+finish cyberfall:mural_skyline
+    texture   = "mural_skyline"
+    roughness = 0.9
+
+finish cyberfall:hologram_walker
+    texture  = "hologram_walker"
+    frame_rate = 2
+    glow     = 1800
+    shader   = "projection"
+    settings = "strength 1"
+
+finish cyberfall:hologram_cassette
+    texture  = "hologram_cassette"
+    glow     = 1800
+    shader   = "projection"
+    settings = "strength 1"
+
+finish cyberfall:hologram_phone
+    texture  = "hologram_phone"
+    glow     = 1800
+    shader   = "projection"
+    settings = "strength 1"
+
+finish cyberfall:hologram_cart
+    texture  = "hologram_cart"
+    glow     = 1800
+    shader   = "projection"
+    settings = "strength 1"
+
+finish cyberfall:hologram_city
+    texture  = "hologram_city"
+    glow     = 1800
+    shader   = "projection"
+    settings = "strength 1"
+
+finish cyberfall:hologram_garage
+    texture  = "hologram_garage"
+    glow     = 1800
+    shader   = "projection"
+    settings = "strength 1"
+
+finish cyberfall:hologram_bus
+    texture  = "hologram_bus"
+    glow     = 1800
+    shader   = "projection"
+    settings = "strength 1"
+
+finish cyberfall:projected_open
+    red      = 1
+    green    = 0.25
+    blue     = 0.62
+    glow     = 1800
+    shader   = "projection"
+    settings = "strength 1 dots 18"
+    words    = "OPEN 24"
+    font     = cyberfall:sign_wide
+
+finish cyberfall:projected_line
+    red      = 0.25
+    green    = 1
+    blue     = 0.5
+    glow     = 1800
+    shader   = "projection"
+    settings = "strength 1 dots 18"
+    words    = "BUS 04"
+    font     = cyberfall:sign_pixel
+
+finish cyberfall:crossing_light_1
+    glow     = 1500
+    cutout   = 0.5
+    shader   = "crossing_light"
+    settings = "turn 0"
+
+finish cyberfall:crossing_lamp_1
+    glow     = 900
+    shader   = "signal_lamp"
+    settings = "turn 0"
+
+finish cyberfall:crossing_light_2
+    glow     = 1500
+    cutout   = 0.5
+    shader   = "crossing_light"
+    settings = "turn 0.5"
+
+finish cyberfall:crossing_lamp_2
+    glow     = 900
+    shader   = "signal_lamp"
+    settings = "turn 0.5"
+
+finish cyberfall:projected_stop
+    texture  = "sign_stop_blank"
+    red      = 1
+    green    = 0.92
+    blue     = 0.75
+    glow     = 1800
+    shader   = "projection"
+    settings = "strength 1 dots 18 fill 0.68"
+    words    = "STOP"
+    font     = cyberfall:sign_pixel
+
+finish cyberfall:projected_limit
+    texture  = "sign_speed_limit_blank"
+    red      = 1
+    green    = 0.92
+    blue     = 0.75
+    glow     = 1800
+    shader   = "projection"
+    settings = "strength 1 dots 18"
+    words    = "35"
+    font     = cyberfall:sign_pixel
+
+finish cyberfall:projected_route
+    texture  = "sign_oasis_highway_blank"
+    red      = 1
+    green    = 0.92
+    blue     = 0.75
+    glow     = 1800
+    shader   = "projection"
+    settings = "strength 1 dots 18"
+    words    = "287"
+    font     = cyberfall:sign_pixel
+
+finish cyberfall:sign_accessible_facility
+    texture  = "sign_accessible_facility"
+    glow     = 1800
+    shader   = "projection"
+    settings = "strength 1"
+
+finish cyberfall:sign_bicycle_crossing
+    texture  = "sign_bicycle_crossing"
+    glow     = 1800
+    shader   = "projection"
+    settings = "strength 1"
+
+finish cyberfall:sign_bus_stop
+    texture  = "sign_bus_stop"
+    glow     = 1800
+    shader   = "projection"
+    settings = "strength 1"
+
+finish cyberfall:sign_curve_right
+    texture  = "sign_curve_right"
+    glow     = 1800
+    shader   = "projection"
+    settings = "strength 1"
+
+finish cyberfall:sign_do_not_enter
+    texture  = "sign_do_not_enter"
+    glow     = 1800
+    shader   = "projection"
+    settings = "strength 1"
+
+finish cyberfall:sign_exit_diagonal_right
+    texture  = "sign_exit_diagonal_right"
+    glow     = 1800
+    shader   = "projection"
+    settings = "strength 1"
+
+finish cyberfall:sign_falling_rocks
+    texture  = "sign_falling_rocks"
+    glow     = 1800
+    shader   = "projection"
+    settings = "strength 1"
+
+finish cyberfall:sign_fuel_station
+    texture  = "sign_fuel_station"
+    glow     = 1800
+    shader   = "projection"
+    settings = "strength 1"
+
+finish cyberfall:sign_keep_left
+    texture  = "sign_keep_left"
+    glow     = 1800
+    shader   = "projection"
+    settings = "strength 1"
+
+finish cyberfall:sign_keep_right
+    texture  = "sign_keep_right"
+    glow     = 1800
+    shader   = "projection"
+    settings = "strength 1"
+
+finish cyberfall:sign_lane_closed
+    texture  = "sign_lane_closed"
+    glow     = 1800
+    shader   = "projection"
+    settings = "strength 1"
+
+finish cyberfall:sign_magtram
+    texture  = "sign_magtram"
+    glow     = 1800
+    shader   = "projection"
+    settings = "strength 1"
+
+finish cyberfall:sign_medical_services
+    texture  = "sign_medical_services"
+    glow     = 1800
+    shader   = "projection"
+    settings = "strength 1"
+
+finish cyberfall:sign_merge_ahead
+    texture  = "sign_merge_ahead"
+    glow     = 1800
+    shader   = "projection"
+    settings = "strength 1"
+
+finish cyberfall:sign_no_left_turn
+    texture  = "sign_no_left_turn"
+    glow     = 1800
+    shader   = "projection"
+    settings = "strength 1"
+
+finish cyberfall:sign_no_parking
+    texture  = "sign_no_parking"
+    glow     = 1800
+    shader   = "projection"
+    settings = "strength 1"
+
+finish cyberfall:sign_no_right_turn
+    texture  = "sign_no_right_turn"
+    glow     = 1800
+    shader   = "projection"
+    settings = "strength 1"
+
+finish cyberfall:sign_no_u_turn
+    texture  = "sign_no_u_turn"
+    glow     = 1800
+    shader   = "projection"
+    settings = "strength 1"
+
+finish cyberfall:sign_oasis_district_blank
+    texture  = "sign_oasis_district_blank"
+    glow     = 1800
+    shader   = "projection"
+    settings = "strength 1"
+
+finish cyberfall:sign_oasis_highway_blank
+    texture  = "sign_oasis_highway_blank"
+    glow     = 1800
+    shader   = "projection"
+    settings = "strength 1"
+
+finish cyberfall:sign_oasis_scenic_blank
+    texture  = "sign_oasis_scenic_blank"
+    glow     = 1800
+    shader   = "projection"
+    settings = "strength 1"
+
+finish cyberfall:sign_one_way_left
+    texture  = "sign_one_way_left"
+    glow     = 1800
+    shader   = "projection"
+    settings = "strength 1"
+
+finish cyberfall:sign_one_way_right
+    texture  = "sign_one_way_right"
+    glow     = 1800
+    shader   = "projection"
+    settings = "strength 1"
+
+finish cyberfall:sign_parking_garage
+    texture  = "sign_parking_garage"
+    glow     = 1800
+    shader   = "projection"
+    settings = "strength 1"
+
+finish cyberfall:sign_pedestrian_crossing
+    texture  = "sign_pedestrian_crossing"
+    glow     = 1800
+    shader   = "projection"
+    settings = "strength 1"
+
+finish cyberfall:sign_road_narrows
+    texture  = "sign_road_narrows"
+    glow     = 1800
+    shader   = "projection"
+    settings = "strength 1"
+
+finish cyberfall:sign_road_work
+    texture  = "sign_road_work"
+    glow     = 1800
+    shader   = "projection"
+    settings = "strength 1"
+
+finish cyberfall:sign_school_crossing
+    texture  = "sign_school_crossing"
+    glow     = 1800
+    shader   = "projection"
+    settings = "strength 1"
+
+finish cyberfall:sign_speed_limit_blank
+    texture  = "sign_speed_limit_blank"
+    glow     = 1800
+    shader   = "projection"
+    settings = "strength 1"
+
+finish cyberfall:sign_stop_blank
+    texture  = "sign_stop_blank"
+    glow     = 1800
+    shader   = "projection"
+    settings = "strength 1"
+
+finish cyberfall:sign_straight_ahead
+    texture  = "sign_straight_ahead"
+    glow     = 1800
+    shader   = "projection"
+    settings = "strength 1"
+
+finish cyberfall:sign_traffic_signal_ahead
+    texture  = "sign_traffic_signal_ahead"
+    glow     = 1800
+    shader   = "projection"
+    settings = "strength 1"
+
+finish cyberfall:sign_turn_left
+    texture  = "sign_turn_left"
+    glow     = 1800
+    shader   = "projection"
+    settings = "strength 1"
+
+finish cyberfall:sign_turn_right
+    texture  = "sign_turn_right"
+    glow     = 1800
+    shader   = "projection"
+    settings = "strength 1"
+
+finish cyberfall:sign_wrong_way_blank
+    texture  = "sign_wrong_way_blank"
+    glow     = 1800
+    shader   = "projection"
+    settings = "strength 1"
+
+finish cyberfall:sign_yield_blank
+    texture  = "sign_yield_blank"
+    glow     = 1800
+    shader   = "projection"
+    settings = "strength 1"
+
+prototype cyberfall:awning_glow
+    copy_of = cyberfall:ceiling_glow
+    name    = "Awning Glow"
+
+    lamp tube
+        offset_y      = 0
+        green         = 0.66
+        blue          = 0.33
+        candela       = 95
+        reach         = 9
+        length        = 0
+        source_radius = 0.15
+
+prototype cyberfall:hologram_glow
+    copy_of = cyberfall:awning_glow
+    name    = "Hologram Glow"
+
+    lamp tube
+        green   = 0.5
+        blue    = 0.2
+        candela = 24
+        reach   = 6
+
+prototype cyberfall:mesa_boulder
+    name      = "Mesa Boulder"
+    mesh      = "mesa_boulder"
+    group     = "Rocks"
+    icon      = "rock"
+    surface   = base:stone
+    layer     = 1
+    scatter   = 0
+    red       = 1.1
+    green     = 0.92
+    blue      = 0.82
+    collision = "mesh"
+
+prototype cyberfall:mesa_great_boulder
+    name      = "Great Mesa Boulder"
+    mesh      = "mesa_great_boulder"
+    group     = "Rocks"
+    icon      = "rock"
+    surface   = base:stone
+    layer     = 1
+    scatter   = 0
+    red       = 1.1
+    green     = 0.92
+    blue      = 0.82
+    collision = "mesh"
+
+prototype cyberfall:mesa_rock
+    name      = "Mesa Rock"
+    mesh      = "mesa_rock"
+    group     = "Rocks"
+    icon      = "rock"
+    surface   = base:stone
+    layer     = 1
+    scatter   = 0
+    red       = 1.1
+    green     = 0.92
+    blue      = 0.82
+    collision = "mesh"
+
+prototype cyberfall:mesa_flat_rock
+    name      = "Flat Mesa Rock"
+    mesh      = "mesa_flat_rock"
+    group     = "Rocks"
+    icon      = "rock"
+    surface   = base:stone
+    layer     = 1
+    scatter   = 0
+    red       = 1.1
+    green     = 0.92
+    blue      = 0.82
+    collision = "mesh"
+
+part barrio
+    heading "Street Level"
+    band_low    : finish
+    band_line   : finish
+    band_high   : finish
+    band_height : number  = 3.3 m
+    band_step   : number  = 0.28 m
+    shop        : boolean = false
+    shop_glass  : finish  = cyberfall:store_room
+    heading "Above"
+    storey      : number  = 3.5 m
+    bay         : number  = 5 m
+    pods        : number  = 0.55
+    tall        : number  = 0.4
+    reach       : number  = 1.9 m
+    balconies   : number  = 0.18
+    coolers     : number  = 0.35
+    lit         : number  = 0.55
+    heading "Finishes"
+    panel       : finish  = cyberfall:dark_panel
+    trim        : finish  = cyberfall:dark_trim
+    box         : finish  = cyberfall:cooler_cream
+    glass       : finish  = cyberfall:plain_glass
+    lit_glass   : finish  = cyberfall:curtained_room
+    lamp_glass  : finish  = cyberfall:lamp_warm
+    lamp        : prototype = cyberfall:awning_glow
+
+part railing
+    metal  : finish
+    foot   : finish
+    height : number = 1.05 m
+    every  : number = 1.7 m
+
+part lit_bollard
+    stone : finish
+    metal : finish
+    light : finish
+    lamp  : prototype
+
+part mural
+    edge : finish
+
+part projector
+    metal  : finish
+    dark   : finish
+    stone  : finish
+    light  : finish
+    lamp   : prototype
+    stands : boolean = true
+    drop   : number  = 0.35 m
+    arm    : number  = 0.8 m
+    size   : number  = 0.55 m
+    gap    : number  = 0.25 m
+    post   : number  = 0 m
+
+mass cyberfall:barrio_terracotta
+    name  = "Barrio, Terracotta"
+    group = "Barrio"
+    walls = cyberfall:dark_panel
+    roof  = cyberfall:dark_trim
+    under = cyberfall:dark_trim
+    inner = cyberfall:raw_concrete
+    barrio
+        band_low  = cyberfall:wall_teal
+        band_line = cyberfall:wall_cream
+        band_high = cyberfall:wall_terracotta
+
+mass cyberfall:barrio_crimson
+    name  = "Barrio, Crimson"
+    group = "Barrio"
+    walls = cyberfall:dark_panel
+    roof  = cyberfall:dark_trim
+    under = cyberfall:dark_trim
+    inner = cyberfall:raw_concrete
+    barrio
+        band_low  = cyberfall:wall_crimson
+        band_line = cyberfall:wall_yellow
+        band_high = cyberfall:wall_cream
+
+mass cyberfall:barrio_yellow
+    name  = "Barrio, Yellow"
+    group = "Barrio"
+    walls = cyberfall:dark_panel
+    roof  = cyberfall:dark_trim
+    under = cyberfall:dark_trim
+    inner = cyberfall:raw_concrete
+    barrio
+        band_low  = cyberfall:wall_plum
+        band_line = cyberfall:wall_cream
+        band_high = cyberfall:wall_yellow
+
+mass cyberfall:barrio_store
+    name  = "Barrio, Store"
+    group = "Barrio"
+    walls = cyberfall:dark_panel
+    roof  = cyberfall:dark_trim
+    under = cyberfall:dark_trim
+    inner = cyberfall:raw_concrete
+    barrio
+        band_low  = cyberfall:wall_teal
+        band_line = cyberfall:wall_cream
+        band_high = cyberfall:wall_terracotta
+        shop      = true
+
+mass cyberfall:barrio_tower
+    name  = "Barrio, Tower"
+    group = "Barrio"
+    walls = cyberfall:dark_panel
+    roof  = cyberfall:dark_trim
+    under = cyberfall:dark_trim
+    inner = cyberfall:raw_concrete
+    barrio
+        band_low  = cyberfall:raw_concrete
+        band_line = cyberfall:wall_cream
+        band_high = cyberfall:raw_concrete
+        bay       = 6.5
+        pods      = 0.3
+        balconies = 0.05
+        coolers   = 0.05
+        lit       = 0.4
+        reach     = 2.2
+        tall      = 0.8
+
+mass cyberfall:planter
+    name  = "Planter"
+    group = "Barrio"
+    walls = cyberfall:raw_concrete
+    roof  = cyberfall:raw_concrete
+    under = cyberfall:raw_concrete
+    inner = cyberfall:street_gravel
+
+mass cyberfall:guide_pad
+    name  = "Guiding Slab"
+    group = "Barrio"
+    walls = cyberfall:guide_dots
+    roof  = cyberfall:guide_dots
+    under = cyberfall:guide_dots
+    inner = cyberfall:guide_dots
+
+mass cyberfall:slab_ground
+    name  = "Slabs"
+    group = "Barrio"
+    walls = cyberfall:raw_concrete
+    roof  = cyberfall:street_slabs
+    under = cyberfall:raw_concrete
+    inner = cyberfall:street_slabs
+
+strand cyberfall:yellow_railing
+    name       = "Yellow Railing"
+    group      = "Street"
+    thickness  = 0.09
+    gap        = 0
+    bend       = 0.18
+    into_walls = false
+    railing
+        metal = cyberfall:rail_yellow
+        foot  = cyberfall:dark_trim
+
+strand cyberfall:lit_bollard
+    name       = "Lit Bollard"
+    group      = "Street"
+    thickness  = 0.3
+    gap        = 0
+    bend       = 0
+    into_walls = false
+    lit_bollard
+        stone = cyberfall:raw_concrete
+        metal = cyberfall:dark_panel
+        light = cyberfall:lamp_warm
+        lamp  = cyberfall:awning_glow
+
+strand cyberfall:street_projector
+    name       = "Street Projector"
+    group      = "Street"
+    thickness  = 0.05
+    gap        = 0
+    bend       = 0
+    into_walls = false
+    tall       = 1.5
+    shows      = cyberfall:projected_stop
+    projector
+        metal = cyberfall:raw_concrete
+        dark  = cyberfall:dark_trim
+        stone = cyberfall:raw_concrete
+        light = cyberfall:lamp_warm
+        lamp  = cyberfall:hologram_glow
+
+strand cyberfall:wall_mural
+    name       = "Wall Mural"
+    group      = "Street"
+    thickness  = 0.04
+    gap        = 0
+    bend       = 0
+    into_walls = false
+    tall       = 5
+    shows      = cyberfall:mural_mesa
+    mural
+        edge = cyberfall:dark_trim
+
+strand cyberfall:wall_projector
+    name       = "Wall Projector"
+    group      = "Street"
+    thickness  = 0.05
+    gap        = 0
+    bend       = 0
+    into_walls = false
+    tall       = 1.2
+    shows      = cyberfall:hologram_cassette
+    projector
+        metal  = cyberfall:dark_panel
+        dark   = cyberfall:dark_trim
+        stone  = cyberfall:dark_panel
+        light  = cyberfall:lamp_warm
+        lamp   = cyberfall:hologram_glow
+        stands = false
+
+strand cyberfall:post_projector
+    name       = "Post Projector"
+    group      = "Street"
+    thickness  = 0.05
+    gap        = 0
+    bend       = 0
+    into_walls = false
+    tall       = 1.2
+    shows      = cyberfall:hologram_garage
+    projector
+        metal  = cyberfall:dark_panel
+        dark   = cyberfall:dark_trim
+        stone  = cyberfall:dark_panel
+        light  = cyberfall:lamp_warm
+        lamp   = cyberfall:hologram_glow
+        stands = false
+        post   = 2.4
+
+curve cyberfall:oasis_street
+    name      = "Oasis Street"
+    corner    = 4.5
+    bend      = 14
+    grade     = 0.1
+    rank      = 1
+    clearance = 4.8
+    tunnel    = 5.6
+    lanes
+        ground   = cyberfall:street_asphalt
+        paint    = cyberfall:street_cream
+        kerb     = cyberfall:kerb_red
+        concrete = cyberfall:raw_concrete
+        crossing = cyberfall:street_orange
+        crossing_bar   = cyberfall:dark_panel
+        crossing_lamp  = cyberfall:crossing_lamp_1
+        lining   = cyberfall:raw_concrete
+    lane left_walk "Pavement"
+        width  = 4
+        rise   = 0.15
+        finish = cyberfall:street_slabs
+    lane left "Car Lane"
+        width      = 3.6
+        oncoming   = true
+        line       = cyberfall:street_pink
+        line_width = 0.18
+        dash       = 1.6
+        gap        = 2.4
+        stripe
+            finish = cyberfall:street_purple
+            side   = -1.55
+            width  = 0.2
+        mark
+            finish = cyberfall:road_shield
+            length = 3.4
+            width  = 2.5
+            every  = 70
+            start  = 6
+    lane right "Car Lane"
+        width      = 3.6
+        line       = cyberfall:street_purple
+        line_width = 0.2
+    lane right_bays "Parking"
+        width  = 2.4
+        mark
+            finish = cyberfall:road_hatching
+            length = 9
+            width  = 2.1
+            start  = 5
+            before_meetings = true
+    lane right_walk "Pavement"
+        width  = 4
+        rise   = 0.15
+        finish = cyberfall:street_slabs
+
+curve cyberfall:oasis_lane
+    name      = "Oasis Lane"
+    corner    = 4.5
+    bend      = 8
+    grade     = 0.1
+    clearance = 4.8
+    lanes
+        ground   = cyberfall:street_asphalt
+        paint    = cyberfall:street_cream
+        kerb     = cyberfall:kerb_red
+        concrete = cyberfall:raw_concrete
+        crossing = cyberfall:street_orange
+        crossing_bar   = cyberfall:dark_panel
+        crossing_lamp  = cyberfall:crossing_lamp_2
+        lining   = cyberfall:raw_concrete
+    lane left_walk "Pavement"
+        width  = 3
+        rise   = 0.15
+        finish = cyberfall:street_slabs
+    lane left "Car Lane"
+        width    = 3.4
+        oncoming = true
+        line     = cyberfall:street_pink
+        line_width = 0.18
+        dash     = 1.6
+        gap      = 2.4
+    lane right "Car Lane"
+        width = 3.4
+    lane right_walk "Pavement"
+        width  = 3
+        rise   = 0.15
+        finish = cyberfall:street_slabs
+
+weather cyberfall:dusk_haze
+    name       = "Dusk Haze"
+    clouds     = 0.45
+    gloom      = 0.05
+    visibility = 7000
+    town_haze  = 1600
+    wind       = 1
+
+scene cyberfall:street_corner
+    name                = "Street Corner"
+    biome               = "desert"
+    scatter             = 1
+    size                = 2048
+    base_height         = 40
+    relief              = 10
+    wavelength          = 420
+    mountain_height     = 260
+    mountain_wavelength = 760
+    valley_radius       = 620
+    spawn_x             = 1031
+    spawn_z             = 1052
+    spawn_yaw           = 20
+    hour                = 18.62
+    day_minutes         = 0
+    weather             = cyberfall:dusk_haze

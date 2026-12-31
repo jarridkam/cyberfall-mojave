@@ -1,0 +1,10 @@
+// The slit of a machine that throws a crossing light, green while people may walk and red while they may not.
+slider turn    = 0 from 0 to 1
+slider period  = 30 from 10 to 120
+slider walking = 12 from 4 to 60
+
+void surface(spot here, inout look shown)
+{
+    shown.color = vec3(0.02);
+    shown.glow  = mod(here.seconds + turn * period, period) < walking ? vec3(0.15, 1.0, 0.45) : vec3(1.0, 0.12, 0.08);
+}

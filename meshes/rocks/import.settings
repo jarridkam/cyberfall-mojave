@@ -1,0 +1,4 @@
+mesa_boulder height 0.8 ground triangles 2400 texture_size 512
+mesa_great_boulder height 1.05 ground triangles 2800 texture_size 512
+mesa_rock height 0.42 ground triangles 1400 texture_size 512
+mesa_flat_rock height 0.24 ground triangles 1000 texture_size 512

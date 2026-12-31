@@ -1,4 +1,4 @@
-#include "oasis.as"
+#include "../shared/oasis.as"
 
 string Answers()
 {

@@ -1,4 +1,4 @@
-#include "salvage.as"
+#include "../shared/salvage.as"
 
 const uint  list_rows   = 10;
 const float quiet_after = 0.25;

@@ -1,4 +1,4 @@
-#include "oasis.as"
+#include "../shared/oasis.as"
 
 uint  chosen   = 0;
 uint  top_row  = 0;

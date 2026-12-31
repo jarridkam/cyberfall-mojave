@@ -1,4 +1,4 @@
-#include "oasis.as"
+#include "../shared/oasis.as"
 
 const double full_turn   = 90;
 const double pin_spacing = 7.5;

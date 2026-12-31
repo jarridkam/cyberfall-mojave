@@ -1,4 +1,4 @@
-#include "oasis.as"
+#include "../shared/oasis.as"
 
 const uint most_rows = 12;
 

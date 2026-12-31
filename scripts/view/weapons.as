@@ -1,4 +1,4 @@
-#include "oasis.as"
+#include "../shared/oasis.as"
 
 const uint grey  = 0x9aa2abff;
 const uint track = 0x0000008c;

@@ -1,4 +1,4 @@
-#include "oasis.as"
+#include "../shared/oasis.as"
 
 const uint  walking     = 0;
 const uint  interacting = 1;

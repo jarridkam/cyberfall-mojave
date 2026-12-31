@@ -1,4 +1,4 @@
-#include "oasis.as"
+#include "../shared/oasis.as"
 
 const float announcement = 5;
 const float quiet_after  = 60;

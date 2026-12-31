@@ -1,4 +1,4 @@
-#include "oasis.as"
+#include "../shared/oasis.as"
 
 const uint  choice_count = 3;
 const float quiet_for    = 0.6;

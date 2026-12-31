@@ -1,4 +1,4 @@
-#include "oasis.as"
+#include "../shared/oasis.as"
 
 const uint  columns       = 2;
 const uint  column_lines  = 12;

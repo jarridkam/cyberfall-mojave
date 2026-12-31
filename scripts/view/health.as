@@ -1,4 +1,4 @@
-#include "oasis.as"
+#include "../shared/oasis.as"
 
 const float edge_seconds  = 0.6;
 const float wedge_seconds = 1;

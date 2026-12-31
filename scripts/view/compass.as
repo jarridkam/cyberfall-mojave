@@ -1,4 +1,4 @@
-#include "oasis.as"
+#include "../shared/oasis.as"
 
 const float half_view     = 80;
 const float fading        = 18;

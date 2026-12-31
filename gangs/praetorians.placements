@@ -42,8 +42,8 @@ inside cyberfall:new_town/mirador
         cyberfall:stair_rail_short rail_2 at 2.24 -8.55 yaw 90
         cyberfall:velvet_sofa visitors at 8.55 -6.00 yaw 270
         cyberfall:glass_coffee_table at 7.30 -6.00 yaw 90
-        cyberfall:potted_plant at 8.80 -4.60
-        cyberfall:potted_plant at 2.20 -4.60
+        cyberfall:potted_monstera at 8.80 -4.60
+        cyberfall:potted_rubber_plant at 2.20 -4.60
         cyberfall:tech_desk at 2.60 -0.45 yaw 0
         cyberfall:tech_chair at 2.60 0.27 yaw 180
         cyberfall:tech_desk at 2.60 -1.15 yaw 180
@@ -69,7 +69,7 @@ inside cyberfall:new_town/mirador
         cyberfall:velvet_sofa director_sofa at 3.70 5.60 yaw 90
         cyberfall:glass_coffee_table at 4.80 5.40 yaw 90
         cyberfall:ranch_bookshelf at 3.60 8.95 yaw 180
-        cyberfall:potted_plant at 8.80 3.20
+        cyberfall:potted_snake_plant at 8.80 3.20
         cyberfall:gun_case at -1.50 8.95 yaw 180
         cyberfall:gun_case at -0.50 8.95 yaw 180
         cyberfall:gun_case at 0.50 8.95 yaw 180

@@ -1,6 +1,11 @@
 scene cyberfall:new_town
 
-flatten ground at 1024 1024 radius 330 fade 90 height 40
+flatten ground at 1024 1024 radius 330 fade 90 height 40 clear 0
+flatten blocks_1 through 946 966 1102 966 radius 31 fade 4 height 40
+flatten blocks_2 through 946 1002 1102 1002 radius 31 fade 4 height 40
+flatten blocks_3 through 946 1046 1102 1046 radius 31 fade 4 height 40
+flatten blocks_4 through 946 1082 1102 1082 radius 31 fade 4 height 40
+flatten station_yard at 1207 1050 radius 24 fade 8 height 40
 
 cyberfall:avenue across_3 through 484 1024 814 1024 1234 1024 1564 1024
 cyberfall:avenue down_3 through 1024 514 1024 844 1024 1204 1024 1534

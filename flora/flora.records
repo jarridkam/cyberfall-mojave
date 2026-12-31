@@ -1,0 +1,777 @@
+record cyberfall:pinyon_pine prototype
+    name      = "Pinyon Pine"
+    mesh      = "pinyon_pine"
+    layer     = 0
+    scatter   = 5
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "cylinder"
+    icon      = "plant"
+    group     = "Trees"
+    biome = "desert"
+    collision_radius = 0.22
+    grows_above = 14
+    grows_slope = 0.75
+    grows_in = 90
+
+record cyberfall:one_seed_juniper prototype
+    name      = "One-Seed Juniper"
+    mesh      = "one_seed_juniper"
+    layer     = 0
+    scatter   = 7
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "cylinder"
+    icon      = "plant"
+    group     = "Trees"
+    biome = "desert"
+    collision_radius = 0.35
+    grows_above = 7
+    grows_slope = 0.8
+
+record cyberfall:cottonwood prototype
+    name      = "Rio Grande Cottonwood"
+    mesh      = "cottonwood"
+    layer     = 0
+    scatter   = 1
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "cylinder"
+    icon      = "plant"
+    group     = "Trees"
+    biome = "desert"
+    collision_radius = 0.5
+    grows_below = 5
+    grows_slope = 0.1
+    grows_in = 70
+
+record cyberfall:honey_mesquite prototype
+    name      = "Honey Mesquite"
+    mesh      = "honey_mesquite"
+    layer     = 0
+    scatter   = 4
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "cylinder"
+    icon      = "plant"
+    group     = "Trees"
+    biome = "desert"
+    collision_radius = 0.25
+    grows_below = 30
+    grows_slope = 0.3
+
+record cyberfall:desert_willow prototype
+    name      = "Desert Willow"
+    mesh      = "desert_willow"
+    layer     = 0
+    scatter   = 2
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "cylinder"
+    icon      = "plant"
+    group     = "Trees"
+    biome = "desert"
+    collision_radius = 0.2
+    grows_below = 6
+    grows_slope = 0.2
+    grows_in = 60
+
+record cyberfall:big_sagebrush prototype
+    name      = "Big Sagebrush"
+    mesh      = "big_sagebrush"
+    layer     = 1
+    scatter   = 8
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+    icon      = "plant"
+    group     = "Desert Plants"
+    biome = "desert"
+    grows_slope = 0.6
+    grows_in = 45
+
+record cyberfall:chamisa prototype
+    name      = "Chamisa"
+    mesh      = "chamisa"
+    layer     = 1
+    scatter   = 5
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+    icon      = "plant"
+    group     = "Desert Plants"
+    biome = "desert"
+    grows_slope = 0.6
+    grows_in = 30
+
+record cyberfall:apache_plume prototype
+    name      = "Apache Plume"
+    mesh      = "apache_plume"
+    layer     = 1
+    scatter   = 2
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+    icon      = "plant"
+    group     = "Desert Plants"
+    biome = "desert"
+    grows_slope = 0.7
+    grows_in = 30
+
+record cyberfall:creosote_bush prototype
+    name      = "Creosote Bush"
+    mesh      = "creosote_bush"
+    layer     = 1
+    scatter   = 4
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+    icon      = "plant"
+    group     = "Desert Plants"
+    biome = "desert"
+    grows_below = 30
+    grows_slope = 0.4
+    grows_in = 60
+
+record cyberfall:fourwing_saltbush prototype
+    name      = "Fourwing Saltbush"
+    mesh      = "fourwing_saltbush"
+    layer     = 1
+    scatter   = 4
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+    icon      = "plant"
+    group     = "Desert Plants"
+    biome = "desert"
+    grows_below = 40
+    grows_slope = 0.4
+
+record cyberfall:broom_snakeweed prototype
+    name      = "Broom Snakeweed"
+    mesh      = "broom_snakeweed"
+    layer     = 1
+    scatter   = 6
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+    icon      = "plant"
+    group     = "Desert Plants"
+    biome = "desert"
+    grows_slope = 0.7
+
+record cyberfall:ocotillo prototype
+    name      = "Ocotillo"
+    mesh      = "ocotillo"
+    layer     = 0
+    scatter   = 4
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "cylinder"
+    icon      = "plant"
+    group     = "Desert Plants"
+    biome = "desert"
+    collision_radius = 0.2
+    grows_above = 5
+    grows_slope = 0.7
+    grows_in = 80
+
+record cyberfall:tumbleweed prototype
+    name      = "Tumbleweed"
+    mesh      = "tumbleweed"
+    layer     = 1
+    scatter   = 1
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+    icon      = "plant"
+    group     = "Desert Plants"
+    biome = "desert"
+    grows_slope = 0.3
+
+record cyberfall:soaptree_yucca prototype
+    name      = "Soaptree Yucca"
+    mesh      = "soaptree_yucca"
+    layer     = 0
+    scatter   = 7
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "cylinder"
+    icon      = "plant"
+    group     = "Desert Plants"
+    biome = "desert"
+    collision_radius = 0.16
+    grows_slope = 0.4
+
+record cyberfall:tree_cholla prototype
+    name      = "Tree Cholla"
+    mesh      = "tree_cholla"
+    layer     = 0
+    scatter   = 7
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "cylinder"
+    icon      = "plant"
+    group     = "Desert Plants"
+    biome = "desert"
+    collision_radius = 0.25
+    grows_slope = 0.6
+    grows_in = 70
+
+record cyberfall:parrys_agave prototype
+    name      = "Parry's Agave"
+    mesh      = "parrys_agave"
+    layer     = 1
+    scatter   = 1
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "cylinder"
+    icon      = "plant"
+    group     = "Desert Plants"
+    biome = "desert"
+    collision_radius = 0.3
+    sway = 0
+    grows_above = 10
+    grows_slope = 0.9
+    grows_in = 25
+
+record cyberfall:engelmann_prickly_pear prototype
+    name      = "Prickly Pear"
+    mesh      = "engelmann_prickly_pear"
+    layer     = 1
+    scatter   = 2
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "cylinder"
+    icon      = "plant"
+    group     = "Desert Plants"
+    biome = "desert"
+    collision_radius = 0.4
+    sway = 0
+    grows_slope = 0.8
+
+record cyberfall:claret_cup_cactus prototype
+    name      = "Claret Cup Cactus"
+    mesh      = "claret_cup_cactus"
+    layer     = 1
+    scatter   = 1
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+    icon      = "plant"
+    group     = "Desert Plants"
+    biome = "desert"
+    sway = 0
+    grows_slope = 0.9
+    grows_in = 25
+
+record cyberfall:banana_yucca prototype
+    name      = "Banana Yucca"
+    mesh      = "banana_yucca"
+    layer     = 1
+    scatter   = 2
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "cylinder"
+    icon      = "plant"
+    group     = "Desert Plants"
+    biome = "desert"
+    collision_radius = 0.25
+    grows_slope = 0.7
+
+record cyberfall:sotol prototype
+    name      = "Sotol"
+    mesh      = "sotol"
+    layer     = 0
+    scatter   = 4
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "cylinder"
+    icon      = "plant"
+    group     = "Desert Plants"
+    biome = "desert"
+    collision_radius = 0.2
+    grows_above = 10
+    grows_slope = 0.8
+    grows_in = 70
+
+record cyberfall:blue_grama prototype
+    name      = "Blue Grama"
+    mesh      = "blue_grama"
+    layer     = 1
+    scatter   = 13
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+    icon      = "plant"
+    group     = "Grass"
+    biome = "desert"
+    grows_slope = 0.8
+
+record cyberfall:indian_ricegrass prototype
+    name      = "Indian Ricegrass"
+    mesh      = "indian_ricegrass"
+    layer     = 1
+    scatter   = 6
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+    icon      = "plant"
+    group     = "Grass"
+    biome = "desert"
+    grows_slope = 0.6
+    grows_in = 40
+
+record cyberfall:globemallow prototype
+    name      = "Globemallow"
+    mesh      = "globemallow"
+    layer     = 1
+    scatter   = 2
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+    icon      = "plant"
+    group     = "Wildflowers"
+    biome = "desert"
+    grows_slope = 0.5
+    grows_in = 22
+
+record cyberfall:blanketflower prototype
+    name      = "Blanketflower"
+    mesh      = "blanketflower"
+    layer     = 1
+    scatter   = 1
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+    icon      = "plant"
+    group     = "Wildflowers"
+    biome = "desert"
+    grows_slope = 0.5
+    grows_in = 18
+
+record cyberfall:desert_marigold prototype
+    name      = "Desert Marigold"
+    mesh      = "desert_marigold"
+    layer     = 1
+    scatter   = 2
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+    icon      = "plant"
+    group     = "Wildflowers"
+    biome = "desert"
+    grows_slope = 0.5
+    grows_in = 20
+
+record cyberfall:wild_sunflower prototype
+    name      = "Wild Sunflower"
+    mesh      = "wild_sunflower"
+    layer     = 1
+    scatter   = 1
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+    icon      = "plant"
+    group     = "Wildflowers"
+    biome = "desert"
+    grows_below = 20
+    grows_slope = 0.3
+    grows_in = 24
+
+record cyberfall:purple_aster prototype
+    name      = "Purple Aster"
+    mesh      = "purple_aster"
+    layer     = 1
+    scatter   = 1
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+    icon      = "plant"
+    group     = "Wildflowers"
+    biome = "desert"
+    grows_slope = 0.6
+    grows_in = 20
+
+record cyberfall:indian_paintbrush prototype
+    name      = "Indian Paintbrush"
+    mesh      = "indian_paintbrush"
+    layer     = 1
+    scatter   = 1
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+    icon      = "plant"
+    group     = "Wildflowers"
+    biome = "desert"
+    grows_slope = 0.7
+    grows_in = 18
+
+record cyberfall:scarlet_penstemon prototype
+    name      = "Scarlet Penstemon"
+    mesh      = "scarlet_penstemon"
+    layer     = 1
+    scatter   = 1
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+    icon      = "plant"
+    group     = "Wildflowers"
+    biome = "desert"
+    grows_slope = 0.8
+    grows_in = 18
+
+record cyberfall:sacred_datura prototype
+    name      = "Sacred Datura"
+    mesh      = "sacred_datura"
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+    icon      = "plant"
+    group     = "Wildflowers"
+
+record cyberfall:potted_geranium prototype
+    name      = "Geranium in a Pot"
+    mesh      = "potted_geranium"
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "cylinder"
+    icon      = "plant"
+    group     = "Potted Plants"
+    collision_radius = 0.15
+
+record cyberfall:potted_chile prototype
+    name      = "Chile Plant in a Pot"
+    mesh      = "potted_chile"
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "cylinder"
+    icon      = "plant"
+    group     = "Potted Plants"
+    collision_radius = 0.16
+
+record cyberfall:potted_agave prototype
+    name      = "Agave in a Talavera Pot"
+    mesh      = "potted_agave"
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "cylinder"
+    icon      = "plant"
+    group     = "Potted Plants"
+    collision_radius = 0.17
+    sway = 0
+
+record cyberfall:potted_golden_barrel prototype
+    name      = "Golden Barrel in a Pot"
+    mesh      = "potted_golden_barrel"
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "cylinder"
+    icon      = "plant"
+    group     = "Potted Plants"
+    collision_radius = 0.2
+    sway = 0
+
+record cyberfall:potted_san_pedro prototype
+    name      = "San Pedro in a Pot"
+    mesh      = "potted_san_pedro"
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "cylinder"
+    icon      = "plant"
+    group     = "Potted Plants"
+    collision_radius = 0.2
+    sway = 0
+
+record cyberfall:potted_aloe prototype
+    name      = "Aloe in a Pot"
+    mesh      = "potted_aloe"
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "cylinder"
+    icon      = "plant"
+    group     = "Potted Plants"
+    collision_radius = 0.14
+
+record cyberfall:potted_snake_plant prototype
+    name      = "Snake Plant in a Pot"
+    mesh      = "potted_snake_plant"
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "cylinder"
+    icon      = "plant"
+    group     = "Potted Plants"
+    collision_radius = 0.17
+
+record cyberfall:potted_jade prototype
+    name      = "Jade Plant in a Pot"
+    mesh      = "potted_jade"
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "cylinder"
+    icon      = "plant"
+    group     = "Potted Plants"
+    collision_radius = 0.16
+
+record cyberfall:potted_rubber_plant prototype
+    name      = "Rubber Plant in a Planter"
+    mesh      = "potted_rubber_plant"
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "cylinder"
+    icon      = "plant"
+    group     = "Potted Plants"
+    collision_radius = 0.22
+
+record cyberfall:potted_monstera prototype
+    name      = "Monstera in a Planter"
+    mesh      = "potted_monstera"
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "cylinder"
+    icon      = "plant"
+    group     = "Potted Plants"
+    collision_radius = 0.24
+
+record cyberfall:potted_foxtail_fern prototype
+    name      = "Foxtail Fern in a Talavera Pot"
+    mesh      = "potted_foxtail_fern"
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "cylinder"
+    icon      = "plant"
+    group     = "Potted Plants"
+    collision_radius = 0.16
+
+record cyberfall:potted_rosemary prototype
+    name      = "Rosemary in a Pot"
+    mesh      = "potted_rosemary"
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "cylinder"
+    icon      = "plant"
+    group     = "Potted Plants"
+    collision_radius = 0.15
+
+record cyberfall:potted_hens_and_chicks prototype
+    name      = "Hens and Chicks in a Strawberry Pot"
+    mesh      = "potted_hens_and_chicks"
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "cylinder"
+    icon      = "plant"
+    group     = "Potted Plants"
+    collision_radius = 0.16
+    sway = 0
+
+record cyberfall:tub_of_petunias prototype
+    name      = "Tub of Petunias"
+    mesh      = "tub_of_petunias"
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "cylinder"
+    icon      = "plant"
+    group     = "Potted Plants"
+    collision_radius = 0.28
+
+record cyberfall:barrel_of_bougainvillea prototype
+    name      = "Bougainvillea in a Barrel"
+    mesh      = "barrel_of_bougainvillea"
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "cylinder"
+    icon      = "plant"
+    group     = "Potted Plants"
+    collision_radius = 0.32
+
+record cyberfall:hanging_spider_plant prototype
+    name      = "Hanging Spider Plant"
+    mesh      = "hanging_spider_plant"
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+    icon      = "plant"
+    group     = "Potted Plants"
+
+record cyberfall:hanging_pothos prototype
+    name      = "Hanging Pothos"
+    mesh      = "hanging_pothos"
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+    icon      = "plant"
+    group     = "Potted Plants"
+
+record cyberfall:pot_terracotta prototype
+    name      = "Terracotta Pot"
+    mesh      = "pot_terracotta"
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "cylinder"
+    icon      = "plant"
+    group     = "Pots"
+    collision_radius = 0.15
+
+record cyberfall:pot_talavera prototype
+    name      = "Talavera Pot"
+    mesh      = "pot_talavera"
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "cylinder"
+    icon      = "plant"
+    group     = "Pots"
+    collision_radius = 0.17
+
+record cyberfall:pot_glazed prototype
+    name      = "Glazed Pot"
+    mesh      = "pot_glazed"
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "cylinder"
+    icon      = "plant"
+    group     = "Pots"
+    collision_radius = 0.17
+
+record cyberfall:pot_barrel prototype
+    name      = "Half Barrel"
+    mesh      = "pot_barrel"
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "cylinder"
+    icon      = "plant"
+    group     = "Pots"
+    collision_radius = 0.32
+
+record cyberfall:pot_zinc prototype
+    name      = "Zinc Tub"
+    mesh      = "pot_zinc"
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "cylinder"
+    icon      = "plant"
+    group     = "Pots"
+    collision_radius = 0.28
+
+record cyberfall:pot_concrete prototype
+    name      = "Concrete Planter"
+    mesh      = "pot_concrete"
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "cylinder"
+    icon      = "plant"
+    group     = "Pots"
+    collision_radius = 0.21
+
+record cyberfall:pot_strawberry prototype
+    name      = "Strawberry Pot"
+    mesh      = "pot_strawberry"
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "cylinder"
+    icon      = "plant"
+    group     = "Pots"
+    collision_radius = 0.16

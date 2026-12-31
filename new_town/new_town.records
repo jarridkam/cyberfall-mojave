@@ -1,6 +1,6 @@
 scene cyberfall:new_town
     name                = "Oasis"
-    scatter             = 0
+    scatter             = 1
     size                = 2048
     biome               = "desert"
     base_height         = 40

@@ -225,7 +225,7 @@ inside cyberfall:skull_tower
         cyberfall:staff_lockers at 13.48 4.46 yaw 270
         cyberfall:velvet_sofa at 6.95 3.72 yaw 0
         cyberfall:velvet_sofa at 9.00 3.72 yaw 0
-        cyberfall:potted_plant at 11.60 6.95 above 0.73
+        cyberfall:potted_jade at 11.60 6.95 above 0.73
         cyberfall:mesa_news_box at 6.30 9.45 yaw 180
         cyberfall:bar_poster at 8.0 3.21 yaw 0 above 1.55
         cyberfall:bar_poster at 10.3 3.21 yaw 0 above 1.55
@@ -448,7 +448,7 @@ inside cyberfall:copper_tower_block
         cyberfall:glass_coffee_table at 6.3 1.75 yaw 0
         cyberfall:eighties_lamp at 7.6 0.36 yaw 0
         cyberfall:ranch_bookshelf closet_1 at 2.33 5.90 yaw 90
-        cyberfall:potted_plant at 6.30 1.75 above 0.41
+        cyberfall:potted_aloe at 6.30 1.75 above 0.41
         cyberfall:coffee_cup at 4.20 4.70 above 0.76
         cyberfall:bar_poster at 9.74 3.10 yaw 270 above 1.55
         cyberfall:cantina_lamp at 4.3 4.60 above 3.35
@@ -467,7 +467,7 @@ inside cyberfall:copper_tower_block
         cyberfall:glass_coffee_table at 6.3 -1.75 yaw 180
         cyberfall:eighties_lamp at 7.6 -0.36 yaw 180
         cyberfall:ranch_bookshelf closet_3 at 2.33 -5.90 yaw 90
-        cyberfall:potted_plant at 6.30 -1.75 above 0.41
+        cyberfall:potted_geranium at 6.30 -1.75 above 0.41
         cyberfall:coffee_cup at 4.20 -4.70 above 0.76
         cyberfall:bar_poster at 9.74 -3.10 yaw 270 above 1.55
         cyberfall:cantina_lamp at 4.3 -4.60 above 3.35
@@ -486,7 +486,7 @@ inside cyberfall:copper_tower_block
         cyberfall:glass_coffee_table at -6.3 1.75 yaw 0
         cyberfall:eighties_lamp at -7.6 0.36 yaw 0
         cyberfall:ranch_bookshelf closet_5 at -2.33 5.90 yaw 270
-        cyberfall:potted_plant at -6.3 1.75 above 0.41
+        cyberfall:potted_chile at -6.3 1.75 above 0.41
         cyberfall:coffee_cup at -4.2 4.70 above 0.76
         cyberfall:bar_poster at -9.74 3.10 yaw 90 above 1.55
         cyberfall:cantina_lamp at -4.3 4.60 above 3.35
@@ -505,7 +505,7 @@ inside cyberfall:copper_tower_block
         cyberfall:glass_coffee_table at -6.3 -1.75 yaw 180
         cyberfall:eighties_lamp at -7.6 -0.36 yaw 180
         cyberfall:ranch_bookshelf closet_7 at -2.33 -5.90 yaw 270
-        cyberfall:potted_plant at -6.3 -1.75 above 0.41
+        cyberfall:potted_foxtail_fern at -6.3 -1.75 above 0.41
         cyberfall:coffee_cup at -4.2 -4.70 above 0.76
         cyberfall:bar_poster at -9.74 -3.10 yaw 90 above 1.55
         cyberfall:cantina_lamp at -4.3 -4.60 above 3.35
@@ -544,7 +544,7 @@ inside cyberfall:mirror_tower
         marker counter at -0.40 4.30 yaw 90
         cyberfall:small_computer at 0.55 3.40 yaw 90 above 1.07
         cyberfall:eighties_phone at 0.60 4.60 yaw 90 above 1.07
-        cyberfall:potted_plant at 0.60 6.30 above 1.07
+        cyberfall:potted_hens_and_chicks at 0.60 6.30 above 1.07
         cyberfall:mirador_sign at -1.99 4.30 yaw 90 above 1.60
         cyberfall:velvet_sofa at 5.40 2.60 yaw 90
         cyberfall:velvet_sofa at 7.60 2.60 yaw 270
@@ -552,8 +552,8 @@ inside cyberfall:mirror_tower
         cyberfall:velvet_sofa at 5.40 5.20 yaw 90
         cyberfall:velvet_sofa at 7.60 5.20 yaw 270
         cyberfall:glass_coffee_table at 6.50 5.20 yaw 90
-        cyberfall:potted_plant at 6.50 2.60 above 0.41
-        cyberfall:potted_plant at 6.50 5.20 above 0.41
+        cyberfall:potted_rosemary at 6.50 2.60 above 0.41
+        cyberfall:potted_jade at 6.50 5.20 above 0.41
         cyberfall:eighties_lamp at 5.40 3.90
         cyberfall:eighties_lamp at 7.60 3.90
         cyberfall:kiosk rates at 8.10 -3.70 yaw 0
@@ -618,7 +618,7 @@ inside cyberfall:mirror_tower
         cyberfall:snack_machine snacks at -1.65 -6.00 yaw 90
         cyberfall:cold_drink_machine drinks at -1.65 -7.20 yaw 90
         cyberfall:velvet_sofa at 9.24 -6.00 yaw 270
-        cyberfall:potted_plant at 1.00 -9.40 above 0
+        cyberfall:potted_aloe at 1.00 -9.40 above 0
         cyberfall:traffic_cabinet at 3.00 -9.42 yaw 0
         cyberfall:traffic_cabinet at 4.80 -9.42 yaw 0
         cyberfall:bar_poster at 9.74 -7.6 yaw 270 above 1.55
@@ -649,7 +649,7 @@ inside cyberfall:black_mirror_tower
         cyberfall:velvet_sofa at 7.00 4.80 yaw 90
         cyberfall:velvet_sofa at 9.40 4.80 yaw 270
         cyberfall:glass_coffee_table at 8.20 4.80 yaw 90
-        cyberfall:potted_plant at 8.20 2.20 above 0.41
+        cyberfall:potted_geranium at 8.20 2.20 above 0.41
         cyberfall:field_handheld at 8.20 4.90 yaw 30 above 0.41
         cyberfall:gun_case show_1 at 5.40 9.30 yaw 180
         cyberfall:gun_case show_2 at 6.34 9.30 yaw 180
@@ -866,7 +866,7 @@ inside cyberfall:new_town/tailor anew
         cyberfall:motel_wardrobe at -5.42 3.00 yaw 90
         cyberfall:velvet_sofa at -5.24 4.75 yaw 90
         cyberfall:glass_coffee_table at -4.20 4.75 yaw 90
-        cyberfall:potted_plant at -4.20 4.75 above 0.41
+        cyberfall:potted_chile at -4.20 4.75 above 0.41
         cyberfall:eighties_lamp at -3.00 5.45
         cyberfall:motel_dresser at 1.20 -1.70 yaw 0
         cyberfall:bar_poster at -0.6 -1.94 yaw 0 above 1.55
@@ -1099,7 +1099,7 @@ inside cyberfall:new_town/clinic anew
         cyberfall:velvet_sofa at 7.24 2.60 yaw 270
         cyberfall:ranch_chair at 7.46 4.00 yaw 270
         cyberfall:glass_coffee_table at 6.10 2.60 yaw 90
-        cyberfall:potted_plant at 6.10 2.60 above 0.41
+        cyberfall:potted_foxtail_fern at 6.10 2.60 above 0.41
         cyberfall:snack_machine snacks at 2.50 1.45 yaw 0
         cyberfall:bar_poster at 3.4 1.21 yaw 0 above 1.55
         cyberfall:bar_poster at 0.51 2.0 yaw 90 above 1.55

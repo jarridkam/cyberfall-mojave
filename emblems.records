@@ -1,0 +1,104 @@
+prototype cyberfall:emblem_halleys_comets
+    copy_of = cyberfall:praetorian_plaque
+    name    = "Halley's Comets Emblem"
+    mesh    = "emblem_halleys_comets"
+
+prototype cyberfall:emblem_chromehearts
+    copy_of = cyberfall:praetorian_plaque
+    name    = "Chromehearts Emblem"
+    mesh    = "emblem_chromehearts"
+
+prototype cyberfall:emblem_mirador
+    copy_of = cyberfall:praetorian_plaque
+    name    = "Mirador Emblem"
+    mesh    = "emblem_mirador"
+
+prototype cyberfall:emblem_titan_tech
+    copy_of = cyberfall:praetorian_plaque
+    name    = "Titan Tech Emblem"
+    mesh    = "emblem_titan_tech"
+
+prototype cyberfall:emblem_mimir
+    copy_of = cyberfall:praetorian_plaque
+    name    = "Mimir Emblem"
+    mesh    = "emblem_mimir"
+
+prototype cyberfall:emblem_helix_biotech
+    copy_of = cyberfall:praetorian_plaque
+    name    = "Helix Biotech Emblem"
+    mesh    = "emblem_helix_biotech"
+
+prototype cyberfall:emblem_oasis
+    copy_of = cyberfall:praetorian_plaque
+    name    = "Oasis Emblem"
+    mesh    = "emblem_oasis"
+
+prototype cyberfall:emblem_oasis_pd
+    copy_of = cyberfall:praetorian_plaque
+    name    = "Oasis PD Emblem"
+    mesh    = "emblem_oasis_pd"
+
+prototype cyberfall:emblem_lodge_security
+    copy_of = cyberfall:praetorian_plaque
+    name    = "Lodge Security Emblem"
+    mesh    = "emblem_lodge_security"
+
+prototype cyberfall:emblem_slice_foods
+    copy_of = cyberfall:praetorian_plaque
+    name    = "Slice Foods Emblem"
+    mesh    = "emblem_slice_foods"
+
+prototype cyberfall:emblem_saguaro_h2o
+    copy_of = cyberfall:praetorian_plaque
+    name    = "Saguaro H2O Emblem"
+    mesh    = "emblem_saguaro_h2o"
+
+prototype cyberfall:emblem_kleggs
+    copy_of = cyberfall:praetorian_plaque
+    name    = "Kleggs Emblem"
+    mesh    = "emblem_kleggs"
+
+prototype cyberfall:emblem_lotus_inc
+    copy_of = cyberfall:praetorian_plaque
+    name    = "Lotus Inc Emblem"
+    mesh    = "emblem_lotus_inc"
+
+prototype cyberfall:emblem_morianara
+    copy_of = cyberfall:praetorian_plaque
+    name    = "Morianara Emblem"
+    mesh    = "emblem_morianara"
+
+prototype cyberfall:emblem_neon_spur
+    copy_of = cyberfall:praetorian_plaque
+    name    = "Neon Spur Emblem"
+    mesh    = "emblem_neon_spur"
+
+prototype cyberfall:emblem_static_cactus
+    copy_of = cyberfall:praetorian_plaque
+    name    = "Static Cactus Emblem"
+    mesh    = "emblem_static_cactus"
+
+prototype cyberfall:emblem_asteroid_blues
+    copy_of = cyberfall:praetorian_plaque
+    name    = "Asteroid Blues Emblem"
+    mesh    = "emblem_asteroid_blues"
+
+prototype cyberfall:emblem_matts_bar
+    copy_of = cyberfall:praetorian_plaque
+    name    = "Matt's Bar Emblem"
+    mesh    = "emblem_matts_bar"
+
+prototype cyberfall:emblem_desert_rose
+    copy_of = cyberfall:praetorian_plaque
+    name    = "Desert Rose Emblem"
+    mesh    = "emblem_desert_rose"
+
+prototype cyberfall:emblem_tsuribashi
+    copy_of = cyberfall:praetorian_plaque
+    name    = "Tsuribashi Emblem"
+    mesh    = "emblem_tsuribashi"
+
+prototype cyberfall:emblem_vires_pd
+    copy_of = cyberfall:praetorian_plaque
+    name    = "Vires PD Emblem"
+    mesh    = "emblem_vires_pd"

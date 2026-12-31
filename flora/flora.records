@@ -7,7 +7,7 @@ record cyberfall:pinyon_pine prototype
     green     = 1
     blue      = 1
     collision = "cylinder"
-    icon      = "plant"
+    icon      = "tree"
     group     = "Trees"
     biome = "desert"
     collision_radius = 0.22
@@ -24,7 +24,7 @@ record cyberfall:one_seed_juniper prototype
     green     = 1
     blue      = 1
     collision = "cylinder"
-    icon      = "plant"
+    icon      = "tree"
     group     = "Trees"
     biome = "desert"
     collision_radius = 0.35
@@ -40,7 +40,7 @@ record cyberfall:cottonwood prototype
     green     = 1
     blue      = 1
     collision = "cylinder"
-    icon      = "plant"
+    icon      = "tree"
     group     = "Trees"
     biome = "desert"
     collision_radius = 0.5
@@ -57,7 +57,7 @@ record cyberfall:honey_mesquite prototype
     green     = 1
     blue      = 1
     collision = "cylinder"
-    icon      = "plant"
+    icon      = "tree"
     group     = "Trees"
     biome = "desert"
     collision_radius = 0.25
@@ -73,7 +73,7 @@ record cyberfall:desert_willow prototype
     green     = 1
     blue      = 1
     collision = "cylinder"
-    icon      = "plant"
+    icon      = "tree"
     group     = "Trees"
     biome = "desert"
     collision_radius = 0.2
@@ -90,7 +90,7 @@ record cyberfall:big_sagebrush prototype
     green     = 1
     blue      = 1
     collision = "none"
-    icon      = "plant"
+    icon      = "tree"
     group     = "Desert Plants"
     biome = "desert"
     grows_slope = 0.6
@@ -105,7 +105,7 @@ record cyberfall:chamisa prototype
     green     = 1
     blue      = 1
     collision = "none"
-    icon      = "plant"
+    icon      = "tree"
     group     = "Desert Plants"
     biome = "desert"
     grows_slope = 0.6
@@ -120,7 +120,7 @@ record cyberfall:apache_plume prototype
     green     = 1
     blue      = 1
     collision = "none"
-    icon      = "plant"
+    icon      = "tree"
     group     = "Desert Plants"
     biome = "desert"
     grows_slope = 0.7
@@ -135,7 +135,7 @@ record cyberfall:creosote_bush prototype
     green     = 1
     blue      = 1
     collision = "none"
-    icon      = "plant"
+    icon      = "tree"
     group     = "Desert Plants"
     biome = "desert"
     grows_below = 30
@@ -151,7 +151,7 @@ record cyberfall:fourwing_saltbush prototype
     green     = 1
     blue      = 1
     collision = "none"
-    icon      = "plant"
+    icon      = "tree"
     group     = "Desert Plants"
     biome = "desert"
     grows_below = 40
@@ -166,7 +166,7 @@ record cyberfall:broom_snakeweed prototype
     green     = 1
     blue      = 1
     collision = "none"
-    icon      = "plant"
+    icon      = "tree"
     group     = "Desert Plants"
     biome = "desert"
     grows_slope = 0.7
@@ -180,7 +180,7 @@ record cyberfall:ocotillo prototype
     green     = 1
     blue      = 1
     collision = "cylinder"
-    icon      = "plant"
+    icon      = "tree"
     group     = "Desert Plants"
     biome = "desert"
     collision_radius = 0.2
@@ -197,7 +197,7 @@ record cyberfall:tumbleweed prototype
     green     = 1
     blue      = 1
     collision = "none"
-    icon      = "plant"
+    icon      = "tree"
     group     = "Desert Plants"
     biome = "desert"
     grows_slope = 0.3
@@ -211,7 +211,7 @@ record cyberfall:soaptree_yucca prototype
     green     = 1
     blue      = 1
     collision = "cylinder"
-    icon      = "plant"
+    icon      = "tree"
     group     = "Desert Plants"
     biome = "desert"
     collision_radius = 0.16
@@ -226,7 +226,7 @@ record cyberfall:tree_cholla prototype
     green     = 1
     blue      = 1
     collision = "cylinder"
-    icon      = "plant"
+    icon      = "tree"
     group     = "Desert Plants"
     biome = "desert"
     collision_radius = 0.25
@@ -242,7 +242,7 @@ record cyberfall:parrys_agave prototype
     green     = 1
     blue      = 1
     collision = "cylinder"
-    icon      = "plant"
+    icon      = "tree"
     group     = "Desert Plants"
     biome = "desert"
     collision_radius = 0.3
@@ -260,7 +260,7 @@ record cyberfall:engelmann_prickly_pear prototype
     green     = 1
     blue      = 1
     collision = "cylinder"
-    icon      = "plant"
+    icon      = "tree"
     group     = "Desert Plants"
     biome = "desert"
     collision_radius = 0.4
@@ -276,7 +276,7 @@ record cyberfall:claret_cup_cactus prototype
     green     = 1
     blue      = 1
     collision = "none"
-    icon      = "plant"
+    icon      = "tree"
     group     = "Desert Plants"
     biome = "desert"
     sway = 0
@@ -292,7 +292,7 @@ record cyberfall:banana_yucca prototype
     green     = 1
     blue      = 1
     collision = "cylinder"
-    icon      = "plant"
+    icon      = "tree"
     group     = "Desert Plants"
     biome = "desert"
     collision_radius = 0.25
@@ -307,7 +307,7 @@ record cyberfall:sotol prototype
     green     = 1
     blue      = 1
     collision = "cylinder"
-    icon      = "plant"
+    icon      = "tree"
     group     = "Desert Plants"
     biome = "desert"
     collision_radius = 0.2
@@ -324,7 +324,7 @@ record cyberfall:blue_grama prototype
     green     = 1
     blue      = 1
     collision = "none"
-    icon      = "plant"
+    icon      = "tree"
     group     = "Grass"
     biome = "desert"
     grows_slope = 0.8
@@ -338,7 +338,7 @@ record cyberfall:indian_ricegrass prototype
     green     = 1
     blue      = 1
     collision = "none"
-    icon      = "plant"
+    icon      = "tree"
     group     = "Grass"
     biome = "desert"
     grows_slope = 0.6
@@ -353,7 +353,7 @@ record cyberfall:globemallow prototype
     green     = 1
     blue      = 1
     collision = "none"
-    icon      = "plant"
+    icon      = "tree"
     group     = "Wildflowers"
     biome = "desert"
     grows_slope = 0.5
@@ -368,7 +368,7 @@ record cyberfall:blanketflower prototype
     green     = 1
     blue      = 1
     collision = "none"
-    icon      = "plant"
+    icon      = "tree"
     group     = "Wildflowers"
     biome = "desert"
     grows_slope = 0.5
@@ -383,7 +383,7 @@ record cyberfall:desert_marigold prototype
     green     = 1
     blue      = 1
     collision = "none"
-    icon      = "plant"
+    icon      = "tree"
     group     = "Wildflowers"
     biome = "desert"
     grows_slope = 0.5
@@ -398,7 +398,7 @@ record cyberfall:wild_sunflower prototype
     green     = 1
     blue      = 1
     collision = "none"
-    icon      = "plant"
+    icon      = "tree"
     group     = "Wildflowers"
     biome = "desert"
     grows_below = 20
@@ -414,7 +414,7 @@ record cyberfall:purple_aster prototype
     green     = 1
     blue      = 1
     collision = "none"
-    icon      = "plant"
+    icon      = "tree"
     group     = "Wildflowers"
     biome = "desert"
     grows_slope = 0.6
@@ -429,7 +429,7 @@ record cyberfall:indian_paintbrush prototype
     green     = 1
     blue      = 1
     collision = "none"
-    icon      = "plant"
+    icon      = "tree"
     group     = "Wildflowers"
     biome = "desert"
     grows_slope = 0.7
@@ -444,7 +444,7 @@ record cyberfall:scarlet_penstemon prototype
     green     = 1
     blue      = 1
     collision = "none"
-    icon      = "plant"
+    icon      = "tree"
     group     = "Wildflowers"
     biome = "desert"
     grows_slope = 0.8
@@ -459,7 +459,7 @@ record cyberfall:sacred_datura prototype
     green     = 1
     blue      = 1
     collision = "none"
-    icon      = "plant"
+    icon      = "tree"
     group     = "Wildflowers"
 
 record cyberfall:potted_geranium prototype
@@ -471,7 +471,7 @@ record cyberfall:potted_geranium prototype
     green     = 1
     blue      = 1
     collision = "cylinder"
-    icon      = "plant"
+    icon      = "tree"
     group     = "Potted Plants"
     collision_radius = 0.15
 
@@ -484,7 +484,7 @@ record cyberfall:potted_chile prototype
     green     = 1
     blue      = 1
     collision = "cylinder"
-    icon      = "plant"
+    icon      = "tree"
     group     = "Potted Plants"
     collision_radius = 0.16
 
@@ -497,7 +497,7 @@ record cyberfall:potted_agave prototype
     green     = 1
     blue      = 1
     collision = "cylinder"
-    icon      = "plant"
+    icon      = "tree"
     group     = "Potted Plants"
     collision_radius = 0.17
     sway = 0
@@ -511,7 +511,7 @@ record cyberfall:potted_golden_barrel prototype
     green     = 1
     blue      = 1
     collision = "cylinder"
-    icon      = "plant"
+    icon      = "tree"
     group     = "Potted Plants"
     collision_radius = 0.2
     sway = 0
@@ -525,7 +525,7 @@ record cyberfall:potted_san_pedro prototype
     green     = 1
     blue      = 1
     collision = "cylinder"
-    icon      = "plant"
+    icon      = "tree"
     group     = "Potted Plants"
     collision_radius = 0.2
     sway = 0
@@ -539,7 +539,7 @@ record cyberfall:potted_aloe prototype
     green     = 1
     blue      = 1
     collision = "cylinder"
-    icon      = "plant"
+    icon      = "tree"
     group     = "Potted Plants"
     collision_radius = 0.14
 
@@ -552,7 +552,7 @@ record cyberfall:potted_snake_plant prototype
     green     = 1
     blue      = 1
     collision = "cylinder"
-    icon      = "plant"
+    icon      = "tree"
     group     = "Potted Plants"
     collision_radius = 0.17
 
@@ -565,7 +565,7 @@ record cyberfall:potted_jade prototype
     green     = 1
     blue      = 1
     collision = "cylinder"
-    icon      = "plant"
+    icon      = "tree"
     group     = "Potted Plants"
     collision_radius = 0.16
 
@@ -578,7 +578,7 @@ record cyberfall:potted_rubber_plant prototype
     green     = 1
     blue      = 1
     collision = "cylinder"
-    icon      = "plant"
+    icon      = "tree"
     group     = "Potted Plants"
     collision_radius = 0.22
 
@@ -591,7 +591,7 @@ record cyberfall:potted_monstera prototype
     green     = 1
     blue      = 1
     collision = "cylinder"
-    icon      = "plant"
+    icon      = "tree"
     group     = "Potted Plants"
     collision_radius = 0.24
 
@@ -604,7 +604,7 @@ record cyberfall:potted_foxtail_fern prototype
     green     = 1
     blue      = 1
     collision = "cylinder"
-    icon      = "plant"
+    icon      = "tree"
     group     = "Potted Plants"
     collision_radius = 0.16
 
@@ -617,7 +617,7 @@ record cyberfall:potted_rosemary prototype
     green     = 1
     blue      = 1
     collision = "cylinder"
-    icon      = "plant"
+    icon      = "tree"
     group     = "Potted Plants"
     collision_radius = 0.15
 
@@ -630,7 +630,7 @@ record cyberfall:potted_hens_and_chicks prototype
     green     = 1
     blue      = 1
     collision = "cylinder"
-    icon      = "plant"
+    icon      = "tree"
     group     = "Potted Plants"
     collision_radius = 0.16
     sway = 0
@@ -644,7 +644,7 @@ record cyberfall:tub_of_petunias prototype
     green     = 1
     blue      = 1
     collision = "cylinder"
-    icon      = "plant"
+    icon      = "tree"
     group     = "Potted Plants"
     collision_radius = 0.28
 
@@ -657,7 +657,7 @@ record cyberfall:barrel_of_bougainvillea prototype
     green     = 1
     blue      = 1
     collision = "cylinder"
-    icon      = "plant"
+    icon      = "tree"
     group     = "Potted Plants"
     collision_radius = 0.32
 
@@ -670,7 +670,7 @@ record cyberfall:hanging_spider_plant prototype
     green     = 1
     blue      = 1
     collision = "none"
-    icon      = "plant"
+    icon      = "tree"
     group     = "Potted Plants"
 
 record cyberfall:hanging_pothos prototype
@@ -682,7 +682,7 @@ record cyberfall:hanging_pothos prototype
     green     = 1
     blue      = 1
     collision = "none"
-    icon      = "plant"
+    icon      = "tree"
     group     = "Potted Plants"
 
 record cyberfall:pot_terracotta prototype
@@ -694,7 +694,7 @@ record cyberfall:pot_terracotta prototype
     green     = 1
     blue      = 1
     collision = "cylinder"
-    icon      = "plant"
+    icon      = "tree"
     group     = "Pots"
     collision_radius = 0.15
 
@@ -707,7 +707,7 @@ record cyberfall:pot_talavera prototype
     green     = 1
     blue      = 1
     collision = "cylinder"
-    icon      = "plant"
+    icon      = "tree"
     group     = "Pots"
     collision_radius = 0.17
 
@@ -720,7 +720,7 @@ record cyberfall:pot_glazed prototype
     green     = 1
     blue      = 1
     collision = "cylinder"
-    icon      = "plant"
+    icon      = "tree"
     group     = "Pots"
     collision_radius = 0.17
 
@@ -733,7 +733,7 @@ record cyberfall:pot_barrel prototype
     green     = 1
     blue      = 1
     collision = "cylinder"
-    icon      = "plant"
+    icon      = "tree"
     group     = "Pots"
     collision_radius = 0.32
 
@@ -746,7 +746,7 @@ record cyberfall:pot_zinc prototype
     green     = 1
     blue      = 1
     collision = "cylinder"
-    icon      = "plant"
+    icon      = "tree"
     group     = "Pots"
     collision_radius = 0.28
 
@@ -759,7 +759,7 @@ record cyberfall:pot_concrete prototype
     green     = 1
     blue      = 1
     collision = "cylinder"
-    icon      = "plant"
+    icon      = "tree"
     group     = "Pots"
     collision_radius = 0.21
 
@@ -772,6 +772,6 @@ record cyberfall:pot_strawberry prototype
     green     = 1
     blue      = 1
     collision = "cylinder"
-    icon      = "plant"
+    icon      = "tree"
     group     = "Pots"
     collision_radius = 0.16

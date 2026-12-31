@@ -1,0 +1,137 @@
+# Made by the workbench from six_wheel_saloon. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:six_wheel_saloon prototype
+    name      = "Six Wheel Saloon"
+    mesh      = "six_wheel_saloon"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "box"
+
+    container
+
+    vehicle
+        handling       = base:saloon
+        body           = cyberfall:six_wheel_saloon_body
+        steering_wheel = cyberfall:six_wheel_saloon_steering
+        eye_x          = 0.4291
+        eye_y          = 1.2565
+        eye_z          = -0.9000
+        steering_x     = 0.4291
+        steering_y     = 0.9317
+        steering_z     = -0.3901
+        steering_tilt  = 28.000
+        # front lamp at 0.547 0.733 3.194
+        # front lamp at -0.547 0.733 3.194
+        # back lamp at 0.586 0.724 -3.108
+        # back lamp at -0.586 0.724 -3.108
+        vehicle_wheel
+            wheel  = cyberfall:six_wheel_saloon_wheel
+            x      = 0.8526
+            y      = 0.3500
+            z      = 2.2600
+            radius = 0.3500
+            width  = 0.2100
+            steers = true
+            driven = false
+            left   = true
+        vehicle_wheel
+            wheel  = cyberfall:six_wheel_saloon_wheel
+            x      = -0.8526
+            y      = 0.3500
+            z      = 2.2600
+            radius = 0.3500
+            width  = 0.2100
+            steers = true
+            driven = false
+            left   = false
+        vehicle_wheel
+            wheel  = cyberfall:six_wheel_saloon_wheel_2
+            x      = 0.8772
+            y      = 0.3500
+            z      = 1.3600
+            radius = 0.3500
+            width  = 0.2100
+            steers = true
+            driven = false
+            left   = true
+        vehicle_wheel
+            wheel  = cyberfall:six_wheel_saloon_wheel_2
+            x      = -0.8772
+            y      = 0.3500
+            z      = 1.3600
+            radius = 0.3500
+            width  = 0.2100
+            steers = true
+            driven = false
+            left   = false
+        vehicle_wheel
+            wheel  = cyberfall:six_wheel_saloon_wheel
+            x      = 0.8891
+            y      = 0.3500
+            z      = -1.8000
+            radius = 0.3500
+            width  = 0.2100
+            steers = false
+            driven = true
+            left   = true
+        vehicle_wheel
+            wheel  = cyberfall:six_wheel_saloon_wheel
+            x      = -0.8891
+            y      = 0.3500
+            z      = -1.8000
+            radius = 0.3500
+            width  = 0.2100
+            steers = false
+            driven = true
+            left   = false
+
+record cyberfall:six_wheel_saloon_body prototype
+    name      = "Six Wheel Saloon Body"
+    mesh      = "six_wheel_saloon_body"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+record cyberfall:six_wheel_saloon_wheel prototype
+    name      = "Six Wheel Saloon Wheel"
+    mesh      = "six_wheel_saloon_wheel"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+record cyberfall:six_wheel_saloon_wheel_2 prototype
+    name      = "Six Wheel Saloon Wheel 2"
+    mesh      = "six_wheel_saloon_wheel_2"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+record cyberfall:six_wheel_saloon_steering prototype
+    name      = "Six Wheel Saloon Steering Wheel"
+    mesh      = "six_wheel_saloon_steering"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+        # gauge revs most 80 shown power on body ink 0.080 0.900 0.780 at 0.205 0.875 -0.133 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.334 0.097
+        # gauge speed most 160 shown digits on body ink 0.080 0.900 0.780 at 0.555 0.892 -0.133 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.304 0.057
+        # gauge fuel most 100 shown levels on body ink 0.080 0.900 0.780 at 0.694 0.835 -0.133 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.144 0.026
+        # gauge heat most 260 shown levels on body ink 0.080 0.900 0.780 at 0.534 0.835 -0.133 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.144 0.026
+        # gauge route most 0 shown route on body ink 0.080 0.900 0.780 at -0.176 0.875 -0.133 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.228 0.097
+        # gauge route most 0 shown route on body ink 0.080 0.900 0.780 at 0.000 0.681 -0.123 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.232 0.120
+        # gauge clock most 24 shown digits on steering_wheel ink 0.080 0.900 0.780 at 0.000 -0.023 -0.027 across -1.000 0.000 0.000 up 0.000 1.000 -0.000 size 0.114 0.034

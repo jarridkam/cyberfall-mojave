@@ -175,3 +175,24 @@ patch cyberfall:work_pickup
     alarm
         armed = false
 
+
+patch cyberfall:six_wheel_saloon
+    lock
+        locked = false
+
+    alarm
+        armed = false
+
+patch cyberfall:teal_hatchback
+    lock
+        locked = false
+
+    alarm
+        armed = false
+
+patch cyberfall:desert_muscle
+    lock
+        locked = false
+
+    alarm
+        armed = false

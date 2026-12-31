@@ -1,0 +1,77 @@
+patch cyberfall:made_movements
+
+    animation steer
+        clip = "steer_man"
+        use  = "steer"
+
+patch cyberfall:made_movements_woman
+
+    animation steer
+        clip = "steer_woman"
+        use  = "steer"
+
+patch human_sets:body
+
+    body_helper right_shoulder
+        joint  = "shoulder_r"
+        kind   = "halfway"
+        above  = "clavicle_r"
+        below  = "upperarm_r"
+
+    body_helper right_elbow
+        joint  = "elbow_r"
+        kind   = "halfway"
+        above  = "upperarm_r"
+        below  = "lowerarm_r"
+
+    body_helper right_wrist
+        joint  = "wrist_r"
+        kind   = "halfway"
+        above  = "lowerarm_r"
+        below  = "hand_r"
+
+    body_helper right_lower_twist
+        joint  = "forearm_twist_r"
+        kind   = "twist"
+        above  = "lowerarm_r"
+        below  = "hand_r"
+        toward = "hand_r"
+
+    body_helper right_upper_twist
+        joint  = "upperarm_twist_r"
+        kind   = "untwist"
+        above  = "clavicle_r"
+        below  = "upperarm_r"
+        toward = "lowerarm_r"
+
+    body_helper left_shoulder
+        joint  = "shoulder_l"
+        kind   = "halfway"
+        above  = "clavicle_l"
+        below  = "upperarm_l"
+
+    body_helper left_elbow
+        joint  = "elbow_l"
+        kind   = "halfway"
+        above  = "upperarm_l"
+        below  = "lowerarm_l"
+
+    body_helper left_wrist
+        joint  = "wrist_l"
+        kind   = "halfway"
+        above  = "lowerarm_l"
+        below  = "hand_l"
+
+    body_helper left_lower_twist
+        joint  = "forearm_twist_l"
+        kind   = "twist"
+        above  = "lowerarm_l"
+        below  = "hand_l"
+        toward = "hand_l"
+
+    body_helper left_upper_twist
+        joint  = "upperarm_twist_l"
+        kind   = "untwist"
+        above  = "clavicle_l"
+        below  = "upperarm_l"
+        toward = "lowerarm_l"

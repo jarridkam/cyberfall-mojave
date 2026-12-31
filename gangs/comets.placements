@@ -1,0 +1,27 @@
+scene cyberfall:new_town
+
+cyberfall:comets_yard comets_yard at 1012 1085 radius 14
+
+inside cyberfall:new_town/static_cactus
+    storey ground level 0.140 height 4.20 floor cyberfall:room_concrete walls cyberfall:room_brick ceiling cyberfall:room_dark_ceiling
+        cyberfall:comets_room at -4.0 -7.0
+        cyberfall:comets_store at 9.8 -6.7
+        cyberfall:house_leaf_red store_door at 5.845 -7.135 yaw 270 lock.level 55 lock.locked true lock.faction cyberfall:comets lock.from_rank 2
+        cyberfall:house_leaf_red store_door_2 at 11.865 -3.595 yaw 0 lock.level 55 lock.locked true lock.faction cyberfall:comets lock.from_rank 2
+        cyberfall:house_leaf_red yard_door at 12.535 -9.971 yaw 180 lock.level 55 lock.locked true lock.faction cyberfall:comets lock.from_rank 2
+        cyberfall:comet_bunk bunk at 8.60 -4.84 yaw 180
+        cyberfall:staff_lockers shelf at 10.10 -3.92 yaw 180 container.contents cyberfall:comet_shelf container.faction cyberfall:comets container.from_rank 2
+        cyberfall:staff_lockers guns at 10.84 -3.92 yaw 180 container.contents cyberfall:comet_guns container.faction cyberfall:comets container.from_rank 4 lock.level 80 lock.locked true lock.faction cyberfall:comets lock.from_rank 4
+        cyberfall:staff_lockers goods at 4.60 -9.48 yaw 0 container.contents cyberfall:empty_safe lock.level 60 lock.locked true
+        cyberfall:ranch_bed bed_1 at 8.20 1.90 yaw 180
+        cyberfall:motel_dresser closet_1 at 6.60 2.65 yaw 180 container.contents cyberfall:belongings_comet_boss container.owner cyberfall:new_town/comet_boss
+        marker buyer at 3.60 -8.30 yaw 180
+        marker pool at -0.40 -4.90 yaw 90
+        marker pool_2 at -3.30 -5.80 yaw 270
+
+scene cyberfall:new_town
+
+cyberfall:comet_captain comet_boss at 1003.0 1108.0 yaw 0 above 0.27 day.routine cyberfall:comet_counter day.home cyberfall:new_town/static_cactus/bed_1 day.work cyberfall:new_town/static_cactus/sofa_2 day.leisure cyberfall:new_town/static_cactus/sofa_2 container.contents cyberfall:pockets_comet_boss
+cyberfall:comet_buyer comet_buyer at 1005.0 1108.0 yaw 0 above 0.27 day.routine cyberfall:comet_counter day.home cyberfall:new_town/inn/bed_3 day.work cyberfall:new_town/static_cactus/buyer day.leisure cyberfall:new_town/static_cactus/sofa_4 trade.stock cyberfall:comet_goods trade.store cyberfall:new_town/static_cactus/goods trade.money 400 trade.pays 0.5 container.contents cyberfall:pockets_comet_buyer
+cyberfall:comet_fighter comet_fighter at 1007.0 1108.0 yaw 0 above 0.27 day.routine cyberfall:comet_day day.home cyberfall:new_town/motel/bed_3 day.work cyberfall:new_town/static_cactus/pool day.leisure cyberfall:new_town/static_cactus/sofa_1 day.stroll cyberfall:new_town/corner_10 container.contents cyberfall:pockets_comet_fighter
+cyberfall:comet_driver comet_driver at 1009.0 1108.0 yaw 0 above 0.27 day.routine cyberfall:comet_day day.home cyberfall:new_town/motel/bed_6 day.work cyberfall:new_town/static_cactus/pool_2 day.leisure cyberfall:new_town/static_cactus/sofa_1 day.stroll cyberfall:new_town/by_buggy container.contents cyberfall:pockets_comet_driver

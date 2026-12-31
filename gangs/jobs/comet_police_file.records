@@ -1,0 +1,76 @@
+quest cyberfall:comet_police_file "What the Police Know"
+    job             = true
+    copies          = 1
+    faction         = cyberfall:comets
+    from_rank       = 3
+    pay             = 180
+    pay_most        = 260
+    again           = 96
+    stays           = 48
+    hours           = 72
+    late            = "add_standing cyberfall:comets -8; fail_quest"
+    journal_start   = "Oasis PD keeps a file on the Comets, on the computer behind the front desk. [giver] wants to know what is in it."
+    journal_success = "[giver] knows what the police know."
+    journal_failure = "The file stayed where it is."
+
+    role giver
+        among = "cyberfall:new_town/comet_boss"
+
+    role desk
+        kind  = "thing"
+        among = "cyberfall:new_town/oasis_pd/desk_computer"
+
+    role talker
+        faction  = cyberfall:residents
+        nearest  = 10
+        likelier = "honest 0.8; bitter 0.3"
+
+    objective read "Read the Comets' file at Oasis PD"
+        target = "desk"
+        done   = "open report"
+
+    objective report "Tell [giver] what is in it"
+        waits  = true
+        target = "giver"
+
+    trigger accepted
+        effect = "start"
+
+    trigger refused
+        effect = "withdraw"
+
+    trigger seen
+        when      = "signal base:file_read of desk"
+        condition = "objective read is open"
+        effect    = "complete read"
+
+    trigger named
+        effect = "add_standing cyberfall:comets 14; mark talker named; add_drive fear 0.8 to talker; complete report; succeed"
+
+    trigger covered
+        effect = "add_standing cyberfall:comets 7; add_liking talker 20; complete report; succeed"
+
+    topic offer
+        role      = giver
+        text      = "[You wanted to see me? | Something bigger? | You are not drinking.]"
+        condition = "quest cyberfall:comet_police_file is unstarted"
+        line "The police have a file on us. It is on the computer behind their front desk. I want to know what is in it, and who told them. [pay] credits."
+            choice "I will read it."
+                trigger = accepted
+                line "They leave the desk now and then. Go in by the door, go out by the door, and do not run."
+            choice "Into a police station? No."
+                trigger = refused
+                line "I asked the wrong one, then."
+
+    topic report_it
+        role       = giver
+        text       = "I read your file."
+        importance = 10
+        condition  = "objective report is open"
+        line "And? Who talks to them?"
+            choice "It says nothing about who. They kept the name off it."
+                trigger = covered
+                line "Clever of them. All right. Then we know that there is somebody."
+            choice "There was no name. But I would look at [talker]."
+                trigger = named
+                line "[talker]. I bought [talker] a drink last week. Thank you. That is worth more than what I pay you."

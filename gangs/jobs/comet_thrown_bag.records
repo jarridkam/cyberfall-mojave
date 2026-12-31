@@ -1,0 +1,82 @@
+quest cyberfall:comet_thrown_bag "The Bag Near [landmark]"
+    job             = true
+    copies          = 1
+    faction         = cyberfall:comets
+    pay             = 50
+    pay_most        = 80
+    again           = 18
+    stays           = 36
+    hours           = 72
+    late            = "add_standing cyberfall:comets -5; fail_quest"
+    journal_start   = "[giver] had a patrol car behind them and got rid of a bag, [cache.metres] metres [cache.direction] of [landmark]. It is in a box out there now."
+    journal_success = "The Comets have their bag."
+    journal_failure = "The Comets wrote the bag off."
+
+    role giver
+        among = "cyberfall:new_town/comet_driver cyberfall:new_town/comet_fighter"
+
+    role landmark
+        kind  = "place"
+        among = "cyberfall:new_water cyberfall:new_power cyberfall:new_motel cyberfall:new_copper cyberfall:new_clinic"
+
+    role cache
+        kind    = "thing"
+        among   = "cyberfall:hidden_box"
+        nearest = 60
+        from    = "landmark"
+
+    role bag
+        kind    = "item"
+        among   = "cyberfall:job_keepsake cyberfall:job_medicine"
+        held_by = "cache"
+
+    objective find "Find the box: [cache.metres] metres [cache.direction] of [landmark]"
+        target = "none"
+        done   = "open bring"
+
+    objective bring "Bring the [bag] to [giver], or keep it"
+        waits  = true
+        target = "giver"
+
+    trigger accepted
+        effect = "start"
+
+    trigger refused
+        effect = "withdraw"
+
+    trigger found
+        when   = "carrying bag"
+        effect = "complete find"
+
+    trigger back
+        condition = "carrying bag"
+        effect    = "take bag; add_standing cyberfall:comets 6; add_liking giver 10; complete bring; succeed"
+
+    trigger kept
+        effect = "add_standing cyberfall:comets -8; add_liking giver -15; fail_quest"
+
+    topic offer
+        role      = giver
+        text      = "[You look angry. | Lost something? | What happened to you?]"
+        condition = "quest cyberfall:comet_thrown_bag is unstarted"
+        line "[Patrol car behind me, bag on the seat. So the bag went out of the window. | I had to be clean when they stopped me, so I got rid of a bag first. | They searched me for an hour and found nothing, because it was not there any more.] I went back at night and put it in a box. From [landmark], [cache.direction], [cache.metres] metres. They know my face out there. They do not know yours."
+            choice "I will fetch it."
+                trigger = accepted
+                line "[pay] credits. And if somebody asks, you are looking for your dog."
+            choice "Fetch it yourself."
+                trigger = refused
+                line "I would, if I liked cells."
+
+    topic return_it
+        role       = giver
+        text       = "About your bag."
+        importance = 10
+        condition  = "objective bring is open"
+        line "[Tell me it was still there. | You have it? | Nobody saw you?]"
+            choice "Here."
+                condition = "carrying bag"
+                trigger   = back
+                line "Not even wet. You are all right."
+            choice "Somebody was there before me."
+                trigger = kept
+                line "[In the middle of nowhere. | Really.] I will remember that you said that."

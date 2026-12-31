@@ -1,0 +1,109 @@
+quest cyberfall:comet_quiet_word "What [witness] Saw"
+    job             = true
+    copies          = 1
+    faction         = cyberfall:comets
+    pay             = 45
+    pay_most        = 70
+    again           = 24
+    stays           = 36
+    hours           = 36
+    late            = "add_standing cyberfall:comets -6; fail_quest"
+    journal_start   = "[witness] saw the Comets unload something. They want to be sure that nobody hears of it."
+    journal_success = "[witness] saw nothing."
+    journal_failure = "The Comets are not pleased about what [witness] saw."
+
+    role giver
+        among = "cyberfall:new_town/comet_driver cyberfall:new_town/comet_buyer"
+
+    role witness
+        faction  = cyberfall:residents
+        nearest  = 10
+        likelier = "honest 0.8; crooked -0.8"
+
+    role officer
+        among = "cyberfall:new_town/officer_1"
+
+    objective talk "Make sure [witness] ([witness.work]) keeps quiet"
+        target = "witness"
+        done   = "open tell"
+
+    objective tell "Tell [giver] that it is done"
+        waits  = true
+        target = "giver"
+
+    trigger accepted
+        effect = "start"
+
+    trigger refused
+        effect = "withdraw"
+
+    trigger scared
+        effect = "mark witness threatened; add_drive fear 0.6 to witness; add_liking witness -30; complete talk"
+
+    trigger bought
+        condition = "money >= 40"
+        effect    = "take base:coin 40; add_liking witness 5; complete talk"
+
+    trigger asked
+        condition = "speaker is witness and liking >= 20"
+        effect    = "complete talk"
+
+    trigger told
+        effect = "add_standing cyberfall:comets 7; add_liking giver 5; complete tell; succeed"
+
+    trigger betrayed
+        effect = "add_standing cyberfall:police 10; add_standing cyberfall:comets -14; fail_quest"
+
+    topic offer
+        role      = giver
+        text      = "[Trouble? | Somebody has been talking? | You keep looking at the door.]"
+        condition = "quest cyberfall:comet_quiet_word is unstarted"
+        line "[witness] walked by when we were unloading. [Looked, and then looked away too fast. | Said good evening. Who says good evening? | Saw the boxes, saw the plates.] I want to hear that [witness] saw nothing. How you do it is your business, but [witness] stays healthy. Dead people bring police."
+            choice "I will talk to [witness]."
+                trigger = accepted
+                line "Talk. That is the word. [pay] when it is done."
+            choice "I do not scare people."
+                trigger = refused
+                line "Then what do you do?"
+
+    topic word
+        role       = witness
+        text       = "You saw something behind the Static Cactus."
+        importance = 10
+        condition  = "objective talk is open"
+        line "[I see a lot of things. | Did I? | I was only walking home.] Who is asking?"
+            choice "[Streetwise 30] Somebody who knows where you walk home."
+                check   = "skill cyberfall:streetwise >= 30"
+                trigger = scared
+                line "I saw nothing. I was not even there. Please."
+                fail line "Then you know there is a light on over the door. Leave me alone."
+            choice "Somebody who pays forty credits for a bad memory."
+                condition = "money >= 40"
+                trigger   = bought
+                line "Forty. It was dark. I do not even remember which street."
+            choice "I am asking as a friend. Forget it."
+                condition = "liking >= 20"
+                trigger   = asked
+                line "Because it is you. But tell them to unload somewhere else."
+            choice "Forget I asked."
+                line "Gladly."
+
+    topic done
+        role       = giver
+        text       = "[witness] saw nothing."
+        importance = 10
+        condition  = "objective tell is open"
+        trigger    = told
+        line "[That is what I like to hear. | Good. Funny how dark it gets back there.]"
+
+    topic sell_out
+        role       = officer
+        text       = "The Comets want somebody to keep quiet."
+        importance = 10
+        condition  = "quest cyberfall:comet_quiet_word is active"
+        line "Is that so. Who, and about what?"
+            choice "[witness]. They were unloading behind the Static Cactus."
+                trigger = betrayed
+                line "I will have somebody walk [witness] home for a while. You know that they will find out who told me."
+            choice "I must have misheard."
+                line "You must have."

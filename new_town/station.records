@@ -1,0 +1,128 @@
+# The filling station at the eastern edge of Oasis. No company runs it yet, so its signs only say what it sells.
+
+faction cyberfall:cab_drivers "The Cab Drivers"
+    within = cyberfall:residents
+    hidden = true
+
+faction cyberfall:saguaro_water "Saguaro Water"
+    within = cyberfall:residents
+    hidden = true
+
+faction cyberfall:solar_flare "Solar Flare"
+    within = cyberfall:residents
+    hidden = true
+
+faction cyberfall:slice_foods "Slice Foods"
+    within = cyberfall:residents
+    hidden = true
+
+faction cyberfall:mirador_capital "Mirador"
+    within = cyberfall:residents
+    hidden = true
+
+faction cyberfall:titan_tech "Titan Tech"
+    within = cyberfall:residents
+    hidden = true
+
+location cyberfall:new_station "Filling Station"
+    kind  = cyberfall:shops
+    owner = cyberfall:new_town/pump_keeper
+
+finish cyberfall:station_price
+    tiling    = 1.5
+    red       = 1
+    green     = 0.45
+    blue      = 0.1
+    glow      = 500
+    shader    = "ticker"
+    words     = "GASOLINE  15 CREDITS A GALLON   PAY AT THE PUMP"
+    settings  = "dots 18 speed 0.6"
+    font      = cyberfall:sign_square
+
+finish cyberfall:station_sign
+    tiling    = 1.5
+    red       = 1
+    green     = 0.45
+    blue      = 0.1
+    glow      = 700
+    shader    = "ticker"
+    words     = " GAS 15"
+    settings  = "dots 18 speed 0"
+    font      = cyberfall:sign_square
+
+prototype cyberfall:station_pump
+    copy_of = base:fuel_pump
+    name    = "Pump"
+
+    fuel_pump
+        price = 3.963
+
+prototype cyberfall:station_lamp
+    copy_of   = cyberfall:cyan_lamp
+    name      = "Lamp Under a Canopy"
+
+    lamp tube
+        red     = 1
+        green   = 0.82
+        blue    = 0.62
+        candela = 260
+        reach   = 14
+
+loot_list cyberfall:station_goods
+    name = "Station Goods"
+
+    loot canister
+        item       = base:fuel_can
+        count      = 2
+        count_most = 3
+
+    loot parts
+        item       = base:spare_parts
+        count      = 3
+        count_most = 6
+
+    loot smokes
+        item       = cyberfall:smokes
+        count      = 3
+        count_most = 6
+
+    loot soda
+        item       = cyberfall:soda_can
+        count      = 4
+        count_most = 8
+
+    loot coffee
+        item  = cyberfall:coffee_cup
+        count = 2
+
+    loot bandage
+        item       = base:bandage
+        count      = 1
+        count_most = 3
+
+character cyberfall:town_pump_keeper
+    name       = "Pump Keeper"
+    look       = human_looks:mechanic
+    animations = human_sets:man
+
+    day
+
+    talk
+        job   = "pump keeper"
+        names = cyberfall:men
+
+    health
+        most = 70
+
+    hands
+        bare = base:fists
+
+    temper
+        fights  = true
+        nerve   = 0.6
+        faction = cyberfall:residents
+
+    container
+        contents = cyberfall:pockets_pump_keeper
+
+    trade

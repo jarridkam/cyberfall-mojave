@@ -1,5 +1,5 @@
 scene cyberfall:new_town
-    name                = "New Town"
+    name                = "Oasis"
     scatter             = 0
     size                = 2048
     biome               = "desert"

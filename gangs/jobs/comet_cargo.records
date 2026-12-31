@@ -1,0 +1,94 @@
+quest cyberfall:comet_cargo "Something for [buyer]"
+    job             = true
+    copies          = 1
+    faction         = cyberfall:comets
+    pay             = 35
+    pay_most        = 55
+    again           = 12
+    stays           = 36
+    hours           = 24
+    late            = "add_standing cyberfall:comets -6; fail_quest"
+    journal_start   = "The Comets sold something to [buyer]. Bring it over and come back with 80 credits."
+    journal_success = "The Comets have their money."
+    journal_failure = "The Comets did not see that money."
+
+    role giver
+        among = "cyberfall:new_town/comet_buyer cyberfall:new_town/comet_fighter cyberfall:new_town/comet_driver"
+
+    role buyer
+        faction  = cyberfall:residents
+        nearest  = 10
+        likelier = "crooked 0.8; money 0.4; honest -0.4"
+
+    objective bring "Bring the bundle to [buyer] ([buyer.work]) and take the money"
+        target = "buyer"
+        done   = "open pay_in"
+
+    objective pay_in "Bring 80 credits to [giver]"
+        waits  = true
+        target = "giver"
+
+    trigger accepted
+        effect = "start; give cyberfall:job_keepsake 1"
+
+    trigger refused
+        effect = "withdraw"
+
+    trigger full
+        condition = "carrying cyberfall:job_keepsake"
+        effect    = "take cyberfall:job_keepsake 1; give base:coin 80; add_liking buyer -8; complete bring"
+
+    trigger half
+        condition = "carrying cyberfall:job_keepsake"
+        effect    = "take cyberfall:job_keepsake 1; give base:coin 45; add_liking buyer 15; complete bring"
+
+    trigger paid_in
+        condition = "money >= 80"
+        effect    = "take base:coin 80; add_standing cyberfall:comets 5; add_liking giver 5; complete pay_in; succeed"
+
+    trigger short
+        effect = "add_standing cyberfall:comets -3; add_liking giver -5; fail_quest"
+
+    topic offer
+        role      = giver
+        text      = "[Something to carry? | What needs doing? | You have a bundle there.]"
+        condition = "quest cyberfall:comet_cargo is unstarted"
+        line "[This goes to [buyer]. Eighty credits, not one less. | [buyer] bought this from us. You bring it, you count the eighty, you come back. | Eighty from [buyer]. If you hear a story, it is still eighty.]"
+            choice "Give it here."
+                trigger = accepted
+                line "Do not open it, do not drop it. You get [pay] when I have the eighty."
+            choice "Somebody else can carry it."
+                trigger = refused
+                line "Somebody else will get paid, then."
+
+    topic deliver
+        role       = buyer
+        text       = "I have something for you. Eighty credits."
+        importance = 10
+        condition  = "objective bring is open and carrying cyberfall:job_keepsake"
+        line "[Eighty? We said forty-five. | I have forty-five here. The rest next week. | Forty-five now. That is what is in my pocket.]"
+            choice "[Streetwise 25] We both know what was said."
+                check   = "skill cyberfall:streetwise >= 25"
+                trigger = full
+                line "Fine. Eighty. Take it and go before somebody looks."
+                fail line "I know what I said. Forty-five."
+                    trigger = half
+            choice "Forty-five is all right."
+                trigger = half
+                line "You are kinder than the people you run with. They will want the rest from you."
+            choice "Then you get nothing yet."
+                line "Come back when you have cooled down."
+
+    topic hand_in
+        role       = giver
+        text       = "About the eighty from [buyer]."
+        importance = 10
+        condition  = "objective pay_in is open"
+        line "[Count it out. | Well? | On the table.]"
+            choice "All eighty."
+                condition = "money >= 80"
+                trigger   = paid_in
+                line "[See, that was easy. | Good. Here is yours.]"
+            choice "It is not all there."
+                trigger = short
+                line "Then you paid for the lesson. Do not do that twice."

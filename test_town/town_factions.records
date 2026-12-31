@@ -17,6 +17,8 @@ character cyberfall:officer
     look       = human_looks:guard
     animations = human_sets:man
 
+    day
+
     health
         most   = 80
         armour = 4
@@ -41,6 +43,8 @@ character cyberfall:sergeant
     name       = "Sergeant"
     look       = human_looks:town_sergeant
     animations = human_sets:man
+
+    day
 
     health
         most   = 100

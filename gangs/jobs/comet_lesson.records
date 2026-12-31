@@ -1,0 +1,88 @@
+quest cyberfall:comet_lesson "[target] and the Comets"
+    job             = true
+    copies          = 1
+    faction         = cyberfall:comets
+    from_rank       = 2
+    pay             = 70
+    pay_most        = 110
+    again           = 36
+    stays           = 36
+    hours           = 36
+    late            = "add_standing cyberfall:comets -5; fail_quest"
+    journal_start   = "[target] tells everybody to stay away from the Static Cactus. The Comets want that to stop."
+    journal_success = "[target] no longer talks about the Comets."
+    journal_failure = "[target] still talks about the Comets."
+
+    role giver
+        among = "cyberfall:new_town/comet_fighter cyberfall:new_town/comet_buyer"
+
+    role target
+        faction  = cyberfall:residents
+        nearest  = 10
+        likelier = "bitter 0.6; hotheaded 0.6; honest 0.3"
+        dies     = "add_standing cyberfall:comets -10; fail_quest"
+
+    objective stop "Make [target] ([target.work]) stop talking"
+        target = "target"
+        done   = "open tell"
+
+    objective tell "Tell [giver]"
+        waits  = true
+        target = "giver"
+
+    trigger accepted
+        effect = "start"
+
+    trigger refused
+        effect = "withdraw"
+
+    trigger struck
+        when      = "signal base:hurt of target"
+        condition = "objective stop is open"
+        effect    = "mark target beaten; add_drive fear 0.7 to target; complete stop"
+
+    trigger agreed
+        effect = "add_liking target -5; complete stop"
+
+    trigger warned
+        effect = "add_liking target 25; mark target warned; add_standing cyberfall:comets -4; fail_quest"
+
+    trigger told
+        effect = "add_standing cyberfall:comets 8; add_liking giver 5; complete tell; succeed"
+
+    topic offer
+        role      = giver
+        text      = "[Who has upset you? | Somebody needs a visit? | You said a name.]"
+        condition = "quest cyberfall:comet_lesson is unstarted"
+        line "[target]. [Tells people not to drink here. | Tells the whole street what we do, and half of it is even true. | Told my buyer to find honest work.] I want that to stop. One in the face is enough. Not two, and no holes."
+            choice "I will see to it."
+                trigger = accepted
+                line "[pay] when the street is quiet. There may be police near. That part is yours."
+            choice "Let people talk."
+                trigger = refused
+                line "That is how it starts."
+
+    topic reason_with
+        role       = target
+        text       = "You talk about the Comets a lot."
+        importance = 10
+        condition  = "objective stop is open"
+        line "[Somebody has to. | And? It is true. | Did they send you?]"
+            choice "[Streetwise 40] They sent me to hit you. I would rather not."
+                check   = "skill cyberfall:streetwise >= 40"
+                trigger = agreed
+                line "You came all this way to say that? All right. All right. I will find something else to talk about."
+                fail line "Then hit me. Go on. In front of everybody."
+            choice "They sent me. Watch out, somebody else will come."
+                trigger = warned
+                line "Why would you tell me that? Thank you. I will stay inside for a while."
+            choice "No reason."
+                line "There is always a reason."
+
+    topic done
+        role       = giver
+        text       = "[target] has stopped talking."
+        importance = 10
+        condition  = "objective tell is open"
+        trigger    = told
+        line "[I heard. Or I did not hear, which is better. | Good. Sit down, have a drink.]"

@@ -69,7 +69,7 @@ inside cyberfall:yellow_cantina
         cyberfall:house_leaf_green flat_door_1 at -3.945 1.535 yaw 90
         cyberfall:house_leaf_green flat_door_2 at -3.945 -0.465 yaw 90
         cyberfall:motel_bed bed_1 at 6.75 4.63 yaw 180
-        cyberfall:motel_wardrobe at 4.85 5.43 yaw 180
+        cyberfall:motel_wardrobe closet_1 at 4.85 5.43 yaw 180
         cyberfall:velvet_sofa at 2.55 5.19 yaw 180
         cyberfall:glass_coffee_table at 2.55 4.15
         cyberfall:ranch_table at -0.95 2.91
@@ -81,7 +81,7 @@ inside cyberfall:yellow_cantina
         cyberfall:cantina_lamp at -0.85 2.91 above 1.84
         cyberfall:cantina_lamp at 4.55 2.91 above 1.84
         cyberfall:ranch_bed bed_2 at 6.70 -4.60 yaw 0
-        cyberfall:ranch_bookshelf at 5.35 -5.55 yaw 0
+        cyberfall:ranch_bookshelf closet_2 at 5.35 -5.55 yaw 0
         cyberfall:ranch_armchair at 3.65 -5.00 yaw 0
         cyberfall:ranch_table at -0.85 -2.91
         cyberfall:ranch_chair at -0.85 -3.63 yaw 0
@@ -118,7 +118,7 @@ inside cyberfall:yellow_cantina
         cyberfall:cantina_lamp at -0.85 2.91 above 1.84
         cyberfall:cantina_lamp at 4.55 2.91 above 1.84
         cyberfall:ranch_bed bed_4 at 6.70 -4.60 yaw 0
-        cyberfall:ranch_bookshelf at 5.35 -5.55 yaw 0
+        cyberfall:ranch_bookshelf closet_4 at 5.35 -5.55 yaw 0
         cyberfall:ranch_armchair at 3.65 -5.00 yaw 0
         cyberfall:ranch_table at -0.85 -2.91
         cyberfall:ranch_chair at -0.85 -3.63 yaw 0
@@ -390,8 +390,8 @@ inside cyberfall:adobe_inn
         cyberfall:ranch_bed bed_1 at -0.40 -6.60 yaw 0
         cyberfall:ranch_bed bed_2 at 2.60 -6.60 yaw 0
         cyberfall:ranch_bed bed_3 at 5.60 -6.60 yaw 0
-        cyberfall:motel_wardrobe at 1.10 -7.40 yaw 0
-        cyberfall:motel_wardrobe at 4.10 -7.40 yaw 0
+        cyberfall:motel_wardrobe closet_1 at 1.10 -7.40 yaw 0
+        cyberfall:motel_wardrobe closet_2 at 4.10 -7.40 yaw 0
         cyberfall:ranch_stove at -7.35 -3.40 yaw 90
         cyberfall:flat_kitchen at -7.40 -2.70 yaw 90
         cyberfall:flat_kitchen at -7.40 -2.24 yaw 90
@@ -462,7 +462,8 @@ inside cyberfall:ochre_flats
         cyberfall:bar_poster at -9.74 4.60 yaw 90 above 1.55
         cyberfall:bar_poster at -5.80 -0.59 yaw 0 above 1.55
         cyberfall:ranch_bed bed_1 at -8.60 -4.50 yaw 0
-        cyberfall:motel_wardrobe at -6.60 -5.43 yaw 0
+        cyberfall:ranch_bed bed_2 at -8.60 -1.88 yaw 180 seat.side -1
+        cyberfall:motel_wardrobe closet_1 at -6.60 -5.43 yaw 0
         cyberfall:velvet_sofa at -2.15 -3.20 yaw 270
         cyberfall:nineties_desk at -4.90 -5.38 yaw 0
         cyberfall:eighties_television at -4.90 -5.40 yaw 0 above 0.73
@@ -501,7 +502,7 @@ inside cyberfall:blue_motel
         room bath_1 -11.749 -1.7 -8.075 -1.7 -8.075 -0.075 -11.749 -0.075 walls cyberfall:room_stucco
         opening at -8.82 -1.775 width 0.9 height 2.0
         cyberfall:motel_bed bed_1 at -10.70 -3.15 yaw 90
-        cyberfall:motel_dresser at -8.31 -3.55 yaw 270
+        cyberfall:motel_dresser closet_1 at -8.31 -3.55 yaw 270
         cyberfall:motel_fridge at -11.15 -2.18 yaw 180
         cyberfall:motel_toilet at -11.15 -0.46 yaw 180
         cyberfall:motel_basin at -10.00 -0.36 yaw 180
@@ -511,7 +512,7 @@ inside cyberfall:blue_motel
         room bath_2 -7.925 -1.7 -4.075 -1.7 -4.075 -0.075 -7.925 -0.075 walls cyberfall:room_stucco
         opening at -4.83 -1.775 width 0.9 height 2.0
         cyberfall:motel_bed bed_2 at -6.88 -3.15 yaw 90
-        cyberfall:motel_dresser at -4.32 -3.55 yaw 270
+        cyberfall:motel_dresser closet_2 at -4.32 -3.55 yaw 270
         cyberfall:motel_fridge at -7.33 -2.18 yaw 180
         cyberfall:motel_toilet at -7.33 -0.46 yaw 180
         cyberfall:motel_basin at -6.17 -0.36 yaw 180
@@ -521,7 +522,7 @@ inside cyberfall:blue_motel
         room bath_3 -3.925 -1.7 -0.075 -1.7 -0.075 -0.075 -3.925 -0.075 walls cyberfall:room_stucco
         opening at -0.82 -1.775 width 0.9 height 2.0
         cyberfall:motel_bed bed_3 at -2.88 -3.15 yaw 90
-        cyberfall:motel_dresser at -0.32 -3.55 yaw 270
+        cyberfall:motel_dresser closet_3 at -0.32 -3.55 yaw 270
         cyberfall:motel_fridge at -3.32 -2.18 yaw 180
         cyberfall:motel_toilet at -3.32 -0.46 yaw 180
         cyberfall:motel_basin at -2.17 -0.36 yaw 180
@@ -531,7 +532,7 @@ inside cyberfall:blue_motel
         room bath_4 0.075 -1.7 3.925 -1.7 3.925 -0.075 0.075 -0.075 walls cyberfall:room_stucco
         opening at 3.17 -1.775 width 0.9 height 2.0
         cyberfall:motel_bed bed_4 at 1.12 -3.15 yaw 90
-        cyberfall:motel_dresser at 3.68 -3.55 yaw 270
+        cyberfall:motel_dresser closet_4 at 3.68 -3.55 yaw 270
         cyberfall:motel_fridge at 0.67 -2.18 yaw 180
         cyberfall:motel_toilet at 0.67 -0.46 yaw 180
         cyberfall:motel_basin at 1.82 -0.36 yaw 180
@@ -541,7 +542,7 @@ inside cyberfall:blue_motel
         room bath_5 4.075 -1.7 7.925 -1.7 7.925 -0.075 4.075 -0.075 walls cyberfall:room_stucco
         opening at 7.17 -1.775 width 0.9 height 2.0
         cyberfall:motel_bed bed_5 at 5.12 -3.15 yaw 90
-        cyberfall:motel_dresser at 7.68 -3.55 yaw 270
+        cyberfall:motel_dresser closet_5 at 7.68 -3.55 yaw 270
         cyberfall:motel_fridge at 4.67 -2.18 yaw 180
         cyberfall:motel_toilet at 4.67 -0.46 yaw 180
         cyberfall:motel_basin at 5.83 -0.36 yaw 180
@@ -551,7 +552,7 @@ inside cyberfall:blue_motel
         room bath_6 8.075 -1.7 11.749 -1.7 11.749 -0.075 8.075 -0.075 walls cyberfall:room_stucco
         opening at 11.00 -1.775 width 0.9 height 2.0
         cyberfall:motel_bed bed_6 at 9.12 -3.15 yaw 90
-        cyberfall:motel_dresser at 11.51 -3.55 yaw 270
+        cyberfall:motel_dresser closet_6 at 11.51 -3.55 yaw 270
         cyberfall:motel_fridge at 8.67 -2.18 yaw 180
         cyberfall:motel_toilet at 8.67 -0.46 yaw 180
         cyberfall:motel_basin at 9.82 -0.36 yaw 180

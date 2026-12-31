@@ -67,6 +67,14 @@ void OnStandingChanged(Content::Faction faction, int64 change, int64 standing)
     }
 }
 
+void OnRankChanged(Content::Faction faction, int64 change, int64 rank)
+{
+    if (!faction.hidden && faction.name != "")
+    {
+        Ui::Notify(rank == 0 ? "You no longer belong to " + faction.name : Faction::RankName(faction, rank) == "" ? "You belong to " + faction.name : faction.name + ": you are " + Faction::RankName(faction, rank) + " now");
+    }
+}
+
 void OnBountyChanged(Content::Faction faction, int64 change, int64 bounty)
 {
     Ui::Notify(bounty == 0 ? faction.name + ": nothing against you any more" : (change > 0 ? "Wanted by " : "Still wanted by ") + faction.name + ": " + bounty + " " + Trade::money.name);

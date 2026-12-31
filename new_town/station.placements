@@ -1,0 +1,57 @@
+
+scene cyberfall:new_town
+
+cyberfall:town_lot station_lot around 1184 1037.95 1234 1037.95 1234 1068.5 1184 1068.5 from -0.4 to 0.15
+cyberfall:new_station station_area at 1209 1053 radius 22
+
+cyberfall:teal_plate canopy around 1195 1041 1223 1041 1223 1051 1195 1051 from 5.2 to 6.1
+cyberfall:teal_plate canopy_leg_1 around 1198.4 1045.4 1199.6 1045.4 1199.6 1046.6 1198.4 1046.6 from 0 to 5.2
+cyberfall:teal_plate canopy_leg_2 around 1218.4 1045.4 1219.6 1045.4 1219.6 1046.6 1218.4 1046.6 from 0 to 5.2
+cyberfall:running_board canopy_words along 1196 1040.9 5.65 wall 180 1222 1040.9 5.65 tall 0.7 shows cyberfall:station_price
+cyberfall:black_plate price_post around 1185.6 1039.4 1191.4 1039.4 1191.4 1040.5 1185.6 1040.5 from 0 to 8.2
+cyberfall:running_board price_words along 1186.0 1039.3 6.9 wall 180 1191.0 1039.3 6.9 tall 1.15 shows cyberfall:station_sign
+
+cyberfall:station_lamp at 1202 1046 above 5.1
+cyberfall:station_lamp at 1209 1046 above 5.1
+cyberfall:station_lamp at 1216 1046 above 5.1
+cyberfall:station_pump pump_1 at 1203 1046 yaw 90 above 0.16 fuel_pump.till cyberfall:new_town/station/safe fuel_pump.owner cyberfall:new_town/pump_keeper
+cyberfall:station_pump pump_2 at 1209 1046 yaw 90 above 0.16 fuel_pump.till cyberfall:new_town/station/safe fuel_pump.owner cyberfall:new_town/pump_keeper
+cyberfall:station_pump pump_3 at 1215 1046 yaw 90 above 0.16 fuel_pump.till cyberfall:new_town/station/safe fuel_pump.owner cyberfall:new_town/pump_keeper
+cyberfall:neon_bollard at 1200.2 1046 above 0.15
+cyberfall:neon_bollard at 1217.8 1046 above 0.15
+cyberfall:plaza_lamp at 1231 1040 above 0.15
+cyberfall:tall_cone at 1188.5 1041.4 above 0.15
+cyberfall:work_pickup pump_keeper_car at 1222.5 1061 yaw 180 above 0.2 vehicle.owner cyberfall:new_town/pump_keeper lock.locked true lock.level 25 lock.key cyberfall:key_pump_keeper
+cyberfall:terracotta_house station at 1209 1061 yaw 180 above 0.16
+
+cyberfall:town_pump_keeper pump_keeper at 1207 1053 yaw 180 above 0.16 day.routine cyberfall:worker day.home cyberfall:new_town/station/bed_1 day.work cyberfall:new_town/station/counter day.leisure cyberfall:new_town/station/sofa trade.stock cyberfall:station_goods trade.store cyberfall:new_town/station/safe trade.money 200
+
+inside cyberfall:new_town/station anew
+    storey ground level 0.140 height 4.20 floor cyberfall:room_floor_tiles walls cyberfall:room_stucco ceiling cyberfall:room_stucco
+        cyberfall:house_leaf_green front_door at -0.535 5.971 yaw 0
+        cyberfall:house_leaf_green yard_door at 4.535 -5.971 yaw 180
+        room shop -5.749 -1.95 5.749 -1.95 5.749 5.749 -5.749 5.749
+        room back -5.749 -5.749 5.749 -5.749 5.749 -2.1 -5.749 -2.1 floor cyberfall:room_floor_boards walls cyberfall:room_blue_walls
+        opening back_way at 3.9 -2.025 width 1.1 height 2.2
+        cyberfall:eighties_bar till at -3.40 0.60 yaw 0
+        marker counter at -3.40 -0.60 yaw 180
+        cyberfall:staff_lockers safe at -5.20 -1.70 yaw 0 lock.level 40 lock.locked true
+        cyberfall:small_computer at -4.10 0.55 yaw 180 above 1.07
+        cyberfall:shop_shelves shelf_1 at 5.52 1.68 yaw 270
+        cyberfall:shop_shelves shelf_2 at 5.52 2.96 yaw 270
+        cyberfall:shop_shelves shelf_3 at 5.52 4.24 yaw 270
+        cyberfall:store_rack at 1.20 2.60 yaw 0
+        cyberfall:snack_machine snacks at -5.40 3.00 yaw 90
+        cyberfall:cold_drink_machine drinks at -5.40 4.20 yaw 90
+        base:fuel_can can_1 at -2.10 0.55 yaw 20 above 1.07
+        cyberfall:plain_lamp at -3.0 0.2 above 4.07
+        cyberfall:plain_lamp at -3.0 3.6 above 4.07
+        cyberfall:plain_lamp at 2.8 1.8 above 4.07
+        cyberfall:ranch_bed bed_1 at -4.90 -4.60 yaw 0
+        cyberfall:motel_dresser closet_1 at -3.20 -5.45 yaw 0 container.contents cyberfall:belongings_pump_keeper container.owner cyberfall:new_town/pump_keeper
+        cyberfall:velvet_sofa sofa at -0.80 -2.60 yaw 180
+        cyberfall:eighties_television at -0.80 -5.40 yaw 0 above 0
+        cyberfall:flat_kitchen at 1.20 -5.43 yaw 0
+        cyberfall:nineties_fridge at 2.20 -5.37 yaw 0
+        cyberfall:plain_lamp at -3.4 -3.8 above 4.07
+        cyberfall:plain_lamp at 1.4 -3.8 above 4.07

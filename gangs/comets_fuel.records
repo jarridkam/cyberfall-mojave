@@ -1,0 +1,8 @@
+prototype cyberfall:comets_pump
+    copy_of = base:fuel_pump
+    name    = "Old Pump"
+
+    fuel_pump
+        price     = 2.51
+        faction   = cyberfall:comets
+        from_rank = 1

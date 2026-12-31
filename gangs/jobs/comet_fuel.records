@@ -1,0 +1,53 @@
+quest cyberfall:comet_fuel "Four Gallons"
+    job             = true
+    copies          = 1
+    faction         = cyberfall:comets
+    from_rank       = 1
+    pay             = 40
+    pay_most        = 60
+    again           = 26
+    stays           = 36
+    hours           = 36
+    late            = "add_standing cyberfall:comets -3; fail_quest"
+    journal_start   = "The Comets want 4 gallons of gasoline that did not come from their own pump. The [car] [car.metres] metres [car.direction] of [giver] is always full, and it has an alarm."
+    journal_success = "[giver] poured the gasoline into the drum behind the Cactus."
+    journal_failure = "The Comets got their gasoline from somebody else."
+
+    role giver
+        among = "cyberfall:new_town/comet_driver cyberfall:new_town/comet_fighter"
+
+    role car
+        kind  = "thing"
+        among = "cyberfall:new_town/saguaro_water_car_1 cyberfall:new_town/saguaro_water_car_2 cyberfall:new_town/saguaro_water_car_3 cyberfall:new_town/solar_flare_car_1 cyberfall:new_town/solar_flare_car_2 cyberfall:new_town/titan_tech_car_1 cyberfall:new_town/titan_tech_car_2 cyberfall:new_town/mirador_car_1"
+        from  = "giver"
+
+    objective get "Get 4 gallons of gasoline to [giver]"
+        target = "car giver"
+
+    trigger accepted
+        effect = "start; give base:fuel_can 1"
+
+    trigger refused
+        effect = "withdraw"
+
+    trigger handed_over
+        effect = "send base:pour_out to base:player 15; add_standing cyberfall:comets 6; add_liking giver 6; complete get; succeed"
+
+    topic offer
+        role      = giver
+        text      = "[The drum sounds empty. | You need something? | Anything for me?]"
+        condition = "quest cyberfall:comet_fuel is unstarted"
+        line "[We are dry. | The drum is empty again.] There is a [car] [car.metres] metres [car.direction] of here and the company keeps it full. Four gallons, [pay] credits. Take a can."
+            choice "I will get it."
+                trigger = accepted
+                line "It has an alarm. Good hands keep it quiet. Bad hands run."
+            choice "Buy it at the station."
+                trigger = refused
+                line "At fifteen a gallon? Funny."
+
+    topic back
+        role      = giver
+        text      = "[Four gallons. | Your gasoline.]"
+        condition = "quest cyberfall:comet_fuel is active and carried_fuel >= 15"
+        trigger   = handed_over
+        line "[Smells like somebody else's money. | That will move us for a week.] Here, [pay]."

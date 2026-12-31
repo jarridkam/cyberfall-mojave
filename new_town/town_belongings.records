@@ -1,0 +1,1625 @@
+# What everybody in Oasis owns: a key for their own car in their pockets, and what lies at home by their bed.
+
+routine cyberfall:day_watch
+    name    = "Day Watch"
+    minutes = 10
+
+    task watch
+        hour  = 7
+        place = "work"
+
+    task sleep
+        hour  = 23
+        place = "home"
+
+routine cyberfall:night_watch
+    name    = "Night Watch"
+    minutes = 10
+
+    task watch
+        hour  = 17
+        place = "work"
+
+    task sleep
+        hour  = 8
+        place = "home"
+
+patch cyberfall:motel_wardrobe
+    container
+
+patch cyberfall:motel_dresser
+    container
+
+patch cyberfall:ranch_bookshelf
+    container
+
+prototype cyberfall:old_letters
+    copy_of = cyberfall:job_papers
+    name    = "Letters"
+
+    item
+        value = 4
+
+prototype cyberfall:photographs
+    copy_of = cyberfall:job_keepsake
+    name    = "Family Photographs"
+
+    item
+        value = 6
+
+prototype cyberfall:pills
+    copy_of = cyberfall:job_medicine
+    name    = "Pills"
+
+    item
+        value = 18
+
+prototype cyberfall:key_police
+    copy_of = base:strongbox_key
+    name    = "Patrol Car Key"
+
+prototype cyberfall:key_keeper
+    copy_of = base:strongbox_key
+    name    = "Car Key, Coyote Coupe"
+
+loot_list cyberfall:pockets_keeper
+    name = "Pockets"
+
+    loot coin
+        item       = base:coin
+        count      = 23
+        count_most = 37
+
+    loot smokes
+        item       = cyberfall:smokes
+        count      = 2
+
+    loot coffee_cup
+        item       = cyberfall:coffee_cup
+        count      = 1
+
+    loot key_keeper
+        item       = cyberfall:key_keeper
+
+loot_list cyberfall:belongings_keeper
+    name = "Belongings"
+
+    loot standing_bottle
+        item       = cyberfall:standing_bottle
+        count      = 3
+
+    loot pit_viper
+        item       = cyberfall:pit_viper
+        count      = 1
+
+    loot pistol_ammo
+        item       = cyberfall:pistol_ammo
+        count      = 12
+        count_most = 19
+
+    loot coin
+        item       = base:coin
+        count      = 140
+        count_most = 224
+
+    loot keepsake
+        item       = cyberfall:photographs
+        count      = 1
+
+prototype cyberfall:key_gun_seller
+    copy_of = base:strongbox_key
+    name    = "Car Key, Pickup"
+
+loot_list cyberfall:pockets_gun_seller
+    name = "Pockets"
+
+    loot coin
+        item       = base:coin
+        count      = 35
+        count_most = 56
+
+    loot pistol_ammo
+        item       = cyberfall:pistol_ammo
+        count      = 12
+        count_most = 19
+
+    loot smokes
+        item       = cyberfall:smokes
+        count      = 1
+
+    loot key_gun_seller
+        item       = cyberfall:key_gun_seller
+
+loot_list cyberfall:belongings_gun_seller
+    name = "Belongings"
+
+    loot gila_shotgun
+        item       = cyberfall:gila_shotgun
+        count      = 1
+
+    loot shell_ammo
+        item       = cyberfall:shell_ammo
+        count      = 16
+        count_most = 26
+
+    loot parts
+        item       = base:spare_parts
+        count      = 3
+
+    loot coin
+        item       = base:coin
+        count      = 210
+        count_most = 336
+
+    loot taco_box
+        item       = cyberfall:taco_box
+        count      = 1
+
+prototype cyberfall:key_grocer
+    copy_of = base:strongbox_key
+    name    = "Car Key, Mesa Wagon"
+
+loot_list cyberfall:pockets_grocer
+    name = "Pockets"
+
+    loot coin
+        item       = base:coin
+        count      = 15
+        count_most = 24
+
+    loot milk_carton
+        item       = cyberfall:milk_carton
+        count      = 1
+
+    loot key_grocer
+        item       = cyberfall:key_grocer
+
+loot_list cyberfall:belongings_grocer
+    name = "Belongings"
+
+    loot taco_box
+        item       = cyberfall:taco_box
+        count      = 2
+
+    loot soda_can
+        item       = cyberfall:soda_can
+        count      = 3
+
+    loot market_bag
+        item       = cyberfall:market_bag
+        count      = 1
+
+    loot bandage
+        item       = base:bandage
+        count      = 2
+
+    loot coin
+        item       = base:coin
+        count      = 90
+        count_most = 144
+
+prototype cyberfall:key_regular
+    copy_of = base:strongbox_key
+    name    = "Car Key, Mint Lowrider"
+
+loot_list cyberfall:pockets_regular
+    name = "Pockets"
+
+    loot coin
+        item       = base:coin
+        count      = 4
+        count_most = 6
+
+    loot smokes
+        item       = cyberfall:smokes
+        count      = 3
+
+    loot fallen_can
+        item       = cyberfall:fallen_can
+        count      = 1
+
+    loot key_regular
+        item       = cyberfall:key_regular
+
+loot_list cyberfall:belongings_regular
+    name = "Belongings"
+
+    loot standing_bottle
+        item       = cyberfall:standing_bottle
+        count      = 4
+        count_most = 6
+
+    loot coin
+        item       = base:coin
+        count      = 25
+        count_most = 40
+
+    loot thin_gloves
+        item       = cyberfall:fingerless_gloves
+        count      = 1
+
+prototype cyberfall:key_innkeeper
+    copy_of = base:strongbox_key
+    name    = "Car Key, Work Pickup"
+
+loot_list cyberfall:pockets_innkeeper
+    name = "Pockets"
+
+    loot coin
+        item       = base:coin
+        count      = 26
+        count_most = 42
+
+    loot coffee_cup
+        item       = cyberfall:coffee_cup
+        count      = 1
+
+    loot papers
+        item       = cyberfall:old_letters
+        count      = 1
+
+    loot key_innkeeper
+        item       = cyberfall:key_innkeeper
+
+loot_list cyberfall:belongings_innkeeper
+    name = "Belongings"
+
+    loot mesa_snub
+        item       = cyberfall:mesa_snub
+        count      = 1
+
+    loot pistol_ammo
+        item       = cyberfall:pistol_ammo
+        count      = 8
+        count_most = 13
+
+    loot coin
+        item       = base:coin
+        count      = 160
+        count_most = 256
+
+    loot hat
+        item       = human_player:southwest_drifter_hat
+        count      = 1
+
+prototype cyberfall:key_tinkerer
+    copy_of = base:strongbox_key
+    name    = "Car Key, Van"
+
+loot_list cyberfall:pockets_tinkerer
+    name = "Pockets"
+
+    loot coin
+        item       = base:coin
+        count      = 12
+        count_most = 19
+
+    loot parts
+        item       = base:spare_parts
+        count      = 3
+
+    loot smokes
+        item       = cyberfall:smokes
+        count      = 1
+
+    loot key_tinkerer
+        item       = cyberfall:key_tinkerer
+
+loot_list cyberfall:belongings_tinkerer
+    name = "Belongings"
+
+    loot parts
+        item       = base:spare_parts
+        count      = 8
+        count_most = 13
+
+    loot can
+        item       = base:fuel_can
+        count      = 1
+
+    loot coin
+        item       = base:coin
+        count      = 75
+        count_most = 120
+
+    loot cell_ammo
+        item       = cyberfall:cell_ammo
+        count      = 10
+        count_most = 16
+
+prototype cyberfall:key_dreamer
+    copy_of = base:strongbox_key
+    name    = "Car Key, Wedge"
+
+loot_list cyberfall:pockets_dreamer
+    name = "Pockets"
+
+    loot coin
+        item       = base:coin
+        count      = 18
+        count_most = 29
+
+    loot medicine
+        item       = cyberfall:pills
+        count      = 1
+
+    loot soda_can
+        item       = cyberfall:soda_can
+        count      = 1
+
+    loot key_dreamer
+        item       = cyberfall:key_dreamer
+
+loot_list cyberfall:belongings_dreamer
+    name = "Belongings"
+
+    loot medicine
+        item       = cyberfall:pills
+        count      = 2
+
+    loot keepsake
+        item       = cyberfall:photographs
+        count      = 1
+
+    loot coin
+        item       = base:coin
+        count      = 110
+        count_most = 176
+
+prototype cyberfall:key_clerk
+    copy_of = base:strongbox_key
+    name    = "Car Key, Desert Cabrio"
+
+loot_list cyberfall:pockets_clerk
+    name = "Pockets"
+
+    loot coin
+        item       = base:coin
+        count      = 7
+        count_most = 11
+
+    loot coffee_cup
+        item       = cyberfall:coffee_cup
+        count      = 1
+
+    loot smokes
+        item       = cyberfall:smokes
+        count      = 1
+
+    loot key_clerk
+        item       = cyberfall:key_clerk
+
+loot_list cyberfall:belongings_clerk
+    name = "Belongings"
+
+    loot soda_can
+        item       = cyberfall:soda_can
+        count      = 2
+
+    loot coin
+        item       = base:coin
+        count      = 45
+        count_most = 72
+
+    loot bandage
+        item       = base:bandage
+        count      = 1
+
+prototype cyberfall:key_guest_1
+    copy_of = base:strongbox_key
+    name    = "Car Key, Rancho Pickup"
+
+loot_list cyberfall:pockets_guest_1
+    name = "Pockets"
+
+    loot coin
+        item       = base:coin
+        count      = 10
+        count_most = 16
+
+    loot parts
+        item       = base:spare_parts
+        count      = 1
+
+    loot taco_box
+        item       = cyberfall:taco_box
+        count      = 1
+
+    loot key_guest_1
+        item       = cyberfall:key_guest_1
+
+loot_list cyberfall:belongings_guest_1
+    name = "Belongings"
+
+    loot fire_axe
+        item       = cyberfall:fire_axe
+        count      = 1
+
+    loot boots
+        item       = human_player:southwest_drifter_boots
+        count      = 1
+
+    loot bandage
+        item       = base:bandage
+        count      = 3
+
+    loot coin
+        item       = base:coin
+        count      = 60
+        count_most = 96
+
+prototype cyberfall:key_guest_2
+    copy_of = base:strongbox_key
+    name    = "Car Key, Night Cab"
+
+loot_list cyberfall:pockets_guest_2
+    name = "Pockets"
+
+    loot coin
+        item       = base:coin
+        count      = 14
+        count_most = 22
+
+    loot smokes
+        item       = cyberfall:smokes
+        count      = 2
+
+    loot coffee_cup
+        item       = cyberfall:coffee_cup
+        count      = 1
+
+    loot key_guest_2
+        item       = cyberfall:key_guest_2
+
+loot_list cyberfall:belongings_guest_2
+    name = "Belongings"
+
+    loot can
+        item       = base:fuel_can
+        count      = 1
+
+    loot parts
+        item       = base:spare_parts
+        count      = 2
+
+    loot coin
+        item       = base:coin
+        count      = 85
+        count_most = 136
+
+    loot soda_can
+        item       = cyberfall:soda_can
+        count      = 2
+
+prototype cyberfall:key_matt
+    copy_of = base:strongbox_key
+    name    = "Car Key, Rancho Pickup"
+
+loot_list cyberfall:pockets_matt
+    name = "Pockets"
+
+    loot coin
+        item       = base:coin
+        count      = 30
+        count_most = 48
+
+    loot smokes
+        item       = cyberfall:smokes
+        count      = 1
+
+    loot coffee_cup
+        item       = cyberfall:coffee_cup
+        count      = 1
+
+    loot key_matt
+        item       = cyberfall:key_matt
+
+loot_list cyberfall:belongings_matt
+    name = "Belongings"
+
+    loot sunstroke
+        item       = cyberfall:sunstroke
+        count      = 1
+
+    loot pistol_ammo
+        item       = cyberfall:pistol_ammo
+        count      = 10
+        count_most = 16
+
+    loot standing_bottle
+        item       = cyberfall:standing_bottle
+        count      = 4
+        count_most = 6
+
+    loot coin
+        item       = base:coin
+        count      = 180
+        count_most = 288
+
+prototype cyberfall:key_tailor_man
+    copy_of = base:strongbox_key
+    name    = "Car Key, City Car"
+
+loot_list cyberfall:pockets_tailor_man
+    name = "Pockets"
+
+    loot coin
+        item       = base:coin
+        count      = 21
+        count_most = 34
+
+    loot thin_gloves
+        item       = cyberfall:fingerless_gloves
+        count      = 1
+
+    loot papers
+        item       = cyberfall:old_letters
+        count      = 1
+
+    loot key_tailor_man
+        item       = cyberfall:key_tailor_man
+
+loot_list cyberfall:belongings_tailor_man
+    name = "Belongings"
+
+    loot gloves
+        item       = cyberfall:leather_gloves
+        count      = 1
+
+    loot boots
+        item       = human_player:southwest_drifter_boots
+        count      = 1
+
+    loot hat
+        item       = human_player:southwest_drifter_hat
+        count      = 1
+
+    loot coin
+        item       = base:coin
+        count      = 130
+        count_most = 208
+
+prototype cyberfall:key_spur_keeper
+    copy_of = base:strongbox_key
+    name    = "Car Key, Sundown Lowrider"
+
+loot_list cyberfall:pockets_spur_keeper
+    name = "Pockets"
+
+    loot coin
+        item       = base:coin
+        count      = 28
+        count_most = 45
+
+    loot smokes
+        item       = cyberfall:smokes
+        count      = 1
+
+    loot standing_bottle
+        item       = cyberfall:standing_bottle
+        count      = 1
+
+    loot key_spur_keeper
+        item       = cyberfall:key_spur_keeper
+
+loot_list cyberfall:belongings_spur_keeper
+    name = "Belongings"
+
+    loot quiet_nine
+        item       = cyberfall:quiet_nine
+        count      = 1
+
+    loot pistol_ammo
+        item       = cyberfall:pistol_ammo
+        count      = 15
+        count_most = 24
+
+    loot standing_bottle
+        item       = cyberfall:standing_bottle
+        count      = 3
+
+    loot coin
+        item       = base:coin
+        count      = 170
+        count_most = 272
+
+prototype cyberfall:key_spur_player
+    copy_of = base:strongbox_key
+    name    = "Car Key, Pickup"
+
+loot_list cyberfall:pockets_spur_player
+    name = "Pockets"
+
+    loot coin
+        item       = base:coin
+        count      = 6
+        count_most = 10
+
+    loot soda_can
+        item       = cyberfall:soda_can
+        count      = 1
+
+    loot smokes
+        item       = cyberfall:smokes
+        count      = 1
+
+    loot key_spur_player
+        item       = cyberfall:key_spur_player
+
+loot_list cyberfall:belongings_spur_player
+    name = "Belongings"
+
+    loot keepsake
+        item       = cyberfall:photographs
+        count      = 1
+
+    loot standing_bottle
+        item       = cyberfall:standing_bottle
+        count      = 2
+
+    loot coin
+        item       = base:coin
+        count      = 40
+        count_most = 64
+
+prototype cyberfall:key_cactus_keeper
+    copy_of = base:strongbox_key
+    name    = "Car Key, Mesa Wagon"
+
+loot_list cyberfall:pockets_cactus_keeper
+    name = "Pockets"
+
+    loot coin
+        item       = base:coin
+        count      = 15
+        count_most = 24
+
+    loot smokes
+        item       = cyberfall:smokes
+        count      = 2
+
+    loot bandage
+        item       = base:bandage
+        count      = 1
+
+    loot key_cactus_keeper
+        item       = cyberfall:key_cactus_keeper
+
+loot_list cyberfall:belongings_cactus_keeper
+    name = "Belongings"
+
+    loot border_carbine
+        item       = cyberfall:border_carbine
+        count      = 1
+
+    loot rifle_ammo
+        item       = cyberfall:rifle_ammo
+        count      = 12
+        count_most = 19
+
+    loot standing_bottle
+        item       = cyberfall:standing_bottle
+        count      = 5
+        count_most = 8
+
+    loot coin
+        item       = base:coin
+        count      = 95
+        count_most = 152
+
+prototype cyberfall:key_cactus_player
+    copy_of = base:strongbox_key
+    name    = "Car Key, Desert Cabrio"
+
+loot_list cyberfall:pockets_cactus_player
+    name = "Pockets"
+
+    loot coin
+        item       = base:coin
+        count      = 5
+        count_most = 8
+
+    loot soda_can
+        item       = cyberfall:soda_can
+        count      = 1
+
+    loot keepsake
+        item       = cyberfall:photographs
+        count      = 1
+
+    loot key_cactus_player
+        item       = cyberfall:key_cactus_player
+
+loot_list cyberfall:belongings_cactus_player
+    name = "Belongings"
+
+    loot hat
+        item       = human_player:southwest_drifter_hat
+        count      = 1
+
+    loot coin
+        item       = base:coin
+        count      = 35
+        count_most = 56
+
+    loot smokes
+        item       = cyberfall:smokes
+        count      = 4
+        count_most = 6
+
+prototype cyberfall:key_market_woman
+    copy_of = base:strongbox_key
+    name    = "Car Key, Van"
+
+loot_list cyberfall:pockets_market_woman
+    name = "Pockets"
+
+    loot coin
+        item       = base:coin
+        count      = 16
+        count_most = 26
+
+    loot market_bag
+        item       = cyberfall:market_bag
+        count      = 1
+
+    loot milk_carton
+        item       = cyberfall:milk_carton
+        count      = 1
+
+    loot key_market_woman
+        item       = cyberfall:key_market_woman
+
+loot_list cyberfall:belongings_market_woman
+    name = "Belongings"
+
+    loot taco_box
+        item       = cyberfall:taco_box
+        count      = 2
+
+    loot milk_carton
+        item       = cyberfall:milk_carton
+        count      = 2
+
+    loot coin
+        item       = base:coin
+        count      = 100
+        count_most = 160
+
+    loot bandage
+        item       = base:bandage
+        count      = 1
+
+prototype cyberfall:key_pawn_man
+    copy_of = base:strongbox_key
+    name    = "Car Key, Mint Lowrider"
+
+loot_list cyberfall:pockets_pawn_man
+    name = "Pockets"
+
+    loot coin
+        item       = base:coin
+        count      = 43
+        count_most = 69
+
+    loot pick
+        item       = base:lockpick
+        count      = 2
+
+    loot smokes
+        item       = cyberfall:smokes
+        count      = 1
+
+    loot key_pawn_man
+        item       = cyberfall:key_pawn_man
+
+loot_list cyberfall:belongings_pawn_man
+    name = "Belongings"
+
+    loot turquoise_nine
+        item       = cyberfall:turquoise_nine
+        count      = 1
+
+    loot pistol_ammo
+        item       = cyberfall:pistol_ammo
+        count      = 12
+        count_most = 19
+
+    loot keepsake
+        item       = cyberfall:photographs
+        count      = 3
+
+    loot pick
+        item       = base:lockpick
+        count      = 4
+        count_most = 6
+
+    loot coin
+        item       = base:coin
+        count      = 260
+        count_most = 416
+
+prototype cyberfall:key_nurse_1
+    copy_of = base:strongbox_key
+    name    = "Car Key, Mesa Wagon"
+
+loot_list cyberfall:pockets_nurse_1
+    name = "Pockets"
+
+    loot coin
+        item       = base:coin
+        count      = 20
+        count_most = 32
+
+    loot bandage
+        item       = base:bandage
+        count      = 2
+
+    loot coffee_cup
+        item       = cyberfall:coffee_cup
+        count      = 1
+
+    loot key_nurse_1
+        item       = cyberfall:key_nurse_1
+
+loot_list cyberfall:belongings_nurse_1
+    name = "Belongings"
+
+    loot bandage
+        item       = base:bandage
+        count      = 5
+        count_most = 8
+
+    loot medicine
+        item       = cyberfall:pills
+        count      = 2
+
+    loot coin
+        item       = base:coin
+        count      = 120
+        count_most = 192
+
+prototype cyberfall:key_mirador_clerk
+    copy_of = base:strongbox_key
+    name    = "Car Key, Chrome Wedge"
+
+loot_list cyberfall:pockets_mirador_clerk
+    name = "Pockets"
+
+    loot coin
+        item       = base:coin
+        count      = 38
+        count_most = 61
+
+    loot coffee_cup
+        item       = cyberfall:coffee_cup
+        count      = 1
+
+    loot papers
+        item       = cyberfall:old_letters
+        count      = 1
+
+    loot key_mirador_clerk
+        item       = cyberfall:key_mirador_clerk
+
+loot_list cyberfall:belongings_mirador_clerk
+    name = "Belongings"
+
+    loot papers
+        item       = cyberfall:old_letters
+        count      = 2
+
+    loot keepsake
+        item       = cyberfall:photographs
+        count      = 1
+
+    loot coin
+        item       = base:coin
+        count      = 230
+        count_most = 368
+
+prototype cyberfall:key_titan_clerk
+    copy_of = base:strongbox_key
+    name    = "Car Key, Coyote Coupe"
+
+loot_list cyberfall:pockets_titan_clerk
+    name = "Pockets"
+
+    loot coin
+        item       = base:coin
+        count      = 36
+        count_most = 58
+
+    loot coffee_cup
+        item       = cyberfall:coffee_cup
+        count      = 1
+
+    loot papers
+        item       = cyberfall:old_letters
+        count      = 1
+
+    loot key_titan_clerk
+        item       = cyberfall:key_titan_clerk
+
+loot_list cyberfall:belongings_titan_clerk
+    name = "Belongings"
+
+    loot papers
+        item       = cyberfall:old_letters
+        count      = 1
+
+    loot cell_ammo
+        item       = cyberfall:cell_ammo
+        count      = 12
+        count_most = 19
+
+    loot coin
+        item       = base:coin
+        count      = 220
+        count_most = 352
+
+prototype cyberfall:key_titan_doctor
+    copy_of = base:strongbox_key
+    name    = "Car Key, Desert Cabrio"
+
+loot_list cyberfall:pockets_titan_doctor
+    name = "Pockets"
+
+    loot coin
+        item       = base:coin
+        count      = 40
+        count_most = 64
+
+    loot medicine
+        item       = cyberfall:pills
+        count      = 1
+
+    loot bandage
+        item       = base:bandage
+        count      = 1
+
+    loot key_titan_doctor
+        item       = cyberfall:key_titan_doctor
+
+loot_list cyberfall:belongings_titan_doctor
+    name = "Belongings"
+
+    loot medicine
+        item       = cyberfall:pills
+        count      = 3
+
+    loot papers
+        item       = cyberfall:old_letters
+        count      = 1
+
+    loot coin
+        item       = base:coin
+        count      = 240
+        count_most = 384
+
+    loot parts
+        item       = base:spare_parts
+        count      = 2
+
+prototype cyberfall:key_mimir_clerk
+    copy_of = base:strongbox_key
+    name    = "Car Key, Wedge"
+
+loot_list cyberfall:pockets_mimir_clerk
+    name = "Pockets"
+
+    loot coin
+        item       = base:coin
+        count      = 33
+        count_most = 53
+
+    loot soda_can
+        item       = cyberfall:soda_can
+        count      = 1
+
+    loot papers
+        item       = cyberfall:old_letters
+        count      = 1
+
+    loot key_mimir_clerk
+        item       = cyberfall:key_mimir_clerk
+
+loot_list cyberfall:belongings_mimir_clerk
+    name = "Belongings"
+
+    loot parts
+        item       = base:spare_parts
+        count      = 4
+        count_most = 6
+
+    loot cell_ammo
+        item       = cyberfall:cell_ammo
+        count      = 8
+        count_most = 13
+
+    loot coin
+        item       = base:coin
+        count      = 200
+        count_most = 320
+
+    loot soda_can
+        item       = cyberfall:soda_can
+        count      = 4
+        count_most = 6
+
+prototype cyberfall:key_lodger_1
+    copy_of = base:strongbox_key
+    name    = "Car Key, Coyote Coupe"
+
+loot_list cyberfall:pockets_lodger_1
+    name = "Pockets"
+
+    loot coin
+        item       = base:coin
+        count      = 5
+        count_most = 8
+
+    loot smokes
+        item       = cyberfall:smokes
+        count      = 1
+
+    loot taco_box
+        item       = cyberfall:taco_box
+        count      = 1
+
+    loot key_lodger_1
+        item       = cyberfall:key_lodger_1
+
+loot_list cyberfall:belongings_lodger_1
+    name = "Belongings"
+
+    loot coin
+        item       = base:coin
+        count      = 30
+        count_most = 48
+
+    loot fallen_bottle
+        item       = cyberfall:fallen_bottle
+        count      = 2
+
+    loot gloves
+        item       = cyberfall:leather_gloves
+        count      = 1
+
+prototype cyberfall:key_lodger_2
+    copy_of = base:strongbox_key
+    name    = "Car Key, City Car"
+
+loot_list cyberfall:pockets_lodger_2
+    name = "Pockets"
+
+    loot coin
+        item       = base:coin
+        count      = 9
+        count_most = 14
+
+    loot market_bag
+        item       = cyberfall:market_bag
+        count      = 1
+
+    loot soda_can
+        item       = cyberfall:soda_can
+        count      = 1
+
+    loot key_lodger_2
+        item       = cyberfall:key_lodger_2
+
+loot_list cyberfall:belongings_lodger_2
+    name = "Belongings"
+
+    loot papers
+        item       = cyberfall:old_letters
+        count      = 1
+
+    loot parts
+        item       = base:spare_parts
+        count      = 2
+
+    loot coin
+        item       = base:coin
+        count      = 55
+        count_most = 88
+
+    loot boots
+        item       = human_player:southwest_drifter_boots
+        count      = 1
+
+prototype cyberfall:key_tenant_1
+    copy_of = base:strongbox_key
+    name    = "Car Key, Lowrider"
+
+loot_list cyberfall:pockets_tenant_1
+    name = "Pockets"
+
+    loot coin
+        item       = base:coin
+        count      = 31
+        count_most = 50
+
+    loot pick
+        item       = base:lockpick
+        count      = 3
+
+    loot smokes
+        item       = cyberfall:smokes
+        count      = 1
+
+    loot key_tenant_1
+        item       = cyberfall:key_tenant_1
+
+loot_list cyberfall:belongings_tenant_1
+    name = "Belongings"
+
+    loot pick
+        item       = base:lockpick
+        count      = 6
+        count_most = 10
+
+    loot slab_pistol
+        item       = cyberfall:slab_pistol
+        count      = 1
+
+    loot pistol_ammo
+        item       = cyberfall:pistol_ammo
+        count      = 14
+        count_most = 22
+
+    loot can
+        item       = base:fuel_can
+        count      = 1
+
+    loot coin
+        item       = base:coin
+        count      = 190
+        count_most = 304
+
+prototype cyberfall:key_tenant_2
+    copy_of = base:strongbox_key
+    name    = "Car Key, Pickup"
+
+loot_list cyberfall:pockets_tenant_2
+    name = "Pockets"
+
+    loot coin
+        item       = base:coin
+        count      = 13
+        count_most = 21
+
+    loot taco_box
+        item       = cyberfall:taco_box
+        count      = 1
+
+    loot smokes
+        item       = cyberfall:smokes
+        count      = 1
+
+    loot key_tenant_2
+        item       = cyberfall:key_tenant_2
+
+loot_list cyberfall:belongings_tenant_2
+    name = "Belongings"
+
+    loot salt_flat_rifle
+        item       = cyberfall:salt_flat_rifle
+        count      = 1
+
+    loot rifle_ammo
+        item       = cyberfall:rifle_ammo
+        count      = 10
+        count_most = 16
+
+    loot hat
+        item       = human_player:southwest_drifter_hat
+        count      = 1
+
+    loot boots
+        item       = human_player:southwest_drifter_boots
+        count      = 1
+
+    loot coin
+        item       = base:coin
+        count      = 80
+        count_most = 128
+
+prototype cyberfall:key_tenant_3
+    copy_of = base:strongbox_key
+    name    = "Car Key, Dune Buggy"
+
+loot_list cyberfall:pockets_tenant_3
+    name = "Pockets"
+
+    loot coin
+        item       = base:coin
+        count      = 10
+        count_most = 16
+
+    loot soda_can
+        item       = cyberfall:soda_can
+        count      = 1
+
+    loot bandage
+        item       = base:bandage
+        count      = 1
+
+    loot key_tenant_3
+        item       = cyberfall:key_tenant_3
+
+loot_list cyberfall:belongings_tenant_3
+    name = "Belongings"
+
+    loot parts
+        item       = base:spare_parts
+        count      = 3
+
+    loot bandage
+        item       = base:bandage
+        count      = 2
+
+    loot coin
+        item       = base:coin
+        count      = 65
+        count_most = 104
+
+    loot keepsake
+        item       = cyberfall:photographs
+        count      = 1
+
+prototype cyberfall:key_officer_1
+    copy_of = base:strongbox_key
+    name    = "Car Key, Chrome Wedge"
+
+loot_list cyberfall:pockets_officer_1
+    name = "Pockets"
+
+    loot coin
+        item       = base:coin
+        count      = 25
+        count_most = 40
+
+    loot my_sidearm
+        item       = cyberfall:my_sidearm
+        count      = 1
+
+    loot pistol_ammo
+        item       = cyberfall:pistol_ammo
+        count      = 24
+        count_most = 38
+
+    loot coffee_cup
+        item       = cyberfall:coffee_cup
+        count      = 1
+
+    loot bandage
+        item       = base:bandage
+        count      = 1
+
+    loot key_officer_1
+        item       = cyberfall:key_officer_1
+
+    loot key_police
+        item       = cyberfall:key_police
+
+loot_list cyberfall:belongings_officer_1
+    name = "Belongings"
+
+    loot pistol_ammo
+        item       = cyberfall:pistol_ammo
+        count      = 24
+        count_most = 38
+
+    loot papers
+        item       = cyberfall:old_letters
+        count      = 2
+
+    loot coin
+        item       = base:coin
+        count      = 150
+        count_most = 240
+
+    loot bandage
+        item       = base:bandage
+        count      = 2
+
+prototype cyberfall:key_officer_2
+    copy_of = base:strongbox_key
+    name    = "Car Key, Lowrider"
+
+loot_list cyberfall:pockets_officer_2
+    name = "Pockets"
+
+    loot coin
+        item       = base:coin
+        count      = 11
+        count_most = 18
+
+    loot my_sidearm
+        item       = cyberfall:my_sidearm
+        count      = 1
+
+    loot pistol_ammo
+        item       = cyberfall:pistol_ammo
+        count      = 24
+        count_most = 38
+
+    loot taco_box
+        item       = cyberfall:taco_box
+        count      = 1
+
+    loot smokes
+        item       = cyberfall:smokes
+        count      = 1
+
+    loot key_officer_2
+        item       = cyberfall:key_officer_2
+
+    loot key_police
+        item       = cyberfall:key_police
+
+loot_list cyberfall:belongings_officer_2
+    name = "Belongings"
+
+    loot pistol_ammo
+        item       = cyberfall:pistol_ammo
+        count      = 16
+        count_most = 26
+
+    loot soda_can
+        item       = cyberfall:soda_can
+        count      = 3
+
+    loot coin
+        item       = base:coin
+        count      = 70
+        count_most = 112
+
+    loot keepsake
+        item       = cyberfall:photographs
+        count      = 1
+
+prototype cyberfall:key_comet_boss
+    copy_of = base:strongbox_key
+    name    = "Car Key, Sundown Lowrider"
+
+loot_list cyberfall:pockets_comet_boss
+    name = "Pockets"
+
+    loot coin
+        item       = base:coin
+        count      = 46
+        count_most = 74
+
+    loot saguaro_magnum
+        item       = cyberfall:saguaro_magnum
+        count      = 1
+
+    loot smokes
+        item       = cyberfall:smokes
+        count      = 3
+
+    loot pistol_ammo
+        item       = cyberfall:pistol_ammo
+        count      = 24
+        count_most = 38
+
+    loot key_comet_boss
+        item       = cyberfall:key_comet_boss
+
+loot_list cyberfall:belongings_comet_boss
+    name = "Belongings"
+
+    loot jackrabbit_smg
+        item       = cyberfall:jackrabbit_smg
+        count      = 1
+
+    loot pistol_ammo
+        item       = cyberfall:pistol_ammo
+        count      = 30
+        count_most = 48
+
+    loot standing_bottle
+        item       = cyberfall:standing_bottle
+        count      = 3
+
+    loot coin
+        item       = base:coin
+        count      = 280
+        count_most = 448
+
+prototype cyberfall:key_comet_buyer
+    copy_of = base:strongbox_key
+    name    = "Car Key, Van"
+
+loot_list cyberfall:pockets_comet_buyer
+    name = "Pockets"
+
+    loot coin
+        item       = base:coin
+        count      = 40
+        count_most = 64
+
+    loot papers
+        item       = cyberfall:old_letters
+        count      = 1
+
+    loot smokes
+        item       = cyberfall:smokes
+        count      = 1
+
+    loot key_comet_buyer
+        item       = cyberfall:key_comet_buyer
+
+loot_list cyberfall:belongings_comet_buyer
+    name = "Belongings"
+
+    loot papers
+        item       = cyberfall:old_letters
+        count      = 3
+
+    loot keepsake
+        item       = cyberfall:photographs
+        count      = 2
+
+    loot pick
+        item       = base:lockpick
+        count      = 5
+        count_most = 8
+
+    loot coin
+        item       = base:coin
+        count      = 240
+        count_most = 384
+
+prototype cyberfall:key_comet_fighter
+    copy_of = base:strongbox_key
+    name    = "Car Key, Dune Buggy"
+
+loot_list cyberfall:pockets_comet_fighter
+    name = "Pockets"
+
+    loot coin
+        item       = base:coin
+        count      = 10
+        count_most = 16
+
+    loot street_chopper
+        item       = cyberfall:street_chopper
+        count      = 1
+
+    loot smokes
+        item       = cyberfall:smokes
+        count      = 2
+
+    loot bandage
+        item       = base:bandage
+        count      = 1
+
+    loot key_comet_fighter
+        item       = cyberfall:key_comet_fighter
+
+loot_list cyberfall:belongings_comet_fighter
+    name = "Belongings"
+
+    loot agave_machete
+        item       = cyberfall:agave_machete
+        count      = 1
+
+    loot bandage
+        item       = base:bandage
+        count      = 4
+        count_most = 6
+
+    loot standing_bottle
+        item       = cyberfall:standing_bottle
+        count      = 4
+        count_most = 6
+
+    loot coin
+        item       = base:coin
+        count      = 60
+        count_most = 96
+
+prototype cyberfall:key_comet_driver
+    copy_of = base:strongbox_key
+    name    = "Car Key, Chrome Wedge"
+
+loot_list cyberfall:pockets_comet_driver
+    name = "Pockets"
+
+    loot coin
+        item       = base:coin
+        count      = 15
+        count_most = 24
+
+    loot slab_pistol
+        item       = cyberfall:slab_pistol
+        count      = 1
+
+    loot pistol_ammo
+        item       = cyberfall:pistol_ammo
+        count      = 16
+        count_most = 26
+
+    loot parts
+        item       = base:spare_parts
+        count      = 2
+
+    loot smokes
+        item       = cyberfall:smokes
+        count      = 1
+
+    loot key_comet_driver
+        item       = cyberfall:key_comet_driver
+
+loot_list cyberfall:belongings_comet_driver
+    name = "Belongings"
+
+    loot can
+        item       = base:fuel_can
+        count      = 1
+
+    loot parts
+        item       = base:spare_parts
+        count      = 6
+        count_most = 10
+
+    loot gloves
+        item       = cyberfall:leather_gloves
+        count      = 1
+
+    loot coin
+        item       = base:coin
+        count      = 90
+        count_most = 144
+
+prototype cyberfall:key_pump_keeper
+    copy_of = base:strongbox_key
+    name    = "Car Key, Work Pickup"
+
+loot_list cyberfall:pockets_pump_keeper
+    name = "Pockets"
+
+    loot coin
+        item       = base:coin
+        count      = 20
+        count_most = 32
+
+    loot coffee_cup
+        item       = cyberfall:coffee_cup
+        count      = 1
+
+    loot smokes
+        item       = cyberfall:smokes
+        count      = 2
+
+    loot key_pump_keeper
+        item       = cyberfall:key_pump_keeper
+
+loot_list cyberfall:belongings_pump_keeper
+    name = "Belongings"
+
+    loot can
+        item       = base:fuel_can
+        count      = 1
+
+    loot gila_shotgun
+        item       = cyberfall:gila_shotgun
+        count      = 1
+
+    loot shell_ammo
+        item       = cyberfall:shell_ammo
+        count      = 8
+        count_most = 13
+
+    loot coin
+        item       = base:coin
+        count      = 120
+        count_most = 192
+
+    loot taco_box
+        item       = cyberfall:taco_box
+        count      = 2

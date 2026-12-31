@@ -829,7 +829,7 @@ void DrawStanding(float x, float y, float width, float height)
     top = Pair(other + u * 8, top + u * 12, inner, "They call you", Faction::Grade(shown));
     if (Faction::IsMember(shown))
     {
-        top = Pair(other + u * 8, top, inner, "Member", "Yes");
+        top = Pair(other + u * 8, top, inner, "Rank", Faction::RankName(shown, Faction::Rank(shown)) == "" ? "Member" : Faction::RankName(shown, Faction::Rank(shown)));
     }
     if (Faction::IsHostile(shown))
     {
@@ -837,7 +837,19 @@ void DrawStanding(float x, float y, float width, float height)
     }
     if (Faction::Bounty(shown) > 0)
     {
-        Pair(other + u * 8, top, inner, "Bounty", Faction::Bounty(shown) + " " + Trade::money.name, danger);
+        top = Pair(other + u * 8, top, inner, "Bounty", Faction::Bounty(shown) + " " + Trade::money.name, danger);
+    }
+    for (int64 rank = 1; rank <= Faction::MostRank(shown); ++rank)
+    {
+        if (rank == 1)
+        {
+            top = Head(other + u * 8, top + u * 6, inner, "Ranks");
+        }
+        top = Words(other + u * 8, top, inner, Faction::RankName(shown, rank), rank <= Faction::Rank(shown) ? lime : rank == Faction::Rank(shown) + 1 ? cream : faint);
+    }
+    if (Faction::Rank(shown) < Faction::MostRank(shown))
+    {
+        Words(other + u * 8, top + u * 4, inner, Faction::IsDue(shown) ? "You can be " + Faction::RankName(shown, Faction::Rank(shown) + 1) + ". Ask for it." : Faction::RankName(shown, Faction::Rank(shown) + 1) + " asks for: " + Faction::Lacking(shown) + ".", faint);
     }
 }
 

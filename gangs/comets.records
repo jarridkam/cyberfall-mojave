@@ -1,0 +1,363 @@
+faction cyberfall:comets "Halley's Comets"
+    about      = "They drink at the Static Cactus and buy whatever nobody asks about. The police know every one of them by name."
+    skills     = "cyberfall:guns cyberfall:melee cyberfall:streetwise"
+    rank_hours = 48
+    backs_from = 2
+    work       = 2
+    work_hours = 3
+    attack     = 20
+    killing    = 60
+    theft      = 0.4
+
+    relation police
+        toward  = cyberfall:police
+        feeling = -40
+
+    rank prospect "Prospect"
+        about  = "Runs errands. The buyer deals with a Prospect."
+        best   = 25
+        second = 15
+
+    rank rider "Rider"
+        about    = "Has the store behind the bar, with a bunk, and the others at their side in a fight."
+        standing = 12
+        best     = 30
+        second   = 20
+
+    rank captain "Road Captain"
+        about    = "May take the buggy behind the bar."
+        standing = 30
+        best     = 45
+        second   = 30
+
+    rank right_hand "Right Hand"
+        about    = "Has the gun locker."
+        standing = 55
+        best     = 60
+        second   = 45
+
+routine cyberfall:comet_day
+    name    = "Comet"
+    minutes = 25
+
+    task table
+        hour  = 11
+        place = "work"
+
+    task air
+        hour  = 15
+        place = "stroll"
+
+    task evening
+        hour      = 18
+        place     = "leisure"
+        animation = "chat"
+
+    task sleep
+        hour  = 3
+        place = "home"
+
+routine cyberfall:comet_counter
+    name    = "Comet at the Back Room"
+    minutes = 10
+
+    task shift
+        hour  = 11
+        place = "work"
+
+    task sleep
+        hour  = 2.5
+        place = "home"
+
+character cyberfall:comet_captain
+    name       = "Comets' Boss"
+    look       = human_looks:raider
+    animations = human_sets:man
+
+    day
+
+    talk
+        job      = "boss of the Comets"
+        names    = cyberfall:men
+        recruits = true
+
+    health
+        most   = 120
+        armour = 4
+
+    hands
+        bare = base:fists
+
+    temper
+        nerve   = 0
+        honest  = false
+        faction = cyberfall:comets
+
+    container
+        loot_list pockets
+            loot gun
+                item = cyberfall:saguaro_magnum
+
+            loot rounds
+                item  = cyberfall:pistol_ammo
+                count = 24
+
+character cyberfall:comet_buyer
+    name       = "Comets' Buyer"
+    look       = human_looks:smuggler
+    animations = human_sets:woman
+
+    day
+
+    talk
+        job   = "buyer"
+        names = cyberfall:women
+
+    health
+        most = 80
+
+    hands
+        bare = base:fists
+
+    temper
+        nerve   = 0.2
+        honest  = false
+        faction = cyberfall:comets
+
+    container
+        contents = cyberfall:pocket_money
+
+    trade
+        fence     = true
+        mends     = true
+        from_rank = 1
+
+    topic not_you "Do you buy things?"
+        importance = 20
+        condition  = "rank cyberfall:comets == 0"
+        line "From our own, yes, and I do not ask where it was. You are not one of ours. Talk to the boss."
+
+character cyberfall:comet_fighter
+    name       = "Comet"
+    look       = human_looks:welder
+    animations = human_sets:man
+
+    day
+
+    talk
+        job   = "mechanic"
+        names = cyberfall:men
+
+    health
+        most = 90
+
+    hands
+        bare = base:fists
+
+    temper
+        nerve   = 0.1
+        honest  = false
+        faction = cyberfall:comets
+
+    container
+        loot_list pockets
+            loot blade
+                item = cyberfall:street_chopper
+
+            loot money
+                item  = base:coin
+                count = 12
+
+character cyberfall:comet_driver
+    name       = "Comet"
+    look       = human_looks:scavenger
+    animations = human_sets:woman
+
+    day
+
+    talk
+        job   = "driver"
+        names = cyberfall:women
+
+    health
+        most = 80
+
+    hands
+        bare = base:fists
+
+    temper
+        nerve   = 0.1
+        honest  = false
+        faction = cyberfall:comets
+
+    container
+        loot_list pockets
+            loot gun
+                item = cyberfall:slab_pistol
+
+            loot rounds
+                item  = cyberfall:pistol_ammo
+                count = 16
+
+location cyberfall:comets_room "Halley's Comets"
+    kind    = cyberfall:offices
+    within  = cyberfall:new_cactus
+    faction = cyberfall:comets
+
+location cyberfall:comets_store "Comets' Store"
+    kind      = cyberfall:offices
+    within    = cyberfall:new_cactus
+    faction   = cyberfall:comets
+    from_rank = 2
+    hidden    = true
+
+location cyberfall:comets_yard "Behind the Static Cactus"
+    kind   = cyberfall:offices
+    hidden = true
+
+loot_list cyberfall:comet_goods
+    name = "Comets' Goods"
+
+    loot lockpick
+        item       = base:lockpick
+        count      = 5
+        count_most = 12
+
+    loot rounds
+        item       = cyberfall:pistol_ammo
+        count      = 20
+        count_most = 60
+
+    loot shells
+        item       = cyberfall:shell_ammo
+        count      = 6
+        count_most = 18
+        chance     = 0.7
+
+    loot knife
+        item   = cyberfall:cartridge_knife
+        chance = 0.6
+
+    loot parts
+        item       = base:spare_parts
+        count      = 1
+        count_most = 4
+
+    loot outfit
+        item   = cyberfall:night_rider_outfit
+        chance = 0.4
+
+loot_list cyberfall:comet_shelf
+    name = "For Everybody"
+
+    loot bandage
+        item  = base:bandage
+        count = 4
+
+    loot rounds
+        item  = cyberfall:pistol_ammo
+        count = 24
+
+    loot can
+        item  = cyberfall:soda_can
+        count = 6
+
+    loot lockpick
+        item  = base:lockpick
+        count = 3
+
+loot_list cyberfall:comet_guns
+    name = "Gun Locker"
+
+    loot magnum
+        item = cyberfall:saguaro_magnum
+
+    loot machine_gun
+        item = cyberfall:dust_devil
+
+    loot blade
+        item = cyberfall:lit_katana
+
+    loot rounds
+        item  = cyberfall:pistol_ammo
+        count = 60
+
+part bunk
+    faction   : faction
+    from_rank : integer = 1
+
+record cyberfall:comet_bunk prototype
+    copy_of = cyberfall:ranch_bed
+    name    = "Bunk"
+
+    bunk
+        faction   = cyberfall:comets
+        from_rank = 2
+
+message cyberfall:slept
+    look  = "black"
+    hours = 8
+    fade  = 1.2
+    hold  = 1
+
+file_list cyberfall:police_files
+    name = "Oasis PD"
+
+    file comets
+        title = "Halley's Comets"
+        from  = "Records"
+        text  = "Static Cactus, back room. No arrests this month. Somebody in town still talks to us about them. Name kept off this machine on purpose."
+
+    file cars
+        title = "Cars Taken"
+        from  = "Front desk"
+        text  = "If a car is gone, ask who saw it. If nobody saw it, write it down and close the drawer."
+
+    file fines
+        title = "Fines"
+        from  = "Front desk"
+        text  = "Fines are paid at the desk or to any officer. No officer takes less than the full sum."
+
+people cyberfall:comet_people "Halley's Comets"
+    faction = cyberfall:comets
+    within  = cyberfall:townsfolk
+    polite  = -1
+    blunt   = 1
+
+    topic hello
+        kind = greeting
+        line "[rank speaker >= 3 ? There you are. : [rank speaker >= 1 ? You again. Good. : This table is taken.]]"
+
+    topic hello_top
+        kind       = greeting
+        importance = 1
+        condition  = rank speaker >= 4
+        line "[Need something? | You look tired. | Sit down, there is room.]"
+
+    topic hello_angry
+        kind       = greeting
+        importance = 3
+        condition  = liking <= -20
+        line "Walk away while you can."
+
+    topic work "What do you do?"
+        importance = 6
+        subject    = "work"
+        line "[We buy things, we sell things, and we do not write anything down. | I drink here. Ask anybody. | Whatever pays before Friday.]"
+
+    topic police "What about the police?"
+        importance = 5
+        subject    = "police"
+        line "They come in, they look at the pool table, they go out again. [rank speaker >= 1 ? The higher you get with us, the less they like you. Think about that.]"
+
+    topic share "What do I get out of it?"
+        importance = 4
+        subject    = "share"
+        condition  = rank speaker >= 1
+        line "[rank speaker == 1 ? You can sell to our buyer now. As a Rider you get the store: a bunk, a shelf, and all of us when somebody jumps you. : [rank speaker == 2 ? The store is yours, and whoever hits you near us hits us. A Road Captain gets the buggy. : [rank speaker == 3 ? Take the buggy when you need it. The gun locker is for my right hand. : All we have. There is nothing above that but my chair.]]]"
+
+    topic warn "Who should I stay away from?"
+        importance = 3
+        subject    = "warning"
+        condition  = rank speaker >= 1
+        line "[Anybody who asks for a receipt. | The sergeant. Not a bad person. That makes it worse. | Your own mouth.]"

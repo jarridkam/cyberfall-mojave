@@ -100,10 +100,10 @@ cyberfall:neon_bollard at 1010.6 1044.0 yaw 0 above 0.27
 cyberfall:neon_bollard at 1010.6 1046.0 yaw 0 above 0.27
 cyberfall:neon_bollard at 1010.6 1048.0 yaw 0 above 0.27
 
-cyberfall:patrol_car patrol_1 at 984.4 1043.4 yaw 91 above 0.211
-cyberfall:patrol_car patrol_2 at 984.5 1047.4 yaw 89 above 0.198
-cyberfall:patrol_car at 984.4 1055.4 yaw 90 above 0.164
-cyberfall:chrome_wedge at 984.7 1062.6 yaw 91 above 0.211
+cyberfall:patrol_car patrol_1 at 984.4 1043.4 yaw 91 above 0.211 vehicle.faction cyberfall:police lock.locked true lock.level 70 alarm.armed true alarm.level 70 vehicle.fuel 55 lock.key cyberfall:key_police
+cyberfall:patrol_car patrol_2 at 984.5 1047.4 yaw 89 above 0.198 vehicle.faction cyberfall:police lock.locked true lock.level 70 alarm.armed true alarm.level 70 vehicle.fuel 55 lock.key cyberfall:key_police
+cyberfall:patrol_car police_car_4 at 984.4 1055.4 yaw 90 above 0.164 vehicle.faction cyberfall:police lock.locked true lock.level 70 alarm.armed true alarm.level 70 vehicle.fuel 55 lock.key cyberfall:key_police
+cyberfall:chrome_wedge officer_1_car at 984.7 1062.6 yaw 91 above 0.211 vehicle.owner cyberfall:new_town/officer_1 lock.locked true lock.level 40 lock.key cyberfall:key_officer_1
 cyberfall:ranch_road_lamp at 979.0 1051.4 yaw 0 above 0.15
 cyberfall:ranch_road_lamp at 990.6 1066.4 yaw 0 above 0.212
 cyberfall:tall_cone at 979.2 1066.6 yaw 0 above 0.212
@@ -122,11 +122,11 @@ cyberfall:green_bin at 965.2 1057.4 yaw 0 above 0.244
 cyberfall:red_crate at 971.6 1057.2 yaw 8 above 0.244
 cyberfall:blue_crate at 972.4 1057.0 yaw -10 above 0.237
 cyberfall:ranch_road_lamp at 959.6 1063.0 yaw 0 above 0.27
-cyberfall:mesa_wagon at 952.6 1061.4 yaw 92 above 0.271
+cyberfall:mesa_wagon residents_car_5 at 952.6 1061.4 yaw 92 above 0.271 vehicle.faction cyberfall:residents lock.locked true lock.level 30
 cyberfall:blue_crate at 957.0 1053.4 yaw 12 above 0.217
 cyberfall:green_bin at 931.0 1053.6 yaw 0 above 0.258
 cyberfall:green_bin at 930.2 1053.6 yaw 0 above 0.265
-cyberfall:rancho_pickup at 932.0 1062.4 yaw 88 above 0.271
+cyberfall:rancho_pickup matt_car at 932.0 1062.4 yaw 88 above 0.271 vehicle.owner cyberfall:new_town/matt lock.locked true lock.level 35 lock.key cyberfall:key_matt
 cyberfall:ranch_road_lamp at 940.4 1063.0 yaw 0 above 0.27
 cyberfall:low_bench at 926.6 1053.4 yaw 0 above 0.278
 cyberfall:market_bag at 936.2 1053.6 yaw 20 above 0.217
@@ -159,11 +159,11 @@ cyberfall:tank_yard at 961.6 1080.0 yaw 0 above 0.216
 cyberfall:pump_yard at 970.6 1080.0 yaw 0 above 0.216
 cyberfall:boiler_yard at 952.4 1088.6 yaw 0 above 0.168
 cyberfall:cactus_works at 960.4 1088.6 yaw 0 above 0.168
-cyberfall:water_van at 952.2 1097.4 yaw 91 above 0.202
-cyberfall:water_van at 952.2 1101.4 yaw 89 above 0.215
+cyberfall:water_van saguaro_water_car_2 at 952.2 1097.4 yaw 91 above 0.202 vehicle.faction cyberfall:saguaro_water lock.locked true lock.level 60 alarm.armed true alarm.level 60 vehicle.fuel 60
+cyberfall:water_van saguaro_water_car_3 at 952.2 1101.4 yaw 89 above 0.215 vehicle.faction cyberfall:saguaro_water lock.locked true lock.level 60 alarm.armed true alarm.level 60 vehicle.fuel 60
 cyberfall:ranch_road_lamp at 966.0 1090.0 yaw 0 above 0.161
 cyberfall:ranch_road_lamp at 948.0 1104.8 yaw 0 above 0.216
-cyberfall:work_pickup at 969.6 1097.6 yaw 181 above 0.202
+cyberfall:work_pickup saguaro_water_car_4 at 969.6 1097.6 yaw 181 above 0.202 vehicle.faction cyberfall:saguaro_water lock.locked true lock.level 60 alarm.armed true alarm.level 60 vehicle.fuel 60
 cyberfall:blue_crate at 964.4 1086.2 yaw 4 above 0.188
 cyberfall:blue_crate at 964.5 1086.8 yaw -9 above 0.188
 cyberfall:road_works at 971.6 1088.6 yaw 0 above 0.168
@@ -214,17 +214,17 @@ cyberfall:green_bin at 1043.0 990.0 yaw 0 above 0.278
 cyberfall:green_bin at 1043.8 990.0 yaw 0 above 0.278
 cyberfall:red_crate at 1047.4 990.2 yaw 12 above 0.265
 cyberfall:ranch_road_lamp at 1056.4 984.6 yaw 0 above 0.278
-cyberfall:van at 1050.0 983.2 yaw 91 above 0.278
+cyberfall:van market_woman_car at 1050.0 983.2 yaw 91 above 0.278 vehicle.owner cyberfall:new_town/market_woman lock.locked true lock.level 30 lock.key cyberfall:key_market_woman
 cyberfall:green_bin at 1069.6 990.6 yaw 0 above 0.244
 cyberfall:blue_crate at 1077.0 990.8 yaw 8 above 0.244
 cyberfall:ranch_road_lamp at 1081.6 984.6 yaw 0 above 0.278
-cyberfall:coyote_coupe at 1070.6 983.4 yaw 89 above 0.278
+cyberfall:coyote_coupe lodger_1_car at 1070.6 983.4 yaw 89 above 0.278 vehicle.owner cyberfall:new_town/lodger_1 lock.locked true lock.level 15 lock.key cyberfall:key_lodger_1
 cyberfall:blue_crate at 1086.0 995.0 yaw -8 above 0.21
 cyberfall:green_bin at 1084.6 994.8 yaw 0 above 0.217
-cyberfall:mint_lowrider at 1090.0 984.4 yaw 92 above 0.278
+cyberfall:mint_lowrider pawn_man_car at 1090.0 984.4 yaw 92 above 0.278 vehicle.owner cyberfall:new_town/pawn_man lock.locked true lock.level 30 lock.key cyberfall:key_pawn_man
 cyberfall:green_bin at 1113.0 990.4 yaw 0 above 0.251
 cyberfall:green_bin at 1113.8 990.4 yaw 0 above 0.258
-cyberfall:mesa_wagon at 1119.4 984.0 yaw 268 above 0.278
+cyberfall:mesa_wagon nurse_1_car at 1119.4 984.0 yaw 268 above 0.278 vehicle.owner cyberfall:new_town/nurse_1 lock.locked true lock.level 15 lock.key cyberfall:key_nurse_1
 cyberfall:ranch_road_lamp at 1110.6 984.6 yaw 0 above 0.278
 cyberfall:market_bag at 1058.2 990.0 yaw 30 above 0.251
 cyberfall:old_papers at 1062.0 974.4 yaw 20 above 0.118
@@ -238,8 +238,8 @@ cyberfall:boiler_yard at 1052.4 969.0 yaw 180 above 0.216
 cyberfall:pump_yard at 1060.0 969.8 yaw 180 above 0.216
 cyberfall:boiler_yard at 1043.4 958.0 yaw 90 above 0.216
 cyberfall:cactus_works at 1050.6 958.6 yaw 0 above 0.182
-cyberfall:work_pickup at 1059.8 956.0 yaw 182 above 0.147
-cyberfall:hauler at 1050.6 947.0 yaw 90 above 0.215
+cyberfall:work_pickup solar_flare_car_1 at 1059.8 956.0 yaw 182 above 0.147 vehicle.faction cyberfall:solar_flare lock.locked true lock.level 60 alarm.armed true alarm.level 60 vehicle.fuel 70
+cyberfall:hauler solar_flare_car_2 at 1050.6 947.0 yaw 90 above 0.215 vehicle.faction cyberfall:solar_flare lock.locked true lock.level 60 alarm.armed true alarm.level 60 vehicle.fuel 70
 cyberfall:ranch_road_lamp at 1064.6 962.0 yaw 0 above 0.195
 cyberfall:ranch_road_lamp at 1040.0 944.6 yaw 0 above 0.216
 cyberfall:blue_crate at 1055.2 960.8 yaw 14 above 0.182
@@ -248,14 +248,14 @@ cyberfall:road_works at 1064.4 952.0 yaw 0 above 0.195
 cyberfall:tall_cone at 1066.4 944.0 yaw 0 above 0.216
 cyberfall:tall_cone at 1066.4 970.0 yaw 0 above 0.216
 
-cyberfall:city_car at 1072.4 966.2 yaw 180 above 0.215
-cyberfall:pickup at 1077.4 966.0 yaw 181 above 0.215
-cyberfall:desert_cabrio at 1082.6 966.2 yaw 179 above 0.215
-cyberfall:lowrider at 1092.8 966.0 yaw 180 above 0.215
-cyberfall:wedge at 1097.8 966.2 yaw 182 above 0.215
-cyberfall:dune_buggy at 1072.6 947.6 yaw 1 above 0.215
-cyberfall:sundown_lowrider at 1082.4 947.8 yaw 0 above 0.215
-cyberfall:taxi at 1087.6 947.6 yaw 359 above 0.215
+cyberfall:city_car lodger_2_car at 1072.4 966.2 yaw 180 above 0.215 vehicle.owner cyberfall:new_town/lodger_2 lock.locked true lock.level 45 lock.key cyberfall:key_lodger_2
+cyberfall:pickup tenant_2_car at 1077.4 966.0 yaw 181 above 0.215 vehicle.owner cyberfall:new_town/tenant_2 lock.locked true lock.level 15 lock.key cyberfall:key_tenant_2
+cyberfall:desert_cabrio residents_car_6 at 1082.6 966.2 yaw 179 above 0.215 vehicle.faction cyberfall:residents lock.locked true lock.level 40
+cyberfall:lowrider tenant_1_car at 1092.8 966.0 yaw 180 above 0.215 vehicle.owner cyberfall:new_town/tenant_1 lock.locked true lock.level 35 lock.key cyberfall:key_tenant_1
+cyberfall:wedge residents_car_7 at 1097.8 966.2 yaw 182 above 0.215 vehicle.faction cyberfall:residents lock.locked true lock.level 15
+cyberfall:dune_buggy tenant_3_car at 1072.6 947.6 yaw 1 above 0.215 vehicle.owner cyberfall:new_town/tenant_3 lock.locked true lock.level 20 lock.key cyberfall:key_tenant_3
+cyberfall:sundown_lowrider residents_car_8 at 1082.4 947.8 yaw 0 above 0.215 vehicle.faction cyberfall:residents lock.locked true lock.level 20
+cyberfall:taxi cab_drivers_car_2 at 1087.6 947.6 yaw 359 above 0.215 vehicle.faction cyberfall:cab_drivers lock.locked true lock.level 30
 cyberfall:ranch_road_lamp at 1069.0 957.0 yaw 0 above 0.15
 cyberfall:ranch_road_lamp at 1100.4 957.0 yaw 0 above 0.15
 cyberfall:plaza_lamp at 1085.0 957.0 yaw 0 above 0.15
@@ -293,8 +293,8 @@ cyberfall:ranch_chair at 975.3 1003.6 yaw 270 above 0.27
 cyberfall:taco_box at 958.1 1000.9 yaw 30 above 1.038
 cyberfall:soda_can at 957.8 1001.2 yaw 0 above 1.05
 cyberfall:coffee_cup at 968.9 1001.1 yaw 0 above 1.038
-cyberfall:van food_van_1 at 961.0 994.6 yaw 90 above 0.216
-cyberfall:van food_van_2 at 971.4 994.6 yaw 90 above 0.216
+cyberfall:van food_van_1 at 961.0 994.6 yaw 90 above 0.216 vehicle.faction cyberfall:slice_foods lock.locked true lock.level 35
+cyberfall:van food_van_2 at 971.4 994.6 yaw 90 above 0.216 vehicle.faction cyberfall:slice_foods lock.locked true lock.level 15
 cyberfall:street_kiosk at 979.6 996.0 yaw 270 above 0.203
 cyberfall:plaza_lamp at 953.6 1003.8 yaw 0 above 0.278
 cyberfall:plaza_lamp at 966.2 998.4 yaw 0 above 0.237
@@ -351,13 +351,13 @@ cyberfall:neon_bollard at 970 1010.4 yaw 0 above 0.27
 cyberfall:neon_bollard at 974 1010.4 yaw 0 above 0.27
 cyberfall:neon_bollard at 978 1010.4 yaw 0 above 0.27
 
-cyberfall:chrome_wedge at 953.8 947.6 yaw 1 above 0.211
-cyberfall:night_cab at 958.8 947.6 yaw 0 above 0.211
-cyberfall:coyote_coupe at 963.8 947.6 yaw 359 above 0.211
-cyberfall:chrome_wedge at 973.8 947.6 yaw 0 above 0.211
-cyberfall:night_cab at 953.8 966.2 yaw 180 above 0.211
-cyberfall:wedge at 963.8 966.2 yaw 181 above 0.211
-cyberfall:desert_cabrio at 968.8 966.2 yaw 179 above 0.211
+cyberfall:chrome_wedge mirador_clerk_car at 953.8 947.6 yaw 1 above 0.211 vehicle.owner cyberfall:new_town/mirador_clerk lock.locked true lock.level 20 lock.key cyberfall:key_mirador_clerk
+cyberfall:night_cab cab_drivers_car_5 at 958.8 947.6 yaw 0 above 0.211 vehicle.faction cyberfall:cab_drivers lock.locked true lock.level 15
+cyberfall:coyote_coupe titan_clerk_car at 963.8 947.6 yaw 359 above 0.211 vehicle.owner cyberfall:new_town/titan_clerk lock.locked true lock.level 15 lock.key cyberfall:key_titan_clerk
+cyberfall:chrome_wedge mirador_car_1 at 973.8 947.6 yaw 0 above 0.211 vehicle.faction cyberfall:mirador_capital lock.locked true lock.level 75 alarm.armed true alarm.level 75 vehicle.fuel 45
+cyberfall:night_cab cab_drivers_car_6 at 953.8 966.2 yaw 180 above 0.211 vehicle.faction cyberfall:cab_drivers lock.locked true lock.level 10
+cyberfall:wedge titan_tech_car_1 at 963.8 966.2 yaw 181 above 0.211 vehicle.faction cyberfall:titan_tech lock.locked true lock.level 75 alarm.armed true alarm.level 75 vehicle.fuel 50
+cyberfall:desert_cabrio titan_doctor_car at 968.8 966.2 yaw 179 above 0.211 vehicle.owner cyberfall:new_town/titan_doctor lock.locked true lock.level 35 lock.key cyberfall:key_titan_doctor
 cyberfall:ranch_road_lamp at 951.0 957.0 yaw 0 above 0.15
 cyberfall:ranch_road_lamp at 981.8 957.0 yaw 0 above 0.15
 cyberfall:plaza_lamp at 966.4 957.0 yaw 0 above 0.15
@@ -387,30 +387,30 @@ cyberfall:hooded_phone at 986.0 938.9 yaw 0 above 0.27
 cyberfall:corner_signal at 920.2 940.2 yaw 270 above 0.27
 cyberfall:desert_post_box at 991.0 938.6 yaw 0 above 0.27
 
-cyberfall:taxi at 1003.0 1032.35 yaw 90 above 0.118
-cyberfall:sundown_lowrider at 969.0 1032.35 yaw 91 above 0.118
-cyberfall:city_car at 954.0 1032.3 yaw 89 above 0.118
-cyberfall:pickup at 925.6 1032.35 yaw 90 above 0.118
-cyberfall:patrol_car at 1015.65 1051.0 yaw 180 above 0.118
-cyberfall:mesa_wagon at 1015.6 1094.0 yaw 181 above 0.118
-cyberfall:dune_buggy at 1015.7 1086.0 yaw 180 above 0.118
-cyberfall:night_cab at 1056.0 1015.65 yaw 270 above 0.118
-cyberfall:mint_lowrider at 1066.0 1015.6 yaw 271 above 0.118
-cyberfall:desert_cabrio at 1090.0 1015.65 yaw 269 above 0.118
-cyberfall:coyote_coupe at 1116.0 1015.65 yaw 270 above 0.118
-cyberfall:lowrider at 1032.35 992.0 yaw 0 above 0.118
-cyberfall:city_car at 1032.35 957.0 yaw 1 above 0.118
-cyberfall:chrome_wedge at 992.0 1015.65 yaw 270 above 0.118
-cyberfall:taxi at 975.0 1015.6 yaw 271 above 0.118
-cyberfall:wedge at 938.0 1015.65 yaw 270 above 0.118
-cyberfall:night_cab at 1015.65 990.0 yaw 180 above 0.118
-cyberfall:van at 1015.65 957.0 yaw 181 above 0.118
-cyberfall:rancho_pickup at 916.3 1088.0 yaw 0 above 0.118
-cyberfall:lowrider at 916.3 1000.0 yaw 1 above 0.118
-cyberfall:pickup at 980.0 936.3 yaw 90 above 0.118
-cyberfall:sundown_lowrider at 1064.0 936.3 yaw 91 above 0.118
-cyberfall:mesa_wagon at 1115.0 936.3 yaw 89 above 0.118
-cyberfall:van at 986.0 1111.7 yaw 270 above 0.118
+cyberfall:taxi cab_drivers_car_3 at 1003.0 1032.35 yaw 90 above 0.118 vehicle.faction cyberfall:cab_drivers lock.locked true lock.level 40
+cyberfall:sundown_lowrider spur_keeper_car at 969.0 1032.35 yaw 91 above 0.118 vehicle.owner cyberfall:new_town/spur_keeper lock.locked true lock.level 35 lock.key cyberfall:key_spur_keeper
+cyberfall:city_car tailor_man_car at 954.0 1032.3 yaw 89 above 0.118 vehicle.owner cyberfall:new_town/tailor_man lock.locked true lock.level 15 lock.key cyberfall:key_tailor_man
+cyberfall:pickup spur_player_car at 925.6 1032.35 yaw 90 above 0.118 vehicle.owner cyberfall:new_town/spur_player lock.locked true lock.level 20 lock.key cyberfall:key_spur_player
+cyberfall:patrol_car police_car_5 at 1015.65 1051.0 yaw 180 above 0.118 vehicle.faction cyberfall:police lock.locked true lock.level 70 alarm.armed true alarm.level 70 vehicle.fuel 55 lock.key cyberfall:key_police
+cyberfall:mesa_wagon cactus_keeper_car at 1015.6 1094.0 yaw 181 above 0.118 vehicle.owner cyberfall:new_town/cactus_keeper lock.locked true lock.level 15 lock.key cyberfall:key_cactus_keeper
+cyberfall:dune_buggy comets_buggy at 1015.7 1086.0 yaw 180 above 0.118 vehicle.faction cyberfall:comets vehicle.from_rank 3 vehicle.fuel 30
+cyberfall:night_cab cab_drivers_car_7 at 1056.0 1015.65 yaw 270 above 0.118 vehicle.faction cyberfall:cab_drivers lock.locked true lock.level 30
+cyberfall:mint_lowrider wanted_car_1 at 1066.0 1015.6 yaw 271 above 0.118 vehicle.faction cyberfall:residents vehicle.fuel 5 lock.locked true lock.level 25
+cyberfall:desert_cabrio residents_car_9 at 1090.0 1015.65 yaw 269 above 0.118 vehicle.faction cyberfall:residents lock.locked true lock.level 25
+cyberfall:coyote_coupe wanted_car_2 at 1116.0 1015.65 yaw 270 above 0.118 vehicle.faction cyberfall:residents vehicle.fuel 5 lock.locked true lock.level 30
+cyberfall:lowrider residents_car_10 at 1032.35 992.0 yaw 0 above 0.118 vehicle.faction cyberfall:residents lock.locked true lock.level 15
+cyberfall:city_car residents_car_11 at 1032.35 957.0 yaw 1 above 0.118 vehicle.faction cyberfall:residents lock.locked true lock.level 30
+cyberfall:chrome_wedge wanted_car_3 at 992.0 1015.65 yaw 270 above 0.118 vehicle.faction cyberfall:residents vehicle.fuel 5 lock.locked true lock.level 35
+cyberfall:taxi cab_drivers_car_4 at 975.0 1015.6 yaw 271 above 0.118 vehicle.faction cyberfall:cab_drivers lock.locked true lock.level 35
+cyberfall:wedge mimir_clerk_car at 938.0 1015.65 yaw 270 above 0.118 vehicle.owner cyberfall:new_town/mimir_clerk lock.locked true lock.level 30 lock.key cyberfall:key_mimir_clerk
+cyberfall:night_cab cab_drivers_car_8 at 1015.65 990.0 yaw 180 above 0.118 vehicle.faction cyberfall:cab_drivers lock.locked true lock.level 30
+cyberfall:van titan_tech_car_2 at 1015.65 957.0 yaw 181 above 0.118 vehicle.faction cyberfall:titan_tech lock.locked true lock.level 75 alarm.armed true alarm.level 75 vehicle.fuel 50
+cyberfall:rancho_pickup residents_car_12 at 916.3 1088.0 yaw 0 above 0.118 vehicle.faction cyberfall:residents lock.locked true lock.level 10
+cyberfall:lowrider officer_2_car at 916.3 1000.0 yaw 1 above 0.118 vehicle.owner cyberfall:new_town/officer_2 lock.locked true lock.level 40 lock.key cyberfall:key_officer_2
+cyberfall:pickup residents_car_13 at 980.0 936.3 yaw 90 above 0.118 vehicle.faction cyberfall:residents lock.locked true lock.level 30
+cyberfall:sundown_lowrider wanted_car_4 at 1064.0 936.3 yaw 91 above 0.118 vehicle.faction cyberfall:residents vehicle.fuel 5 lock.locked true lock.level 40
+cyberfall:mesa_wagon wanted_car_5 at 1115.0 936.3 yaw 89 above 0.118 vehicle.faction cyberfall:residents vehicle.fuel 5 lock.locked true lock.level 45
+cyberfall:van comet_buyer_car at 986.0 1111.7 yaw 270 above 0.118 vehicle.owner cyberfall:new_town/comet_buyer lock.locked true lock.level 15 lock.key cyberfall:key_comet_buyer
 
 cyberfall:new_water yard_area at 949 1091 radius 22
 cyberfall:new_power power_area at 1052 957 radius 16
@@ -429,25 +429,25 @@ marker square_2 at 1101.4 1006.4 yaw 180
 marker square_3 at 943.6 1039.4 yaw 180
 marker lot at 1078.0 957.0 yaw 180
 
-cyberfall:sergeant officer_1 at 1010.6 1037.0 yaw 45 above 0.27
-cyberfall:officer officer_2 at 996.0 1036.4 yaw 180 above 0.27
+cyberfall:sergeant officer_1 at 1010.6 1037.0 yaw 45 above 0.27 container.contents cyberfall:pockets_officer_1 day.routine cyberfall:day_watch day.home cyberfall:new_town/ochre/bed_1 day.work cyberfall:new_town/watch_1 day.leisure cyberfall:new_town/watch_2
+cyberfall:officer officer_2 at 996.0 1036.4 yaw 180 above 0.27 container.contents cyberfall:pockets_officer_2 day.routine cyberfall:night_watch day.home cyberfall:new_town/ochre/bed_2 day.work cyberfall:new_town/watch_2 day.leisure cyberfall:new_town/watch_2
 cyberfall:night_rider night_rider at 1004 1296 yaw 30
 
-cyberfall:town_matt matt at 933.0 1036.4 yaw 180 above 0.27 day.routine cyberfall:barkeeper day.home cyberfall:new_town/matts_bar/bed_1 day.work cyberfall:new_town/matts_bar/behind_bar day.leisure cyberfall:new_town/matts_bar/drink_1 trade.store cyberfall:new_town/matts_bar/shelf_1
-cyberfall:tailor tailor_man at 954.0 1036.4 yaw 180 above 0.27 day.routine cyberfall:worker day.home cyberfall:new_town/matts_bar/bed_2 day.work cyberfall:new_town/tailor/counter day.leisure cyberfall:new_town/matts_bar/drink_2 trade.stock cyberfall:clothes_goods trade.store cyberfall:new_town/tailor/safe trade.money 300
-cyberfall:town_spur_keeper spur_keeper at 968.0 1036.4 yaw 180 above 0.27 day.routine cyberfall:barkeeper day.home cyberfall:new_town/matts_bar/bed_3 day.work cyberfall:new_town/neon_spur/behind_bar day.leisure cyberfall:new_town/neon_spur/drink_1 trade.store cyberfall:new_town/neon_spur/shelf_1
-cyberfall:town_musician spur_player at 971.0 1036.4 yaw 180 above 0.27 day.routine cyberfall:barkeeper day.home cyberfall:new_town/matts_bar/bed_4 day.work cyberfall:new_town/neon_spur/music day.leisure cyberfall:new_town/neon_spur/drink_2
-cyberfall:town_cactus_keeper cactus_keeper at 1003.6 1108.0 yaw 0 above 0.27 day.routine cyberfall:barkeeper day.home cyberfall:new_town/boarding/bed_1 day.work cyberfall:new_town/static_cactus/behind_bar day.leisure cyberfall:new_town/static_cactus/drink_1 trade.store cyberfall:new_town/static_cactus/shelf_1
-cyberfall:town_singer cactus_player at 999.0 1108.0 yaw 0 above 0.27 day.routine cyberfall:barkeeper day.home cyberfall:new_town/boarding/bed_2 day.work cyberfall:new_town/static_cactus/music day.leisure cyberfall:new_town/static_cactus/drink_2
-cyberfall:market_clerk market_woman at 1044.2 1011.6 yaw 0 above 0.27 day.routine cyberfall:worker day.home cyberfall:new_town/boarding/bed_3 day.work cyberfall:new_town/market/counter day.leisure cyberfall:new_town/static_cactus/drink_3 trade.stock cyberfall:market_goods trade.store cyberfall:new_town/market/shelf_1 trade.money 250
-cyberfall:fence pawn_man at 1088.2 1011.6 yaw 0 above 0.27 day.routine cyberfall:worker day.home cyberfall:new_town/boarding/bed_4 day.work cyberfall:new_town/pawnbroker/counter day.leisure cyberfall:new_town/neon_spur/drink_3 trade.stock cyberfall:odd_goods trade.store cyberfall:new_town/pawnbroker/safe trade.money 350 trade.fence true trade.pays 0.4 trade.asks 1.4
-cyberfall:nurse nurse_1 at 1118.0 1011.6 yaw 0 above 0.27 day.routine cyberfall:worker day.home cyberfall:new_town/copper/bed_1 day.work cyberfall:new_town/clinic/counter day.leisure cyberfall:new_town/plaza trade.stock cyberfall:clinic_goods trade.store cyberfall:new_town/clinic/safe trade.money 150
-cyberfall:town_office_woman mirador_clerk at 1006.0 1011.6 yaw 0 above 0.27 day.routine cyberfall:worker day.home cyberfall:new_town/copper/bed_2 day.work cyberfall:new_town/mirador/counter day.leisure cyberfall:new_town/neon_spur/drink_4
-cyberfall:town_office_man titan_clerk at 945.0 1011.6 yaw 0 above 0.27 day.routine cyberfall:worker day.home cyberfall:new_town/copper/bed_3 day.work cyberfall:new_town/titan/counter day.leisure cyberfall:new_town/matts_bar/drink_3
-cyberfall:town_doctor titan_doctor at 941.0 1011.6 yaw 0 above 0.27 day.routine cyberfall:worker day.home cyberfall:new_town/copper/bed_4 day.work cyberfall:new_town/titan/refit_counter day.leisure cyberfall:new_town/plaza_2
-cyberfall:town_engineer mimir_clerk at 935.0 939.6 yaw 180 above 0.27 day.routine cyberfall:worker day.home cyberfall:new_town/copper/bed_5 day.work cyberfall:new_town/mimir/counter day.leisure cyberfall:new_town/matts_bar/drink_4
-cyberfall:walker_man lodger_1 at 1064.0 1011.6 yaw 0 above 0.27 day.routine cyberfall:wanderer day.home cyberfall:new_town/boarding/bed_5 day.work cyberfall:new_town/corner_9 day.leisure cyberfall:new_town/static_cactus/drink_4 day.stroll cyberfall:new_town/plaza
-cyberfall:town_courier lodger_2 at 1070.0 1011.6 yaw 0 above 0.27 day.routine cyberfall:wanderer day.home cyberfall:new_town/boarding/bed_6 day.work cyberfall:new_town/square_2 day.leisure cyberfall:new_town/neon_spur/drink_5 day.stroll cyberfall:new_town/corner_5
-cyberfall:town_smuggler tenant_1 at 1112.0 939.6 yaw 180 above 0.27 day.routine cyberfall:wanderer day.home cyberfall:new_town/copper/bed_6 day.work cyberfall:new_town/lot day.leisure cyberfall:new_town/static_cactus/drink_5 day.stroll cyberfall:new_town/park
-cyberfall:town_rancher tenant_2 at 1116.0 939.6 yaw 180 above 0.27 day.routine cyberfall:wanderer day.home cyberfall:new_town/copper/bed_7 day.work cyberfall:new_town/corner_7 day.leisure cyberfall:new_town/static_cactus/drink_6 day.stroll cyberfall:new_town/square_3
-cyberfall:town_diver tenant_3 at 1120.0 939.6 yaw 180 above 0.27 day.routine cyberfall:wanderer day.home cyberfall:new_town/copper/bed_8 day.work cyberfall:new_town/corner_8 day.leisure cyberfall:new_town/mimir/wave_1 day.stroll cyberfall:new_town/corner_6
+cyberfall:town_matt matt at 933.0 1036.4 yaw 180 above 0.27 day.routine cyberfall:barkeeper day.home cyberfall:new_town/matts_bar/bed_1 day.work cyberfall:new_town/matts_bar/behind_bar day.leisure cyberfall:new_town/matts_bar/drink_1 trade.store cyberfall:new_town/matts_bar/shelf_1 container.contents cyberfall:pockets_matt
+cyberfall:tailor tailor_man at 954.0 1036.4 yaw 180 above 0.27 day.routine cyberfall:worker day.home cyberfall:new_town/matts_bar/bed_2 day.work cyberfall:new_town/tailor/counter day.leisure cyberfall:new_town/matts_bar/drink_2 trade.stock cyberfall:clothes_goods trade.store cyberfall:new_town/tailor/safe trade.money 300 container.contents cyberfall:pockets_tailor_man
+cyberfall:town_spur_keeper spur_keeper at 968.0 1036.4 yaw 180 above 0.27 day.routine cyberfall:barkeeper day.home cyberfall:new_town/matts_bar/bed_3 day.work cyberfall:new_town/neon_spur/behind_bar day.leisure cyberfall:new_town/neon_spur/drink_1 trade.store cyberfall:new_town/neon_spur/shelf_1 container.contents cyberfall:pockets_spur_keeper
+cyberfall:town_musician spur_player at 971.0 1036.4 yaw 180 above 0.27 day.routine cyberfall:barkeeper day.home cyberfall:new_town/matts_bar/bed_4 day.work cyberfall:new_town/neon_spur/music day.leisure cyberfall:new_town/neon_spur/drink_2 container.contents cyberfall:pockets_spur_player
+cyberfall:town_cactus_keeper cactus_keeper at 1003.6 1108.0 yaw 0 above 0.27 day.routine cyberfall:barkeeper day.home cyberfall:new_town/boarding/bed_1 day.work cyberfall:new_town/static_cactus/behind_bar day.leisure cyberfall:new_town/static_cactus/drink_1 trade.store cyberfall:new_town/static_cactus/shelf_1 container.contents cyberfall:pockets_cactus_keeper
+cyberfall:town_singer cactus_player at 999.0 1108.0 yaw 0 above 0.27 day.routine cyberfall:barkeeper day.home cyberfall:new_town/boarding/bed_2 day.work cyberfall:new_town/static_cactus/music day.leisure cyberfall:new_town/static_cactus/drink_2 container.contents cyberfall:pockets_cactus_player
+cyberfall:market_clerk market_woman at 1044.2 1011.6 yaw 0 above 0.27 day.routine cyberfall:worker day.home cyberfall:new_town/boarding/bed_3 day.work cyberfall:new_town/market/counter day.leisure cyberfall:new_town/static_cactus/drink_3 trade.stock cyberfall:market_goods trade.store cyberfall:new_town/market/shelf_1 trade.money 250 container.contents cyberfall:pockets_market_woman
+cyberfall:fence pawn_man at 1088.2 1011.6 yaw 0 above 0.27 day.routine cyberfall:worker day.home cyberfall:new_town/boarding/bed_4 day.work cyberfall:new_town/pawnbroker/counter day.leisure cyberfall:new_town/neon_spur/drink_3 trade.stock cyberfall:odd_goods trade.store cyberfall:new_town/pawnbroker/safe trade.money 350 trade.fence true trade.pays 0.4 trade.asks 1.4 container.contents cyberfall:pockets_pawn_man
+cyberfall:nurse nurse_1 at 1118.0 1011.6 yaw 0 above 0.27 day.routine cyberfall:worker day.home cyberfall:new_town/copper/bed_1 day.work cyberfall:new_town/clinic/counter day.leisure cyberfall:new_town/plaza trade.stock cyberfall:clinic_goods trade.store cyberfall:new_town/clinic/safe trade.money 150 container.contents cyberfall:pockets_nurse_1
+cyberfall:town_office_woman mirador_clerk at 1006.0 1011.6 yaw 0 above 0.27 day.routine cyberfall:worker day.home cyberfall:new_town/copper/bed_2 day.work cyberfall:new_town/mirador/counter day.leisure cyberfall:new_town/neon_spur/drink_4 container.contents cyberfall:pockets_mirador_clerk
+cyberfall:town_office_man titan_clerk at 945.0 1011.6 yaw 0 above 0.27 day.routine cyberfall:worker day.home cyberfall:new_town/copper/bed_3 day.work cyberfall:new_town/titan/counter day.leisure cyberfall:new_town/matts_bar/drink_3 container.contents cyberfall:pockets_titan_clerk
+cyberfall:town_doctor titan_doctor at 941.0 1011.6 yaw 0 above 0.27 day.routine cyberfall:worker day.home cyberfall:new_town/copper/bed_4 day.work cyberfall:new_town/titan/refit_counter day.leisure cyberfall:new_town/plaza_2 container.contents cyberfall:pockets_titan_doctor
+cyberfall:town_engineer mimir_clerk at 935.0 939.6 yaw 180 above 0.27 day.routine cyberfall:worker day.home cyberfall:new_town/copper/bed_5 day.work cyberfall:new_town/mimir/counter day.leisure cyberfall:new_town/matts_bar/drink_4 container.contents cyberfall:pockets_mimir_clerk
+cyberfall:walker_man lodger_1 at 1064.0 1011.6 yaw 0 above 0.27 day.routine cyberfall:wanderer day.home cyberfall:new_town/boarding/bed_5 day.work cyberfall:new_town/corner_9 day.leisure cyberfall:new_town/static_cactus/drink_4 day.stroll cyberfall:new_town/plaza container.contents cyberfall:pockets_lodger_1
+cyberfall:town_courier lodger_2 at 1070.0 1011.6 yaw 0 above 0.27 day.routine cyberfall:wanderer day.home cyberfall:new_town/boarding/bed_6 day.work cyberfall:new_town/square_2 day.leisure cyberfall:new_town/neon_spur/drink_5 day.stroll cyberfall:new_town/corner_5 container.contents cyberfall:pockets_lodger_2
+cyberfall:town_smuggler tenant_1 at 1112.0 939.6 yaw 180 above 0.27 day.routine cyberfall:wanderer day.home cyberfall:new_town/copper/bed_6 day.work cyberfall:new_town/lot day.leisure cyberfall:new_town/static_cactus/drink_5 day.stroll cyberfall:new_town/park container.contents cyberfall:pockets_tenant_1
+cyberfall:town_rancher tenant_2 at 1116.0 939.6 yaw 180 above 0.27 day.routine cyberfall:wanderer day.home cyberfall:new_town/copper/bed_7 day.work cyberfall:new_town/corner_7 day.leisure cyberfall:new_town/static_cactus/drink_6 day.stroll cyberfall:new_town/square_3 container.contents cyberfall:pockets_tenant_2
+cyberfall:town_diver tenant_3 at 1120.0 939.6 yaw 180 above 0.27 day.routine cyberfall:wanderer day.home cyberfall:new_town/copper/bed_8 day.work cyberfall:new_town/corner_8 day.leisure cyberfall:new_town/mimir/wave_1 day.stroll cyberfall:new_town/corner_6 container.contents cyberfall:pockets_tenant_3

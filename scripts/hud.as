@@ -108,19 +108,19 @@ void DrawAnnouncement()
     float  u      = Unit();
     float  middle = Ui::width * 0.5;
     float  top    = Ui::height * 0.2;
-    Ui::font = "cyberfall:font_name";
+    Ui::font = "cyberfall:place_name";
     string words = announced.name.upper;
     float  half  = Ui::TextWidth(words) * 0.5 + u * 30;
     float  line  = top + Ui::line_height + u * 6;
     Ui::Rounded(middle - half, top - u * 16, half * 2, Ui::line_height + u * 32, 40, 40, Ui::Faded(0x00000068, shown));
-    GlowingCentered(middle, top, words, Ui::Faded(rose, shown));
+    Ui::Text(middle - Ui::TextWidth(words) * 0.5, top, words, Ui::Faded(rose, shown));
     Ui::Rectangle(middle - half * shown, line, half * shown - u * 10, 1.5, Ui::Faded(copper, shown * 0.8));
     Ui::Rectangle(middle + u * 10,       line, half * shown - u * 10, 1.5, Ui::Faded(copper, shown * 0.8));
     Ui::Picture("sunset_seal", middle - u * 7, line - u * 7, u * 14, u * 14, Ui::Faded(0xffffffff, shown));
     if (is_discovery)
     {
-        Ui::font = "cyberfall:font_page";
-        GlowingCentered(middle, top - Ui::line_height - u * 1.5, "YOU DISCOVERED", Ui::Faded(lime, shown));
+        Ui::font = "cyberfall:heading";
+        Ui::Text(middle - Ui::TextWidth("YOU DISCOVERED") * 0.5, top - Ui::line_height - u * 1.5, "YOU DISCOVERED", Ui::Faded(lime, shown));
     }
 }
 
@@ -436,7 +436,7 @@ void DrawEntry(float y, string words, bool possible, bool live)
 {
     float u    = Unit();
     float tall = ListStep() - u * 5;
-    Ui::font = "cyberfall:font_terminal";
+    Ui::font = "cyberfall:heading";
     Ui::Cut(ListLeft(), y, ListWide(), tall, u * 3, live && possible ? lime : espresso_low);
     Ui::Outline(ListLeft(), y, ListWide(), tall, u * 3, Hair() * 1.3, !possible ? switched_off : live ? lime : copper);
     Ui::Text(ListLeft() + u * 9, y + (tall - Ui::line_height) * 0.5, words, !possible ? switched_off : live ? ink : 0xe2b8e6ff);
@@ -485,7 +485,9 @@ void DrawSaveStatus()
     Box(x, ListTop() - u * 8, width, tall);
     float row = Head(x + u * 8, ListTop() - u * 2, width - u * 16, "Save status") + u * 2;
     row = Words(x + u * 8, row, width - u * 16, "Now:", lime);
-    row = Words(x + u * 8, row, width - u * 16, "Day " + (World::day + 1) + "   " + TimeShown()) + u * 5;
+    row = Words(x + u * 8, row, width - u * 16, "Day " + (World::day + 1)) + u * 5;
+    Ui::font = "cyberfall:number_big";
+    Digits(x + width - u * 9, row - Ui::line_height - u * 4, TimeShown(), amber);
     row = Words(x + u * 8, row, width - u * 16, "Location:", lime);
     row = Words(x + u * 8, row, width - u * 16, place.exists ? place.name : World::scene.name) + u * 6;
     Ui::Rectangle(x + u * 8, row, width - u * 16, 1, Ui::Faded(copper, 0.5));
@@ -509,7 +511,7 @@ void DrawPause()
     {
         Ui::Rectangle(ListLeft() - u * 6 + bar * u * 5, Ui::height * 0.08 + u * 13, u * 2.6, Ui::height * 0.1 - u * 26, rose);
     }
-    Ui::font = "cyberfall:font_big";
+    Ui::font = "cyberfall:heading_big";
     Ui::Text(ListLeft() + u * 10, Ui::height * 0.13 - Ui::line_height * 0.5, shows_settings ? (page == "" ? "SETTINGS" : "SETTINGS / " + page.upper) : asks_to_leave ? "QUIT" : "PAUSE / OPTIONS", rose);
     if (shows_settings)
     {

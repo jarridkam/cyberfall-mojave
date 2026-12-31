@@ -63,7 +63,7 @@ void DrawHealth()
 {
     float  u      = Unit();
     float  share  = Math::Clamped(ShareLeft(), 0, 1);
-    string shown  = Math::Round((player.health.most + player.health.bonus) * share) + "/" + Math::Round(player.health.most + player.health.bonus);
+    uint   tint   = share < faint_share ? danger : lime;
     float  x      = Ui::width * 0.022;
     float  width  = Math::Minimum(Ui::width * 0.21, Ui::height * 0.4);
     float  height = Ui::height * 0.055;
@@ -72,8 +72,10 @@ void DrawHealth()
     Icon("health", x + u * 5, y + height * 0.5 - u * 5, u * 10, share < faint_share ? danger : amber);
     Ui::font = "cyberfall:font_page";
     Ui::Text(x + u * 18, y + (height - Ui::line_height) * 0.5, "HP", cream);
-    TextRight(x + width - u * 6, y + (height - Ui::line_height) * 0.5, shown, share < faint_share ? danger : lime);
-    Bar(x + u * 31, y + height * 0.5 - u * 3, width - u * 41 - Ui::TextWidth(shown), u * 6, share, share < faint_share ? danger : lime);
+    Ui::font = "cyberfall:number_small";
+    float  digits = Ui::TextWidth("888");
+    Digits(x + width - u * 8, y + (height - Ui::line_height) * 0.5, Padded(int64(Math::Round((player.health.most + player.health.bonus) * share)), 3), tint, true);
+    Bar(x + u * 31, y + height * 0.5 - u * 3, width - u * 45 - digits, u * 6, share, tint);
 }
 
 void DrawDeath()
@@ -81,8 +83,8 @@ void DrawDeath()
     Ui::Rectangle(0, 0, Ui::width, Ui::height, Ui::Faded(0x000000e0, Player::down_seconds / rules.dark_seconds));
     if (Player::down_seconds >= rules.dark_seconds)
     {
-        Ui::font = "cyberfall:font_title";
-        GlowingCentered(Ui::width * 0.5, Ui::height * 0.36, "YOU DIED", danger);
+        Ui::font = "cyberfall:death_words";
+        Ui::Centered(Ui::width * 0.5, Ui::height * 0.33, "YOU DIED", danger);
         Ui::font = "cyberfall:font_mid";
         Ui::Centered(Ui::width * 0.5, Ui::height * 0.55, Ui::Key("base:interact") + (Game::has_save ? " LOAD THE LAST SAVE" : " START THIS PLACE AGAIN"), cream);
     }

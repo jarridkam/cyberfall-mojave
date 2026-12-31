@@ -190,7 +190,7 @@ void DrawLock(Part::Lock lock)
     Popup(x, y, width, height);
     Box(x + u * 7, y + u * 7, width - u * 14, u * 22);
     Icon("lock", x + u * 13, y + u * 12, u * 12, amber);
-    Ui::font = "cyberfall:font_terminal";
+    Ui::font = "cyberfall:heading";
     Ui::Text(x + u * 31, y + u * 18 - Ui::line_height * 0.5, Fitted(target.name.upper, width * 0.6), rose);
     TextRight(x + width - u * 14, y + u * 18 - Ui::line_height * 0.5, TitleOf(lock.level).upper, amber);
     DrawPart("lock_housing",       middle, centre, size,               0);
@@ -202,7 +202,7 @@ void DrawLock(Part::Lock lock)
     row = Head(side, row + u * 20, wide, "This pick");
     Bar(side, row + u, wide, u * 8, 1 - wear, wear > 0.6 ? danger : lime);
     row = Head(side, row + u * 20, wide, "Status");
-    Ui::font = "cyberfall:font_terminal";
+    Ui::font = "cyberfall:segment_words";
     Ui::Text(side, row, strains ? "STUCK" : turned > 0 ? "TURNING" : "STEADY", strains ? danger : lime);
     row = Pair(side, row + u * 24, wide, player.lockpicking.skill.name, "" + SkillNow());
     Pair(side, row, wide, "Lockpicks", "" + PicksLeft());

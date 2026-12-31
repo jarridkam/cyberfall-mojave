@@ -89,8 +89,12 @@ void DrawAmmunition(Content::Handling handling)
     Ui::Picture("outline_" + player.held.prototype.mesh, x + u * 5 + (width * 0.46 - drawn) * 0.5, y + (height - drawn) * 0.5, drawn, drawn, lime);
     if (shoots)
     {
-        Ui::font = "cyberfall:font_big";
-        TextRight(x + width - u * 7, y + u * 6, (handling.magazine - weapon.spent) + " / " + player.items.Count(weapon.ammunition), weapon.spent >= handling.magazine ? danger : lime);
+        uint tint = weapon.spent >= handling.magazine ? danger : lime;
+        Ui::font = "cyberfall:number_big";
+        float digits = Ui::line_height;
+        Digits(x + width - u * 7, y + u * 7 + digits * 0.5, Padded(Math::Minimum(player.items.Count(weapon.ammunition), 999), 3), amber, true);
+        float edge = x + width - u * 14 - Ui::TextWidth("888");
+        Digits(edge, y + u * 7, Padded(handling.magazine - weapon.spent, handling.magazine > 99 ? 3 : 2), tint);
     }
     Ui::font = "cyberfall:font_small";
     TextRight(x + width - u * 7, y + height - Ui::line_height - u * 5, Fitted(player.held.name, width * 0.48), cream);

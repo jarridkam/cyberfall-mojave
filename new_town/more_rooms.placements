@@ -29,7 +29,7 @@ inside cyberfall:ribbed_offices
         cyberfall:eighties_bar desk_1 at 5.60 3.10 yaw 0
         cyberfall:eighties_bar desk_2 at 8.00 3.10 yaw 0
         marker desk at 6.80 2.20 yaw 180
-        cyberfall:small_computer desk_computer at 5.30 3.05 yaw 180 above 1.07
+        cyberfall:small_computer desk_computer at 5.30 3.05 yaw 180 above 1.07 computer.look cyberfall:screen_police
         cyberfall:eighties_phone at 7.60 3.05 yaw 160 above 1.07
         cyberfall:olive_radio at 8.50 3.05 yaw 180 above 1.07
         cyberfall:velvet_sofa at 11.25 2.90 yaw 270
@@ -904,7 +904,7 @@ inside cyberfall:new_town/pawnbroker anew
         cyberfall:gun_case case_3 at -1.05 0.60 yaw 0
         marker counter at -3.00 -0.60 yaw 180
         cyberfall:staff_lockers safe at -5.20 -1.70 yaw 0 lock.level 55 lock.locked true
-        cyberfall:cream_terminal till_terminal at -4.20 0.60 yaw 180 above 0.97
+        cyberfall:cream_terminal till_terminal at -4.20 0.60 yaw 180 above 0.97 computer.look cyberfall:screen_till
         cyberfall:mesa_snub at -2.93 0.62 yaw 70 above 1.015
         cyberfall:cartridge_knife at -1.99 0.60 yaw 100 above 1.015
         cyberfall:store_rack shelf_1 at 5.53 0.20 yaw 270
@@ -1094,7 +1094,7 @@ inside cyberfall:new_town/clinic anew
         opening at -3.275 -2 width 1.2 height 2.2
         cyberfall:eighties_bar till at 1.95 3.50 yaw 90
         marker counter at 1.00 3.50 yaw 90
-        cyberfall:small_computer at 1.90 3.90 yaw 90 above 1.07
+        cyberfall:small_computer clinic_computer at 1.90 3.90 yaw 90 above 1.07 computer.look cyberfall:screen_medical
         cyberfall:eighties_phone at 1.95 3.00 yaw 90 above 1.07
         cyberfall:velvet_sofa at 7.24 2.60 yaw 270
         cyberfall:ranch_chair at 7.46 4.00 yaw 270
@@ -1112,7 +1112,7 @@ inside cyberfall:new_town/clinic anew
         cyberfall:tower_computer at -2.65 7.38 yaw 180 above 0.74
         cyberfall:motel_basin at -7.38 3.20 yaw 90
         cyberfall:staff_lockers ward_locker at -7.50 4.60 yaw 90
-        cyberfall:staff_lockers safe at -7.50 5.34 yaw 90 lock.level 35 lock.locked true
+        cyberfall:staff_lockers safe at 0.10 2.40 yaw 270 lock.level 35 lock.locked true
         cyberfall:motel_dresser at -2.40 1.50 yaw 0
         cyberfall:bar_poster at -0.6 1.21 yaw 0 above 1.55
         cyberfall:bar_poster at -7.74 6.6 yaw 90 above 1.55
@@ -1143,5 +1143,5 @@ inside cyberfall:new_town/clinic anew
 
 inside cyberfall:new_town/a_spec
     storey ground level 0.140 height 4.20 floor cyberfall:room_floor_boards walls cyberfall:room_concrete ceiling cyberfall:room_stucco
-        cyberfall:small_computer till_computer at -3.85 0.62 yaw 180 above 1.00 computer.files cyberfall:gun_shop_files computer.level 30 computer.opens cyberfall:new_town/a_spec/safe
+        cyberfall:small_computer till_computer at -3.85 0.62 yaw 180 above 1.00 computer.look cyberfall:screen_till computer.files cyberfall:gun_shop_files computer.level 30 computer.opens cyberfall:new_town/a_spec/safe
         patch safe lock.level 45 lock.locked true

@@ -1,0 +1,156 @@
+type screen_look
+    name       : text
+    title_font : font
+    text_font  : font
+
+    heading "Letters"
+    red        : number  = 0.525
+    green      : number  = 0.91
+    blue       : number  = 0.486
+    title_red   : number = 0.525
+    title_green : number = 0.91
+    title_blue  : number = 0.486
+    capitals   : boolean = false
+
+    heading "Glass"
+    back_red   : number  = 0.027
+    back_green : number  = 0.078
+    back_blue  : number  = 0.051
+    lines      : number  = 0.8
+    roll       : number  = 8 s
+    flicker    : number  = 0.03
+    fringe     : number  = 0 px
+
+    heading "Page"
+    head       : text    = "rule"
+    marks      : text    = "arrow"
+    types      : number  = 240 /s
+
+extend computer
+    look : screen_look
+
+screen_look cyberfall:screen_public
+    name       = "Public Terminal"
+    title_font = cyberfall:tube_title
+    text_font  = cyberfall:tube_text
+    capitals   = true
+    lines      = 1
+    roll       = 7
+    flicker    = 0.05
+    head       = "dashes"
+    marks      = "numbers"
+    types      = 120
+
+screen_look cyberfall:screen_service
+    name        = "Service Terminal"
+    title_font  = cyberfall:service_title
+    text_font   = cyberfall:service_text
+    red         = 1
+    green       = 0.702
+    blue        = 0.278
+    title_red   = 1
+    title_green = 0.55
+    title_blue  = 0.16
+    capitals    = true
+    back_red    = 0.075
+    back_green  = 0.036
+    back_blue   = 0.012
+    roll        = 11
+    head        = "bar"
+    types       = 300
+
+screen_look cyberfall:screen_company
+    name        = "Company Computer"
+    title_font  = cyberfall:company_title
+    text_font   = cyberfall:company_text
+    red         = 0.89
+    green       = 0.871
+    blue        = 0.792
+    title_red   = 0.541
+    title_green = 0.851
+    title_blue  = 0.91
+    back_red    = 0.047
+    back_green  = 0.062
+    back_blue   = 0.068
+    lines       = 0.45
+    roll        = 0
+    flicker     = 0.01
+    fringe      = 1.5
+    head        = "rule"
+    marks       = "boxes"
+    types       = 900
+
+screen_look cyberfall:screen_police
+    name        = "Police Computer"
+    title_font  = cyberfall:police_title
+    text_font   = cyberfall:police_text
+    red         = 0.8
+    green       = 0.88
+    blue        = 1
+    title_red   = 0.36
+    title_green = 0.62
+    title_blue  = 1
+    back_red    = 0.014
+    back_green  = 0.022
+    back_blue   = 0.05
+    lines       = 0.55
+    roll        = 0
+    flicker     = 0.01
+    fringe      = 1
+    head        = "bar"
+    marks       = "boxes"
+    types       = 700
+
+screen_look cyberfall:screen_medical
+    name        = "Clinic Computer"
+    title_font  = cyberfall:clinic_title
+    text_font   = cyberfall:clinic_text
+    red         = 0.62
+    green       = 0.9
+    blue        = 0.93
+    title_red   = 0.54
+    title_green = 0.96
+    title_blue  = 0.9
+    back_red    = 0.02
+    back_green  = 0.056
+    back_blue   = 0.062
+    lines       = 0.5
+    roll        = 0
+    flicker     = 0.01
+    fringe      = 1
+    head        = "rule"
+    marks       = "boxes"
+    types       = 600
+
+screen_look cyberfall:screen_till
+    name        = "Till"
+    title_font  = cyberfall:till_title
+    text_font   = cyberfall:till_text
+    red         = 1
+    green       = 0.42
+    blue        = 0.3
+    title_red   = 1
+    title_green = 0.35
+    title_blue  = 0.28
+    capitals    = true
+    back_red    = 0.07
+    back_green  = 0.014
+    back_blue   = 0.014
+    lines       = 0.6
+    roll        = 0
+    flicker     = 0.02
+    head        = "dashes"
+    marks       = "numbers"
+    types       = 80
+
+patch cyberfall:small_computer
+    computer
+        look = cyberfall:screen_company
+
+patch cyberfall:cream_terminal
+    computer
+        look = cyberfall:screen_public
+
+patch cyberfall:teal_terminal
+    computer
+        look = cyberfall:screen_service

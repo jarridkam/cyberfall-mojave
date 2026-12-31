@@ -316,7 +316,6 @@ void DrawMap()
     float side  = PageLeft() + BoxWidth() + u * 4;
     float width = PageWide() - BoxWidth() - u * 4;
     Shell(player.name, "Level " + Player::level);
-    Ui::font = "cyberfall:font_terminal";
     PageNote(Map::scene.name.upper, rose);
     Map::Draw(PageLeft(), PageTop(), BoxWidth(), BoxHeight(), middle, span);
     foreach (Map::Mark mark : Map::marks)

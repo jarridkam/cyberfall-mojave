@@ -57,8 +57,16 @@ float GlowingWrapped(float x, float y, float width, string words, uint colour)
 
 string Fitted(string words, float width)
 {
-    float letter = Ui::TextWidth("0");
-    return Ui::TextWidth(words) <= width ? words : words.Part(0, int(Math::Maximum(width / letter - 1, 0))) + "~";
+    if (Ui::TextWidth(words) <= width)
+    {
+        return words;
+    }
+    uint kept = uint(Math::Maximum(words.length * width / Ui::TextWidth(words), 0));
+    while (kept > 0 && Ui::TextWidth(words.Part(0, kept) + "..") > width)
+    {
+        kept--;
+    }
+    return words.Part(0, kept) + "..";
 }
 
 void Plate(float x, float y, float width, float height, float corner)

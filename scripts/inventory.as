@@ -142,6 +142,16 @@ string Verb(bool own)
     return Trade::is_open ? (own ? "SELL" : "BUY") : own ? "PUT" : Inventory::other.is_private ? "STEAL" : "TAKE";
 }
 
+float MachineHead(float x, float y, float width, string words)
+{
+    float u = Unit();
+    Ui::font = "cyberfall:lcd_words";
+    Ui::Cut(x, y, width, Ui::line_height + u * 4, u, 0x86a05cff);
+    Ui::Text(x + u * 4 + 1, y + u * 2 + 1, Fitted(words.upper, width - u * 8), 0x14200f40);
+    Ui::Text(x + u * 4, y + u * 2, Fitted(words.upper, width - u * 8), 0x14200fff);
+    return y + Ui::line_height + u * 9;
+}
+
 void DrawSide(Object holder, float x, float y, float width, float height)
 {
     float u       = Unit();
@@ -156,7 +166,7 @@ void DrawSide(Object holder, float x, float y, float width, float height)
     x += u * 8;
     Ui::font = "cyberfall:font_page";
     TextRight(x + inner, y + u * 6, coins, live ? lime : faint);
-    float row  = Head(x, y + u * 5, inner - Ui::TextWidth(coins) - u * 6, own ? "Your things" : holder.name, live ? rose : faint);
+    float row  = Trade::is_open && !own && !holder.temper.exists ? MachineHead(x, y + u * 5, inner - Ui::TextWidth(coins) - u * 6, holder.name) : Head(x, y + u * 5, inner - Ui::TextWidth(coins) - u * 6, own ? "Your things" : holder.name, live ? rose : faint);
     Ui::Rectangle(x, row - u * 4, inner, Hair(), Ui::Faded(rose, 0.4));
     row = ListHead(x, row, inner, "ITEM", "QTY", Trade::is_open ? "PRICE" : "WT");
     uint fits  = LinesIn(y + height - row - u * 4);

@@ -8,13 +8,9 @@ const uint  most_words    = 12;
 const uint  fewest_words  = 5;
 const uint  shown_answers = 7;
 
-const uint  phosphor      = 0x5dff8cff;
-const uint  phosphor_dim  = 0x37a65cff;
-const uint  phosphor_low  = 0x236b3cff;
-const uint  glass_dark    = 0x03150aff;
-const uint  glass_ink     = 0x03150aff;
 const float glass_share   = 0.76;
 const float glass_top     = 0.10;
+const float warm_seconds  = 0.35;
 
 const string junk    = "!#$%&*+-/:;=?@^_|~,'";
 const string opening = "([{<";
@@ -34,6 +30,17 @@ uint   turn      = 0;
 uint   row       = 0;
 uint   top_row   = 0;
 float  screen_time = 0;
+float  lit_for     = 0;
+float  read_for    = 0;
+
+Content::ScreenLook look = "cyberfall:screen_public";
+Content::File       last_read;
+
+uint phosphor     = 0;
+uint phosphor_dim = 0;
+uint phosphor_low = 0;
+uint title_ink    = 0;
+uint glass_dark   = 0;
 
 int64 SkillNow()
 {
@@ -382,6 +389,47 @@ void OnActionPressed(Content::Action action)
     }
 }
 
+uint Shade(float red, float green, float blue, float share)
+{
+    return (uint(Math::Clamped(red * share, 0, 1) * 255) << 24) | (uint(Math::Clamped(green * share, 0, 1) * 255) << 16) | (uint(Math::Clamped(blue * share, 0, 1) * 255) << 8) | 255;
+}
+
+void UseLook(Object thing)
+{
+    look         = thing.computer.look.exists ? thing.computer.look : Content::ScreenLook("cyberfall:screen_public");
+    phosphor     = Shade(look.red, look.green, look.blue, 1);
+    phosphor_dim = Shade(look.red, look.green, look.blue, 0.64);
+    phosphor_low = Shade(look.red, look.green, look.blue, 0.38);
+    title_ink    = Shade(look.title_red, look.title_green, look.title_blue, 1);
+    glass_dark   = Shade(look.back_red, look.back_green, look.back_blue, 1);
+}
+
+string Cased(string words)
+{
+    return look.capitals ? words.upper : words;
+}
+
+void Title(float x, float y, string words, uint colour)
+{
+    if (look.fringe > 0)
+    {
+        float aside = look.fringe * Ui::height / 1080 * (1 + 0.4 * Math::Sin(screen_time * 70));
+        Ui::Text(x - aside, y, words, 0xff304030);
+        Ui::Text(x + aside, y, words, 0x30a0ff30);
+    }
+    Ui::Text(x, y, words, colour);
+}
+
+uint LettersShown(float seconds)
+{
+    return look.types > 0 ? uint(seconds * look.types) : 1000000;
+}
+
+string Marked(uint index)
+{
+    return look.marks == "numbers" ? "[" + (index + 1) + "] " : look.marks == "boxes" ? "" : "> ";
+}
+
 string MonitorOf(Object thing)
 {
     return thing.prototype.mesh == "cream_terminal" || thing.prototype.mesh == "teal_terminal" ? thing.prototype.mesh : "desk_monitor";
@@ -417,8 +465,34 @@ float InnerFoot()
     return Ui::height * glass_top + GlassTall() - Unit() * 13;
 }
 
+void DrawHead(float x, float y, float wide, string title, string side)
+{
+    bool is_bar = look.head == "bar";
+    if (is_bar)
+    {
+        Ui::Rectangle(x, y - Unit() * 1.5, wide, Ui::line_height + Unit() * 3, title_ink);
+    }
+    Title(x + (is_bar ? Unit() * 4 : 0), y, title.upper, is_bar ? glass_dark : title_ink);
+    TextRight(x + wide - (is_bar ? Unit() * 4 : 0), y, side, is_bar ? glass_dark : title_ink);
+    if (look.head == "dashes")
+    {
+        string line = "";
+        while (Ui::TextWidth(line + "-") <= wide)
+        {
+            line += "-";
+        }
+        Ui::Text(x, y + Ui::line_height * 0.8, line, phosphor_dim);
+    }
+    else if (!is_bar)
+    {
+        Ui::Rectangle(x, y + Ui::line_height * 1.3, wide,        Hair(),     Ui::Faded(title_ink, 0.5));
+        Ui::Rectangle(x, y + Ui::line_height * 1.3, wide * 0.12, Hair() * 3, title_ink);
+    }
+}
+
 float DrawMonitor(Object thing, string title, string side, string keys)
 {
+    UseLook(thing);
     float  u       = Unit();
     string monitor = MonitorOf(thing);
     bool   is_desk = monitor == "desk_monitor";
@@ -432,25 +506,39 @@ float DrawMonitor(Object thing, string title, string side, string keys)
         Ui::Picture("monitor_" + monitor + "_" + piece, (Ui::width - wide) * 0.5 + wide * (piece % 2 == 1 ? 500 : -4) / 1008, y - tall * (is_desk ? 0.1768 : 0.1889) + wide * (piece / 2 == 1 ? (is_desk ? 446 : 450) : -4) / 1008, wide * 512 / 1008, wide * (is_desk ? 458 : 462) / 1008);
     }
     Ui::Cut(x, y, GlassWide(is_desk), GlassTall(), u * 7, glass_dark);
-    Ui::Rounded(x + u * 14, y + u * 14, GlassWide(is_desk) - u * 28, GlassTall() - u * 28, u * 60, u * 50, 0x1f8f4a0a);
-    Ui::font = "cyberfall:font_screen";
-    Ui::Text(InnerLeft(thing), InnerTop(), title.upper, phosphor);
-    Ui::Text(InnerLeft(thing) + InnerWide(thing) - Ui::TextWidth(side), InnerTop(), side, phosphor);
-    Ui::Rectangle(InnerLeft(thing), InnerTop() + Ui::line_height * 1.3, InnerWide(thing), Hair(), phosphor_dim);
-    Ui::font = "cyberfall:font_screen_text";
+    Ui::font = look.text_font;
     Ui::Rectangle(InnerLeft(thing), InnerFoot() - Ui::line_height * 1.4, InnerWide(thing), Hair(), phosphor_low);
     Ui::Help(InnerLeft(thing), InnerFoot() - Ui::line_height, keys, phosphor_dim, phosphor);
-    Ui::font = "cyberfall:font_screen";
+    Ui::font = look.title_font;
+    DrawHead(InnerLeft(thing), InnerTop(), InnerWide(thing), title, side);
     return InnerTop() + Ui::line_height * 1.8;
 }
 
 void DrawGlass(Object thing)
 {
-    float x    = InnerLeft(thing) - Unit() * 14;
-    float wide = InnerWide(thing) + Unit() * 28;
-    float beam = GlassTall() * float((screen_time / 8) % 1);
-    Ui::Rectangle(x, Ui::height * glass_top + beam, wide, Math::Minimum(Unit() * 22, GlassTall() - beam), 0x1f8f4a02);
-    Ui::Tiled("scan_lines", x, Ui::height * glass_top, wide, GlassTall(), scan_size);
+    float u    = Unit();
+    float x    = InnerLeft(thing) - u * 14;
+    float wide = InnerWide(thing) + u * 28;
+    float top  = Ui::height * glass_top;
+    float open = Math::Clamped(lit_for / warm_seconds, 0, 1);
+    float shut = GlassTall() * 0.5 * (1 - open * open);
+    if (look.roll > 0)
+    {
+        for (uint band = 0; band < 4; band++)
+        {
+            float beam = GlassTall() * float((screen_time / look.roll + band * 0.012) % 1);
+            Ui::Rectangle(x, top + beam, wide, Math::Minimum(u * 22, GlassTall() - beam), Ui::Faded(phosphor, 0.004));
+        }
+    }
+    Ui::Tiled("scan_lines", x, top, wide, GlassTall(), scan_size, 0, Ui::Faded(0xffffffff, look.lines));
+    Ui::Rectangle(x, top, wide, GlassTall(), Ui::Faded(glass_dark, look.flicker * (1 + Math::Sin(screen_time * 610) * Math::Sin(screen_time * 233))));
+    if (open < 1)
+    {
+        Ui::Rectangle(x, top,                             wide, shut,        glass_dark);
+        Ui::Rectangle(x, top + GlassTall() - shut,        wide, shut,        glass_dark);
+        Ui::Rectangle(x, top + shut - Hair() * 2,         wide, Hair() * 4,  Ui::Faded(phosphor, 1 - open * 0.6));
+        Ui::Rectangle(x, top + GlassTall() - shut - Hair() * 2, wide, Hair() * 4, Ui::Faded(phosphor, 1 - open * 0.6));
+    }
 }
 
 void DrawMemory(float left, float top, float line_height)
@@ -483,7 +571,7 @@ void DrawMemory(float left, float top, float line_height)
         {
             string letter = text.Part(column, 1);
             bool   lit    = marked >= 0 && int(column) >= marked && int(column) < marked + int(choice.length);
-            Ui::Text(x + (column + 0.5) * cell - Ui::TextWidth(letter) * 0.5, y, letter, lit ? glass_ink : IsLetter(text[column]) ? phosphor : phosphor_dim);
+            Ui::Text(x + (column + 0.5) * cell - Ui::TextWidth(letter) * 0.5, y, letter, lit ? glass_dark : IsLetter(text[column]) ? phosphor : phosphor_dim);
         }
     }
     if (tries_one)
@@ -497,7 +585,7 @@ string TriesShown()
     string shown = "TRIES ";
     for (uint light = 0; light < MostTries(); light++)
     {
-        shown += light < tries ? " #" : " -";
+        shown += light < tries ? "#" : "-";
     }
     return shown;
 }
@@ -507,12 +595,12 @@ void DrawHacking()
     float u    = Unit();
     float x    = InnerLeft(target);
     float row  = DrawMonitor(target, target.name + "  LOCKED", TriesShown(), KeysOf("base:menu_up", "base:menu_down") + KeysOf("base:menu_left", "base:menu_right") + " CHOOSE   " + KeysOf("base:menu_select") + " TRY IT   " + KeysOf("base:menu_back") + " LEAVE");
+    Ui::font = look.text_font;
     float cell = Ui::TextWidth("0") * 1.1;
     float side = x + line_width * cell * 2 + Ui::TextWidth("0000000") * 2 + u * 14;
     float wide = x + InnerWide(target) - side;
-    Ui::font = "cyberfall:font_screen_text";
-    row += Ui::Wrapped(x, row, InnerWide(target), "One of these words is the password. A wrong one tells how many letters are in the right place. Brackets may help.", phosphor_dim) + u * 8;
-    float  step = (InnerFoot() - u * 16 - row) / column_lines;
+    row += Ui::Wrapped(x, row, InnerWide(target), Cased("One of these words is the password. A wrong one tells how many letters are in the right place. Brackets may help."), phosphor_dim) + u * 5;
+    float  step = (InnerFoot() - Ui::line_height * 1.4 - u * 5 - row) / column_lines;
     float  line = row;
     string rest = answers;
     for (uint shown = 0; shown < shown_answers && rest != ""; shown++)
@@ -521,10 +609,9 @@ void DrawHacking()
         line += Ui::Wrapped(side, line, wide, "> " + rest.Part(0, end), shown == 0 ? phosphor : phosphor_dim) + u * 3;
         rest = rest.Part(uint(end) + 1);
     }
-    Ui::font = "cyberfall:font_screen";
     Ui::Text(side, row + step * (column_lines - 1), "> " + ChoiceIn(chosen) + (screen_time % 1 < 0.5 ? "_" : ""), phosphor);
-    DrawGlass(target);
     DrawMemory(x, row, step);
+    DrawGlass(target);
 }
 
 void DrawFiles()
@@ -537,34 +624,35 @@ void DrawFiles()
     float         y     = DrawMonitor(thing, thing.computer.files.exists && thing.computer.files.name != "" ? thing.computer.files.name : thing.name, open.exists ? "FILE" : "FILES", (open.exists || RowCount() == 0 ? "" : KeysOf("base:menu_up", "base:menu_down") + " CHOOSE   " + KeysOf("base:menu_select") + " OPEN   ") + KeysOf("base:menu_back") + (open.exists ? " BACK" : " LEAVE"));
     if (open.exists)
     {
-        Ui::Text(x, y, open.title, phosphor);
+        string words = Cased(open.text.Replaced("\\n", "\n"));
+        Title(x, y, Cased(open.title), title_ink);
         y += Ui::line_height * 1.3;
-        Ui::font = "cyberfall:font_screen_text";
+        Ui::font = look.text_font;
         if (open.from != "")
         {
-            Ui::Text(x, y, "From " + open.from, phosphor_dim);
+            Ui::Text(x, y, Cased("From " + open.from), phosphor_dim);
             y += Ui::line_height * 1.3;
         }
-        Ui::font = "cyberfall:font_screen_text";
         y += u * 6;
-        y += Ui::Wrapped(x, y, wide, open.text.Replaced("\\n", "\n"), phosphor);
-        Ui::Text(x, y + u * 4, screen_time % 1 < 0.5 ? "_" : "", phosphor);
+        y += Ui::Typed(x, y, wide, words, LettersShown(read_for), phosphor);
+        Ui::Text(x, y + u * 4, LettersShown(read_for) >= words.length && screen_time % 1 < 0.5 ? "_" : "", phosphor);
         DrawGlass(thing);
         return;
     }
     if (RowCount() == 0)
     {
-        Ui::Text(x, y, "Nothing is stored here.", phosphor_dim);
+        Ui::Text(x, y, Cased("Nothing is stored here."), phosphor_dim);
     }
+    Ui::font = look.text_font;
     float tall = Ui::line_height * 1.5;
-    uint  fits = uint((InnerFoot() - u * 14 - y) / tall);
+    uint  fits = uint((InnerFoot() - u * 14 - y) / (tall + (look.marks == "boxes" ? u * 2 : 0)));
     top_row = FirstRow(top_row, row, RowCount(), fits);
     for (uint index = top_row; index < RowCount() && index < top_row + fits; index++)
     {
         bool   is_file = index < Computer::count;
         Object works   = Computer::controls;
         string name    = is_file ? Computer::File(index).title : (!works.lock.exists ? "Switch " : works.lock.locked ? "Unlock " : "Lock ") + works.name;
-        string from    = !is_file ? "" : Computer::File(index).from + (Computer::IsRead(index) ? "" : "  *NEW*");
+        string from    = !is_file ? "" : Computer::File(index).from + (Computer::IsRead(index) ? "" : "  * NEW");
         uint   colour  = is_file && Computer::IsRead(index) ? phosphor_dim : phosphor;
         if (Input::IsOver(x, y, wide, tall))
         {
@@ -573,16 +661,21 @@ void DrawFiles()
         if (index == row)
         {
             Ui::Rectangle(x, y, wide, tall, phosphor);
-            colour = glass_ink;
+            colour = glass_dark;
         }
-        Ui::Text(x + u * 4, y + (tall - Ui::line_height) * 0.5, "> " + name, colour);
-        Ui::Text(x + wide - u * 4 - Ui::TextWidth(from), y + (tall - Ui::line_height) * 0.5, from, colour);
+        else if (look.marks == "boxes")
+        {
+            Ui::Outline(x, y + 1, wide, tall - 2, 0, Hair(), phosphor_low);
+            Ui::Rectangle(x, y + 1, Hair() * 3, tall - 2, title_ink);
+        }
+        Ui::Text(x + u * 5, y + (tall - Ui::line_height) * 0.5, Fitted(Cased(Marked(index) + name), wide - Ui::TextWidth(Cased(from)) - u * 16), colour);
+        TextRight(x + wide - u * 4, y + (tall - Ui::line_height) * 0.5, Cased(from), colour);
         if (Input::IsClicked(x, y, wide, tall))
         {
             row = index;
             Input::Press("base:menu_select");
         }
-        y += tall;
+        y += tall + (look.marks == "boxes" ? u * 2 : 0);
     }
     DrawGlass(thing);
 }
@@ -600,6 +693,9 @@ void OnUpdate(float seconds)
     }
     was_open = Computer::is_open;
     screen_time += seconds;
+    lit_for      = hacking || was_open ? lit_for + seconds : 0;
+    read_for     = Computer::reading.exists && Computer::reading == last_read ? read_for + seconds : 0;
+    last_read    = Computer::reading;
     armed    = hacking;
     if (Input::is_paused)
     {

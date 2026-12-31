@@ -156,6 +156,8 @@ finish cyberfall:news_titan
     glow      = 500
     shader    = "ticker"
     words     = "TITAN TECH   POWER FOR ALL"
+    settings  = "dots 18 speed 0.6"
+    font      = cyberfall:sign_square
 
 finish cyberfall:news_slice
     tiling    = 1.5
@@ -165,6 +167,8 @@ finish cyberfall:news_slice
     glow      = 500
     shader    = "ticker"
     words     = "SLICE FOODS   MORE NATURAL THAN THE REST"
+    settings  = "dots 20 speed 0.6"
+    font      = cyberfall:sign_tall
 
 finish cyberfall:news_helix
     tiling    = 1.5
@@ -174,6 +178,8 @@ finish cyberfall:news_helix
     glow      = 500
     shader    = "ticker"
     words     = "HELIX BIOTECH   PROGRESS IS POWER"
+    settings  = "dots 18 speed 0.6"
+    font      = cyberfall:sign_round
 
 record cyberfall:cyan_lamp prototype
     name      = "Cyan Lamp Under a Bridge"

@@ -45,7 +45,7 @@ void Icon(string name, float x, float y, float size, uint colour)
 
 float Head(float x, float y, float width, string words, uint colour = rose)
 {
-    Ui::font = "cyberfall:font_terminal";
+    Ui::font = "cyberfall:heading";
     Ui::Text(x, y, Fitted(words.upper, width), colour);
     y += Ui::line_height + Unit() * 1.5;
     Ui::Rectangle(x, y, width, Hair(), Ui::Faded(colour == lime ? copper : colour, 0.55));
@@ -150,8 +150,31 @@ bool Button(float x, float y, float width, float height, string words, bool live
 
 float TabWide(string words)
 {
-    Ui::font = "cyberfall:font_mid";
+    Ui::font = "cyberfall:tab";
     return Ui::TextWidth(words) + Unit() * 16;
+}
+
+void Digits(float right, float y, string words, uint colour, bool is_small = false)
+{
+    if (is_small)
+    {
+        Ui::font = "cyberfall:number_small";
+    }
+    else
+    {
+        Ui::font = "cyberfall:number_big";
+    }
+    TextRight(right, y, words, colour);
+}
+
+string Padded(int64 number, uint length)
+{
+    string words = "" + number;
+    while (words.length < length)
+    {
+        words = " " + words;
+    }
+    return words;
 }
 
 bool Tab(float x, float y, float height, string words, bool live)
@@ -240,10 +263,10 @@ void Plate(float x, float y, float height, string picture, float shape, string w
     float u = Unit();
     Ui::Picture(picture, x, y + height * 0.16, height * 0.68 * shape, height * 0.68);
     x += height * 0.68 * shape + u * 5;
-    Ui::font = "cyberfall:font_mid";
-    Ui::Text(x, y + height * 0.17, Fitted(words.upper, width), colour);
+    Ui::font = "cyberfall:heading";
+    Ui::Text(x, y + height * 0.42 - Ui::line_height * 0.6, Fitted(words.upper, width), colour);
     Ui::font = "cyberfall:font_small";
-    Ui::Text(x, y + height * 0.59, Fitted(below.upper, width), amber);
+    Ui::Text(x, y + height * 0.62, Fitted(below.upper, width), amber);
 }
 
 void Shell(string who, string role, uint role_colour = amber)
@@ -274,7 +297,7 @@ void ShellFoot(string about, string keys, uint colour = lime)
 
 void PageNote(string words, uint colour = lime)
 {
-    Ui::font = "cyberfall:font_terminal";
+    Ui::font = "cyberfall:heading";
     TextRight(PageLeft() + PageWide() - Unit() * 3, MainTop() + Unit() * 4 + (TabTall() - Ui::line_height) * 0.5, words, colour);
 }
 
@@ -300,7 +323,7 @@ bool IsLong(Content::Prototype kind)
 
 string KindOf(Content::Prototype kind)
 {
-    return kind.weapon.exists ? "Weapon" : kind.garment.exists ? "Clothing" : kind.remedy.exists ? "Medical" : IsAmmunition(kind) ? "Ammunition" : kind == Trade::money ? "Money" : "Goods";
+    return kind.weapon.exists ? "Weapon" : kind.garment.exists ? "Clothing" : kind.remedy.exists ? "Medical" : kind.implant.exists ? "Cyberware" : IsAmmunition(kind) ? "Ammunition" : kind == Trade::money ? "Money" : "Goods";
 }
 
 string SlotIcon(string slot)
@@ -313,6 +336,7 @@ string IconOf(Content::Prototype kind)
     return kind.weapon.exists             ? (kind.weapon.handling.kind != "shot" ? "blade" : IsLong(kind) ? "rifle" : "pistol")
          : kind.garment.exists            ? SlotIcon(kind.garment.slot)
          : kind.remedy.exists             ? "health"
+         : kind.implant.exists            ? "cyberware"
          : kind == Trade::money           ? "credits"
          : IsAmmunition(kind)             ? "ammo"
          : kind.mesh.Contains("key")      ? "key"
@@ -351,6 +375,7 @@ string AboutOf(Content::Prototype kind)
     return kind.weapon.exists                      ? (kind.weapon.ammunition.exists ? "Fires " + kind.weapon.ammunition.name + "." : "Needs no ammunition.")
          : kind.garment.exists                     ? "Something to wear."
          : kind.remedy.exists                      ? "Restores " + Math::Round(kind.remedy.heals) + " health."
+         : kind.implant.exists                     ? kind.implant.about
          : kind == Trade::money                    ? "What everybody here takes."
          : IsAmmunition(kind)                      ? "Fits " + UsersOf(kind) + "."
          : kind == player.lockpicking.tool         ? "Opens locks, until it breaks."
@@ -368,12 +393,17 @@ void ItemPicture(Content::Prototype kind, float x, float y, float width, float h
         Ui::Picture(kind.garment.picture, x + (width - size * 0.5) * 0.5, y, size * 0.5, size);
         return;
     }
+    if (kind.implant.exists)
+    {
+        Icon("cyberware", x + (width - size) * 0.5, y + (height - size) * 0.5, size, copper);
+        return;
+    }
     Ui::Picture("item_" + kind.mesh, x + (width - size) * 0.5, y + (height - size) * 0.5, size, size);
 }
 
 bool IsBusy()
 {
-    return Input::is_paused || Input::menu_open || Inventory::is_open || Dialogue::is_active || Message::is_open || Computer::is_open || Lift::is_open || Law::is_open || player.is_down;
+    return Input::is_paused || Input::menu_open || Inventory::is_open || Dialogue::is_active || Message::is_open || Computer::is_open || Lift::is_open || Law::is_open || Implant::is_open || player.is_down;
 }
 
 void Chip(float x, float y, float width, float height, float shown = 1)

@@ -1,0 +1,195 @@
+font cyberfall:tube_title
+    face       = "VT323"
+    share      = 0.046
+    grid       = 16
+    glow       = 0.3
+    glow_share = 1.3
+
+font cyberfall:tube_text
+    face       = "VT323"
+    share      = 0.038
+    grid       = 16
+    glow       = 0.2
+    glow_share = 0.9
+
+font cyberfall:service_title
+    face       = "Share Tech Mono"
+    share      = 0.031
+    bold       = true
+    spacing    = 0.06
+    glow       = 0.4
+    glow_share = 1.3
+
+font cyberfall:service_text
+    face       = "Share Tech Mono"
+    share      = 0.026
+    glow       = 0.3
+    glow_share = 1
+
+font cyberfall:company_title
+    face       = "Chakra Petch SemiBold"
+    share      = 0.033
+    spacing    = 0.03
+    glow       = 0.5
+    glow_share = 0.8
+
+font cyberfall:company_text
+    face       = "IBM Plex Mono"
+    share      = 0.0235
+    glow       = 0.35
+    glow_share = 0.45
+
+font cyberfall:police_title
+    face       = "Chakra Petch SemiBold"
+    share      = 0.034
+    spacing    = 0.08
+    glow       = 0.6
+    glow_share = 1.1
+
+font cyberfall:police_text
+    face       = "Chakra Petch Medium"
+    share      = 0.027
+    glow       = 0.4
+    glow_share = 0.6
+
+font cyberfall:till_title
+    face       = "Silkscreen"
+    share      = 0.035
+    grid       = 8
+    glow       = 0.4
+    glow_share = 1.1
+
+font cyberfall:till_text
+    face       = "Silkscreen"
+    share      = 0.0225
+    grid       = 8
+    glow       = 0.35
+    glow_share = 0.8
+
+font cyberfall:number_big
+    face        = "DSEG7 Classic"
+    share       = 0.04
+    bold        = true
+    glow        = 0.45
+    glow_share  = 0.9
+    unlit       = "8"
+    unlit_share = 0.13
+
+font cyberfall:number_small
+    face        = "DSEG7 Classic"
+    share       = 0.0175
+    bold        = true
+    glow        = 0.5
+    glow_share  = 0.8
+    unlit       = "8"
+    unlit_share = 0.13
+
+font cyberfall:segment_words
+    face        = "DSEG14 Classic"
+    share       = 0.024
+    bold        = true
+    spacing     = 0.04
+    glow        = 0.45
+    glow_share  = 1
+    unlit       = "~"
+    unlit_share = 0.09
+
+font cyberfall:lcd_words
+    face  = "Silkscreen"
+    share = 0.0225
+    grid  = 8
+
+font cyberfall:place_name
+    face       = "Chakra Petch SemiBold"
+    share      = 0.072
+    spacing    = 0.09
+    glow       = 0.3
+    glow_share = 0.6
+
+font cyberfall:death_words
+    face       = "Chakra Petch SemiBold"
+    share      = 0.13
+    spacing    = 0.1
+    glow       = 0.22
+    glow_share = 0.6
+
+font cyberfall:heading
+    face       = "Chakra Petch SemiBold"
+    share      = 0.0255
+    spacing    = 0.05
+    glow       = 0.45
+    glow_share = 0.5
+
+font cyberfall:heading_big
+    face       = "Chakra Petch SemiBold"
+    share      = 0.037
+    spacing    = 0.05
+    glow       = 0.45
+    glow_share = 0.55
+
+font cyberfall:tab
+    face    = "Chakra Petch SemiBold"
+    share   = 0.0225
+    spacing = 0.04
+
+font cyberfall:sign_square
+    face = "Chakra Petch SemiBold"
+    size = 8
+    sign = "Company"
+
+font cyberfall:sign_tall
+    face = "Teko"
+    size = 8
+    bold = true
+    sign = "Tall"
+
+font cyberfall:sign_wide
+    face = "Orbitron"
+    size = 8
+    bold = true
+    sign = "Wide"
+
+font cyberfall:sign_round
+    face = "Oxanium"
+    size = 8
+    bold = true
+    sign = "Medical"
+
+font cyberfall:sign_pixel
+    face = "Silkscreen"
+    size = 8
+    grid = 8
+    sign = "Pixel"
+
+font cyberfall:sign_tube
+    face = "VT323"
+    size = 16
+    grid = 16
+    sign = "Terminal"
+
+font cyberfall:sign_plain
+    face = "IBM Plex Mono Medium"
+    size = 8
+    sign = "Typewriter"
+
+font cyberfall:sign_segments
+    face        = "DSEG14 Classic"
+    size        = 8
+    bold        = true
+    unlit       = "~"
+    unlit_share = 0.25
+    sign        = "Tram Segments"
+
+font cyberfall:clinic_title
+    face       = "Oxanium"
+    share      = 0.034
+    bold       = true
+    spacing    = 0.05
+    glow       = 0.5
+    glow_share = 0.8
+
+font cyberfall:clinic_text
+    face       = "Share Tech Mono"
+    share      = 0.0255
+    glow       = 0.35
+    glow_share = 0.5

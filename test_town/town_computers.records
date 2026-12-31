@@ -8,6 +8,7 @@ patch cyberfall:computer_1
     computer
         files = cyberfall:street_mail
         level = 10
+        look  = cyberfall:screen_company
 
 patch cyberfall:computer_2
     name = "Computer"
@@ -15,6 +16,7 @@ patch cyberfall:computer_2
     computer
         files = cyberfall:street_mail
         level = 20
+        look  = cyberfall:screen_company
 
 patch cyberfall:terminal_1
     name = "Terminal"
@@ -22,6 +24,7 @@ patch cyberfall:terminal_1
     computer
         files = cyberfall:street_mail
         level = 25
+        look  = cyberfall:screen_public
 
 patch cyberfall:terminal_2
     name = "Terminal"
@@ -29,6 +32,7 @@ patch cyberfall:terminal_2
     computer
         files = cyberfall:street_mail
         level = 40
+        look  = cyberfall:screen_service
 
 patch cyberfall:vending_1
     name = "Vending Machine"

@@ -45,6 +45,6 @@ void OnUpdate(float seconds)
         DrawHint(Ui::height * 0.965 - Ui::height * 0.075 - Ui::line_height * 2.4, "base:hand_brake", "Hand brake");
         DrawHint(Ui::height * 0.965 - Ui::height * 0.075 - Ui::line_height * 1.2, "base:leave_vehicle", "Get out");
     }
-    Ui::font = "cyberfall:font_menu";
-    TextRight(edge, y + (height - Ui::line_height) * 0.5, SpeedShown(), lime);
+    Ui::font = "cyberfall:number_big";
+    Digits(edge, y + (height - Ui::line_height) * 0.5, Padded(Text::Whole(SpeedShown()), 3), amber);
 }

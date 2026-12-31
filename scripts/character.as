@@ -603,7 +603,7 @@ void DrawPictures(bool bodies, float x, float y, float tall)
         Object garment = Inventory::Worn(slot);
         if (garment.exists && garment.garment.picture != "" && garment.garment.body.exists == bodies && !Inventory::IsCovered(slot))
         {
-            Ui::Picture(garment.garment.picture, x, y, tall * 0.5, tall);
+            Ui::Picture(Inventory::PictureOf(slot), x, y, tall * 0.5, tall);
         }
     }
 }

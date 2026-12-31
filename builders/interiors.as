@@ -200,7 +200,7 @@ void AddRib(Part::Interior given, Room here, RoomSide wall, float along, float t
 {
     float reach = here.height - top;
     float width = 0.2f;
-    if (wall.HasStairs(along - width, along + width) || !wall.IsFree(along - width, 0.05f, 2 * width, top - 0.05f))
+    if (wall.HasStairs(along - width, along + width) || wall.HasThing(along - width, along + width) || !wall.IsFree(along - width, 0.05f, 2 * width, top - 0.05f))
     {
         return;
     }
@@ -219,8 +219,22 @@ void AddRib(Part::Interior given, Room here, RoomSide wall, float along, float t
     seam.Line(given.line, 0.03f, 0.006f, 0, 0.12f);
 }
 
+bool ShowsThing(RoomSide wall, float left, float right, float low, float high)
+{
+    return wall.HasThing(left, right, low, high) && !wall.HasThing(left, right, 0, 0.25f);
+}
+
+void AddSmoothPlate(RoomSide wall, Content::Finish finish, float left, float right, float foot, float top)
+{
+    wall.Box(finish, left, foot, right - left, top - foot, 0.07f, 0, 0.05f);
+}
+
 void AddWallLight(Part::Interior given, RoomSide wall, float along, float up, float side)
 {
+    if (wall.HasThing(along - 0.2f, along + 0.2f, up - 0.4f, up + 0.4f))
+    {
+        return;
+    }
     Outline shade = wall.Outline();
     shade.Add(along - 0.16f * side, up - 0.34f);
     shade.Add(along + 0.05f * side, up - 0.34f);
@@ -374,6 +388,11 @@ void AddFacetedPlate(Part::Interior given, RoomSide wall, float left, float righ
         wall.Box(given.panel, left + seam, foot, width - 2 * seam, top - foot - seam, 0.05f, 0.12f, 0.03f);
         return;
     }
+    if (ShowsThing(wall, left, right, low, high + 0.06f))
+    {
+        AddSmoothPlate(wall, given.panel, left + seam, right - seam, foot, top - seam);
+        return;
+    }
     Outline plate = wall.Outline();
     plate.Add(left + seam, foot);
     plate.Add(right - seam, foot);
@@ -522,7 +541,7 @@ void DressRibbedWall(Part::Interior given, Room here, RoomSide wall, float low, 
         float end   = AlongAt(here, wall, span * (bay + 1) / bays);
         float left  = Least(start, end) + 0.11f;
         float right = Most(start, end) - 0.11f;
-        if (right + 0.11f < wall.width - 0.25f && right > 0.2f && !wall.HasStairs(right, right + 0.22f) && wall.IsFree(right, 0.05f, 0.22f, low))
+        if (right + 0.11f < wall.width - 0.25f && right > 0.2f && !wall.HasStairs(right, right + 0.22f) && !wall.HasThing(right, right + 0.22f) && wall.IsFree(right, 0.05f, 0.22f, low))
         {
             Band rib = wall.Band(given.trim);
             rib.Add(bench + 0.12f, 0);
@@ -537,6 +556,19 @@ void DressRibbedWall(Part::Interior given, Room here, RoomSide wall, float low, 
         right = Least(right, wall.width - 0.12f);
         if (right - left < 0.2f || !wall.IsFree(left, foot, right - left, low - foot))
         {
+            continue;
+        }
+        if (ShowsThing(wall, left, right, 1.3f, low))
+        {
+            bool joins = left > 0.3f && ShowsThing(wall, left - 0.22f, left, 1.3f, low) && wall.IsFree(left - 0.4f, foot, 0.4f, low - foot);
+            while (right + 0.4f < wall.width && ShowsThing(wall, right, right + 0.22f, 1.3f, low) && wall.IsFree(right, foot, 0.4f, low - foot))
+            {
+                right = Least(right + span / bays, wall.width - 0.12f);
+            }
+            if (!joins && wall.IsFree(left, foot, right - left, low - foot))
+            {
+                AddSmoothPlate(wall, given.second, left, right, foot + 0.02f, low - 0.08f);
+            }
             continue;
         }
         for (int slat = 0; slat < 3; ++slat)
@@ -602,6 +634,11 @@ void BuildCrystal(Part::Interior given, Room here)
             float left   = 0.1f + size * bay;
             float right  = left + size;
             float middle = left + size * (0.35f + 0.3f * wall.Chance(bay));
+            if (ShowsThing(wall, left, right, 1.0f, top) && wall.IsFree(left, 0.24f, size, top - 0.24f))
+            {
+                AddSmoothPlate(wall, given.panel, left + 0.04f, right - 0.04f, 0.26f, top - 0.02f);
+                continue;
+            }
             AddShard(given, wall, left, 0.24f, right, 0.24f, middle, waist, bay * 6);
             AddShard(given, wall, left, 0.24f, middle, waist, left, top, bay * 6 + 1);
             AddShard(given, wall, right, 0.24f, right, top, middle, waist, bay * 6 + 2);
@@ -788,6 +825,11 @@ void DressHiveWall(Part::Interior given, Room here, RoomSide wall, float top, bo
         Outline plate = wall.Outline();
         if (right - left < 0.9f || !wall.IsFree(left, low, right - left, high - low))
         {
+            continue;
+        }
+        if (ShowsThing(wall, left, right, low, high))
+        {
+            AddSmoothPlate(wall, given.panel, left, right, low, high);
             continue;
         }
         plate.Add(left, (low + high) * 0.5f);
@@ -1060,6 +1102,11 @@ void DressSteppedWall(Part::Interior given, Room here, RoomSide wall, float top)
         float pitch = (to - from) / bays;
         for (int bay = 0; bay < bays && pitch > 0.5f; ++bay)
         {
+            if (ShowsThing(wall, from + pitch * bay, from + pitch * (bay + 1), 1.0f, top) && wall.IsFree(from + pitch * bay, 0.24f, pitch, top - 0.24f))
+            {
+                AddSmoothPlate(wall, given.panel, from + pitch * bay + 0.03f, from + pitch * (bay + 1) - 0.03f, 0.24f, top - 0.05f);
+                continue;
+            }
             AddPyramid(given, wall, from + pitch * bay + 0.03f, from + pitch * (bay + 1) - 0.03f, top - 0.05f, size);
         }
         if (next < 0)

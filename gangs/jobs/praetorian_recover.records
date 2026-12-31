@@ -1,0 +1,111 @@
+quest cyberfall:praetorian_recover "What the Comets Took"
+    job             = true
+    copies          = 1
+    faction         = cyberfall:praetorians
+    from_rank       = 2
+    pay             = 110
+    pay_most        = 170
+    again           = 40
+    stays           = 48
+    hours           = 60
+    late            = "add_standing cyberfall:praetorians -6; fail_quest"
+    journal_start   = "Something was taken from [owner]. It lies in the locked goods locker of the Comets, in the Static Cactus."
+    journal_success = "[owner] has it back."
+    journal_failure = "The Comets sold what they took from [owner]."
+
+    role giver
+        among = "cyberfall:new_town/praetorian_chief cyberfall:new_town/praetorian_desk"
+
+    role owner
+        among = "cyberfall:new_town/mirador_clerk cyberfall:new_town/titan_clerk cyberfall:new_town/mimir_clerk cyberfall:new_town/titan_doctor"
+
+    role locker
+        kind  = "thing"
+        among = "cyberfall:new_town/static_cactus/goods"
+
+    role loss
+        kind    = "item"
+        among   = "cyberfall:job_keepsake cyberfall:job_medicine"
+        held_by = "locker"
+
+    role fence
+        among = "cyberfall:new_town/comet_buyer"
+
+    role officer
+        among = "cyberfall:new_town/officer_1"
+
+    objective get "Get the [loss] of [owner] back from the Comets"
+        target = "locker"
+        done   = "open bring"
+
+    objective bring "Bring the [loss] to [owner] ([owner.work])"
+        waits  = true
+        target = "owner"
+
+    trigger accepted
+        effect = "start"
+
+    trigger refused
+        effect = "withdraw"
+
+    trigger found
+        when   = "carrying loss"
+        effect = "complete get"
+
+    trigger bought
+        condition = "money >= 90"
+        effect    = "take base:coin 90; give loss; add_liking fence 5"
+
+    trigger police_fetch
+        effect = "give loss; add_standing cyberfall:comets -10; add_liking fence -20"
+
+    trigger returned
+        condition = "carrying loss"
+        effect    = "take loss; add_liking owner 20; add_standing cyberfall:praetorians 9; complete bring; succeed"
+
+    topic offer
+        role      = giver
+        text      = "[Something was stolen? | Bad news from a client? | You look as if somebody laughed at you.]"
+        condition = "quest cyberfall:praetorian_recover is unstarted"
+        line "[owner] had a bag taken out of a car. Our car, with our people standing next to it. The Comets have it, in the locker by their table. I want it back before anybody tells the story."
+            choice "I will get it."
+                trigger = accepted
+                line "Buy it, take it, ask nicely. I only care that [owner] has it. [pay] credits."
+            choice "Let the police do it."
+                trigger = refused
+                line "Then why would anybody pay us?"
+
+    topic buy_back
+        role       = fence
+        text       = "You have something that belongs to [owner]."
+        importance = 10
+        condition  = "objective get is open"
+        line "I have a lot of things that belonged to somebody."
+            choice "Ninety credits, and it was never here."
+                condition = "money >= 90"
+                trigger   = bought
+                line "See, that is how grown people talk. Here."
+            choice "Later."
+                line "It may be gone later."
+
+    topic ask_police
+        role       = officer
+        text       = "The Comets have stolen goods in their locker."
+        importance = 10
+        condition  = "objective get is open"
+        line "They always have. What makes this one my business?"
+            choice "[Streetwise 45] It belongs to somebody who will call you every hour until it is back."
+                check   = "skill cyberfall:streetwise >= 45"
+                trigger = police_fetch
+                line "Wait here. ... There. They did not like it, and they will guess who sent me."
+                fail line "Everybody calls every hour. Bring me a witness."
+            choice "Nothing, I suppose."
+                line "Good evening, then."
+
+    topic give_back
+        role       = owner
+        text       = "I believe that this is yours."
+        importance = 10
+        condition  = "objective bring is open and carrying loss"
+        trigger    = returned
+        line "[You got it back? From them? | I had already bought a new one. No, I had not. Thank you.]"

@@ -1,0 +1,175 @@
+# What the people of Praetorian West carry and keep by their beds.
+
+prototype cyberfall:key_praetorian_chief
+    copy_of = base:strongbox_key
+    name    = "Car Key, Chrome Wedge"
+
+loot_list cyberfall:pockets_praetorian_chief
+    name = "Pockets"
+
+    loot coin
+        item  = base:coin
+        count = 90
+
+    loot quiet_nine
+        item  = cyberfall:quiet_nine
+        count = 1
+
+    loot pistol_ammo
+        item  = cyberfall:pistol_ammo
+        count = 24
+
+    loot key_praetorian_chief
+        item = cyberfall:key_praetorian_chief
+
+    loot company_key
+        item = cyberfall:key_praetorians
+
+loot_list cyberfall:belongings_praetorian_chief
+    name = "Belongings"
+
+    loot coin
+        item  = base:coin
+        count = 520
+
+    loot saint_sword
+        item  = cyberfall:saint_sword
+        count = 1
+
+    loot photographs
+        item  = cyberfall:photographs
+        count = 1
+
+    loot standing_bottle
+        item  = cyberfall:standing_bottle
+        count = 2
+
+prototype cyberfall:key_praetorian_desk
+    copy_of = base:strongbox_key
+    name    = "Car Key, Teal Hatchback"
+
+loot_list cyberfall:pockets_praetorian_desk
+    name = "Pockets"
+
+    loot coin
+        item  = base:coin
+        count = 35
+
+    loot coffee_cup
+        item  = cyberfall:coffee_cup
+        count = 1
+
+    loot key_praetorian_desk
+        item = cyberfall:key_praetorian_desk
+
+loot_list cyberfall:belongings_praetorian_desk
+    name = "Belongings"
+
+    loot coin
+        item  = base:coin
+        count = 180
+
+    loot old_letters
+        item  = cyberfall:old_letters
+        count = 1
+
+    loot pills
+        item  = cyberfall:pills
+        count = 1
+
+    loot pit_viper
+        item  = cyberfall:pit_viper
+        count = 1
+
+    loot pistol_ammo
+        item  = cyberfall:pistol_ammo
+        count = 12
+
+prototype cyberfall:key_praetorian_armorer
+    copy_of = base:strongbox_key
+    name    = "Car Key, Rancho Pickup"
+
+loot_list cyberfall:pockets_praetorian_armorer
+    name = "Pockets"
+
+    loot coin
+        item  = base:coin
+        count = 40
+
+    loot quiet_nine
+        item  = cyberfall:quiet_nine
+        count = 1
+
+    loot pistol_ammo
+        item  = cyberfall:pistol_ammo
+        count = 24
+
+    loot smokes
+        item  = cyberfall:smokes
+        count = 1
+
+    loot key_praetorian_armorer
+        item = cyberfall:key_praetorian_armorer
+
+loot_list cyberfall:belongings_praetorian_armorer
+    name = "Belongings"
+
+    loot coin
+        item  = base:coin
+        count = 240
+
+    loot gila_shotgun
+        item  = cyberfall:gila_shotgun
+        count = 1
+
+    loot shell_ammo
+        item  = cyberfall:shell_ammo
+        count = 12
+
+    loot soda_can
+        item  = cyberfall:soda_can
+        count = 2
+
+prototype cyberfall:key_praetorian_guard
+    copy_of = base:strongbox_key
+    name    = "Car Key, Desert Muscle"
+
+loot_list cyberfall:pockets_praetorian_guard
+    name = "Pockets"
+
+    loot coin
+        item  = base:coin
+        count = 30
+
+    loot quiet_nine
+        item  = cyberfall:quiet_nine
+        count = 1
+
+    loot pistol_ammo
+        item  = cyberfall:pistol_ammo
+        count = 36
+
+    loot key_praetorian_guard
+        item = cyberfall:key_praetorian_guard
+
+    loot company_key
+        item = cyberfall:key_praetorians
+
+loot_list cyberfall:belongings_praetorian_guard
+    name = "Belongings"
+
+    loot coin
+        item  = base:coin
+        count = 160
+
+    loot photographs
+        item  = cyberfall:photographs
+        count = 1
+
+    loot cartridge_knife
+        item  = cyberfall:cartridge_knife
+        count = 1
+
+    loot soda_can
+        item  = cyberfall:soda_can
+        count = 3

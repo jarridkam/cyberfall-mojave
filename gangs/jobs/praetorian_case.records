@@ -1,0 +1,71 @@
+quest cyberfall:praetorian_case "The Case for [receiver]"
+    job             = true
+    copies          = 1
+    faction         = cyberfall:praetorians
+    pay             = 45
+    pay_most        = 70
+    again           = 14
+    stays           = 36
+    hours           = 24
+    late            = "add_standing cyberfall:praetorians -6; fail_quest"
+    journal_start   = "A sealed case has to get to [receiver] at [receiver.work]. Nobody but [receiver] is to have it."
+    journal_success = "[receiver] has the case, and the seal was whole."
+    journal_failure = "The case never got to [receiver]."
+
+    role giver
+        among = "cyberfall:new_town/praetorian_desk cyberfall:new_town/praetorian_guard"
+
+    role receiver
+        among = "cyberfall:new_town/titan_clerk cyberfall:new_town/mimir_clerk cyberfall:new_town/mirador_clerk cyberfall:new_town/titan_doctor"
+
+    role tempter
+        among = "cyberfall:new_town/comet_buyer"
+
+    objective bring "Bring the case to [receiver] ([receiver.work])"
+        target = "receiver"
+
+    trigger accepted
+        effect = "start; give cyberfall:job_papers 1"
+
+    trigger refused
+        effect = "withdraw"
+
+    trigger delivered
+        condition = "carrying cyberfall:job_papers"
+        effect    = "take cyberfall:job_papers 1; add_liking receiver 5; add_standing cyberfall:praetorians 5; complete bring; succeed"
+
+    trigger sold
+        condition = "carrying cyberfall:job_papers"
+        effect    = "take cyberfall:job_papers 1; give base:coin 130; add_liking tempter 10; add_standing cyberfall:comets 6; add_standing cyberfall:praetorians -14; fail_quest"
+
+    topic offer
+        role      = giver
+        text      = "[Is that case going somewhere? | Something to carry? | You have a job for me?]"
+        condition = "quest cyberfall:praetorian_case is unstarted"
+        line "[This goes to [receiver], [receiver.work]. By hand, today. | [receiver] is waiting for this. From my hand to yours, from yours to theirs.] It is sealed. I would like it to stay that way."
+            choice "I will take it."
+                trigger = accepted
+                line "[pay] when it is there. If somebody offers you more, remember who asks you to dinner next week."
+            choice "Send somebody else."
+                trigger = refused
+                line "I will."
+
+    topic deliver
+        role       = receiver
+        text       = "This is for you, from Praetorian West."
+        importance = 10
+        condition  = "objective bring is open and carrying cyberfall:job_papers"
+        trigger    = delivered
+        line "[The seal is whole. Good. | Finally. Did anybody stop you? | Put it there. No, there.]"
+
+    topic tempt
+        role       = tempter
+        text       = "What would you give for a sealed case?"
+        importance = 10
+        condition  = "objective bring is open and carrying cyberfall:job_papers"
+        line "With that helmet on the seal? A hundred and thirty. I do not ask, and you were never here."
+            choice "Take it."
+                trigger = sold
+                line "A pleasure. They will know that it was you, of course."
+            choice "I only wanted to know."
+                line "Now you know."

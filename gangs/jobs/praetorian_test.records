@@ -1,0 +1,95 @@
+quest cyberfall:praetorian_test "The Cabinet at [client]"
+    job             = true
+    copies          = 1
+    faction         = cyberfall:praetorians
+    from_rank       = 2
+    pay             = 90
+    pay_most        = 140
+    again           = 30
+    stays           = 48
+    hours           = 48
+    late            = "add_standing cyberfall:praetorians -5; fail_quest"
+    journal_start   = "[client] thinks that its records cabinet is safe. Praetorian West would like to show them that it is not. Nobody there has been told."
+    journal_success = "[client] will want better locks, and knows whom to ask."
+    journal_failure = "[client] is still sure of its cabinet."
+
+    role giver
+        among = "cyberfall:new_town/praetorian_chief cyberfall:new_town/praetorian_guard"
+
+    role client
+        kind  = "place"
+        among = "cyberfall:new_titan cyberfall:new_mimir cyberfall:new_mirador"
+
+    role cabinet
+        kind   = "thing"
+        among  = "cyberfall:new_town/titan/records_cabinet cyberfall:new_town/mimir/records_cabinet cyberfall:new_town/mirador/records_cabinet"
+        inside = "client"
+
+    role clerk
+        among  = "cyberfall:new_town/titan_clerk cyberfall:new_town/mimir_clerk cyberfall:new_town/mirador_clerk"
+        inside = "client"
+
+    objective get_in "Get the records cabinet at [client] open"
+        target = "cabinet"
+        done   = "open report"
+
+    objective report "Tell [giver] how it went"
+        waits  = true
+        target = "giver"
+
+    trigger accepted
+        effect = "start; send base:lock to cabinet"
+
+    trigger refused
+        effect = "withdraw"
+
+    trigger opened
+        when      = "signal base:unlocked of cabinet"
+        condition = "objective get_in is open"
+        effect    = "complete get_in"
+
+    trigger let_in
+        effect = "mark clerk fooled; add_liking clerk -5; send base:unlock to cabinet; complete get_in"
+
+    trigger warned
+        effect = "add_liking clerk 20; add_standing cyberfall:praetorians -6; fail_quest"
+
+    trigger told
+        effect = "add_standing cyberfall:praetorians 8; add_liking giver 5; complete report; succeed"
+
+    topic offer
+        role      = giver
+        text      = "[You want a lock opened? | Who thinks they are safe? | What is the plan of [client] for?]"
+        condition = "quest cyberfall:praetorian_test is unstarted"
+        line "[client] will not pay for a guard. They have a cabinet, they say, and a lock. Open it. Take nothing, break nothing, and do not be seen. Tomorrow I ask them whether they are still sure."
+            choice "Consider it open."
+                trigger = accepted
+                line "Nobody there knows. If they call the police, you are on your own, and I have never seen you."
+            choice "That is burglary."
+                trigger = refused
+                line "It is burglary with an invoice."
+
+    topic fool
+        role       = clerk
+        text       = "I am here about the records cabinet."
+        importance = 10
+        condition  = "objective get_in is open"
+        line "Which one? What about it?"
+            choice "[Streetwise 40] The lock. It was on the list since spring."
+                check   = "skill cyberfall:streetwise >= 40"
+                trigger = let_in
+                line "Since spring. Of course it was. I will open it, and you shut it when you are done."
+                fail line "I write that list. There is no lock on it."
+            choice "Praetorian West wants to break into it. Put a better lock on."
+                trigger = warned
+                line "They want to what? Thank you. I will have somebody sit on it."
+            choice "Wrong floor."
+                line "It happens."
+
+    topic done
+        role       = giver
+        text       = "The cabinet at [client] is open."
+        importance = 10
+        condition  = "objective report is open"
+        trigger    = told
+        line "[marked clerk fooled ? The clerk opened it for you? That is worth more than any lock. I will not say who. | By yourself, and nobody noticed? They will sign by Friday. : By yourself. They will sign by Friday.]"

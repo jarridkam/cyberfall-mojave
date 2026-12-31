@@ -1,0 +1,95 @@
+quest cyberfall:praetorian_rent "The New Rent of [tenant]"
+    job             = true
+    copies          = 1
+    faction         = cyberfall:praetorians
+    from_rank       = 3
+    pay             = 170
+    pay_most        = 240
+    again           = 72
+    stays           = 48
+    hours           = 72
+    late            = "add_standing cyberfall:praetorians -8; fail_quest"
+    journal_start   = "Mirador has raised the rent of [tenant], who will not sign. Mirador has asked Praetorian West to see to it."
+    journal_success = "[tenant] has signed."
+    journal_failure = "[tenant] has not signed, and Mirador knows whom to blame."
+
+    role giver
+        among = "cyberfall:new_town/praetorian_chief"
+
+    role tenant
+        among    = "cyberfall:new_town/tenant_1 cyberfall:new_town/tenant_2 cyberfall:new_town/tenant_3 cyberfall:new_town/lodger_1 cyberfall:new_town/lodger_2"
+        likelier = "honest 0.3; bitter 0.4; money -0.5"
+
+    objective sign "Get [tenant] to sign the new rent"
+        target = "tenant"
+        done   = "open report"
+
+    objective report "Tell [giver]"
+        waits  = true
+        target = "giver"
+
+    trigger accepted
+        effect = "start"
+
+    trigger refused
+        effect = "withdraw"
+
+    trigger talked_round
+        effect = "add_drive money_worry 0.5 to tenant; add_liking tenant -5; complete sign"
+
+    trigger scared
+        effect = "mark tenant threatened; add_drive money_worry 0.5 to tenant; add_drive fear 0.7 to tenant; add_liking tenant -40; complete sign"
+
+    trigger paid_for
+        condition = "money >= 120"
+        effect    = "take base:coin 120; add_liking tenant 30; complete sign"
+
+    trigger sided
+        effect = "add_liking tenant 35; add_standing cyberfall:residents 5; add_standing cyberfall:praetorians -14; fail_quest"
+
+    trigger told
+        effect = "add_standing cyberfall:praetorians 12; add_liking giver 5; complete report; succeed"
+
+    topic offer
+        role      = giver
+        text      = "[You wanted to see me? | Something from Mirador? | You have shut the door.]"
+        condition = "quest cyberfall:praetorian_rent is unstarted"
+        line "Mirador lets us have this floor, and now and then Mirador asks for something. [tenant] pays the rent of ten years ago and will not sign the new one. They would like a signature. I would like not to hear how."
+            choice "I will get the signature."
+                trigger = accepted
+                line "[pay]. And if it gets loud, you were visiting a friend."
+            choice "That is not guarding anybody."
+                trigger = refused
+                line "It is guarding this floor. But all right. I will ask somebody who sleeps better."
+
+    topic visit
+        role       = tenant
+        text       = "It is about your rent."
+        importance = 10
+        condition  = "objective sign is open"
+        line "[So they send people now. | I pay every month. I have never been late. | You are not from the post.]"
+            choice "[Streetwise 45] Sign, and I see that they leave the next raise alone."
+                check   = "skill cyberfall:streetwise >= 45"
+                trigger = talked_round
+                line "You will not. But you said it nicely. Give me the pen."
+                fail line "They said that last time, too."
+            choice "You know what happens to people who do not sign."
+                trigger = scared
+                line "Do not come any nearer. I will sign. There. Now go."
+            choice "Here are the first months. Sign, and keep your home."
+                condition = "money >= 120"
+                trigger   = paid_for
+                line "Out of your own pocket? Do they know that you do this? Give me the pen before I start to cry."
+            choice "Do not sign. They have nothing on you."
+                trigger = sided
+                line "Then why did they send you? Never mind. Thank you. I will tell the others in the house."
+            choice "I will come back."
+                line "Please do not."
+
+    topic done
+        role       = giver
+        text       = "[tenant] has signed."
+        importance = 10
+        condition  = "objective report is open"
+        trigger    = told
+        line "Good. Mirador will be pleased, and I will not ask. You will find that this floor remembers it."

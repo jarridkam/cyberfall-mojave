@@ -1,0 +1,119 @@
+quest cyberfall:praetorian_background "Is [applicant] Clean?"
+    job             = true
+    copies          = 1
+    faction         = cyberfall:praetorians
+    pay             = 50
+    pay_most        = 80
+    again           = 18
+    stays           = 36
+    hours           = 48
+    late            = "add_standing cyberfall:praetorians -5; fail_quest"
+    journal_start   = "[applicant] has asked Praetorian West for work. They want to know whether [applicant] is honest before they answer."
+    journal_success = "Praetorian West has its answer about [applicant]."
+    journal_failure = "Nobody told Praetorian West about [applicant]."
+
+    role giver
+        among = "cyberfall:new_town/praetorian_desk cyberfall:new_town/praetorian_chief"
+
+    role applicant
+        faction  = cyberfall:residents
+        nearest  = 10
+        likelier = "crooked 0.6; debt 0.4; money -0.3"
+
+    role witness
+        faction  = cyberfall:residents
+        from     = "applicant"
+        nearest  = 3
+        likelier = "watchful 0.6; overhears 0.6"
+
+    objective ask "Ask [witness] ([witness.work]) about [applicant]"
+        target = "witness"
+        done   = "open answer"
+
+    objective answer "Tell [giver] whether [applicant] is clean"
+        waits  = true
+        target = "giver"
+
+    trigger accepted
+        effect = "start"
+
+    trigger refused
+        effect = "withdraw"
+
+    trigger heard
+        effect = "complete ask"
+
+    trigger bribed
+        effect = "give base:coin 60; mark applicant paid_player; add_liking applicant 5"
+
+    trigger clean_right
+        condition = "not trait cyberfall:crooked of applicant >= 0.4"
+        effect    = "add_liking applicant 15; add_standing cyberfall:praetorians 7; complete answer; succeed"
+
+    trigger clean_wrong
+        condition = "trait cyberfall:crooked of applicant >= 0.4"
+        effect    = "add_liking applicant 15; add_standing cyberfall:praetorians -7; complete answer; fail_quest"
+
+    trigger dirty_right
+        condition = "trait cyberfall:crooked of applicant >= 0.4"
+        effect    = "add_liking applicant -25; add_standing cyberfall:praetorians 7; complete answer; succeed"
+
+    trigger dirty_wrong
+        condition = "not trait cyberfall:crooked of applicant >= 0.4"
+        effect    = "add_liking applicant -35; add_drive irritation 0.5 to applicant; add_standing cyberfall:praetorians -4; complete answer; fail_quest"
+
+    topic offer
+        role      = giver
+        text      = "[Are you hiring? | Whose papers are those? | Somebody new?]"
+        condition = "quest cyberfall:praetorian_background is unstarted"
+        line "[applicant] wants to work for us. [Nice letter. They are all nice letters. | Says there was never any trouble. Everybody says that.] Ask somebody who knows, and tell me the truth. Not what you like, and not what [applicant] likes."
+            choice "I will ask around."
+                trigger = accepted
+                line "Start with [witness], [witness.work]. [pay] for the truth, nothing for a guess that turns out wrong."
+            choice "I do not spy on people."
+                trigger = refused
+                line "Then we will flip a coin."
+
+    topic ask_about
+        role       = witness
+        text       = "What do you think of [applicant]?"
+        importance = 10
+        condition  = "objective ask is open"
+        trigger    = heard
+        line "[trait cyberfall:crooked of applicant >= 0.4 ? [Pleasant. Count your change, though. | I lent [applicant] a drill. I have seen it since, in the pawnbroker's window. | There is always a friend who has a friend. You understand.] : [Never owed me a thing. | Once came back across town with ten credits I had dropped. | Boring, if you ask me. In a good way.]]"
+
+    topic confront
+        role       = applicant
+        text       = "Praetorian West asked me about you."
+        importance = 9
+        condition  = "quest cyberfall:praetorian_background is active and not marked applicant paid_player"
+        line "[trait cyberfall:crooked of applicant >= 0.4 ? And what will you tell them? I have sixty credits here that think well of me. : Then tell them what you see. I have nothing to hide.]"
+            choice "Sixty is a good opinion."
+                condition = "trait cyberfall:crooked of applicant >= 0.4"
+                trigger   = bribed
+                line "I knew that you were a judge of character."
+            choice "I will tell them the truth."
+                line "[trait cyberfall:crooked of applicant >= 0.4 ? The truth. Well. Which one? : That is all I ask.]"
+
+    topic verdict
+        role       = giver
+        text       = "About [applicant]."
+        importance = 10
+        condition  = "objective answer is open"
+        line "Can we give [applicant] a key?"
+            choice "Yes. [applicant] is clean."
+                condition = "trait cyberfall:crooked of applicant < 0.4"
+                trigger   = clean_right
+                line "That is what we heard as well. Good. You ask the right people."
+            choice "Yes. [applicant] is clean."
+                condition = "trait cyberfall:crooked of applicant >= 0.4"
+                trigger   = clean_wrong
+                line "Odd. The pawnbroker tells it differently. Either you were careless or you were paid."
+            choice "No. I would not."
+                condition = "trait cyberfall:crooked of applicant >= 0.4"
+                trigger   = dirty_right
+                line "I had a feeling. Thank you."
+            choice "No. I would not."
+                condition = "trait cyberfall:crooked of applicant < 0.4"
+                trigger   = dirty_wrong
+                line "We asked two others, and both would trust [applicant] with their children. What have you got against them?"

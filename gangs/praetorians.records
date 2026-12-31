@@ -1,0 +1,428 @@
+faction cyberfall:praetorians "Praetorian West"
+    about      = "They guard whoever can pay for it, from an office above Mirador. They pay a wage, and they want people the police have no quarrel with."
+    law        = cyberfall:police
+    skills     = "cyberfall:guns cyberfall:security cyberfall:streetwise"
+    rank_hours = 48
+    backs_from = 2
+    work       = 2
+    work_hours = 3
+    attack     = 20
+    killing    = 60
+    theft      = 0.4
+
+    relation comets
+        toward  = cyberfall:comets
+        feeling = -60
+
+    relation police
+        toward  = cyberfall:police
+        feeling = 30
+
+    rank contractor "Contractor"
+        about  = "Paid by the day. The armorer deals with a Contractor."
+        best   = 25
+        second = 15
+
+    rank guard "Guard"
+        about    = "Has the ready room, with a bunk, and the others at their side in a fight."
+        standing = 12
+        best     = 30
+        second   = 20
+
+    rank lead "Detail Lead"
+        about    = "May take the company saloon."
+        standing = 30
+        best     = 45
+        second   = 30
+
+    rank partner "Partner"
+        about    = "Has the armory."
+        standing = 55
+        best     = 60
+        second   = 45
+
+event cyberfall:pay_day
+    about = "Praetorian West pays its people."
+
+tick cyberfall:praetorian_wage
+    event    = cyberfall:pay_day
+    every    = 24
+    start    = 9
+    together = true
+    most     = 7
+
+routine cyberfall:praetorian_office
+    name    = "Praetorian Office"
+    minutes = 10
+
+    task shift
+        hour  = 8
+        place = "work"
+
+    task evening
+        hour      = 21
+        place     = "leisure"
+        animation = "chat"
+
+    task sleep
+        hour  = 0
+        place = "home"
+
+routine cyberfall:praetorian_guard
+    name    = "Praetorian Guard"
+    minutes = 20
+
+    task desk
+        hour  = 9
+        place = "work"
+
+    task door
+        hour  = 13
+        place = "stroll"
+
+    task late
+        hour  = 18
+        place = "work"
+
+    task sleep
+        hour  = 1
+        place = "home"
+
+character cyberfall:praetorian_chief
+    name       = "Praetorian Director"
+    look       = human_looks:collector
+    animations = human_sets:man
+
+    day
+
+    talk
+        job   = "director at Praetorian West"
+        names = cyberfall:men
+
+    health
+        most   = 110
+        armour = 4
+
+    hands
+        bare = base:fists
+
+    temper
+        nerve   = 0.1
+        faction = cyberfall:praetorians
+
+    container
+        contents = cyberfall:pocket_money
+
+character cyberfall:praetorian_desk
+    name       = "Praetorian Front Desk"
+    look       = human_looks:netrunner
+    animations = human_sets:woman
+
+    day
+
+    talk
+        job      = "front desk at Praetorian West"
+        names    = cyberfall:women
+        recruits = true
+
+    health
+        most = 80
+
+    hands
+        bare = base:fists
+
+    temper
+        nerve   = 0.3
+        faction = cyberfall:praetorians
+
+    container
+        contents = cyberfall:pocket_money
+
+    topic join "I want to work for Praetorian West."
+        subject    = "joining"
+        importance = 95
+        condition  = "rank speaker == 0"
+        line "[due speaker ? We could put you down as [next_rank]. Paid every morning at nine, as long as the police want nothing from you. : We are looking for [lacking]. Come back when that is you.]"
+            choice "Put me down."
+                condition = "due speaker"
+                trigger   = base:recruiters/take_in
+                line "Welcome to Praetorian West. Ask me for work, and stay away from the Static Cactus."
+            choice "I will think about it."
+                then = topics
+
+character cyberfall:praetorian_armorer
+    name       = "Praetorian Armorer"
+    look       = human_looks:town_engineer
+    animations = human_sets:man
+
+    day
+
+    talk
+        job   = "armorer"
+        names = cyberfall:men
+
+    health
+        most   = 90
+        armour = 4
+
+    hands
+        bare = base:fists
+
+    temper
+        nerve   = 0.1
+        faction = cyberfall:praetorians
+
+    container
+        contents = cyberfall:pocket_money
+
+    trade
+        mends     = true
+        buys      = "weapon"
+        from_rank = 1
+
+    topic not_you "Do you sell guns?"
+        importance = 20
+        condition  = "rank cyberfall:praetorians == 0"
+        line "To people on the payroll. Ask at the front desk how one gets on it."
+
+character cyberfall:praetorian_guard_person
+    name       = "Praetorian Guard"
+    look       = human_looks:guard
+    animations = human_sets:man
+
+    day
+
+    talk
+        job   = "guard"
+        names = cyberfall:men
+
+    health
+        most   = 100
+        armour = 6
+
+    hands
+        bare = base:fists
+
+    temper
+        nerve   = 0
+        faction = cyberfall:praetorians
+
+    container
+        contents = cyberfall:pocket_money
+
+location cyberfall:praetorian_rooms "Praetorian West"
+    kind    = cyberfall:offices
+    within  = cyberfall:new_mirador
+    faction = cyberfall:praetorians
+
+location cyberfall:praetorian_ready_room "Ready Room"
+    kind      = cyberfall:offices
+    within    = cyberfall:new_mirador
+    faction   = cyberfall:praetorians
+    from_rank = 2
+    hidden    = true
+
+location cyberfall:praetorian_armory "Armory"
+    kind      = cyberfall:offices
+    within    = cyberfall:new_mirador
+    faction   = cyberfall:praetorians
+    from_rank = 4
+    hidden    = true
+
+loot_list cyberfall:praetorian_goods
+    name = "Company Stock"
+
+    loot rounds
+        item       = cyberfall:pistol_ammo
+        count      = 40
+        count_most = 90
+
+    loot rifle_rounds
+        item       = cyberfall:rifle_ammo
+        count      = 20
+        count_most = 60
+
+    loot pistol
+        item = cyberfall:quiet_nine
+
+    loot carbine
+        item   = cyberfall:border_carbine
+        chance = 0.7
+
+    loot bandage
+        item       = base:bandage
+        count      = 3
+        count_most = 8
+
+    loot lockpick
+        item       = base:lockpick
+        count      = 3
+        count_most = 8
+
+    loot parts
+        item       = base:spare_parts
+        count      = 2
+        count_most = 5
+
+loot_list cyberfall:praetorian_shelf
+    name = "For the Shift"
+
+    loot bandage
+        item  = base:bandage
+        count = 6
+
+    loot rounds
+        item  = cyberfall:pistol_ammo
+        count = 24
+
+    loot coffee
+        item  = cyberfall:coffee_cup
+        count = 2
+
+    loot pills
+        item  = cyberfall:pills
+        count = 2
+
+loot_list cyberfall:praetorian_guns
+    name = "Armory"
+
+    loot carbine
+        item = cyberfall:border_carbine
+
+    loot rifle
+        item = cyberfall:static_rifle
+
+    loot smg
+        item = cyberfall:coral_smg
+
+    loot rounds
+        item  = cyberfall:pistol_ammo
+        count = 60
+
+    loot rifle_rounds
+        item  = cyberfall:rifle_ammo
+        count = 90
+
+    loot cells
+        item  = cyberfall:cell_ammo
+        count = 40
+
+loot_list cyberfall:cabinet_papers
+    name = "Records Cabinet"
+
+    loot papers
+        item  = cyberfall:old_letters
+        count = 3
+
+record cyberfall:praetorian_bunk prototype
+    copy_of = cyberfall:motel_bed
+    name    = "Bunk"
+
+    bunk
+        faction   = cyberfall:praetorians
+        from_rank = 2
+
+record cyberfall:praetorian_plaque prototype
+    name      = "Praetorian West Emblem"
+    mesh      = "praetorian_plaque"
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+    mount     = "wall"
+
+prototype cyberfall:key_praetorians
+    copy_of = base:strongbox_key
+    name    = "Company Saloon Key"
+
+file_list cyberfall:praetorian_files
+    name = "Praetorian West"
+
+    file contract
+        title = "Mirador, Terms"
+        from  = "Director"
+        text  = "They give us the floor for nothing. We give them two people at any hour and no bill for small things. Nobody has written down what a small thing is."
+
+    file comets
+        title = "Halley's Comets"
+        from  = "Front desk"
+        text  = "Back room of the Static Cactus. Half of what our clients lose turns up there. We do not hire anybody who drinks at that table."
+
+    file wages
+        title = "Wages"
+        from  = "Front desk"
+        text  = "Paid every morning at nine. Not paid to anybody the police want money from. That is the whole rule."
+
+people cyberfall:praetorian_people "Praetorian West"
+    faction = cyberfall:praetorians
+    within  = cyberfall:townsfolk
+    polite  = 1
+    blunt   = -1
+
+    topic hello
+        kind = greeting
+        line "[rank speaker >= 3 ? Everything quiet out there? : [rank speaker >= 1 ? Good to see you on time. : Praetorian West. Do you have an appointment?]]"
+
+    topic hello_wanted
+        kind       = greeting
+        importance = 2
+        condition  = "rank speaker >= 1 and bounty cyberfall:police > 0"
+        line "The police want money from you. Pay it. Clients read that kind of thing."
+
+    topic hello_comet
+        kind       = greeting
+        importance = 3
+        condition  = "rank cyberfall:comets >= 1"
+        line "You sit with the Comets. We know who you are. Look round if you like, and then leave."
+
+    topic hello_angry
+        kind       = greeting
+        importance = 4
+        condition  = liking <= -20
+        line "This is a private office. The stairs are behind you."
+
+    topic work "What do you do here?"
+        importance = 6
+        subject    = "work"
+        line "[We stand next to people so that nobody else does. | Doors, cars, and the walk between them. | People pay us so that nothing happens. When nothing happens they ask what they pay for.]"
+
+    topic police "Do you work with the police?"
+        importance = 5
+        subject    = "police"
+        line "We say good morning. They look after the street, we look after whoever pays. [rank speaker >= 1 ? Stay out of their books. A fine costs you your wage, and it costs you with us. : They like us better than they like the Comets.]"
+
+    topic share "What do I get out of it?"
+        importance = 4
+        subject    = "share"
+        condition  = rank speaker >= 1
+        line "[rank speaker == 1 ? Ten credits every morning, and the armorer sells to you. A Guard gets twenty-five, the ready room, and all of us when somebody goes for you. : [rank speaker == 2 ? Twenty-five every morning and the ready room. A Detail Lead gets forty and the saloon. : [rank speaker == 3 ? Forty every morning, and the saloon downstairs. The armory is for partners. : Sixty every morning, and every door on this floor.]]]"
+
+    topic warn "Who should I stay away from?"
+        importance = 3
+        subject    = "warning"
+        condition  = rank speaker >= 1
+        line "[The Comets. Not because they are dangerous. Because they are seen. | Clients who say that it is nothing. | Anybody who wants to pay you twice.]"
+
+record cyberfall:stair_rail_long prototype
+    name      = "Stair Railing"
+    mesh      = "stair_rail_long"
+    surface   = base:metal
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "box"
+
+record cyberfall:stair_rail_short prototype
+    name      = "Stair Railing"
+    mesh      = "stair_rail_short"
+    surface   = base:metal
+    layer     = 1
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "box"

@@ -1,0 +1,94 @@
+quest cyberfall:praetorian_letters "Letters to [client]"
+    job             = true
+    copies          = 1
+    faction         = cyberfall:praetorians
+    pay             = 60
+    pay_most        = 95
+    again           = 20
+    stays           = 36
+    hours           = 60
+    late            = "add_standing cyberfall:praetorians -6; fail_quest"
+    journal_start   = "Somebody pushes letters under the door of [client]. No name on them. The paper comes from [sender.work]."
+    journal_success = "[client] gets no more letters."
+    journal_failure = "[client] still gets letters."
+
+    role giver
+        among = "cyberfall:new_town/praetorian_desk cyberfall:new_town/praetorian_guard"
+
+    role client
+        among = "cyberfall:new_town/mirador_clerk cyberfall:new_town/titan_clerk cyberfall:new_town/mimir_clerk cyberfall:new_town/gun_seller cyberfall:new_town/tailor_man"
+
+    role sender
+        faction  = cyberfall:residents
+        nearest  = 10
+        likelier = "bitter 0.7; hotheaded 0.5; grudge 0.6; honest -0.3"
+        dies     = "add_standing cyberfall:praetorians -12; fail_quest"
+
+    objective find "Find out who writes to [client]. The paper comes from [sender.work]"
+        target = "none"
+        done   = "open answer"
+
+    objective answer "Tell [giver] what you found"
+        waits  = true
+        target = "giver"
+
+    trigger accepted
+        effect = "start"
+
+    trigger refused
+        effect = "withdraw"
+
+    trigger scared
+        effect = "mark sender threatened; add_drive fear 0.6 to sender; add_liking sender -25; complete find"
+
+    trigger listened
+        effect = "add_liking sender 15; add_liking client -3; complete find"
+
+    trigger named
+        effect = "mark sender exposed; add_drive fear 0.4 to sender; add_liking sender -30; add_liking client 15; add_standing cyberfall:praetorians 8; complete answer; succeed"
+
+    trigger covered
+        effect = "add_liking sender 10; add_standing cyberfall:praetorians 4; complete answer; succeed"
+
+    topic offer
+        role      = giver
+        text      = "[Has somebody been threatened? | Who needs guarding? | You are reading somebody's mail.]"
+        condition = "quest cyberfall:praetorian_letters is unstarted"
+        line "[client] gets letters. [\"I know when you go home.\" That sort of thing. | Not a word misspelled, which is what worries me. | Three this week.] No name, but the paper is the kind they use at [sender.work]. Find out who it is, and make it stop."
+            choice "I will find them."
+                trigger = accepted
+                line "Ask, do not hit. We are not the Comets. [pay] when it is over."
+            choice "Letters never hurt anybody."
+                trigger = refused
+                line "The people who write them do."
+
+    topic face
+        role       = sender
+        text       = "Do you write letters to [client]?"
+        importance = 10
+        condition  = "objective find is open"
+        line "[What letters? | Everybody writes letters. | Who says that?]"
+            choice "[Streetwise 30] The paper is from here. So is the ink on your hand."
+                check   = "skill cyberfall:streetwise >= 30"
+                trigger = scared
+                line "It was only words. I will stop. Do not tell anybody where I live."
+                fail line "Ink. I work here. Go and look at other hands."
+            choice "What did [client] do to you?"
+                condition = "tone is polite or liking >= 10"
+                trigger   = listened
+                line "Laughed. In front of everybody, and I could not say a word. So I wrote it down. All right. You asked, and nobody else did. No more letters."
+            choice "Never mind."
+                line "I do not mind anything."
+
+    topic report_it
+        role       = giver
+        text       = "I know who writes to [client]."
+        importance = 10
+        condition  = "objective answer is open"
+        line "Who?"
+            choice "[sender]."
+                trigger = named
+                line "[sender]. Thank you. [client] will want to know who to cross the street for."
+            choice "It is over. I would rather not say who."
+                trigger = covered
+                line "The client pays for quiet, not for a name. But next time I would like the name."

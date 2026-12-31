@@ -1,0 +1,101 @@
+# Made by the workbench from rusty_hatchback. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:rusty_hatchback prototype
+    name      = "Rusty Hatchback"
+    mesh      = "rusty_hatchback"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "box"
+
+    container
+
+    vehicle
+        handling       = base:saloon
+        body           = cyberfall:rusty_hatchback_body
+        steering_wheel = cyberfall:rusty_hatchback_steering
+        eye_x          = 0.3533
+        eye_y          = 1.1900
+        eye_z          = -0.3723
+        steering_x     = 0.3533
+        steering_y     = 0.9530
+        steering_z     = 0.1164
+        steering_tilt  = 28.000
+        # front lamp at 0.481 0.647 2.066
+        # front lamp at -0.481 0.647 2.066
+        # back lamp at 0.488 0.729 -2.024
+        # back lamp at -0.488 0.729 -2.024
+        vehicle_wheel
+            wheel  = cyberfall:rusty_hatchback_wheel
+            x      = 0.7185
+            y      = 0.3100
+            z      = 1.2077
+            radius = 0.3100
+            width  = 0.1900
+            steers = true
+            driven = false
+            left   = true
+        vehicle_wheel
+            wheel  = cyberfall:rusty_hatchback_wheel
+            x      = -0.7185
+            y      = 0.3100
+            z      = 1.2077
+            radius = 0.3100
+            width  = 0.1900
+            steers = true
+            driven = false
+            left   = false
+        vehicle_wheel
+            wheel  = cyberfall:rusty_hatchback_wheel
+            x      = 0.7227
+            y      = 0.3100
+            z      = -1.3522
+            radius = 0.3100
+            width  = 0.1900
+            steers = false
+            driven = true
+            left   = true
+        vehicle_wheel
+            wheel  = cyberfall:rusty_hatchback_wheel
+            x      = -0.7227
+            y      = 0.3100
+            z      = -1.3522
+            radius = 0.3100
+            width  = 0.1900
+            steers = false
+            driven = true
+            left   = false
+
+record cyberfall:rusty_hatchback_body prototype
+    name      = "Rusty Hatchback Body"
+    mesh      = "rusty_hatchback_body"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+record cyberfall:rusty_hatchback_wheel prototype
+    name      = "Rusty Hatchback Wheel"
+    mesh      = "rusty_hatchback_wheel"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+record cyberfall:rusty_hatchback_steering prototype
+    name      = "Rusty Hatchback Steering Wheel"
+    mesh      = "rusty_hatchback_steering"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+        # gauge route most 0 shown route on body ink 0.170 1.000 0.400 at 0.000 0.668 0.366 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.232 0.120

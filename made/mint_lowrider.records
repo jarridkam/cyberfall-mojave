@@ -19,20 +19,20 @@ record cyberfall:mint_lowrider prototype
         steering_wheel = cyberfall:mint_lowrider_steering
         eye_x          = 0.4450
         eye_y          = 1.1300
-        eye_z          = -0.0775
+        eye_z          = -0.0723
         steering_x     = 0.4450
         steering_y     = 0.9108
-        steering_z     = 0.4110
+        steering_z     = 0.4163
         steering_tilt  = 28.000
-        # front lamp at 0.599 0.555 2.708
-        # front lamp at -0.599 0.555 2.708
-        # back lamp at 0.614 0.637 -2.718
-        # back lamp at -0.614 0.637 -2.718
+        # front lamp at 0.599 0.551 2.695
+        # front lamp at -0.599 0.551 2.695
+        # back lamp at 0.621 0.633 -2.682
+        # back lamp at -0.621 0.633 -2.682
         vehicle_wheel
             wheel  = cyberfall:mint_lowrider_wheel
-            x      = 0.9310
+            x      = 0.8943
             y      = 0.3050
-            z      = 1.7125
+            z      = 1.7177
             radius = 0.3050
             width  = 0.1500
             steers = true
@@ -40,9 +40,9 @@ record cyberfall:mint_lowrider prototype
             left   = true
         vehicle_wheel
             wheel  = cyberfall:mint_lowrider_wheel
-            x      = -0.9310
+            x      = -0.8943
             y      = 0.3050
-            z      = 1.7125
+            z      = 1.7177
             radius = 0.3050
             width  = 0.1500
             steers = true
@@ -50,9 +50,9 @@ record cyberfall:mint_lowrider prototype
             left   = false
         vehicle_wheel
             wheel  = cyberfall:mint_lowrider_wheel_2
-            x      = 0.9269
+            x      = 0.9154
             y      = 0.3050
-            z      = -1.2775
+            z      = -1.2723
             radius = 0.3050
             width  = 0.1500
             steers = false
@@ -60,9 +60,9 @@ record cyberfall:mint_lowrider prototype
             left   = true
         vehicle_wheel
             wheel  = cyberfall:mint_lowrider_wheel_2
-            x      = -0.9269
+            x      = -0.9154
             y      = 0.3050
-            z      = -1.2775
+            z      = -1.2723
             radius = 0.3050
             width  = 0.1500
             steers = false
@@ -108,3 +108,4 @@ record cyberfall:mint_lowrider_steering prototype
     green     = 1
     blue      = 1
     collision = "none"
+        # gauge route most 0 shown route on body ink 0.170 1.000 0.400 at 0.000 0.638 0.666 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.232 0.120

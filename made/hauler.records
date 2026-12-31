@@ -13,8 +13,8 @@ record cyberfall:hauler prototype
 
     lamp light
         offset_x      = 0
-        offset_y      = 2.3077
-        offset_z      = 2.2021
+        offset_y      = 2.3177
+        offset_z      = 2.2038
         red           = 1
         green         = 0.747
         blue          = 0.438
@@ -29,21 +29,21 @@ record cyberfall:hauler prototype
         body           = cyberfall:hauler_body
         steering_wheel = cyberfall:hauler_steering
         eye_x          = 0.4800
-        eye_y          = 1.6766
-        eye_z          = 1.7721
+        eye_y          = 1.6687
+        eye_z          = 1.7773
         steering_x     = 0.4800
-        steering_y     = 1.4569
-        steering_z     = 2.2061
+        steering_y     = 1.4490
+        steering_z     = 2.2113
         steering_tilt  = 23.000
-        # front lamp at 0.667 1.170 3.911
-        # front lamp at -0.667 1.170 3.911
-        # back lamp at 0.683 1.228 -3.921
-        # back lamp at -0.683 1.228 -3.921
+        # front lamp at 0.672 1.167 3.880
+        # front lamp at -0.672 1.167 3.880
+        # back lamp at 0.689 1.225 -3.867
+        # back lamp at -0.689 1.225 -3.867
         vehicle_wheel
             wheel  = cyberfall:hauler_wheel
-            x      = 0.9360
+            x      = 0.9020
             y      = 0.5004
-            z      = 2.9975
+            z      = 3.0027
             radius = 0.5004
             width  = 0.3000
             steers = true
@@ -51,9 +51,9 @@ record cyberfall:hauler prototype
             left   = true
         vehicle_wheel
             wheel  = cyberfall:hauler_wheel
-            x      = -0.9360
+            x      = -0.9020
             y      = 0.5004
-            z      = 2.9975
+            z      = 3.0027
             radius = 0.5004
             width  = 0.3000
             steers = true
@@ -61,9 +61,9 @@ record cyberfall:hauler prototype
             left   = false
         vehicle_wheel
             wheel  = cyberfall:hauler_wheel
-            x      = 0.9360
+            x      = 0.9084
             y      = 0.5004
-            z      = -1.0725
+            z      = -1.0673
             radius = 0.5004
             width  = 0.3000
             steers = false
@@ -71,9 +71,9 @@ record cyberfall:hauler prototype
             left   = true
         vehicle_wheel
             wheel  = cyberfall:hauler_wheel
-            x      = -0.9360
+            x      = -0.9084
             y      = 0.5004
-            z      = -1.0725
+            z      = -1.0673
             radius = 0.5004
             width  = 0.3000
             steers = false
@@ -81,9 +81,9 @@ record cyberfall:hauler prototype
             left   = false
         vehicle_wheel
             wheel  = cyberfall:hauler_wheel
-            x      = 0.9324
+            x      = 0.8949
             y      = 0.5004
-            z      = -2.2725
+            z      = -2.2673
             radius = 0.5004
             width  = 0.3000
             steers = false
@@ -91,9 +91,9 @@ record cyberfall:hauler prototype
             left   = true
         vehicle_wheel
             wheel  = cyberfall:hauler_wheel
-            x      = -0.9324
+            x      = -0.8949
             y      = 0.5004
-            z      = -2.2725
+            z      = -2.2673
             radius = 0.5004
             width  = 0.3000
             steers = false

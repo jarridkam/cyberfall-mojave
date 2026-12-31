@@ -1,0 +1,101 @@
+# Made by the workbench from green_racer. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:green_racer prototype
+    name      = "Green Racer"
+    mesh      = "green_racer"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "box"
+
+    container
+
+    vehicle
+        handling       = base:saloon
+        body           = cyberfall:green_racer_body
+        steering_wheel = cyberfall:green_racer_steering
+        eye_x          = 0.3510
+        eye_y          = 1.0751
+        eye_z          = -0.1275
+        steering_x     = 0.3510
+        steering_y     = 0.8430
+        steering_z     = 0.3612
+        steering_tilt  = 28.000
+        # front lamp at 0.604 0.578 2.429
+        # front lamp at -0.604 0.578 2.429
+        # back lamp at 0.557 0.676 -2.548
+        # back lamp at -0.557 0.676 -2.548
+        vehicle_wheel
+            wheel  = cyberfall:green_racer_wheel
+            x      = 0.8258
+            y      = 0.3300
+            z      = 1.6325
+            radius = 0.3300
+            width  = 0.2300
+            steers = true
+            driven = false
+            left   = true
+        vehicle_wheel
+            wheel  = cyberfall:green_racer_wheel
+            x      = -0.8258
+            y      = 0.3300
+            z      = 1.6325
+            radius = 0.3300
+            width  = 0.2300
+            steers = true
+            driven = false
+            left   = false
+        vehicle_wheel
+            wheel  = cyberfall:green_racer_wheel
+            x      = 0.8448
+            y      = 0.3300
+            z      = -1.3675
+            radius = 0.3300
+            width  = 0.2300
+            steers = false
+            driven = true
+            left   = true
+        vehicle_wheel
+            wheel  = cyberfall:green_racer_wheel
+            x      = -0.8448
+            y      = 0.3300
+            z      = -1.3675
+            radius = 0.3300
+            width  = 0.2300
+            steers = false
+            driven = true
+            left   = false
+
+record cyberfall:green_racer_body prototype
+    name      = "Green Racer Body"
+    mesh      = "green_racer_body"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+record cyberfall:green_racer_wheel prototype
+    name      = "Green Racer Wheel"
+    mesh      = "green_racer_wheel"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+record cyberfall:green_racer_steering prototype
+    name      = "Green Racer Steering Wheel"
+    mesh      = "green_racer_steering"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+        # gauge route most 0 shown route on body ink 0.170 1.000 0.400 at 0.000 0.558 0.611 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.232 0.120

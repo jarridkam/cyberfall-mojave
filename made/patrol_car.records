@@ -19,20 +19,22 @@ record cyberfall:patrol_car prototype
         steering_wheel = cyberfall:patrol_car_steering
         eye_x          = 0.3687
         eye_y          = 1.1900
-        eye_z          = -0.0475
+        eye_z          = -0.0423
         steering_x     = 0.3687
-        steering_y     = 0.9708
-        steering_z     = 0.4410
+        steering_y     = 0.9094
+        steering_z     = 0.4676
         steering_tilt  = 28.000
-        # front lamp at 0.481 0.585 2.478
-        # front lamp at -0.481 0.585 2.478
-        # back lamp at 0.498 0.697 -2.488
-        # back lamp at -0.498 0.697 -2.488
+        # front lamp at 0.537 0.706 2.490
+        # front lamp at -0.537 0.706 2.490
+        # back lamp at 0.504 0.693 -2.452
+        # back lamp at -0.504 0.693 -2.452
+        # siren at 0.414 1.534 -0.126
+        # siren at -0.414 1.534 -0.126
         vehicle_wheel
             wheel  = cyberfall:patrol_car_wheel
-            x      = 0.7660
+            x      = 0.7575
             y      = 0.3150
-            z      = 1.5725
+            z      = 1.5777
             radius = 0.3150
             width  = 0.2000
             steers = true
@@ -40,9 +42,9 @@ record cyberfall:patrol_car prototype
             left   = true
         vehicle_wheel
             wheel  = cyberfall:patrol_car_wheel
-            x      = -0.7660
+            x      = -0.7575
             y      = 0.3150
-            z      = 1.5725
+            z      = 1.5777
             radius = 0.3150
             width  = 0.2000
             steers = true
@@ -50,9 +52,9 @@ record cyberfall:patrol_car prototype
             left   = false
         vehicle_wheel
             wheel  = cyberfall:patrol_car_wheel
-            x      = 0.7610
+            x      = 0.7456
             y      = 0.3150
-            z      = -1.2975
+            z      = -1.2923
             radius = 0.3150
             width  = 0.2000
             steers = false
@@ -60,9 +62,9 @@ record cyberfall:patrol_car prototype
             left   = true
         vehicle_wheel
             wheel  = cyberfall:patrol_car_wheel
-            x      = -0.7610
+            x      = -0.7456
             y      = 0.3150
-            z      = -1.2975
+            z      = -1.2923
             radius = 0.3150
             width  = 0.2000
             steers = false
@@ -98,3 +100,7 @@ record cyberfall:patrol_car_steering prototype
     green     = 1
     blue      = 1
     collision = "none"
+        # gauge speed most 160 shown road on body ink 0.170 1.000 0.400 at 0.375 0.877 0.569 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.345 0.132
+        # gauge route most 0 shown route on body ink 0.170 1.000 0.400 at 0.082 0.877 0.588 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.187 0.124
+        # gauge clock most 24 shown digits on body ink 0.170 1.000 0.400 at -0.614 0.915 0.597 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.129 0.045
+        # gauge clock most 24 shown digits on steering_wheel ink 0.170 1.000 0.400 at 0.000 -0.023 -0.027 across -1.000 0.000 0.000 up 0.000 1.000 -0.000 size 0.114 0.034

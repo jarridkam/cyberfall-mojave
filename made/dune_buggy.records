@@ -19,20 +19,20 @@ record cyberfall:dune_buggy prototype
         steering_wheel = cyberfall:dune_buggy_steering
         eye_x          = 0.3436
         eye_y          = 1.3304
-        eye_z          = -0.1258
+        eye_z          = -0.1206
         steering_x     = 0.3436
         steering_y     = 1.0592
-        steering_z     = 0.2878
+        steering_z     = 0.2931
         steering_tilt  = 32.000
-        # front lamp at 0.460 0.759 1.817
-        # front lamp at -0.460 0.759 1.817
-        # back lamp at 0.470 0.798 -1.830
-        # back lamp at -0.470 0.798 -1.830
+        # front lamp at 0.458 0.810 1.800
+        # front lamp at -0.458 0.810 1.800
+        # back lamp at 0.474 0.808 -1.797
+        # back lamp at -0.474 0.808 -1.797
         vehicle_wheel
             wheel  = cyberfall:dune_buggy_wheel
-            x      = 0.8260
+            x      = 0.7851
             y      = 0.4354
-            z      = 1.2000
+            z      = 1.2052
             radius = 0.4354
             width  = 0.3000
             steers = true
@@ -40,9 +40,9 @@ record cyberfall:dune_buggy prototype
             left   = true
         vehicle_wheel
             wheel  = cyberfall:dune_buggy_wheel
-            x      = -0.8260
+            x      = -0.7851
             y      = 0.4354
-            z      = 1.2000
+            z      = 1.2052
             radius = 0.4354
             width  = 0.3000
             steers = true
@@ -50,9 +50,9 @@ record cyberfall:dune_buggy prototype
             left   = false
         vehicle_wheel
             wheel  = cyberfall:dune_buggy_wheel_2
-            x      = 0.8179
+            x      = 0.7958
             y      = 0.4504
-            z      = -1.1000
+            z      = -1.0948
             radius = 0.4504
             width  = 0.3000
             steers = false
@@ -60,9 +60,9 @@ record cyberfall:dune_buggy prototype
             left   = true
         vehicle_wheel
             wheel  = cyberfall:dune_buggy_wheel_2
-            x      = -0.8179
+            x      = -0.7958
             y      = 0.4504
-            z      = -1.1000
+            z      = -1.0948
             radius = 0.4504
             width  = 0.3000
             steers = false

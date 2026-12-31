@@ -10,57 +10,59 @@ record cyberfall:buggy prototype
     blue      = 1
     collision = "box"
 
+    container
+
     vehicle
         handling       = base:light_car
         body           = cyberfall:buggy_body
         steering_wheel = cyberfall:buggy_steering
         eye_x          = 0.3457
         eye_y          = 1.3904
-        eye_z          = -0.1749
+        eye_z          = -0.1697
         steering_x     = 0.3457
-        steering_y     = 1.1029
-        steering_z     = 0.2411
+        steering_y     = 1.0429
+        steering_z     = 0.2463
         steering_tilt  = 23.000
-        # front lamp at 0.490 0.753 1.776
-        # front lamp at -0.490 0.753 1.776
-        # back lamp at 0.491 0.845 -1.785
-        # back lamp at -0.491 0.845 -1.785
+        # front lamp at 0.485 0.795 1.763
+        # front lamp at -0.485 0.795 1.763
+        # back lamp at 0.493 0.842 -1.755
+        # back lamp at -0.493 0.842 -1.755
         vehicle_wheel
             wheel  = cyberfall:buggy_wheel
-            x      = 0.8060
+            x      = 0.7670
             y      = 0.4054
-            z      = 1.1725
-            radius = 0.4057
+            z      = 1.1777
+            radius = 0.4053
             width  = 0.2700
             steers = true
             driven = false
             left   = true
         vehicle_wheel
             wheel  = cyberfall:buggy_wheel
-            x      = -0.8060
+            x      = -0.7670
             y      = 0.4054
-            z      = 1.1725
-            radius = 0.4057
+            z      = 1.1777
+            radius = 0.4053
             width  = 0.2700
             steers = true
             driven = false
             left   = false
         vehicle_wheel
             wheel  = cyberfall:buggy_wheel_2
-            x      = 0.7979
+            x      = 0.7760
             y      = 0.4554
-            z      = -1.0875
-            radius = 0.4557
+            z      = -1.0822
+            radius = 0.4554
             width  = 0.2700
             steers = false
             driven = true
             left   = true
         vehicle_wheel
             wheel  = cyberfall:buggy_wheel_2
-            x      = -0.7979
+            x      = -0.7760
             y      = 0.4554
-            z      = -1.0875
-            radius = 0.4557
+            z      = -1.0822
+            radius = 0.4554
             width  = 0.2700
             steers = false
             driven = true

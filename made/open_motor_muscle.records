@@ -1,0 +1,111 @@
+# Made by the workbench from open_motor_muscle. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:open_motor_muscle prototype
+    name      = "Open Motor Muscle"
+    mesh      = "open_motor_muscle"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "box"
+
+    container
+
+    vehicle
+        handling       = base:saloon
+        body           = cyberfall:open_motor_muscle_body
+        steering_wheel = cyberfall:open_motor_muscle_steering
+        eye_x          = 0.3756
+        eye_y          = 1.0563
+        eye_z          = -0.2423
+        steering_x     = 0.3756
+        steering_y     = 0.8330
+        steering_z     = 0.2464
+        steering_tilt  = 28.000
+        # front lamp at 0.608 0.545 2.333
+        # front lamp at -0.608 0.545 2.333
+        # back lamp at 0.581 0.651 -2.369
+        # back lamp at -0.581 0.651 -2.369
+        vehicle_wheel
+            wheel  = cyberfall:open_motor_muscle_wheel
+            x      = 0.8219
+            y      = 0.3300
+            z      = 1.5177
+            radius = 0.3300
+            width  = 0.2500
+            steers = true
+            driven = false
+            left   = true
+        vehicle_wheel
+            wheel  = cyberfall:open_motor_muscle_wheel
+            x      = -0.8219
+            y      = 0.3300
+            z      = 1.5177
+            radius = 0.3300
+            width  = 0.2500
+            steers = true
+            driven = false
+            left   = false
+        vehicle_wheel
+            wheel  = cyberfall:open_motor_muscle_wheel_2
+            x      = 0.8387
+            y      = 0.3400
+            z      = -1.4423
+            radius = 0.3400
+            width  = 0.2500
+            steers = false
+            driven = true
+            left   = true
+        vehicle_wheel
+            wheel  = cyberfall:open_motor_muscle_wheel_2
+            x      = -0.8387
+            y      = 0.3400
+            z      = -1.4423
+            radius = 0.3400
+            width  = 0.2500
+            steers = false
+            driven = true
+            left   = false
+
+record cyberfall:open_motor_muscle_body prototype
+    name      = "Open Motor Muscle Body"
+    mesh      = "open_motor_muscle_body"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+record cyberfall:open_motor_muscle_wheel prototype
+    name      = "Open Motor Muscle Wheel"
+    mesh      = "open_motor_muscle_wheel"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+record cyberfall:open_motor_muscle_wheel_2 prototype
+    name      = "Open Motor Muscle Wheel 2"
+    mesh      = "open_motor_muscle_wheel_2"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+record cyberfall:open_motor_muscle_steering prototype
+    name      = "Open Motor Muscle Steering Wheel"
+    mesh      = "open_motor_muscle_steering"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+        # gauge route most 0 shown route on body ink 0.170 1.000 0.400 at 0.000 0.548 0.496 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.232 0.120

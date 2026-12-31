@@ -1,0 +1,101 @@
+# Made by the workbench from bubble_wedge. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:bubble_wedge prototype
+    name      = "Bubble Wedge"
+    mesh      = "bubble_wedge"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "box"
+
+    container
+
+    vehicle
+        handling       = base:small_car
+        body           = cyberfall:bubble_wedge_body
+        steering_wheel = cyberfall:bubble_wedge_steering
+        eye_x          = 0.3143
+        eye_y          = 1.2300
+        eye_z          = -0.4023
+        steering_x     = 0.3143
+        steering_y     = 0.9530
+        steering_z     = 0.0863
+        steering_tilt  = 28.000
+        # front lamp at 0.403 0.519 1.521
+        # front lamp at -0.403 0.519 1.521
+        # back lamp at 0.423 0.625 -1.481
+        # back lamp at -0.423 0.625 -1.481
+        vehicle_wheel
+            wheel  = cyberfall:bubble_wedge_wheel
+            x      = 0.6396
+            y      = 0.2600
+            z      = 1.0177
+            radius = 0.2600
+            width  = 0.1800
+            steers = true
+            driven = false
+            left   = true
+        vehicle_wheel
+            wheel  = cyberfall:bubble_wedge_wheel
+            x      = -0.6396
+            y      = 0.2600
+            z      = 1.0177
+            radius = 0.2600
+            width  = 0.1800
+            steers = true
+            driven = false
+            left   = false
+        vehicle_wheel
+            wheel  = cyberfall:bubble_wedge_wheel
+            x      = 0.6500
+            y      = 0.2600
+            z      = -1.0223
+            radius = 0.2600
+            width  = 0.1800
+            steers = false
+            driven = true
+            left   = true
+        vehicle_wheel
+            wheel  = cyberfall:bubble_wedge_wheel
+            x      = -0.6500
+            y      = 0.2600
+            z      = -1.0223
+            radius = 0.2600
+            width  = 0.1800
+            steers = false
+            driven = true
+            left   = false
+
+record cyberfall:bubble_wedge_body prototype
+    name      = "Bubble Wedge Body"
+    mesh      = "bubble_wedge_body"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+record cyberfall:bubble_wedge_wheel prototype
+    name      = "Bubble Wedge Wheel"
+    mesh      = "bubble_wedge_wheel"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+record cyberfall:bubble_wedge_steering prototype
+    name      = "Bubble Wedge Steering Wheel"
+    mesh      = "bubble_wedge_steering"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+        # gauge route most 0 shown route on body ink 0.170 1.000 0.400 at 0.000 0.437 0.336 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.232 0.120

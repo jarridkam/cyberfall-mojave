@@ -13,26 +13,39 @@ record cyberfall:city_car prototype
 
     container
 
+    lamp light
+        offset_x      = 0
+        offset_y      = 1.3326
+        offset_z      = -0.5725
+        red           = 1
+        green         = 0.747
+        blue          = 0.438
+        candela       = 2
+        source_radius = 0.004
+        flicker       = 0
+        casts         = true
+        flame         = false
+
     vehicle
         handling       = base:small_car
         body           = cyberfall:city_car_body
         steering_wheel = cyberfall:city_car_steering
         eye_x          = 0.2988
         eye_y          = 1.1500
-        eye_z          = -0.4925
+        eye_z          = -0.4872
         steering_x     = 0.2988
         steering_y     = 0.9185
-        steering_z     = 0.0047
+        steering_z     = 0.0100
         steering_tilt  = 23.000
-        # front lamp at 0.372 0.604 1.553
-        # front lamp at -0.372 0.604 1.553
-        # back lamp at 0.387 0.740 -1.561
-        # back lamp at -0.387 0.740 -1.561
+        # front lamp at 0.372 0.601 1.538
+        # front lamp at -0.372 0.601 1.538
+        # back lamp at 0.394 0.737 -1.521
+        # back lamp at -0.394 0.737 -1.521
         vehicle_wheel
             wheel  = cyberfall:city_car_wheel
-            x      = 0.6610
+            x      = 0.6236
             y      = 0.2800
-            z      = 0.9575
+            z      = 0.9628
             radius = 0.2800
             width  = 0.1700
             steers = true
@@ -40,9 +53,9 @@ record cyberfall:city_car prototype
             left   = true
         vehicle_wheel
             wheel  = cyberfall:city_car_wheel
-            x      = -0.6610
+            x      = -0.6236
             y      = 0.2800
-            z      = 0.9575
+            z      = 0.9628
             radius = 0.2800
             width  = 0.1700
             steers = true
@@ -50,9 +63,9 @@ record cyberfall:city_car prototype
             left   = false
         vehicle_wheel
             wheel  = cyberfall:city_car_wheel_2
-            x      = 0.6487
+            x      = 0.6273
             y      = 0.2600
-            z      = -1.0625
+            z      = -1.0572
             radius = 0.2600
             width  = 0.1700
             steers = false
@@ -60,9 +73,9 @@ record cyberfall:city_car prototype
             left   = true
         vehicle_wheel
             wheel  = cyberfall:city_car_wheel_2
-            x      = -0.6487
+            x      = -0.6273
             y      = 0.2600
-            z      = -1.0625
+            z      = -1.0572
             radius = 0.2600
             width  = 0.1700
             steers = false
@@ -108,3 +121,4 @@ record cyberfall:city_car_steering prototype
     green     = 1
     blue      = 1
     collision = "none"
+        # gauge clock most 24 shown digits on body ink 1.000 0.460 0.070 at 0.000 0.835 0.229 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.195 0.028

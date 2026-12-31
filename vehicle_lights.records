@@ -1,127 +1,177 @@
-patch cyberfall:buggy
+patch cyberfall:black_blade
     lamp headlights
         like     = base:low_beam
-        offset_y = 0.753
-        offset_z = 1.816
-        pair     = 0.980
+        offset_y = 0.524
+        offset_z = 2.108
+        pair     = 1.120
 
     lamp tail_lamps
         like     = base:tail_lamp
-        offset_y = 0.845
-        offset_z = -1.825
-        pair     = 0.982
+        offset_y = 0.669
+        offset_z = -2.255
+        pair     = 1.148
 
     lamp brake_lamps
         like     = base:brake_lamp
-        offset_y = 0.845
-        offset_z = -1.825
-        pair     = 0.982
+        offset_y = 0.669
+        offset_z = -2.255
+        pair     = 1.148
 
     lamp reversing_lamps
         like     = base:reversing_lamp
-        offset_y = 0.745
-        offset_z = -1.825
-        pair     = 0.782
+        offset_y = 0.569
+        offset_z = -2.255
+        pair     = 0.948
+
+patch cyberfall:bubble_wedge
+    lamp headlights
+        like     = base:low_beam
+        offset_y = 0.519
+        offset_z = 1.561
+        pair     = 0.806
+
+    lamp tail_lamps
+        like     = base:tail_lamp
+        offset_y = 0.625
+        offset_z = -1.521
+        pair     = 0.846
+
+    lamp brake_lamps
+        like     = base:brake_lamp
+        offset_y = 0.625
+        offset_z = -1.521
+        pair     = 0.846
+
+    lamp reversing_lamps
+        like     = base:reversing_lamp
+        offset_y = 0.525
+        offset_z = -1.521
+        pair     = 0.646
+
+patch cyberfall:buggy
+    lamp headlights
+        like     = base:low_beam
+        offset_y = 0.795
+        offset_z = 1.803
+        pair     = 0.970
+
+    lamp tail_lamps
+        like     = base:tail_lamp
+        offset_y = 0.842
+        offset_z = -1.795
+        pair     = 0.986
+
+    lamp brake_lamps
+        like     = base:brake_lamp
+        offset_y = 0.842
+        offset_z = -1.795
+        pair     = 0.986
+
+    lamp reversing_lamps
+        like     = base:reversing_lamp
+        offset_y = 0.742
+        offset_z = -1.795
+        pair     = 0.786
 
 patch cyberfall:chrome_wedge
     lamp headlights
         like     = base:low_beam
-        offset_y = 0.449
-        offset_z = 2.244
-        pair     = 1.110
+        offset_y = 0.445
+        offset_z = 2.232
+        pair     = 1.108
 
     lamp tail_lamps
         like     = base:tail_lamp
-        offset_y = 0.711
-        offset_z = -2.256
-        pair     = 1.230
+        offset_y = 0.708
+        offset_z = -2.211
+        pair     = 1.236
 
     lamp brake_lamps
         like     = base:brake_lamp
-        offset_y = 0.711
-        offset_z = -2.256
-        pair     = 1.230
+        offset_y = 0.708
+        offset_z = -2.211
+        pair     = 1.236
 
     lamp reversing_lamps
         like     = base:reversing_lamp
-        offset_y = 0.611
-        offset_z = -2.256
-        pair     = 1.030
+        offset_y = 0.608
+        offset_z = -2.211
+        pair     = 1.036
 
 patch cyberfall:city_car
     lamp headlights
         like     = base:low_beam
-        offset_y = 0.604
-        offset_z = 1.593
+        offset_y = 0.601
+        offset_z = 1.578
         pair     = 0.744
 
     lamp tail_lamps
         like     = base:tail_lamp
-        offset_y = 0.740
-        offset_z = -1.601
-        pair     = 0.774
+        offset_y = 0.737
+        offset_z = -1.561
+        pair     = 0.788
 
     lamp brake_lamps
         like     = base:brake_lamp
-        offset_y = 0.740
-        offset_z = -1.601
-        pair     = 0.774
+        offset_y = 0.737
+        offset_z = -1.561
+        pair     = 0.788
 
     lamp reversing_lamps
         like     = base:reversing_lamp
-        offset_y = 0.640
-        offset_z = -1.601
-        pair     = 0.574
+        offset_y = 0.637
+        offset_z = -1.561
+        pair     = 0.588
 
 patch cyberfall:coyote_coupe
     lamp headlights
         like     = base:low_beam
-        offset_y = 0.602
-        offset_z = 2.518
-        pair     = 1.106
+        offset_y = 0.598
+        offset_z = 2.502
+        pair     = 1.108
 
     lamp tail_lamps
         like     = base:tail_lamp
-        offset_y = 0.682
-        offset_z = -2.528
-        pair     = 1.138
+        offset_y = 0.679
+        offset_z = -2.489
+        pair     = 1.150
 
     lamp brake_lamps
         like     = base:brake_lamp
-        offset_y = 0.682
-        offset_z = -2.528
-        pair     = 1.138
+        offset_y = 0.679
+        offset_z = -2.489
+        pair     = 1.150
 
     lamp reversing_lamps
         like     = base:reversing_lamp
-        offset_y = 0.582
-        offset_z = -2.528
-        pair     = 0.938
+        offset_y = 0.579
+        offset_z = -2.489
+        pair     = 0.950
 
 patch cyberfall:desert_cabrio
     lamp headlights
         like     = base:low_beam
-        offset_y = 0.589
-        offset_z = 2.458
+        offset_y = 0.586
+        offset_z = 2.444
         pair     = 1.074
 
     lamp tail_lamps
         like     = base:tail_lamp
-        offset_y = 0.685
-        offset_z = -2.466
-        pair     = 1.106
+        offset_y = 0.682
+        offset_z = -2.432
+        pair     = 1.118
 
     lamp brake_lamps
         like     = base:brake_lamp
-        offset_y = 0.685
-        offset_z = -2.466
-        pair     = 1.106
+        offset_y = 0.682
+        offset_z = -2.432
+        pair     = 1.118
 
     lamp reversing_lamps
         like     = base:reversing_lamp
-        offset_y = 0.585
-        offset_z = -2.466
-        pair     = 0.906
+        offset_y = 0.582
+        offset_z = -2.432
+        pair     = 0.918
 
 patch cyberfall:desert_muscle
     lamp headlights
@@ -151,227 +201,302 @@ patch cyberfall:desert_muscle
 patch cyberfall:dune_buggy
     lamp headlights
         like     = base:low_beam
-        offset_y = 0.759
-        offset_z = 1.857
-        pair     = 0.920
+        offset_y = 0.810
+        offset_z = 1.840
+        pair     = 0.916
 
     lamp tail_lamps
         like     = base:tail_lamp
-        offset_y = 0.798
-        offset_z = -1.870
-        pair     = 0.940
+        offset_y = 0.808
+        offset_z = -1.837
+        pair     = 0.948
 
     lamp brake_lamps
         like     = base:brake_lamp
-        offset_y = 0.798
-        offset_z = -1.870
-        pair     = 0.940
+        offset_y = 0.808
+        offset_z = -1.837
+        pair     = 0.948
 
     lamp reversing_lamps
         like     = base:reversing_lamp
-        offset_y = 0.698
-        offset_z = -1.870
-        pair     = 0.740
+        offset_y = 0.708
+        offset_z = -1.837
+        pair     = 0.748
+
+patch cyberfall:green_racer
+    lamp headlights
+        like     = base:low_beam
+        offset_y = 0.578
+        offset_z = 2.469
+        pair     = 1.208
+
+    lamp tail_lamps
+        like     = base:tail_lamp
+        offset_y = 0.676
+        offset_z = -2.588
+        pair     = 1.114
+
+    lamp brake_lamps
+        like     = base:brake_lamp
+        offset_y = 0.676
+        offset_z = -2.588
+        pair     = 1.114
+
+    lamp reversing_lamps
+        like     = base:reversing_lamp
+        offset_y = 0.576
+        offset_z = -2.588
+        pair     = 0.914
 
 patch cyberfall:hauler
     lamp headlights
         like     = base:low_beam
-        offset_y = 1.170
-        offset_z = 3.951
-        pair     = 1.334
+        offset_y = 1.167
+        offset_z = 3.920
+        pair     = 1.344
 
     lamp tail_lamps
         like     = base:tail_lamp
-        offset_y = 1.228
-        offset_z = -3.961
-        pair     = 1.366
+        offset_y = 1.225
+        offset_z = -3.907
+        pair     = 1.378
 
     lamp brake_lamps
         like     = base:brake_lamp
-        offset_y = 1.228
-        offset_z = -3.961
-        pair     = 1.366
+        offset_y = 1.225
+        offset_z = -3.907
+        pair     = 1.378
 
     lamp reversing_lamps
         like     = base:reversing_lamp
-        offset_y = 1.128
-        offset_z = -3.961
-        pair     = 1.166
+        offset_y = 1.125
+        offset_z = -3.907
+        pair     = 1.178
 
 patch cyberfall:lowrider
     lamp headlights
         like     = base:low_beam
-        offset_y = 0.575
-        offset_z = 2.659
-        pair     = 1.198
+        offset_y = 0.572
+        offset_z = 2.645
+        pair     = 1.200
 
     lamp tail_lamps
         like     = base:tail_lamp
-        offset_y = 0.650
-        offset_z = -2.673
-        pair     = 1.224
+        offset_y = 0.646
+        offset_z = -2.635
+        pair     = 1.234
 
     lamp brake_lamps
         like     = base:brake_lamp
-        offset_y = 0.650
-        offset_z = -2.673
-        pair     = 1.224
+        offset_y = 0.646
+        offset_z = -2.635
+        pair     = 1.234
 
     lamp reversing_lamps
         like     = base:reversing_lamp
-        offset_y = 0.550
-        offset_z = -2.673
-        pair     = 1.024
+        offset_y = 0.546
+        offset_z = -2.635
+        pair     = 1.034
 
 patch cyberfall:mesa_wagon
     lamp headlights
         like     = base:low_beam
-        offset_y = 0.632
-        offset_z = 2.465
-        pair     = 1.040
+        offset_y = 0.628
+        offset_z = 2.452
+        pair     = 1.042
 
     lamp tail_lamps
         like     = base:tail_lamp
-        offset_y = 0.752
-        offset_z = -2.477
-        pair     = 1.074
+        offset_y = 0.749
+        offset_z = -2.437
+        pair     = 1.086
 
     lamp brake_lamps
         like     = base:brake_lamp
-        offset_y = 0.752
-        offset_z = -2.477
-        pair     = 1.074
+        offset_y = 0.749
+        offset_z = -2.437
+        pair     = 1.086
 
     lamp reversing_lamps
         like     = base:reversing_lamp
-        offset_y = 0.652
-        offset_z = -2.477
-        pair     = 0.874
+        offset_y = 0.649
+        offset_z = -2.437
+        pair     = 0.886
 
 patch cyberfall:mint_lowrider
     lamp headlights
         like     = base:low_beam
-        offset_y = 0.555
-        offset_z = 2.748
+        offset_y = 0.551
+        offset_z = 2.735
         pair     = 1.198
 
     lamp tail_lamps
         like     = base:tail_lamp
-        offset_y = 0.637
-        offset_z = -2.758
-        pair     = 1.228
+        offset_y = 0.633
+        offset_z = -2.722
+        pair     = 1.242
 
     lamp brake_lamps
         like     = base:brake_lamp
-        offset_y = 0.637
-        offset_z = -2.758
-        pair     = 1.228
+        offset_y = 0.633
+        offset_z = -2.722
+        pair     = 1.242
 
     lamp reversing_lamps
         like     = base:reversing_lamp
-        offset_y = 0.537
-        offset_z = -2.758
-        pair     = 1.028
+        offset_y = 0.533
+        offset_z = -2.722
+        pair     = 1.042
 
 patch cyberfall:night_cab
     lamp headlights
         like     = base:low_beam
-        offset_y = 0.585
-        offset_z = 2.453
-        pair     = 0.962
+        offset_y = 0.582
+        offset_z = 2.441
+        pair     = 0.960
 
     lamp tail_lamps
         like     = base:tail_lamp
-        offset_y = 0.697
-        offset_z = -2.461
-        pair     = 0.996
+        offset_y = 0.694
+        offset_z = -2.429
+        pair     = 1.010
 
     lamp brake_lamps
         like     = base:brake_lamp
-        offset_y = 0.697
-        offset_z = -2.461
-        pair     = 0.996
+        offset_y = 0.694
+        offset_z = -2.429
+        pair     = 1.010
 
     lamp reversing_lamps
         like     = base:reversing_lamp
-        offset_y = 0.597
-        offset_z = -2.461
-        pair     = 0.796
+        offset_y = 0.594
+        offset_z = -2.429
+        pair     = 0.810
+
+patch cyberfall:open_motor_muscle
+    lamp headlights
+        like     = base:low_beam
+        offset_y = 0.545
+        offset_z = 2.373
+        pair     = 1.216
+
+    lamp tail_lamps
+        like     = base:tail_lamp
+        offset_y = 0.651
+        offset_z = -2.409
+        pair     = 1.162
+
+    lamp brake_lamps
+        like     = base:brake_lamp
+        offset_y = 0.651
+        offset_z = -2.409
+        pair     = 1.162
+
+    lamp reversing_lamps
+        like     = base:reversing_lamp
+        offset_y = 0.551
+        offset_z = -2.409
+        pair     = 0.962
 
 patch cyberfall:patrol_car
     lamp headlights
         like     = base:low_beam
-        offset_y = 0.585
-        offset_z = 2.518
-        pair     = 0.962
+        offset_y = 0.706
+        offset_z = 2.530
+        pair     = 1.074
 
     lamp tail_lamps
         like     = base:tail_lamp
-        offset_y = 0.697
-        offset_z = -2.528
-        pair     = 0.996
+        offset_y = 0.693
+        offset_z = -2.492
+        pair     = 1.008
 
     lamp brake_lamps
         like     = base:brake_lamp
-        offset_y = 0.697
-        offset_z = -2.528
-        pair     = 0.996
+        offset_y = 0.693
+        offset_z = -2.492
+        pair     = 1.008
 
     lamp reversing_lamps
         like     = base:reversing_lamp
-        offset_y = 0.597
-        offset_z = -2.528
-        pair     = 0.796
+        offset_y = 0.593
+        offset_z = -2.492
+        pair     = 0.808
 
 patch cyberfall:pickup
     lamp headlights
         like     = base:low_beam
-        offset_y = 0.858
-        offset_z = 2.525
-        pair     = 1.078
+        offset_y = 0.855
+        offset_z = 2.510
+        pair     = 1.080
 
     lamp tail_lamps
         like     = base:tail_lamp
-        offset_y = 0.911
-        offset_z = -2.538
-        pair     = 1.112
+        offset_y = 0.908
+        offset_z = -2.502
+        pair     = 1.124
 
     lamp brake_lamps
         like     = base:brake_lamp
-        offset_y = 0.911
-        offset_z = -2.538
-        pair     = 1.112
+        offset_y = 0.908
+        offset_z = -2.502
+        pair     = 1.124
 
     lamp reversing_lamps
         like     = base:reversing_lamp
-        offset_y = 0.811
-        offset_z = -2.538
-        pair     = 0.912
+        offset_y = 0.808
+        offset_z = -2.502
+        pair     = 0.924
 
 patch cyberfall:rancho_pickup
     lamp headlights
         like     = base:low_beam
-        offset_y = 0.823
-        offset_z = 2.507
-        pair     = 1.108
+        offset_y = 0.819
+        offset_z = 2.489
+        pair     = 1.112
 
     lamp tail_lamps
         like     = base:tail_lamp
-        offset_y = 0.923
-        offset_z = -2.516
-        pair     = 1.140
+        offset_y = 0.920
+        offset_z = -2.475
+        pair     = 1.152
 
     lamp brake_lamps
         like     = base:brake_lamp
-        offset_y = 0.923
-        offset_z = -2.516
-        pair     = 1.140
+        offset_y = 0.920
+        offset_z = -2.475
+        pair     = 1.152
 
     lamp reversing_lamps
         like     = base:reversing_lamp
-        offset_y = 0.823
-        offset_z = -2.516
-        pair     = 0.940
+        offset_y = 0.820
+        offset_z = -2.475
+        pair     = 0.952
+
+patch cyberfall:rusty_hatchback
+    lamp headlights
+        like     = base:low_beam
+        offset_y = 0.647
+        offset_z = 2.106
+        pair     = 0.962
+
+    lamp tail_lamps
+        like     = base:tail_lamp
+        offset_y = 0.729
+        offset_z = -2.064
+        pair     = 0.976
+
+    lamp brake_lamps
+        like     = base:brake_lamp
+        offset_y = 0.729
+        offset_z = -2.064
+        pair     = 0.976
+
+    lamp reversing_lamps
+        like     = base:reversing_lamp
+        offset_y = 0.629
+        offset_z = -2.064
+        pair     = 0.776
 
 patch cyberfall:six_wheel_saloon
     lamp headlights
@@ -401,52 +526,52 @@ patch cyberfall:six_wheel_saloon
 patch cyberfall:sundown_lowrider
     lamp headlights
         like     = base:low_beam
-        offset_y = 0.555
-        offset_z = 2.748
+        offset_y = 0.551
+        offset_z = 2.735
         pair     = 1.198
 
     lamp tail_lamps
         like     = base:tail_lamp
-        offset_y = 0.637
-        offset_z = -2.758
-        pair     = 1.228
+        offset_y = 0.633
+        offset_z = -2.722
+        pair     = 1.242
 
     lamp brake_lamps
         like     = base:brake_lamp
-        offset_y = 0.637
-        offset_z = -2.758
-        pair     = 1.228
+        offset_y = 0.633
+        offset_z = -2.722
+        pair     = 1.242
 
     lamp reversing_lamps
         like     = base:reversing_lamp
-        offset_y = 0.537
-        offset_z = -2.758
-        pair     = 1.028
+        offset_y = 0.533
+        offset_z = -2.722
+        pair     = 1.042
 
 patch cyberfall:taxi
     lamp headlights
         like     = base:low_beam
-        offset_y = 0.579
-        offset_z = 2.460
-        pair     = 0.962
+        offset_y = 0.576
+        offset_z = 2.448
+        pair     = 0.960
 
     lamp tail_lamps
         like     = base:tail_lamp
-        offset_y = 0.691
-        offset_z = -2.473
-        pair     = 0.996
+        offset_y = 0.688
+        offset_z = -2.437
+        pair     = 1.008
 
     lamp brake_lamps
         like     = base:brake_lamp
-        offset_y = 0.691
-        offset_z = -2.473
-        pair     = 0.996
+        offset_y = 0.688
+        offset_z = -2.437
+        pair     = 1.008
 
     lamp reversing_lamps
         like     = base:reversing_lamp
-        offset_y = 0.591
-        offset_z = -2.473
-        pair     = 0.796
+        offset_y = 0.588
+        offset_z = -2.437
+        pair     = 0.808
 
 patch cyberfall:teal_hatchback
     lamp headlights
@@ -476,99 +601,99 @@ patch cyberfall:teal_hatchback
 patch cyberfall:van
     lamp headlights
         like     = base:low_beam
-        offset_y = 0.766
-        offset_z = 2.315
-        pair     = 1.052
+        offset_y = 0.763
+        offset_z = 2.296
+        pair     = 1.058
 
     lamp tail_lamps
         like     = base:tail_lamp
-        offset_y = 0.916
-        offset_z = -2.324
-        pair     = 1.092
+        offset_y = 0.913
+        offset_z = -2.274
+        pair     = 1.116
 
     lamp brake_lamps
         like     = base:brake_lamp
-        offset_y = 0.916
-        offset_z = -2.324
-        pair     = 1.092
+        offset_y = 0.913
+        offset_z = -2.274
+        pair     = 1.116
 
     lamp reversing_lamps
         like     = base:reversing_lamp
-        offset_y = 0.816
-        offset_z = -2.324
-        pair     = 0.892
+        offset_y = 0.813
+        offset_z = -2.274
+        pair     = 0.916
 
 patch cyberfall:water_van
     lamp headlights
         like     = base:low_beam
-        offset_y = 0.766
-        offset_z = 2.315
-        pair     = 1.052
+        offset_y = 0.763
+        offset_z = 2.296
+        pair     = 1.058
 
     lamp tail_lamps
         like     = base:tail_lamp
-        offset_y = 0.916
-        offset_z = -2.324
-        pair     = 1.092
+        offset_y = 0.913
+        offset_z = -2.274
+        pair     = 1.116
 
     lamp brake_lamps
         like     = base:brake_lamp
-        offset_y = 0.916
-        offset_z = -2.324
-        pair     = 1.092
+        offset_y = 0.913
+        offset_z = -2.274
+        pair     = 1.116
 
     lamp reversing_lamps
         like     = base:reversing_lamp
-        offset_y = 0.816
-        offset_z = -2.324
-        pair     = 0.892
+        offset_y = 0.813
+        offset_z = -2.274
+        pair     = 0.916
 
 patch cyberfall:wedge
     lamp headlights
         like     = base:low_beam
-        offset_y = 0.434
-        offset_z = 2.181
-        pair     = 1.108
+        offset_y = 0.446
+        offset_z = 2.168
+        pair     = 1.106
 
     lamp tail_lamps
         like     = base:tail_lamp
-        offset_y = 0.739
-        offset_z = -2.190
-        pair     = 1.272
+        offset_y = 0.736
+        offset_z = -2.146
+        pair     = 1.276
 
     lamp brake_lamps
         like     = base:brake_lamp
-        offset_y = 0.739
-        offset_z = -2.190
-        pair     = 1.272
+        offset_y = 0.736
+        offset_z = -2.146
+        pair     = 1.276
 
     lamp reversing_lamps
         like     = base:reversing_lamp
-        offset_y = 0.639
-        offset_z = -2.190
-        pair     = 1.072
+        offset_y = 0.636
+        offset_z = -2.146
+        pair     = 1.076
 
 patch cyberfall:work_pickup
     lamp headlights
         like     = base:low_beam
-        offset_y = 0.823
-        offset_z = 2.507
-        pair     = 1.108
+        offset_y = 0.819
+        offset_z = 2.489
+        pair     = 1.112
 
     lamp tail_lamps
         like     = base:tail_lamp
-        offset_y = 0.923
-        offset_z = -2.516
-        pair     = 1.140
+        offset_y = 0.920
+        offset_z = -2.475
+        pair     = 1.152
 
     lamp brake_lamps
         like     = base:brake_lamp
-        offset_y = 0.923
-        offset_z = -2.516
-        pair     = 1.140
+        offset_y = 0.920
+        offset_z = -2.475
+        pair     = 1.152
 
     lamp reversing_lamps
         like     = base:reversing_lamp
-        offset_y = 0.823
-        offset_z = -2.516
-        pair     = 0.940
+        offset_y = 0.820
+        offset_z = -2.475
+        pair     = 0.952

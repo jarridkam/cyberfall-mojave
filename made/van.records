@@ -19,20 +19,20 @@ record cyberfall:van prototype
         steering_wheel = cyberfall:van_steering
         eye_x          = 0.4275
         eye_y          = 1.3592
-        eye_z          = 0.4775
+        eye_z          = 0.4827
         steering_x     = 0.4275
         steering_y     = 1.1400
-        steering_z     = 0.9660
+        steering_z     = 0.9713
         steering_tilt  = 28.000
-        # front lamp at 0.526 0.766 2.275
-        # front lamp at -0.526 0.766 2.275
-        # back lamp at 0.546 0.916 -2.284
-        # back lamp at -0.546 0.916 -2.284
+        # front lamp at 0.529 0.763 2.256
+        # front lamp at -0.529 0.763 2.256
+        # back lamp at 0.558 0.913 -2.234
+        # back lamp at -0.558 0.913 -2.234
         vehicle_wheel
             wheel  = cyberfall:van_wheel
-            x      = 0.8810
+            x      = 0.8464
             y      = 0.3400
-            z      = 1.5075
+            z      = 1.5127
             radius = 0.3400
             width  = 0.2000
             steers = true
@@ -40,9 +40,9 @@ record cyberfall:van prototype
             left   = true
         vehicle_wheel
             wheel  = cyberfall:van_wheel
-            x      = -0.8810
+            x      = -0.8464
             y      = 0.3400
-            z      = 1.5075
+            z      = 1.5127
             radius = 0.3400
             width  = 0.2000
             steers = true
@@ -50,9 +50,9 @@ record cyberfall:van prototype
             left   = false
         vehicle_wheel
             wheel  = cyberfall:van_wheel
-            x      = 0.8752
+            x      = 0.8688
             y      = 0.3400
-            z      = -1.1925
+            z      = -1.1873
             radius = 0.3400
             width  = 0.2000
             steers = false
@@ -60,9 +60,9 @@ record cyberfall:van prototype
             left   = true
         vehicle_wheel
             wheel  = cyberfall:van_wheel
-            x      = -0.8752
+            x      = -0.8688
             y      = 0.3400
-            z      = -1.1925
+            z      = -1.1873
             radius = 0.3400
             width  = 0.2000
             steers = false
@@ -98,3 +98,4 @@ record cyberfall:van_steering prototype
     green     = 1
     blue      = 1
     collision = "none"
+        # gauge route most 0 shown route on body ink 0.170 1.000 0.400 at 0.000 0.938 1.221 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.232 0.120

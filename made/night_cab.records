@@ -13,26 +13,39 @@ record cyberfall:night_cab prototype
 
     container
 
+    lamp light
+        offset_x      = 0
+        offset_y      = 1.3526
+        offset_z      = -0.1692
+        red           = 1
+        green         = 0.747
+        blue          = 0.438
+        candela       = 2
+        source_radius = 0.004
+        flicker       = 0
+        casts         = true
+        flame         = false
+
     vehicle
         handling       = base:saloon
         body           = cyberfall:night_cab_body
         steering_wheel = cyberfall:night_cab_steering
         eye_x          = 0.3687
         eye_y          = 1.1900
-        eye_z          = -0.0725
+        eye_z          = -0.0673
         steering_x     = 0.3687
-        steering_y     = 0.9664
-        steering_z     = 0.4061
+        steering_y     = 0.9264
+        steering_z     = 0.4113
         steering_tilt  = 23.000
-        # front lamp at 0.481 0.585 2.413
-        # front lamp at -0.481 0.585 2.413
-        # back lamp at 0.498 0.697 -2.421
-        # back lamp at -0.498 0.697 -2.421
+        # front lamp at 0.480 0.582 2.401
+        # front lamp at -0.480 0.582 2.401
+        # back lamp at 0.505 0.694 -2.389
+        # back lamp at -0.505 0.694 -2.389
         vehicle_wheel
             wheel  = cyberfall:night_cab_wheel
-            x      = 0.7660
+            x      = 0.7310
             y      = 0.3150
-            z      = 1.5475
+            z      = 1.5527
             radius = 0.3150
             width  = 0.2000
             steers = true
@@ -40,9 +53,9 @@ record cyberfall:night_cab prototype
             left   = true
         vehicle_wheel
             wheel  = cyberfall:night_cab_wheel
-            x      = -0.7660
+            x      = -0.7310
             y      = 0.3150
-            z      = 1.5475
+            z      = 1.5527
             radius = 0.3150
             width  = 0.2000
             steers = true
@@ -50,9 +63,9 @@ record cyberfall:night_cab prototype
             left   = false
         vehicle_wheel
             wheel  = cyberfall:night_cab_wheel
-            x      = 0.7605
+            x      = 0.7549
             y      = 0.3150
-            z      = -1.3325
+            z      = -1.3273
             radius = 0.3150
             width  = 0.2000
             steers = false
@@ -60,9 +73,9 @@ record cyberfall:night_cab prototype
             left   = true
         vehicle_wheel
             wheel  = cyberfall:night_cab_wheel
-            x      = -0.7605
+            x      = -0.7549
             y      = 0.3150
-            z      = -1.3325
+            z      = -1.3273
             radius = 0.3150
             width  = 0.2000
             steers = false
@@ -98,3 +111,6 @@ record cyberfall:night_cab_steering prototype
     green     = 1
     blue      = 1
     collision = "none"
+        # gauge route most 0 shown route on body ink 1.000 0.460 0.070 at -0.178 0.860 0.647 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.214 0.118
+        # gauge revs most 80 shown power on body ink 1.000 0.460 0.070 at 0.178 0.860 0.647 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.214 0.118
+        # gauge speed most 160 shown road on body ink 1.000 0.460 0.070 at 0.535 0.860 0.647 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.214 0.118

@@ -207,7 +207,7 @@ uint ColourOf(string words)
 void DrawNotices()
 {
     float u    = Unit();
-    float y    = Ui::height * 0.105;
+    float y    = Ui::height * 0.03;
     bool  busy = IsBusy();
     Ui::font = "cyberfall:font_page";
     float tall = Ui::line_height + u * 5;

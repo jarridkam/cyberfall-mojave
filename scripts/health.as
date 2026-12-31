@@ -65,9 +65,9 @@ void DrawHealth()
     float  share  = Math::Clamped(ShareLeft(), 0, 1);
     string shown  = Math::Round((player.health.most + player.health.bonus) * share) + "/" + Math::Round(player.health.most + player.health.bonus);
     float  x      = Ui::width * 0.022;
-    float  y      = Ui::height * 0.03;
     float  width  = Math::Minimum(Ui::width * 0.21, Ui::height * 0.4);
     float  height = Ui::height * 0.055;
+    float  y      = Ui::height * 0.965 - height;
     Chip(x, y, width, height);
     Icon("health", x + u * 5, y + height * 0.5 - u * 5, u * 10, share < faint_share ? danger : amber);
     Ui::font = "cyberfall:font_page";

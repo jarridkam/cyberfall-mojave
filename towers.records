@@ -94,6 +94,7 @@ finish cyberfall:glass_blue
     texture = "facade_blue"
     tiling  = 7
     surface = base:stone
+    surface = base:stone
 
 finish cyberfall:glass_dark
     texture = "facade_dark"

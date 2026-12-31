@@ -13,6 +13,7 @@ scene cyberfall:showroom
 
 terrain_layer cyberfall:desert_ground
     texture = "terrain_dirt"
+    surface = base:earth
     biome   = "desert"
     order   = 0
     tiling  = 5

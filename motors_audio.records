@@ -1,0 +1,348 @@
+extend vehicle_engine
+    idle_loop : sound
+    low_loop : sound
+    middle_loop : sound
+    high_loop : sound
+    limit_loop : sound
+
+patch base:four_cylinder
+    idle_loop = cyberfall:motor_four_cylinder_idle
+    low_loop = cyberfall:motor_four_cylinder_low
+    middle_loop = cyberfall:motor_four_cylinder_middle
+    high_loop = cyberfall:motor_four_cylinder_high
+    limit_loop = cyberfall:motor_four_cylinder_limit
+
+sound cyberfall:motor_four_cylinder_idle
+    clips         = "motor_four_cylinder_idle_loop"
+    bus           = sound:effects
+    volume        = 88
+    volume_spread = 0
+    pitch_spread  = 0
+    near          = 1.5
+    limit         = 8
+    room          = 0.38
+
+sound cyberfall:motor_four_cylinder_low
+    clips         = "motor_four_cylinder_low_loop"
+    bus           = sound:effects
+    volume        = 88
+    volume_spread = 0
+    pitch_spread  = 0
+    near          = 1.5
+    limit         = 8
+    room          = 0.38
+
+sound cyberfall:motor_four_cylinder_middle
+    clips         = "motor_four_cylinder_middle_loop"
+    bus           = sound:effects
+    volume        = 88
+    volume_spread = 0
+    pitch_spread  = 0
+    near          = 1.5
+    limit         = 8
+    room          = 0.38
+
+sound cyberfall:motor_four_cylinder_high
+    clips         = "motor_four_cylinder_high_loop"
+    bus           = sound:effects
+    volume        = 88
+    volume_spread = 0
+    pitch_spread  = 0
+    near          = 1.5
+    limit         = 8
+    room          = 0.38
+
+sound cyberfall:motor_four_cylinder_limit
+    clips         = "motor_four_cylinder_limit_loop"
+    bus           = sound:effects
+    volume        = 88
+    volume_spread = 0
+    pitch_spread  = 0
+    near          = 1.5
+    limit         = 8
+    room          = 0.38
+
+patch base:small_four
+    idle_loop = cyberfall:motor_small_four_idle
+    low_loop = cyberfall:motor_small_four_low
+    middle_loop = cyberfall:motor_small_four_middle
+    high_loop = cyberfall:motor_small_four_high
+    limit_loop = cyberfall:motor_small_four_limit
+
+sound cyberfall:motor_small_four_idle
+    clips         = "motor_small_four_idle_loop"
+    bus           = sound:effects
+    volume        = 85
+    volume_spread = 0
+    pitch_spread  = 0
+    near          = 1.5
+    limit         = 8
+    room          = 0.38
+
+sound cyberfall:motor_small_four_low
+    clips         = "motor_small_four_low_loop"
+    bus           = sound:effects
+    volume        = 85
+    volume_spread = 0
+    pitch_spread  = 0
+    near          = 1.5
+    limit         = 8
+    room          = 0.38
+
+sound cyberfall:motor_small_four_middle
+    clips         = "motor_small_four_middle_loop"
+    bus           = sound:effects
+    volume        = 85
+    volume_spread = 0
+    pitch_spread  = 0
+    near          = 1.5
+    limit         = 8
+    room          = 0.38
+
+sound cyberfall:motor_small_four_high
+    clips         = "motor_small_four_high_loop"
+    bus           = sound:effects
+    volume        = 85
+    volume_spread = 0
+    pitch_spread  = 0
+    near          = 1.5
+    limit         = 8
+    room          = 0.38
+
+sound cyberfall:motor_small_four_limit
+    clips         = "motor_small_four_limit_loop"
+    bus           = sound:effects
+    volume        = 85
+    volume_spread = 0
+    pitch_spread  = 0
+    near          = 1.5
+    limit         = 8
+    room          = 0.38
+
+patch base:flat_four
+    idle_loop = cyberfall:motor_flat_four_idle
+    low_loop = cyberfall:motor_flat_four_low
+    middle_loop = cyberfall:motor_flat_four_middle
+    high_loop = cyberfall:motor_flat_four_high
+    limit_loop = cyberfall:motor_flat_four_limit
+
+sound cyberfall:motor_flat_four_idle
+    clips         = "motor_flat_four_idle_loop"
+    bus           = sound:effects
+    volume        = 91
+    volume_spread = 0
+    pitch_spread  = 0
+    near          = 1.5
+    limit         = 8
+    room          = 0.38
+
+sound cyberfall:motor_flat_four_low
+    clips         = "motor_flat_four_low_loop"
+    bus           = sound:effects
+    volume        = 91
+    volume_spread = 0
+    pitch_spread  = 0
+    near          = 1.5
+    limit         = 8
+    room          = 0.38
+
+sound cyberfall:motor_flat_four_middle
+    clips         = "motor_flat_four_middle_loop"
+    bus           = sound:effects
+    volume        = 91
+    volume_spread = 0
+    pitch_spread  = 0
+    near          = 1.5
+    limit         = 8
+    room          = 0.38
+
+sound cyberfall:motor_flat_four_high
+    clips         = "motor_flat_four_high_loop"
+    bus           = sound:effects
+    volume        = 91
+    volume_spread = 0
+    pitch_spread  = 0
+    near          = 1.5
+    limit         = 8
+    room          = 0.38
+
+sound cyberfall:motor_flat_four_limit
+    clips         = "motor_flat_four_limit_loop"
+    bus           = sound:effects
+    volume        = 91
+    volume_spread = 0
+    pitch_spread  = 0
+    near          = 1.5
+    limit         = 8
+    room          = 0.38
+
+patch base:turbo_six
+    idle_loop = cyberfall:motor_turbo_six_idle
+    low_loop = cyberfall:motor_turbo_six_low
+    middle_loop = cyberfall:motor_turbo_six_middle
+    high_loop = cyberfall:motor_turbo_six_high
+    limit_loop = cyberfall:motor_turbo_six_limit
+
+sound cyberfall:motor_turbo_six_idle
+    clips         = "motor_turbo_six_idle_loop"
+    bus           = sound:effects
+    volume        = 93
+    volume_spread = 0
+    pitch_spread  = 0
+    near          = 1.5
+    limit         = 8
+    room          = 0.38
+
+sound cyberfall:motor_turbo_six_low
+    clips         = "motor_turbo_six_low_loop"
+    bus           = sound:effects
+    volume        = 93
+    volume_spread = 0
+    pitch_spread  = 0
+    near          = 1.5
+    limit         = 8
+    room          = 0.38
+
+sound cyberfall:motor_turbo_six_middle
+    clips         = "motor_turbo_six_middle_loop"
+    bus           = sound:effects
+    volume        = 93
+    volume_spread = 0
+    pitch_spread  = 0
+    near          = 1.5
+    limit         = 8
+    room          = 0.38
+
+sound cyberfall:motor_turbo_six_high
+    clips         = "motor_turbo_six_high_loop"
+    bus           = sound:effects
+    volume        = 93
+    volume_spread = 0
+    pitch_spread  = 0
+    near          = 1.5
+    limit         = 8
+    room          = 0.38
+
+sound cyberfall:motor_turbo_six_limit
+    clips         = "motor_turbo_six_limit_loop"
+    bus           = sound:effects
+    volume        = 93
+    volume_spread = 0
+    pitch_spread  = 0
+    near          = 1.5
+    limit         = 8
+    room          = 0.38
+
+patch base:big_eight
+    idle_loop = cyberfall:motor_big_eight_idle
+    low_loop = cyberfall:motor_big_eight_low
+    middle_loop = cyberfall:motor_big_eight_middle
+    high_loop = cyberfall:motor_big_eight_high
+    limit_loop = cyberfall:motor_big_eight_limit
+
+sound cyberfall:motor_big_eight_idle
+    clips         = "motor_big_eight_idle_loop"
+    bus           = sound:effects
+    volume        = 94
+    volume_spread = 0
+    pitch_spread  = 0
+    near          = 1.5
+    limit         = 8
+    room          = 0.38
+
+sound cyberfall:motor_big_eight_low
+    clips         = "motor_big_eight_low_loop"
+    bus           = sound:effects
+    volume        = 94
+    volume_spread = 0
+    pitch_spread  = 0
+    near          = 1.5
+    limit         = 8
+    room          = 0.38
+
+sound cyberfall:motor_big_eight_middle
+    clips         = "motor_big_eight_middle_loop"
+    bus           = sound:effects
+    volume        = 94
+    volume_spread = 0
+    pitch_spread  = 0
+    near          = 1.5
+    limit         = 8
+    room          = 0.38
+
+sound cyberfall:motor_big_eight_high
+    clips         = "motor_big_eight_high_loop"
+    bus           = sound:effects
+    volume        = 94
+    volume_spread = 0
+    pitch_spread  = 0
+    near          = 1.5
+    limit         = 8
+    room          = 0.38
+
+sound cyberfall:motor_big_eight_limit
+    clips         = "motor_big_eight_limit_loop"
+    bus           = sound:effects
+    volume        = 94
+    volume_spread = 0
+    pitch_spread  = 0
+    near          = 1.5
+    limit         = 8
+    room          = 0.38
+
+patch base:diesel_six
+    idle_loop = cyberfall:motor_diesel_six_idle
+    low_loop = cyberfall:motor_diesel_six_low
+    middle_loop = cyberfall:motor_diesel_six_middle
+    high_loop = cyberfall:motor_diesel_six_high
+    limit_loop = cyberfall:motor_diesel_six_limit
+
+sound cyberfall:motor_diesel_six_idle
+    clips         = "motor_diesel_six_idle_loop"
+    bus           = sound:effects
+    volume        = 93
+    volume_spread = 0
+    pitch_spread  = 0
+    near          = 1.5
+    limit         = 8
+    room          = 0.38
+
+sound cyberfall:motor_diesel_six_low
+    clips         = "motor_diesel_six_low_loop"
+    bus           = sound:effects
+    volume        = 93
+    volume_spread = 0
+    pitch_spread  = 0
+    near          = 1.5
+    limit         = 8
+    room          = 0.38
+
+sound cyberfall:motor_diesel_six_middle
+    clips         = "motor_diesel_six_middle_loop"
+    bus           = sound:effects
+    volume        = 93
+    volume_spread = 0
+    pitch_spread  = 0
+    near          = 1.5
+    limit         = 8
+    room          = 0.38
+
+sound cyberfall:motor_diesel_six_high
+    clips         = "motor_diesel_six_high_loop"
+    bus           = sound:effects
+    volume        = 93
+    volume_spread = 0
+    pitch_spread  = 0
+    near          = 1.5
+    limit         = 8
+    room          = 0.38
+
+sound cyberfall:motor_diesel_six_limit
+    clips         = "motor_diesel_six_limit_loop"
+    bus           = sound:effects
+    volume        = 93
+    volume_spread = 0
+    pitch_spread  = 0
+    near          = 1.5
+    limit         = 8
+    room          = 0.38

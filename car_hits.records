@@ -1,0 +1,51 @@
+# The physics solver supplies closing speed along the impact normal.
+# Above 1.2 m/s, parking bumps become dents at 5 m/s and crashes at 12 m/s.
+sound sound:car_bump
+    clips         = "cf_crash_bump"
+    bus           = sound:effects
+    volume        = 94
+    near          = 1.5
+    pitch_spread  = 1
+    volume_spread = 1
+    gap           = 0.15
+    limit         = 3
+
+patch sound:car_crash
+    clips         = "cf_crash_dent"
+    pitch_spread  = 0.8
+    volume_spread = 1
+    priority      = 1
+
+sound sound:car_smash
+    clips         = "cf_crash_smash"
+    bus           = sound:effects
+    volume        = 103
+    near          = 1.5
+    pitch_spread  = 0.8
+    volume_spread = 1
+    priority      = 3
+    gap           = 0.19
+    limit         = 3
+
+sound cyberfall:car_body_hit
+    clips         = "cf_crash_person"
+    bus           = sound:effects
+    volume        = 91
+    near          = 1.5
+    pitch_spread  = 1
+    priority      = 1
+    gap           = 0.08
+
+patch base:impact
+    sound = cyberfall:car_body_hit
+
+sound cyberfall:car_knock_over
+    clips         = "cf_crash_post"
+    bus           = sound:effects
+    volume        = 90
+    near          = 1.5
+    pitch_spread  = 1
+    gap           = 0.09
+
+patch base:knocked_over
+    sound = cyberfall:car_knock_over

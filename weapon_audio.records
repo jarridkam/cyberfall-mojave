@@ -1,0 +1,478 @@
+# Dry, mono emitters. Room controls the send to Mojave's geometry-based reverb.
+# Keep single rounds short enough that rapid fire leaves space for impact cues.
+
+patch cyberfall:pistol_shot
+    volume         = 109
+    room           = 0.65
+    pitch_spread   = 0.43
+
+patch cyberfall:revolver_shot
+    volume         = 111
+    room           = 0.76
+    pitch_spread   = 0.43
+
+patch cyberfall:magnum_shot
+    volume         = 116
+    room           = 0.89
+    pitch_spread   = 0.43
+
+patch cyberfall:smg_shot
+    volume         = 106
+    room           = 0.49
+    pitch_spread   = 0.43
+
+patch cyberfall:rifle_shot
+    volume         = 114
+    room           = 0.68
+    pitch_spread   = 0.43
+
+patch cyberfall:shell_shot
+    volume         = 117
+    room           = 0.88
+    pitch_spread   = 0.43
+
+patch cyberfall:quiet_shot
+    volume         = 83
+    room           = 0.24
+    pitch_spread   = 0.43
+
+patch cyberfall:cell_shot
+    volume         = 105
+    room           = 0.56
+    pitch_spread   = 0.43
+
+sound cyberfall:cf_auto45
+    clips         = "cf_auto45"
+    bus           = sound:effects
+    volume        = 112
+    room          = 0.73
+    volume_spread = 1
+    pitch_spread  = 0.46
+    gap           = 0.025
+    limit         = 6
+    priority      = 3
+
+sound cyberfall:cf_fast_smg
+    clips         = "cf_fast_smg"
+    bus           = sound:effects
+    volume        = 105
+    room          = 0.46
+    volume_spread = 1
+    pitch_spread  = 0.46
+    gap           = 0.025
+    limit         = 6
+    priority      = 3
+
+sound cyberfall:cf_carbine
+    clips         = "cf_carbine"
+    bus           = sound:effects
+    volume        = 111
+    room          = 0.62
+    volume_spread = 1
+    pitch_spread  = 0.46
+    gap           = 0.025
+    limit         = 6
+    priority      = 3
+
+# Weapon handling and reloads
+
+patch sound:gun_empty
+    volume         = 62
+    room           = 0.27
+    pitch_spread   = 0.8
+
+patch sound:magazine_out
+    volume         = 66
+    room           = 0.34
+    pitch_spread   = 0.8
+
+patch sound:blade_drawn
+    volume         = 63
+    room           = 0.43
+    pitch_spread   = 0.8
+
+patch sound:fist_air
+    volume         = 55
+    room           = 0.16
+    pitch_spread   = 0.8
+
+patch sound:weapon_drawn
+    clips          = "cf_draw"
+    volume         = 63
+    room           = 0.28
+    pitch_spread   = 0.7
+
+patch sound:magazine_in
+    clips          = "cf_mag_in"
+    volume         = 68
+    room           = 0.36
+    pitch_spread   = 0.7
+
+patch sound:blade_air
+    clips          = "cf_sword"
+    volume         = 65
+    room           = 0.36
+    pitch_spread   = 0.7
+
+sound cyberfall:cf_cylinder_out
+    clips         = "cf_cylinder_out"
+    bus           = sound:effects
+    volume        = 66
+    room          = 0.4
+    volume_spread = 1
+    pitch_spread  = 0.7
+    gap           = 0.035
+    limit         = 6
+    priority      = 1
+
+sound cyberfall:cf_cylinder_in
+    clips         = "cf_cylinder_in"
+    bus           = sound:effects
+    volume        = 69
+    room          = 0.37
+    volume_spread = 1
+    pitch_spread  = 0.7
+    gap           = 0.035
+    limit         = 6
+    priority      = 1
+
+sound cyberfall:cf_pump
+    clips         = "cf_pump"
+    bus           = sound:effects
+    volume        = 73
+    room          = 0.51
+    volume_spread = 1
+    pitch_spread  = 0.7
+    gap           = 0.035
+    limit         = 6
+    priority      = 1
+
+sound cyberfall:cf_cell_lock
+    clips         = "cf_cell_lock"
+    bus           = sound:effects
+    volume        = 67
+    room          = 0.43
+    volume_spread = 1
+    pitch_spread  = 0.7
+    gap           = 0.035
+    limit         = 6
+    priority      = 1
+
+sound cyberfall:cf_knife
+    clips         = "cf_knife"
+    bus           = sound:effects
+    volume        = 60
+    room          = 0.24
+    volume_spread = 1
+    pitch_spread  = 0.7
+    gap           = 0.035
+    limit         = 6
+    priority      = 1
+
+sound cyberfall:cf_heavy_swing
+    clips         = "cf_heavy_swing"
+    bus           = sound:effects
+    volume        = 68
+    room          = 0.37
+    volume_spread = 1
+    pitch_spread  = 0.7
+    gap           = 0.035
+    limit         = 6
+    priority      = 1
+
+patch cyberfall:slab_pistol_handling
+    sound          = cyberfall:cf_auto45
+
+patch cyberfall:jackrabbit_smg_handling
+    sound          = cyberfall:cf_fast_smg
+
+patch cyberfall:border_carbine_handling
+    sound          = cyberfall:cf_carbine
+
+patch cyberfall:mesa_snub_handling
+    sound_reload   = cyberfall:cf_cylinder_out
+    sound_loaded   = cyberfall:cf_cylinder_in
+
+patch cyberfall:saguaro_magnum_handling
+    sound_reload   = cyberfall:cf_cylinder_out
+    sound_loaded   = cyberfall:cf_cylinder_in
+
+patch cyberfall:gila_shotgun_handling
+    sound_loaded   = cyberfall:cf_pump
+
+patch cyberfall:dust_devil_handling
+    sound_loaded   = cyberfall:cf_cell_lock
+
+patch cyberfall:static_rifle_handling
+    sound_loaded   = cyberfall:cf_cell_lock
+
+patch cyberfall:sunstroke_handling
+    sound_loaded   = cyberfall:cf_cell_lock
+
+patch cyberfall:cartridge_knife_handling
+    sound          = cyberfall:cf_knife
+
+patch cyberfall:pit_viper_handling
+    sound          = cyberfall:cf_knife
+
+patch cyberfall:agave_machete_handling
+    sound          = cyberfall:cf_heavy_swing
+
+patch cyberfall:fire_axe_handling
+    sound          = cyberfall:cf_heavy_swing
+
+patch cyberfall:street_chopper_handling
+    sound          = cyberfall:cf_heavy_swing
+
+# Dedicated contacts replace the generic material and damage layers together.
+
+sound cyberfall:cf_round_metal
+    clips         = "cf_round_metal"
+    bus           = sound:effects
+    volume        = 102
+    room          = 0.7
+    volume_spread = 1
+    pitch_spread  = 0.92
+    gap           = 0.04
+    limit         = 6
+    priority      = 1
+
+sound cyberfall:cf_round_wood
+    clips         = "cf_round_wood"
+    bus           = sound:effects
+    volume        = 96
+    room          = 0.39
+    volume_spread = 1
+    pitch_spread  = 0.92
+    gap           = 0.04
+    limit         = 6
+    priority      = 1
+
+sound cyberfall:cf_round_stone
+    clips         = "cf_round_stone"
+    bus           = sound:effects
+    volume        = 99
+    room          = 0.56
+    volume_spread = 1
+    pitch_spread  = 0.92
+    gap           = 0.04
+    limit         = 6
+    priority      = 1
+
+sound cyberfall:cf_round_body
+    clips         = "cf_round_body"
+    bus           = sound:effects
+    volume        = 94
+    room          = 0.25
+    volume_spread = 1
+    pitch_spread  = 0.92
+    gap           = 0.04
+    limit         = 6
+    priority      = 1
+
+sound cyberfall:cf_round_earth
+    clips         = "cf_round_earth"
+    bus           = sound:effects
+    volume        = 90
+    room          = 0.27
+    volume_spread = 1
+    pitch_spread  = 0.92
+    gap           = 0.04
+    limit         = 6
+    priority      = 1
+
+sound cyberfall:cf_edge_metal
+    clips         = "cf_edge_metal"
+    bus           = sound:effects
+    volume        = 88
+    room          = 0.72
+    volume_spread = 1
+    pitch_spread  = 0.92
+    gap           = 0.04
+    limit         = 6
+    priority      = 1
+
+sound cyberfall:cf_edge_wood
+    clips         = "cf_edge_wood"
+    bus           = sound:effects
+    volume        = 81
+    room          = 0.38
+    volume_spread = 1
+    pitch_spread  = 0.92
+    gap           = 0.04
+    limit         = 6
+    priority      = 1
+
+sound cyberfall:cf_edge_stone
+    clips         = "cf_edge_stone"
+    bus           = sound:effects
+    volume        = 83
+    room          = 0.52
+    volume_spread = 1
+    pitch_spread  = 0.92
+    gap           = 0.04
+    limit         = 6
+    priority      = 1
+
+sound cyberfall:cf_edge_body
+    clips         = "cf_edge_body"
+    bus           = sound:effects
+    volume        = 78
+    room          = 0.21
+    volume_spread = 1
+    pitch_spread  = 0.92
+    gap           = 0.04
+    limit         = 6
+    priority      = 1
+
+sound cyberfall:cf_knock_metal
+    clips         = "cf_knock_metal"
+    bus           = sound:effects
+    volume        = 77
+    room          = 0.49
+    volume_spread = 1
+    pitch_spread  = 0.92
+    gap           = 0.04
+    limit         = 6
+    priority      = 1
+
+sound cyberfall:cf_knock_wood
+    clips         = "cf_knock_wood"
+    bus           = sound:effects
+    volume        = 73
+    room          = 0.36
+    volume_spread = 1
+    pitch_spread  = 0.92
+    gap           = 0.04
+    limit         = 6
+    priority      = 1
+
+sound cyberfall:cf_knock_stone
+    clips         = "cf_knock_stone"
+    bus           = sound:effects
+    volume        = 71
+    room          = 0.33
+    volume_spread = 1
+    pitch_spread  = 0.92
+    gap           = 0.04
+    limit         = 6
+    priority      = 1
+
+sound_of_hit cyberfall:bullet_on_default
+    damage_type = base:bullet
+    sound       = cyberfall:cf_round_stone
+
+sound_of_hit cyberfall:bullet_on_metal
+    damage_type = base:bullet
+    surface     = base:metal
+    sound       = cyberfall:cf_round_metal
+
+sound_of_hit cyberfall:bullet_on_wood
+    damage_type = base:bullet
+    surface     = base:wood
+    sound       = cyberfall:cf_round_wood
+
+sound_of_hit cyberfall:bullet_on_earth
+    damage_type = base:bullet
+    surface     = base:earth
+    sound       = cyberfall:cf_round_earth
+
+sound_of_hit cyberfall:bullet_on_grass
+    damage_type = base:bullet
+    surface     = base:grass
+    sound       = cyberfall:cf_round_earth
+
+sound_of_hit cyberfall:bullet_on_flesh
+    damage_type = base:bullet
+    surface     = base:flesh
+    sound       = cyberfall:cf_round_body
+
+sound_of_hit cyberfall:blade_on_default
+    damage_type = base:blade
+    sound       = cyberfall:cf_edge_stone
+
+sound_of_hit cyberfall:blade_on_metal
+    damage_type = base:blade
+    surface     = base:metal
+    sound       = cyberfall:cf_edge_metal
+
+sound_of_hit cyberfall:blade_on_wood
+    damage_type = base:blade
+    surface     = base:wood
+    sound       = cyberfall:cf_edge_wood
+
+sound_of_hit cyberfall:blade_on_earth
+    damage_type = base:blade
+    surface     = base:earth
+    sound       = sound:struck_earth
+
+sound_of_hit cyberfall:blade_on_grass
+    damage_type = base:blade
+    surface     = base:grass
+    sound       = sound:struck_earth
+
+sound_of_hit cyberfall:blade_on_flesh
+    damage_type = base:blade
+    surface     = base:flesh
+    sound       = cyberfall:cf_edge_body
+
+sound_of_hit cyberfall:blunt_on_default
+    damage_type = base:blunt
+    sound       = cyberfall:cf_knock_stone
+
+sound_of_hit cyberfall:blunt_on_metal
+    damage_type = base:blunt
+    surface     = base:metal
+    sound       = cyberfall:cf_knock_metal
+
+sound_of_hit cyberfall:blunt_on_wood
+    damage_type = base:blunt
+    surface     = base:wood
+    sound       = cyberfall:cf_knock_wood
+
+sound_of_hit cyberfall:blunt_on_earth
+    damage_type = base:blunt
+    surface     = base:earth
+    sound       = sound:struck_earth
+
+sound_of_hit cyberfall:blunt_on_grass
+    damage_type = base:blunt
+    surface     = base:grass
+    sound       = sound:struck_earth
+
+sound_of_hit cyberfall:blunt_on_flesh
+    damage_type = base:blunt
+    surface     = base:flesh
+    sound       = sound:blunt_hit
+
+# Surface tags for currently unclassified scenery.
+
+patch cyberfall:cold_drink_machine
+    surface        = base:metal
+
+patch cyberfall:snack_machine
+    surface        = base:metal
+
+patch cyberfall:server_rack
+    surface        = base:metal
+
+patch cyberfall:store_rack
+    surface        = base:metal
+
+patch cyberfall:corner_signal
+    surface        = base:metal
+
+patch cyberfall:neon_bollard
+    surface        = base:metal
+
+patch cyberfall:ranch_stove
+    surface        = base:metal
+
+patch cyberfall:blue_crate
+    surface        = base:wood
+
+patch cyberfall:red_crate
+    surface        = base:wood
+
+patch cyberfall:dispatch_desk
+    surface        = base:wood

@@ -33,7 +33,7 @@ quest cyberfall:job_papers_back "The Papers of [giver]"
         target = "locker"
         done   = "open hand_over"
 
-    objective hand_over "Decide who gets the papers"
+    objective hand_over "Bring the papers to [giver] ([giver.usual]), or find out who else wants them"
         waits  = true
         target = "giver"
 

@@ -344,7 +344,7 @@ character cyberfall:town_office_woman
 
 character cyberfall:town_engineer
     name       = "Engineer"
-    look       = human_looks:town_engineer
+    look       = human_looks:polo_moustache
     animations = human_sets:man
 
     day
@@ -368,7 +368,7 @@ character cyberfall:town_engineer
 
 character cyberfall:town_doctor
     name       = "Doctor"
-    look       = human_looks:town_doctor
+    look       = human_looks:clinic_clerk
     animations = human_sets:woman
 
     day
@@ -392,7 +392,7 @@ character cyberfall:town_doctor
 
 character cyberfall:town_tinkerer
     name       = "Tinkerer"
-    look       = human_looks:town_tinkerer
+    look       = human_looks:utility_runner
     animations = human_sets:man
 
     day
@@ -416,7 +416,7 @@ character cyberfall:town_tinkerer
 
 character cyberfall:town_dreamer
     name       = "Dream Keeper"
-    look       = human_looks:town_dreamer
+    look       = human_looks:pink_windbreaker_punk
     animations = human_sets:woman
 
     day
@@ -440,7 +440,7 @@ character cyberfall:town_dreamer
 
 character cyberfall:town_miner
     name       = "Miner"
-    look       = human_looks:town_miner
+    look       = human_looks:red_leg_giant
     animations = human_sets:man
 
     day
@@ -488,7 +488,7 @@ character cyberfall:town_rancher
 
 character cyberfall:town_diver
     name       = "Diver"
-    look       = human_looks:diver
+    look       = human_looks:gang_binoculars
     animations = human_sets:man
 
     day

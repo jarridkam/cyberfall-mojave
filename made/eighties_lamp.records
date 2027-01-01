@@ -19,7 +19,7 @@ record cyberfall:eighties_lamp prototype
         red           = 1
         green         = 0.738
         blue          = 0.442
-        candela       = 82.1
+        candela       = 83.4
         source_radius = 0.004
         flicker       = 0
         casts         = true

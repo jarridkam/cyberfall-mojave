@@ -2,10 +2,10 @@ scene cyberfall:downtown
 cyberfall:yellow_plate split_gate around 969.0 975.0 1001.0 975.0 1001.0 1005.0 969.0 1005.0 from 0 to 96 front 0 cyberfall:grand_shops front 1 cyberfall:grand_shops front 2 cyberfall:grand_shops front 3 cyberfall:grand_shops
 cut gate_walk around 980.5 968.0 989.5 968.0 989.5 1012.0 980.5 1012.0 from -2 to 11
 cyberfall:black_plate gate_crown around 973.0 979.0 997.0 979.0 997.0 1001.0 973.0 1001.0 from 96 to 110 top 0.55
-cyberfall:black_plate lift_base around 1057.0 981.0 1073.0 981.0 1073.0 995.0 1057.0 995.0 from 0 to 16 front 0 cyberfall:grand_shops front 1 cyberfall:grand_shops front 2 cyberfall:grand_shops front 3 cyberfall:grand_shops
+cyberfall:black_plate lift_base around 1057.0 973.0 1073.0 973.0 1073.0 995.0 1057.0 995.0 from 0 to 16 front 0 cyberfall:grand_shops front 1 cyberfall:grand_shops front 2 cyberfall:grand_shops front 3 cyberfall:grand_shops
 cyberfall:black_plate lift_body around 1056.0 972.0 1074.0 972.0 1082.0 980.0 1082.0 996.0 1074.0 1004.0 1056.0 1004.0 1048.0 996.0 1048.0 980.0 from 16 to 82
 cyberfall:red_plate lift_cap around 1058.0 976.0 1072.0 976.0 1078.0 982.0 1078.0 994.0 1072.0 1000.0 1058.0 1000.0 1052.0 994.0 1052.0 982.0 from 82 to 90 top 0.7
-cyberfall:teal_plate stack_low around 968.0 1047.0 1002.0 1047.0 1002.0 1077.0 968.0 1077.0 from 0 to 34 front 0 cyberfall:grand_shops front 1 cyberfall:grand_shops front 2 cyberfall:grand_shops front 3 cyberfall:grand_shops
+cyberfall:teal_plate stack_low around 968.0 1047.0 1002.0 1047.0 1002.0 1077.0 968.0 1077.0 from 0 to 34 front 1 cyberfall:grand_shops front 2 cyberfall:grand_shops front 3 cyberfall:grand_shops
 cyberfall:teal_plate stack_mid around 976.0 1054.0 1004.0 1054.0 1004.0 1078.0 976.0 1078.0 from 34 to 66
 cyberfall:teal_plate stack_top around 973.0 1051.0 993.0 1051.0 993.0 1069.0 973.0 1069.0 from 66 to 104
 cut stack_terrace around 993.0 1045.0 1005.0 1045.0 1005.0 1059.0 993.0 1059.0 from 26 to 34
@@ -110,10 +110,10 @@ cyberfall:boulevard main_way through 760 1026 1300 1026
 cyberfall:avenue cross_way through 1026 760 1026 1300
 cyberfall:street north_way through 850 1084 1200 1084
 cyberfall:street south_way through 850 968 1200 968
-cyberfall:tram loop through 965 990 up 13 1066 990 up 13 1088 1012 up 13 1088 1045 up 13 1068 1064 up 13 990 1064 up 13 965 1042 up 13 965 990 up 13
-cyberfall:skyway high_walk through 985 990 up 40 1065 988 up 40
-cyberfall:skyway back_walk through 990 1066 up 30 1068 1064 up 30
-cyberfall:skyway side_walk through 983 1060 up 52 985 990 up 52
+cyberfall:tram loop through 965 990 up 13 bend 18 1066 990 up 13 1088 1012 up 13 1088 1045 up 13 1068 1064 up 13 990 1064 up 13 965 1042 up 13 965 990 up 13 bend 18 guideway.spot_1 2 guideway.spot_2 11 guideway.spot_3 13 guideway.spot_4 3 guideway.shape_4 cyberfall:fork_pylon guideway.spot_5 7 guideway.shape_5 cyberfall:fork_pylon
+cyberfall:jointed_pylon east_arm along 1056.75 990 8.5 wall 270 1051 990 8.5 wall none 1051 990 11.85
+cyberfall:jointed_pylon gate_arm along 1001.25 990 8.5 wall 90 1007 990 8.5 wall none 1007 990 11.85
+cyberfall:jointed_pylon west_arm along 959.25 1004.5 8.5 wall 90 965.3 1004.5 8.5 wall none 965.3 1004.5 11.85
 cyberfall:freeway upper through 800 940 up 22 960 944 up 22 1010 938 up 22 1090 934 up 22 1260 930 up 22
 flatten sunken_plaza at 982 1185 radius 15 fade 1 by -4
 cyberfall:plaza_wall plaza_floor around 972 1175 992 1175 992 1195 972 1195 from -0.5 to 0.05
@@ -124,4 +124,737 @@ cyberfall:plaza_wall plaza_east around 992 1175 1004 1175 1004 1195 992 1195 fro
 cyberfall:stairs plaza_steps through 975 1177 up 0.1 992 1177 up 4.1
 cyberfall:stairs walk_steps through 958 1118 up 0.1 978 1118 up 6
 cyberfall:walkway east_walk through 978 1118 up 6 1052 1118 up 6
-cyberfall:stairs tram_steps through 1082.1 1006 up 0.1 1082.1 1040 up 13.15
+cyberfall:tram_platform_stop east_stop through 1084.2 1020.5 up 13.46 1084.2 1036.5 up 13.46 tram_platform.gate_from 12 tram_platform.gate_to 14.6 tram_platform.landing 2.4
+cyberfall:tram_platform_stop west_stop through 968.8 1026 up 13.46 968.8 1010 up 13.46 tram_platform.gate_from 13.2 tram_platform.gate_to 15.8
+cyberfall:tram_platform_stop north_stop through 1017 993.8 up 13.46 1033 993.8 up 13.46 tram_platform.gate_from 12.6 tram_platform.gate_to 15.2 tram_platform.landing 2.4 tram_platform.from_end true
+cyberfall:stairs tram_steps through 1080.8 1009.5 up 0.1 1080.8 1032.5 up 13.46
+cyberfall:stairs west_steps through 994 1011.5 up 0.1 971 1011.5 up 13.46
+cyberfall:stairs north_steps through 1055.4 997.2 up 0.1 1032.2 997.2 up 13.46
+cyberfall:light_tube light_tube_1 along 1000.88 988.77 45.54 1048.12 988.77 45.47
+cyberfall:entrance entrance_1 at 989.5 985.52 yaw 270
+cyberfall:entrance entrance_2 at 1065.25 976.5 yaw 180
+cyberfall:slice_bridge slice_bridge_1 along 1003.88 1065.57 45.58 1057.26 1065.57 45.53
+cyberfall:entrance entrance_3 at 1048 1054.5 yaw 270
+cyberfall:entrance entrance_4 at 973.07 1047 yaw 180
+cyberfall:titan_bridge titan_bridge_1 along 992.42 1004.88 52.59 992.42 1054.12 52.57
+
+inside cyberfall:downtown/entrance_1 anew
+    storey ground level 0.06 height 2.8 floor cyberfall:hall_terrazzo walls cyberfall:hall_wallpaper ceiling cyberfall:hall_ceiling
+        room room_1 -2.5 -5.3  2.5 -5.3  2.5 -0.3  -2.5 -0.3
+        cyberfall:building_door street_door at -0.555 -0.110 scale 1.04
+        room passage_1 -3.65 -0.9  -3.65 -2.6  -2.65 -2.6  -2.65 -0.9
+        opening passage_door_1 at -2.58 -1.75 width 1.2
+        base:ceiling_light light_1 at -3.15 -1.75 above 2.8
+        room stairwell_1 -8.35 -6.02  -5.99 -6.02  -5.99 -2.55  -3.8 -2.55  -3.8 -0.95  -8.35 -0.95
+        opening stair_door_way_1 at -3.72 -1.75 width 1.2 height 2.15
+        cyberfall:building_door stair_door_1 at -3.725 -2.355 yaw 270 scale 1.06
+        room shaft_1 -5.84 -4.74  -3.8 -4.74  -3.8 -2.7  -5.84 -2.7
+        opening lift_door_1 at -4.82 -2.62 width 1 height 2.15
+        stairs stairs_1 at -7.17 -2.55
+        cyberfall:lift lift_1 at -4.82 -3.72
+        base:ceiling_light light_2 at -7.17 -1.75 above 2.8
+    storey floor_1 level 3.55 height 3.2 floor cyberfall:hall_terrazzo walls cyberfall:hall_wallpaper ceiling cyberfall:hall_ceiling
+        room hall_1 -8.67 -0.25  -8.67 -0.8  -3.65 -0.8  -3.65 -6.17  -8.67 -6.17  -8.67 -9.65  17.63 -9.65  17.63 -0.25
+        room stairwell_2 -8.35 -6.02  -5.99 -6.02  -5.99 -2.55  -3.8 -2.55  -3.8 -0.95  -8.35 -0.95
+        opening stair_door_way_2 at -3.72 -1.75 width 1.2 height 2.15
+        cyberfall:building_door stair_door_2 at -3.725 -2.355 yaw 270 scale 1.06
+        room shaft_2 -5.84 -4.74  -3.8 -4.74  -3.8 -2.7  -5.84 -2.7
+        opening lift_door_2 at -4.82 -2.62 width 1 height 2.15
+        stairs stairs_2 at -7.17 -2.55
+        cyberfall:lift lift_2 at -4.82 -3.72
+        base:ceiling_light light_3 at -7.17 -1.75 above 3.2
+    storey floor_2 level 7.05 height 3.2 floor cyberfall:hall_terrazzo walls cyberfall:hall_wallpaper ceiling cyberfall:hall_ceiling
+        room hall_2 -10.27 -0.25  -10.27 -11.25  19.23 -11.25  19.23 -0.25  -3.65 -0.25  -3.65 -6.17  -8.5 -6.17  -8.5 -0.25
+        room stairwell_3 -8.35 -6.02  -5.99 -6.02  -5.99 -2.55  -3.8 -2.55  -3.8 -0.95  -8.35 -0.95
+        opening stair_door_way_3 at -8.43 -1.75 width 1.2 height 2.15
+        cyberfall:building_door stair_door_3 at -8.425 -2.355 yaw 270 scale 1.06
+        room shaft_3 -5.84 -4.74  -3.8 -4.74  -3.8 -2.7  -5.84 -2.7
+        opening lift_door_3 at -4.82 -2.62 width 1 height 2.15
+        stairs stairs_3 at -7.17 -2.55
+        cyberfall:lift lift_3 at -4.82 -3.72
+        base:ceiling_light light_4 at -7.17 -1.75 above 3.2
+    storey floor_3 level 10.55 height 3.2 floor cyberfall:hall_terrazzo walls cyberfall:hall_wallpaper ceiling cyberfall:hall_ceiling
+        room hall_3 -10.27 -11.25  1.23 -11.25  1.23 -0.75  -3.65 -0.75  -3.65 -6.17  -8.5 -6.17  -8.5 -0.75  -10.27 -0.75
+        room stairwell_4 -8.35 -6.02  -5.99 -6.02  -5.99 -2.55  -3.8 -2.55  -3.8 -0.95  -8.35 -0.95
+        opening stair_door_way_4 at -8.43 -1.75 width 1.2 height 2.15
+        cyberfall:building_door stair_door_4 at -8.425 -2.355 yaw 270 scale 1.06
+        room shaft_4 -5.84 -4.74  -3.8 -4.74  -3.8 -2.7  -5.84 -2.7
+        opening lift_door_4 at -4.82 -2.62 width 1 height 2.15
+        stairs stairs_4 at -7.17 -2.55
+        cyberfall:lift lift_4 at -4.82 -3.72
+        base:ceiling_light light_5 at -7.17 -1.75 above 3.2
+    storey floor_4 level 14.05 height 3.2 floor cyberfall:hall_terrazzo walls cyberfall:hall_wallpaper ceiling cyberfall:hall_ceiling repeat 2 every 3.5
+        room hall_4 -10.27 -11.25  1.32 -11.25  1.34 7.89  2.02 11.98  3.48 15.87  5.68 19.39  6.48 20.25  -10.27 20.25  -10.27 -0.8  -3.65 -0.8  -3.65 -6.17  -10.27 -6.17
+        room stairwell_5 -8.35 -6.02  -5.99 -6.02  -5.99 -2.55  -3.8 -2.55  -3.8 -0.95  -8.35 -0.95
+        opening stair_door_way_5 at -6.07 -0.88 width 1.2 height 2.15
+        cyberfall:building_door stair_door_5 at -6.675 -0.875 scale 1.06
+        room shaft_5 -5.84 -4.74  -3.8 -4.74  -3.8 -2.7  -5.84 -2.7
+        opening lift_door_5 at -4.82 -2.62 width 1 height 2.15
+        stairs stairs_5 at -7.17 -2.55
+        cyberfall:lift lift_5 at -4.82 -3.72
+        base:ceiling_light light_6 at -7.17 -1.75 above 3.2
+    storey floor_5 level 21.05 height 3.2 floor cyberfall:hall_terrazzo walls cyberfall:hall_wallpaper ceiling cyberfall:hall_ceiling repeat 20 every 3.5
+        room hall_5 -10.27 -11.25  19.23 -11.25  19.23 20.25  -10.27 20.25  -10.27 -0.8  -3.65 -0.8  -3.65 -6.17  -10.27 -6.17
+        room stairwell_6 -8.35 -6.02  -5.99 -6.02  -5.99 -2.55  -3.8 -2.55  -3.8 -0.95  -8.35 -0.95
+        opening stair_door_way_6 at -6.07 -0.88 width 1.2 height 2.15
+        cyberfall:building_door stair_door_6 at -6.675 -0.875 scale 1.06
+        room shaft_6 -5.84 -4.74  -3.8 -4.74  -3.8 -2.7  -5.84 -2.7
+        opening lift_door_6 at -4.82 -2.62 width 1 height 2.15
+        stairs stairs_6 at -7.17 -2.55
+        cyberfall:lift lift_6 at -4.82 -3.72
+        base:ceiling_light light_7 at -7.17 -1.75 above 3.2
+    storey floor_6 level 91.05 height 3.2 floor cyberfall:hall_terrazzo walls cyberfall:hall_wallpaper ceiling cyberfall:hall_ceiling
+        room hall_6 -10.27 -11.25  19.23 -11.25  19.23 20.25  -10.27 20.25  -10.27 -0.8  -3.65 -0.8  -3.65 -0.98  -2.2 -0.98  -2.2 2.97  2.66 2.97  2.65 -2.4  -2.2 -2.4  -2.2 -1.13  -3.65 -1.13  -3.65 -6.17  -10.27 -6.17
+        room stairwell_7 -8.35 -6.02  -5.99 -6.02  -5.99 -2.55  -3.8 -2.55  -3.8 -0.95  -8.35 -0.95
+        opening stair_door_way_7 at -6.07 -0.88 width 1.2 height 2.15
+        cyberfall:building_door stair_door_7 at -6.675 -0.875 scale 1.06
+        room shaft_7 -5.84 -4.74  -3.8 -4.74  -3.8 -2.7  -5.84 -2.7
+        opening lift_door_7 at -4.82 -2.62 width 1 height 2.15
+        cyberfall:lift lift_7 at -4.82 -3.72
+        base:ceiling_light light_8 at -7.17 -1.75 above 3.2
+        room stairwell_8 2.51 2.82  0.15 2.82  0.14 -0.65  -2.05 -0.65  -2.05 -2.25  2.5 -2.25
+        opening stair_door_way_8 at 0.23 -2.33 width 1.2 height 2.15
+        cyberfall:building_door stair_door_8 at 0.835 -2.325 yaw 180 scale 1.06
+        room shaft_8 -0.01 1.54  -2.05 1.54  -2.05 -0.5  -0.01 -0.5
+        opening lift_door_8 at -1.03 -0.57 width 1 height 2.15
+        stairs stairs_7 at 1.32 -0.65 yaw 180
+        cyberfall:lift lift_8 at -1.03 0.52 yaw 180
+        base:ceiling_light light_9 at 1.32 -1.45 above 3.2 yaw 180
+    storey floor_7 level 94.55 height 3.2 floor cyberfall:hall_terrazzo walls cyberfall:hall_wallpaper ceiling cyberfall:hall_ceiling
+        room hall_7 -5.79 -6.73  14.75 -6.73  14.75 15.73  -5.79 15.73  -5.79 0.36  -2.2 0.36  -2.2 2.97  2.66 2.97  2.65 -2.4  -2.2 -2.4  -2.2 0.21  -5.79 0.21
+        room stairwell_9 2.51 2.82  0.15 2.82  0.14 -0.65  -2.05 -0.65  -2.05 -2.25  2.5 -2.25
+        opening stair_door_way_9 at 0.23 -2.33 width 1.2 height 2.15
+        cyberfall:building_door stair_door_9 at 0.835 -2.325 yaw 180 scale 1.06
+        room shaft_9 -0.01 1.54  -2.05 1.54  -2.05 -0.5  -0.01 -0.5
+        opening lift_door_9 at -1.03 -0.57 width 1 height 2.15
+        stairs stairs_8 at 1.32 -0.65 yaw 180
+        cyberfall:lift lift_9 at -1.03 0.52 yaw 180
+        base:ceiling_light light_10 at 1.32 -1.45 above 3.2 yaw 180
+    storey floor_8 level 98.05 height 3.2 floor cyberfall:hall_terrazzo walls cyberfall:hall_wallpaper ceiling cyberfall:hall_ceiling
+        room hall_8 -4.56 -5.38  13.52 -5.38  13.52 14.38  -4.56 14.38  -4.56 2.97  2.66 2.97  2.65 -2.4  -4.56 -2.4
+        room stairwell_10 2.51 2.82  0.15 2.82  0.14 -0.65  -2.05 -0.65  -2.05 -2.25  2.5 -2.25
+        opening stair_door_way_10 at 0.23 -2.33 width 1.2 height 2.15
+        cyberfall:building_door stair_door_10 at 0.835 -2.325 yaw 180 scale 1.06
+        room shaft_10 -0.01 1.54  -2.05 1.54  -2.05 -0.5  -0.01 -0.5
+        opening lift_door_10 at -1.03 -0.57 width 1 height 2.15
+        stairs stairs_9 at 1.32 -0.65 yaw 180
+        cyberfall:lift lift_10 at -1.03 0.52 yaw 180
+        base:ceiling_light light_11 at 1.32 -1.45 above 3.2 yaw 180
+    storey floor_9 level 101.55 height 3.2 floor cyberfall:hall_terrazzo walls cyberfall:hall_wallpaper ceiling cyberfall:hall_ceiling
+        room hall_9 -3.32 -4.03  12.28 -4.03  12.28 13.03  -3.32 13.03  -3.32 2.97  2.66 2.97  2.65 -2.4  -3.32 -2.4
+        room stairwell_11 2.51 2.82  0.15 2.82  0.14 -0.65  -2.05 -0.65  -2.05 -2.25  2.5 -2.25
+        opening stair_door_way_11 at 0.23 -2.33 width 1.2 height 2.15
+        cyberfall:building_door stair_door_11 at 0.835 -2.325 yaw 180 scale 1.06
+        room shaft_11 -0.01 1.54  -2.05 1.54  -2.05 -0.5  -0.01 -0.5
+        opening lift_door_11 at -1.03 -0.57 width 1 height 2.15
+        stairs stairs_10 at 1.32 -0.65 yaw 180
+        cyberfall:lift lift_11 at -1.03 0.52 yaw 180
+        base:ceiling_light light_12 at 1.32 -1.45 above 3.2 yaw 180
+    storey floor_10 level 105.05 height 3.2 floor cyberfall:hall_terrazzo walls cyberfall:hall_wallpaper ceiling cyberfall:hall_ceiling
+        room hall_10 -2.08 -2.68  11.04 -2.68  11.04 11.68  -2.08 11.68  -2.08 2.97  2.66 2.97  2.65 -2.4  -2.08 -2.4
+        room stairwell_12 2.51 2.82  0.15 2.82  0.14 -0.65  -2.05 -0.65  -2.05 -2.25  2.5 -2.25
+        opening stair_door_way_12 at 2.58 -1.45 width 1.2 height 2.15
+        cyberfall:building_door stair_door_12 at 2.580 -0.845 yaw 90 scale 1.06
+        room shaft_12 -0.01 1.54  -2.05 1.54  -2.05 -0.5  -0.01 -0.5
+        opening lift_door_12 at -1.03 -0.57 width 1 height 2.15
+        cyberfall:lift lift_12 at -1.03 0.52 yaw 180
+        base:ceiling_light light_13 at 1.32 -1.45 above 3.2 yaw 180
+
+inside cyberfall:downtown/entrance_2 anew
+    storey ground level 0.06 height 2.8 floor cyberfall:hall_terrazzo walls cyberfall:hall_wallpaper ceiling cyberfall:hall_ceiling
+        room room_1 -2.5 -5.3  2.5 -5.3  2.5 -0.3  -2.5 -0.3
+        cyberfall:building_door street_door at -0.555 -0.110 scale 1.04
+        room stairwell_1 -5.82 -5.45  -5.82 -7.81  -2.35 -7.81  -2.35 -10  -0.75 -10  -0.75 -5.45
+        opening stair_door_way_1 at -1.55 -5.38 width 1.2 height 2.15
+        cyberfall:building_door stair_door_1 at -2.155 -5.375 scale 1.06
+        room shaft_1 -4.54 -7.96  -4.54 -10  -2.5 -10  -2.5 -7.96
+        opening lift_door_1 at -2.43 -8.98 width 1 height 2.15
+        stairs stairs_1 at -2.35 -6.63 yaw 90
+        cyberfall:lift lift_1 at -3.52 -8.98 yaw 90
+        base:ceiling_light light_1 at -1.55 -6.63 above 2.8 yaw 90
+    storey floor_1 level 3.51 height 3.2 floor cyberfall:hall_terrazzo walls cyberfall:hall_wallpaper ceiling cyberfall:hall_ceiling
+        room hall_1 -5.9 -16.65  6.4 -16.65  6.4 -0.25  -5.9 -0.25  -5.9 -5.3  -0.6 -5.3  -0.6 -10.15  -5.9 -10.15
+        room stairwell_2 -5.82 -5.45  -5.82 -7.81  -2.35 -7.81  -2.35 -10  -0.75 -10  -0.75 -5.45
+        opening stair_door_way_2 at -0.68 -7.72 width 1.2 height 2.15
+        cyberfall:building_door stair_door_2 at -0.675 -7.115 yaw 90 scale 1.06
+        room shaft_2 -4.54 -7.96  -4.54 -10  -2.5 -10  -2.5 -7.96
+        opening lift_door_2 at -2.43 -8.98 width 1 height 2.15
+        stairs stairs_2 at -2.35 -6.63 yaw 90
+        cyberfall:lift lift_2 at -3.52 -8.98 yaw 90
+        base:ceiling_light light_2 at -1.55 -6.63 above 3.2 yaw 90
+    storey floor_2 level 7.01 height 3.2 floor cyberfall:hall_terrazzo walls cyberfall:hall_wallpaper ceiling cyberfall:hall_ceiling
+        room hall_2 -7.5 3.25  -7.5 -5.3  -0.6 -5.3  -0.6 -10.15  -7.5 -10.15  -7.5 -18.25  8 -18.25  8 3.25
+        room stairwell_3 -5.82 -5.45  -5.82 -7.81  -2.35 -7.81  -2.35 -10  -0.75 -10  -0.75 -5.45
+        opening stair_door_way_3 at -0.68 -7.72 width 1.2 height 2.15
+        cyberfall:building_door stair_door_3 at -0.675 -7.115 yaw 90 scale 1.06
+        room shaft_3 -4.54 -7.96  -4.54 -10  -2.5 -10  -2.5 -7.96
+        opening lift_door_3 at -2.43 -8.98 width 1 height 2.15
+        stairs stairs_3 at -2.35 -6.63 yaw 90
+        cyberfall:lift lift_3 at -3.52 -8.98 yaw 90
+        base:ceiling_light light_3 at -1.55 -6.63 above 3.2 yaw 90
+    storey floor_3 level 10.51 height 3.2 floor cyberfall:hall_terrazzo walls cyberfall:hall_wallpaper ceiling cyberfall:hall_ceiling repeat 2 every 3.5
+        room hall_3 -7.5 3.25  -7.5 -5.3  -0.6 -5.3  -0.6 -10.15  -7.5 -10.15  -7.5 -16.6  -3.97 -14.24  2.04 -11.75  8 -10.56  8 3.25
+        room stairwell_4 -5.82 -5.45  -5.82 -7.81  -2.35 -7.81  -2.35 -10  -0.75 -10  -0.75 -5.45
+        opening stair_door_way_4 at -0.68 -7.72 width 1.2 height 2.15
+        cyberfall:building_door stair_door_4 at -0.675 -7.115 yaw 90 scale 1.06
+        room shaft_4 -4.54 -7.96  -4.54 -10  -2.5 -10  -2.5 -7.96
+        opening lift_door_4 at -2.43 -8.98 width 1 height 2.15
+        stairs stairs_4 at -2.35 -6.63 yaw 90
+        cyberfall:lift lift_4 at -3.52 -8.98 yaw 90
+        base:ceiling_light light_4 at -1.55 -6.63 above 3.2 yaw 90
+    storey floor_4 level 17.51 height 3.2 floor cyberfall:hall_terrazzo walls cyberfall:hall_wallpaper ceiling cyberfall:hall_ceiling
+        room hall_4 -8.65 4.25  -16.5 -3.6  -16.5 -19.4  -13.71 -22.19  -9.37 -17.85  -3.97 -14.24  -2.02 -13.43  -2.02 -10.15  -5.97 -10.15  -5.97 -5.3  -0.6 -5.3  -0.6 -10.15  -1.87 -10.15  -1.87 -13.37  2.04 -11.75  8.42 -10.48  17 -10.45  17 -3.6  9.15 4.25
+        room stairwell_5 -5.82 -5.45  -5.82 -7.81  -2.35 -7.81  -2.35 -10  -0.75 -10  -0.75 -5.45
+        opening stair_door_way_5 at -0.68 -7.72 width 1.2 height 2.15
+        cyberfall:building_door stair_door_5 at -0.675 -7.115 yaw 90 scale 1.06
+        room shaft_5 -4.54 -7.96  -4.54 -10  -2.5 -10  -2.5 -7.96
+        opening lift_door_5 at -2.43 -8.98 width 1 height 2.15
+        stairs stairs_5 at -2.35 -6.63 yaw 90
+        cyberfall:lift lift_5 at -3.52 -8.98 yaw 90
+        base:ceiling_light light_5 at -1.55 -6.63 above 3.2 yaw 90
+    storey floor_5 level 21.01 height 3.2 floor cyberfall:hall_terrazzo walls cyberfall:hall_wallpaper ceiling cyberfall:hall_ceiling repeat 17 every 3.5
+        room hall_5 -8.65 4.25  -16.5 -3.6  -16.5 -19.4  -8.65 -27.25  9.15 -27.25  17 -19.4  17 -3.6  9.15 4.25  -3.21 4.25  -3.21 -5.3  -0.6 -5.3  -0.6 -10.15  -5.97 -10.15  -5.97 -5.3  -3.36 -5.3  -3.36 4.25
+        room stairwell_6 -5.82 -5.45  -5.82 -7.81  -2.35 -7.81  -2.35 -10  -0.75 -10  -0.75 -5.45
+        opening stair_door_way_6 at -0.68 -7.72 width 1.2 height 2.15
+        cyberfall:building_door stair_door_6 at -0.675 -7.115 yaw 90 scale 1.06
+        room shaft_6 -4.54 -7.96  -4.54 -10  -2.5 -10  -2.5 -7.96
+        opening lift_door_6 at -2.43 -8.98 width 1 height 2.15
+        stairs stairs_6 at -2.35 -6.63 yaw 90
+        cyberfall:lift lift_6 at -3.52 -8.98 yaw 90
+        base:ceiling_light light_6 at -1.55 -6.63 above 3.2 yaw 90
+    storey floor_6 level 80.51 height 3.2 floor cyberfall:hall_terrazzo walls cyberfall:hall_wallpaper ceiling cyberfall:hall_ceiling
+        room hall_6 -6.29 -0.36  -11.84 -5.91  -11.84 -17.09  -6.29 -22.64  6.79 -22.64  12.34 -17.09  12.34 -5.91  6.79 -0.36  -3.21 -0.36  -3.21 -5.3  -0.6 -5.3  -0.6 -10.15  -5.97 -10.15  -5.97 -5.3  -3.36 -5.3  -3.36 -0.36
+        room stairwell_7 -5.82 -5.45  -5.82 -7.81  -2.35 -7.81  -2.35 -10  -0.75 -10  -0.75 -5.45
+        opening stair_door_way_7 at -0.68 -7.72 width 1.2 height 2.15
+        cyberfall:building_door stair_door_7 at -0.675 -7.115 yaw 90 scale 1.06
+        room shaft_7 -4.54 -7.96  -4.54 -10  -2.5 -10  -2.5 -7.96
+        opening lift_door_7 at -2.43 -8.98 width 1 height 2.15
+        stairs stairs_7 at -2.35 -6.63 yaw 90
+        cyberfall:lift lift_7 at -3.52 -8.98 yaw 90
+        base:ceiling_light light_7 at -1.55 -6.63 above 3.2 yaw 90
+    storey floor_7 level 84.01 height 3.2 floor cyberfall:hall_terrazzo walls cyberfall:hall_wallpaper ceiling cyberfall:hall_ceiling
+        room hall_7 -5.37 -1.93  -10.14 -6.69  -10.14 -16.31  -5.37 -21.07  5.87 -21.07  10.64 -16.31  10.64 -6.69  5.87 -1.93  -3.21 -1.93  -3.21 -5.3  -0.6 -5.3  -0.6 -10.15  -5.97 -10.15  -5.97 -5.3  -3.36 -5.3  -3.36 -1.93
+        room stairwell_8 -5.82 -5.45  -5.82 -7.81  -2.35 -7.81  -2.35 -10  -0.75 -10  -0.75 -5.45
+        opening stair_door_way_8 at -0.68 -7.72 width 1.2 height 2.15
+        cyberfall:building_door stair_door_8 at -0.675 -7.115 yaw 90 scale 1.06
+        room shaft_8 -4.54 -7.96  -4.54 -10  -2.5 -10  -2.5 -7.96
+        opening lift_door_8 at -2.43 -8.98 width 1 height 2.15
+        cyberfall:lift lift_8 at -3.52 -8.98 yaw 90
+        base:ceiling_light light_8 at -1.55 -6.63 above 3.2 yaw 90
+
+inside cyberfall:downtown/entrance_3 anew
+    storey ground level 0.06 height 2.8 floor cyberfall:hall_terrazzo walls cyberfall:hall_wallpaper ceiling cyberfall:hall_ceiling
+        room room_1 -2.5 -5.3  2.5 -5.3  2.5 -0.3  -2.5 -0.3
+        cyberfall:building_door street_door at -0.555 -0.110 scale 1.04
+        room passage_1 -1.9 -13.95  -0.2 -13.95  -0.2 -5.45  -1.9 -5.45
+        opening passage_door_1 at -1.05 -5.38 width 1.2
+        base:ceiling_light light_1 at -1.05 -9.7 above 2.8
+        room stairwell_1 -3.33 -19.17  -0.97 -19.17  -0.97 -15.7  1.23 -15.7  1.23 -14.1  -3.33 -14.1
+        opening stair_door_way_1 at -1.05 -14.02 width 1.2 height 2.15
+        cyberfall:building_door stair_door_1 at -1.655 -14.025 scale 1.06
+        room shaft_1 -0.81 -17.89  1.23 -17.89  1.23 -15.85  -0.81 -15.85
+        opening lift_door_1 at 0.21 -15.77 width 1 height 2.15
+        stairs stairs_1 at -2.14 -15.7
+        cyberfall:lift lift_1 at 0.21 -16.87
+        base:ceiling_light light_2 at -2.14 -14.9 above 2.8
+    storey floor_1 level 3.53 height 3.2 floor cyberfall:hall_terrazzo walls cyberfall:hall_wallpaper ceiling cyberfall:hall_ceiling
+        room hall_1 -5.25 -35.25  -9.25 -35.25  -9.25 -39.75  20.75 -39.75  20.75 -0.25  -9.25 -0.25  -9.25 -4.75  -5.25 -4.75  -5.25 -13.95  1.38 -13.95  1.38 -19.32  -5.25 -19.32
+        room stairwell_2 -3.33 -19.17  -0.97 -19.17  -0.97 -15.7  1.23 -15.7  1.23 -14.1  -3.33 -14.1
+        opening stair_door_way_2 at -1.05 -14.02 width 1.2 height 2.15
+        cyberfall:building_door stair_door_2 at -1.655 -14.025 scale 1.06
+        room shaft_2 -0.81 -17.89  1.23 -17.89  1.23 -15.85  -0.81 -15.85
+        opening lift_door_2 at 0.21 -15.77 width 1 height 2.15
+        stairs stairs_2 at -2.14 -15.7
+        cyberfall:lift lift_2 at 0.21 -16.87
+        base:ceiling_light light_3 at -2.14 -14.9 above 3.2
+    storey floor_2 level 7.03 height 3.2 floor cyberfall:hall_terrazzo walls cyberfall:hall_wallpaper ceiling cyberfall:hall_ceiling
+        room hall_2 -3.55 -26.55  2.95 -33.05  16.05 -33.05  22.55 -26.55  22.55 -20.59  15.88 -20.59  15.88 -23.2  11.02 -23.2  11.02 -17.83  15.88 -17.83  15.88 -20.44  22.55 -20.44  22.55 -13.45  16.05 -6.95  2.95 -6.95  -3.55 -13.45  -3.55 -13.95  1.38 -13.95  1.38 -19.32  -3.55 -19.32
+        room stairwell_3 -3.33 -19.17  -0.97 -19.17  -0.97 -15.7  1.23 -15.7  1.23 -14.1  -3.33 -14.1
+        opening stair_door_way_3 at -1.05 -14.02 width 1.2 height 2.15
+        cyberfall:building_door stair_door_3 at -1.655 -14.025 scale 1.06
+        room shaft_3 -0.81 -17.89  1.23 -17.89  1.23 -15.85  -0.81 -15.85
+        opening lift_door_3 at 0.21 -15.77 width 1 height 2.15
+        cyberfall:lift lift_3 at 0.21 -16.87
+        base:ceiling_light light_4 at -2.14 -14.9 above 3.2
+        room stairwell_4 15.73 -17.98  13.37 -17.98  13.36 -21.45  11.18 -21.45  11.17 -23.05  15.73 -23.05
+        opening stair_door_way_4 at 13.45 -23.12 width 1.2 height 2.15
+        cyberfall:building_door stair_door_4 at 14.055 -23.125 yaw 180 scale 1.06
+        room shaft_4 13.22 -19.26  11.18 -19.26  11.18 -21.3  13.22 -21.3
+        opening lift_door_4 at 12.19 -21.38 width 1 height 2.15
+        stairs stairs_3 at 14.55 -21.45 yaw 180
+        cyberfall:lift lift_4 at 12.19 -20.28 yaw 180
+        base:ceiling_light light_5 at 14.55 -22.25 above 3.2 yaw 180
+    storey floor_3 level 10.53 height 3.2 floor cyberfall:hall_terrazzo walls cyberfall:hall_wallpaper ceiling cyberfall:hall_ceiling
+        room hall_3 2.35 -32.11  3.07 -32.82  15.93 -32.82  22.32 -26.43  22.32 -13.57  15.93 -7.18  12.64 -7.18  12.64 -9.72  12 -14.7  10.62 -19.54  8.51 -24.12  5.73 -28.34
+        stairs stairs_4 at 14.55 -21.45 yaw 180
+        cyberfall:lift lift_5 at 12.19 -20.28 yaw 180
+        base:ceiling_light light_6 at 14.55 -22.25 above 3.2 yaw 180
+    storey floor_4 level 14.03 height 3.2 floor cyberfall:hall_terrazzo walls cyberfall:hall_wallpaper ceiling cyberfall:hall_ceiling
+        room hall_4 2.51 -31.93  3.18 -32.6  15.82 -32.6  22.1 -26.32  22.1 -13.68  15.82 -7.4  12.64 -7.4  12.64 -9.72  12 -14.7  10.62 -19.54  8.51 -24.12  5.73 -28.34
+        stairs stairs_5 at 14.55 -21.45 yaw 180
+        cyberfall:lift lift_6 at 12.19 -20.28 yaw 180
+        base:ceiling_light light_7 at 14.55 -22.25 above 3.2 yaw 180
+    storey floor_5 level 17.53 height 3.2 floor cyberfall:hall_terrazzo walls cyberfall:hall_wallpaper ceiling cyberfall:hall_ceiling
+        room hall_5 2.62 -31.84  3.25 -32.46  15.75 -32.46  21.96 -26.25  21.96 -13.75  15.75 -7.54  12.64 -7.54  12.64 -9.72  12 -14.7  10.62 -19.54  8.51 -24.12  5.73 -28.34
+        stairs stairs_6 at 14.55 -21.45 yaw 180
+        cyberfall:lift lift_7 at 12.19 -20.28 yaw 180
+        base:ceiling_light light_8 at 14.55 -22.25 above 3.2 yaw 180
+    storey floor_6 level 21.03 height 3.2 floor cyberfall:hall_terrazzo walls cyberfall:hall_wallpaper ceiling cyberfall:hall_ceiling
+        room hall_6 -2.65 -26.09  3.41 -32.15  15.59 -32.15  21.65 -26.09  21.65 -20.59  15.88 -20.59  15.88 -23.2  11.02 -23.2  11.02 -17.83  15.88 -17.83  15.88 -20.44  21.65 -20.44  21.65 -13.91  15.59 -7.85  3.41 -7.85  -2.65 -13.91
+        room stairwell_5 15.73 -17.98  13.37 -17.98  13.36 -21.45  11.18 -21.45  11.17 -23.05  15.73 -23.05
+        opening stair_door_way_5 at 13.45 -23.12 width 1.2 height 2.15
+        cyberfall:building_door stair_door_5 at 14.055 -23.125 yaw 180 scale 1.06
+        room shaft_5 13.22 -19.26  11.18 -19.26  11.18 -21.3  13.22 -21.3
+        opening lift_door_5 at 12.19 -21.38 width 1 height 2.15
+        stairs stairs_7 at 14.55 -21.45 yaw 180
+        cyberfall:lift lift_8 at 12.19 -20.28 yaw 180
+        base:ceiling_light light_9 at 14.55 -22.25 above 3.2 yaw 180
+    storey floor_7 level 24.53 height 3.2 floor cyberfall:hall_terrazzo walls cyberfall:hall_wallpaper ceiling cyberfall:hall_ceiling
+        room hall_7 -2.42 -25.98  3.52 -31.92  15.48 -31.92  21.42 -25.98  21.42 -19.25  15.88 -19.25  15.88 -23.2  11.02 -23.2  11.02 -17.83  15.88 -17.83  15.88 -19.1  21.42 -19.1  21.42 -14.02  15.48 -8.08  3.52 -8.08  -2.42 -14.02
+        room stairwell_6 15.73 -17.98  13.37 -17.98  13.36 -21.45  11.18 -21.45  11.17 -23.05  15.73 -23.05
+        opening stair_door_way_6 at 13.45 -23.12 width 1.2 height 2.15
+        cyberfall:building_door stair_door_6 at 14.055 -23.125 yaw 180 scale 1.06
+        room shaft_6 13.22 -19.26  11.18 -19.26  11.18 -21.3  13.22 -21.3
+        opening lift_door_6 at 12.19 -21.38 width 1 height 2.15
+        stairs stairs_8 at 14.55 -21.45 yaw 180
+        cyberfall:lift lift_9 at 12.19 -20.28 yaw 180
+        base:ceiling_light light_10 at 14.55 -22.25 above 3.2 yaw 180
+    storey floor_8 level 28.03 height 3.2 floor cyberfall:hall_terrazzo walls cyberfall:hall_wallpaper ceiling cyberfall:hall_ceiling
+        room hall_8 -2.19 -25.87  3.63 -31.69  15.37 -31.69  21.19 -25.87  21.19 -20.59  15.88 -20.59  15.88 -23.2  11.02 -23.2  11.02 -17.83  15.88 -17.83  15.88 -20.44  21.19 -20.44  21.19 -14.13  15.37 -8.31  3.63 -8.31  -2.19 -14.13
+        room stairwell_7 15.73 -17.98  13.37 -17.98  13.36 -21.45  11.18 -21.45  11.17 -23.05  15.73 -23.05
+        opening stair_door_way_7 at 13.45 -23.12 width 1.2 height 2.15
+        cyberfall:building_door stair_door_7 at 14.055 -23.125 yaw 180 scale 1.06
+        room shaft_7 13.22 -19.26  11.18 -19.26  11.18 -21.3  13.22 -21.3
+        opening lift_door_7 at 12.19 -21.38 width 1 height 2.15
+        stairs stairs_9 at 14.55 -21.45 yaw 180
+        cyberfall:lift lift_10 at 12.19 -20.28 yaw 180
+        base:ceiling_light light_11 at 14.55 -22.25 above 3.2 yaw 180
+    storey floor_9 level 31.53 height 3.2 floor cyberfall:hall_terrazzo walls cyberfall:hall_wallpaper ceiling cyberfall:hall_ceiling
+        room hall_9 -1.97 -25.76  3.74 -31.47  15.26 -31.47  20.97 -25.76  20.97 -20.59  15.88 -20.59  15.88 -23.2  11.02 -23.2  11.02 -17.83  15.88 -17.83  15.88 -20.44  20.97 -20.44  20.97 -14.24  15.26 -8.53  3.74 -8.53  -1.97 -14.24
+        room stairwell_8 15.73 -17.98  13.37 -17.98  13.36 -21.45  11.18 -21.45  11.17 -23.05  15.73 -23.05
+        opening stair_door_way_8 at 13.45 -23.12 width 1.2 height 2.15
+        cyberfall:building_door stair_door_8 at 14.055 -23.125 yaw 180 scale 1.06
+        room shaft_8 13.22 -19.26  11.18 -19.26  11.18 -21.3  13.22 -21.3
+        opening lift_door_8 at 12.19 -21.38 width 1 height 2.15
+        stairs stairs_10 at 14.55 -21.45 yaw 180
+        cyberfall:lift lift_11 at 12.19 -20.28 yaw 180
+        base:ceiling_light light_12 at 14.55 -22.25 above 3.2 yaw 180
+    storey floor_10 level 35.03 height 3.2 floor cyberfall:hall_terrazzo walls cyberfall:hall_wallpaper ceiling cyberfall:hall_ceiling
+        room hall_10 -1.74 -25.64  3.86 -31.24  15.14 -31.24  20.74 -25.64  20.74 -19.25  15.88 -19.25  15.88 -23.2  11.02 -23.2  11.02 -17.83  15.88 -17.83  15.88 -19.1  20.74 -19.1  20.74 -14.36  15.14 -8.76  3.86 -8.76  -1.74 -14.36
+        room stairwell_9 15.73 -17.98  13.37 -17.98  13.36 -21.45  11.18 -21.45  11.17 -23.05  15.73 -23.05
+        opening stair_door_way_9 at 13.45 -23.12 width 1.2 height 2.15
+        cyberfall:building_door stair_door_9 at 14.055 -23.125 yaw 180 scale 1.06
+        room shaft_9 13.22 -19.26  11.18 -19.26  11.18 -21.3  13.22 -21.3
+        opening lift_door_9 at 12.19 -21.38 width 1 height 2.15
+        stairs stairs_11 at 14.55 -21.45 yaw 180
+        cyberfall:lift lift_12 at 12.19 -20.28 yaw 180
+        base:ceiling_light light_13 at 14.55 -22.25 above 3.2 yaw 180
+    storey floor_11 level 38.53 height 3.2 floor cyberfall:hall_terrazzo walls cyberfall:hall_wallpaper ceiling cyberfall:hall_ceiling
+        room hall_11 -1.52 -25.53  3.97 -31.02  15.03 -31.02  20.52 -25.53  20.52 -20.59  15.88 -20.59  15.88 -23.2  11.02 -23.2  11.02 -17.83  15.88 -17.83  15.88 -20.44  20.52 -20.44  20.52 -14.47  15.03 -8.98  3.97 -8.98  -1.52 -14.47
+        room stairwell_10 15.73 -17.98  13.37 -17.98  13.36 -21.45  11.18 -21.45  11.17 -23.05  15.73 -23.05
+        opening stair_door_way_10 at 13.45 -23.12 width 1.2 height 2.15
+        cyberfall:building_door stair_door_10 at 14.055 -23.125 yaw 180 scale 1.06
+        room shaft_10 13.22 -19.26  11.18 -19.26  11.18 -21.3  13.22 -21.3
+        opening lift_door_10 at 12.19 -21.38 width 1 height 2.15
+        stairs stairs_12 at 14.55 -21.45 yaw 180
+        cyberfall:lift lift_13 at 12.19 -20.28 yaw 180
+        base:ceiling_light light_14 at 14.55 -22.25 above 3.2 yaw 180
+    storey floor_12 level 42.03 height 3.2 floor cyberfall:hall_terrazzo walls cyberfall:hall_wallpaper ceiling cyberfall:hall_ceiling
+        room hall_12 -1.29 -25.42  4.08 -30.79  14.92 -30.79  20.29 -25.42  20.29 -20.59  15.88 -20.59  15.88 -23.2  11.02 -23.2  11.02 -17.83  15.88 -17.83  15.88 -20.44  20.29 -20.44  20.29 -14.58  14.92 -9.21  4.08 -9.21  -1.29 -14.58
+        room stairwell_11 15.73 -17.98  13.37 -17.98  13.36 -21.45  11.18 -21.45  11.17 -23.05  15.73 -23.05
+        opening stair_door_way_11 at 13.45 -23.12 width 1.2 height 2.15
+        cyberfall:building_door stair_door_11 at 14.055 -23.125 yaw 180 scale 1.06
+        room shaft_11 13.22 -19.26  11.18 -19.26  11.18 -21.3  13.22 -21.3
+        opening lift_door_11 at 12.19 -21.38 width 1 height 2.15
+        stairs stairs_13 at 14.55 -21.45 yaw 180
+        cyberfall:lift lift_14 at 12.19 -20.28 yaw 180
+        base:ceiling_light light_15 at 14.55 -22.25 above 3.2 yaw 180
+    storey floor_13 level 45.53 height 3.2 floor cyberfall:hall_terrazzo walls cyberfall:hall_wallpaper ceiling cyberfall:hall_ceiling
+        room hall_13 -1.07 -25.3  4.2 -30.57  14.8 -30.57  20.07 -25.3  20.07 -20.59  15.88 -20.59  15.88 -23.2  11.02 -23.2  11.02 -17.83  15.88 -17.83  15.88 -20.44  20.07 -20.44  20.07 -14.7  14.8 -9.43  4.2 -9.43  -1.07 -14.7
+        room stairwell_12 15.73 -17.98  13.37 -17.98  13.36 -21.45  11.18 -21.45  11.17 -23.05  15.73 -23.05
+        opening stair_door_way_12 at 13.45 -23.12 width 1.2 height 2.15
+        cyberfall:building_door stair_door_12 at 14.055 -23.125 yaw 180 scale 1.06
+        room shaft_12 13.22 -19.26  11.18 -19.26  11.18 -21.3  13.22 -21.3
+        opening lift_door_12 at 12.19 -21.38 width 1 height 2.15
+        stairs stairs_14 at 14.55 -21.45 yaw 180
+        cyberfall:lift lift_15 at 12.19 -20.28 yaw 180
+        base:ceiling_light light_16 at 14.55 -22.25 above 3.2 yaw 180
+    storey floor_14 level 49.03 height 3.2 floor cyberfall:hall_terrazzo walls cyberfall:hall_wallpaper ceiling cyberfall:hall_ceiling
+        room hall_14 -0.84 -25.19  4.31 -30.34  14.69 -30.34  19.84 -25.19  19.84 -20.59  15.88 -20.59  15.88 -23.2  11.02 -23.2  11.02 -17.83  15.88 -17.83  15.88 -20.44  19.84 -20.44  19.84 -14.81  14.69 -9.66  4.31 -9.66  -0.84 -14.81
+        room stairwell_13 15.73 -17.98  13.37 -17.98  13.36 -21.45  11.18 -21.45  11.17 -23.05  15.73 -23.05
+        opening stair_door_way_13 at 13.45 -23.12 width 1.2 height 2.15
+        cyberfall:building_door stair_door_13 at 14.055 -23.125 yaw 180 scale 1.06
+        room shaft_13 13.22 -19.26  11.18 -19.26  11.18 -21.3  13.22 -21.3
+        opening lift_door_13 at 12.19 -21.38 width 1 height 2.15
+        stairs stairs_15 at 14.55 -21.45 yaw 180
+        cyberfall:lift lift_16 at 12.19 -20.28 yaw 180
+        base:ceiling_light light_17 at 14.55 -22.25 above 3.2 yaw 180
+    storey floor_15 level 52.53 height 3.2 floor cyberfall:hall_terrazzo walls cyberfall:hall_wallpaper ceiling cyberfall:hall_ceiling
+        room hall_15 -0.61 -25.08  4.42 -30.11  14.58 -30.11  19.61 -25.08  19.61 -20.59  15.88 -20.59  15.88 -23.2  11.02 -23.2  11.02 -17.83  15.88 -17.83  15.88 -20.44  19.61 -20.44  19.61 -14.92  14.58 -9.89  4.42 -9.89  -0.61 -14.92
+        room stairwell_14 15.73 -17.98  13.37 -17.98  13.36 -21.45  11.18 -21.45  11.17 -23.05  15.73 -23.05
+        opening stair_door_way_14 at 13.45 -23.12 width 1.2 height 2.15
+        cyberfall:building_door stair_door_14 at 14.055 -23.125 yaw 180 scale 1.06
+        room shaft_14 13.22 -19.26  11.18 -19.26  11.18 -21.3  13.22 -21.3
+        opening lift_door_14 at 12.19 -21.38 width 1 height 2.15
+        stairs stairs_16 at 14.55 -21.45 yaw 180
+        cyberfall:lift lift_17 at 12.19 -20.28 yaw 180
+        base:ceiling_light light_18 at 14.55 -22.25 above 3.2 yaw 180
+    storey floor_16 level 56.03 height 3.2 floor cyberfall:hall_terrazzo walls cyberfall:hall_wallpaper ceiling cyberfall:hall_ceiling
+        room hall_16 -0.39 -24.97  4.53 -29.89  14.47 -29.89  19.39 -24.97  19.39 -20.59  15.88 -20.59  15.88 -23.2  11.02 -23.2  11.02 -17.83  15.88 -17.83  15.88 -20.44  19.39 -20.44  19.39 -15.03  14.47 -10.11  4.53 -10.11  -0.39 -15.03
+        room stairwell_15 15.73 -17.98  13.37 -17.98  13.36 -21.45  11.18 -21.45  11.17 -23.05  15.73 -23.05
+        opening stair_door_way_15 at 13.45 -23.12 width 1.2 height 2.15
+        cyberfall:building_door stair_door_15 at 14.055 -23.125 yaw 180 scale 1.06
+        room shaft_15 13.22 -19.26  11.18 -19.26  11.18 -21.3  13.22 -21.3
+        opening lift_door_15 at 12.19 -21.38 width 1 height 2.15
+        stairs stairs_17 at 14.55 -21.45 yaw 180
+        cyberfall:lift lift_18 at 12.19 -20.28 yaw 180
+        base:ceiling_light light_19 at 14.55 -22.25 above 3.2 yaw 180
+    storey floor_17 level 59.53 height 3.2 floor cyberfall:hall_terrazzo walls cyberfall:hall_wallpaper ceiling cyberfall:hall_ceiling
+        room hall_17 -0.16 -24.85  4.65 -29.66  14.35 -29.66  19.16 -24.85  19.16 -20.59  15.88 -20.59  15.88 -23.2  11.02 -23.2  11.02 -17.83  15.88 -17.83  15.88 -20.44  19.16 -20.44  19.16 -15.15  14.35 -10.34  4.65 -10.34  -0.16 -15.15
+        room stairwell_16 15.73 -17.98  13.37 -17.98  13.36 -21.45  11.18 -21.45  11.17 -23.05  15.73 -23.05
+        opening stair_door_way_16 at 13.45 -23.12 width 1.2 height 2.15
+        cyberfall:building_door stair_door_16 at 14.055 -23.125 yaw 180 scale 1.06
+        room shaft_16 13.22 -19.26  11.18 -19.26  11.18 -21.3  13.22 -21.3
+        opening lift_door_16 at 12.19 -21.38 width 1 height 2.15
+        stairs stairs_18 at 14.55 -21.45 yaw 180
+        cyberfall:lift lift_19 at 12.19 -20.28 yaw 180
+        base:ceiling_light light_20 at 14.55 -22.25 above 3.2 yaw 180
+    storey floor_18 level 63.03 height 3.2 floor cyberfall:hall_terrazzo walls cyberfall:hall_wallpaper ceiling cyberfall:hall_ceiling
+        room hall_18 0.06 -24.74  4.76 -29.44  14.24 -29.44  18.94 -24.74  18.94 -19.25  15.88 -19.25  15.88 -23.2  11.02 -23.2  11.02 -17.83  15.88 -17.83  15.88 -19.1  18.94 -19.1  18.94 -15.26  14.24 -10.56  4.76 -10.56  0.06 -15.26
+        room stairwell_17 15.73 -17.98  13.37 -17.98  13.36 -21.45  11.18 -21.45  11.17 -23.05  15.73 -23.05
+        opening stair_door_way_17 at 13.45 -23.12 width 1.2 height 2.15
+        cyberfall:building_door stair_door_17 at 14.055 -23.125 yaw 180 scale 1.06
+        room shaft_17 13.22 -19.26  11.18 -19.26  11.18 -21.3  13.22 -21.3
+        opening lift_door_17 at 12.19 -21.38 width 1 height 2.15
+        stairs stairs_19 at 14.55 -21.45 yaw 180
+        cyberfall:lift lift_20 at 12.19 -20.28 yaw 180
+        base:ceiling_light light_21 at 14.55 -22.25 above 3.2 yaw 180
+    storey floor_19 level 66.53 height 3.2 floor cyberfall:hall_terrazzo walls cyberfall:hall_wallpaper ceiling cyberfall:hall_ceiling
+        room hall_19 0.29 -24.63  4.87 -29.21  14.13 -29.21  18.71 -24.63  18.71 -21.93  15.88 -21.93  15.88 -23.2  11.02 -23.2  11.02 -17.83  15.88 -17.83  15.88 -21.78  18.71 -21.78  18.71 -15.37  14.13 -10.79  4.87 -10.79  0.29 -15.37
+        room stairwell_18 15.73 -17.98  13.37 -17.98  13.36 -21.45  11.18 -21.45  11.17 -23.05  15.73 -23.05
+        opening stair_door_way_18 at 13.45 -23.12 width 1.2 height 2.15
+        cyberfall:building_door stair_door_18 at 14.055 -23.125 yaw 180 scale 1.06
+        room shaft_18 13.22 -19.26  11.18 -19.26  11.18 -21.3  13.22 -21.3
+        opening lift_door_18 at 12.19 -21.38 width 1 height 2.15
+        stairs stairs_20 at 14.55 -21.45 yaw 180
+        cyberfall:lift lift_21 at 12.19 -20.28 yaw 180
+        base:ceiling_light light_22 at 14.55 -22.25 above 3.2 yaw 180
+    storey floor_20 level 70.03 height 3.2 floor cyberfall:hall_terrazzo walls cyberfall:hall_wallpaper ceiling cyberfall:hall_ceiling
+        room hall_20 0.52 -24.51  4.99 -28.98  14.01 -28.98  18.48 -24.51  18.48 -20.59  15.88 -20.59  15.88 -23.2  11.02 -23.2  11.02 -17.83  15.88 -17.83  15.88 -20.44  18.48 -20.44  18.48 -15.49  14.01 -11.02  4.99 -11.02  0.52 -15.49
+        room stairwell_19 15.73 -17.98  13.37 -17.98  13.36 -21.45  11.18 -21.45  11.17 -23.05  15.73 -23.05
+        opening stair_door_way_19 at 13.45 -23.12 width 1.2 height 2.15
+        cyberfall:building_door stair_door_19 at 14.055 -23.125 yaw 180 scale 1.06
+        room shaft_19 13.22 -19.26  11.18 -19.26  11.18 -21.3  13.22 -21.3
+        opening lift_door_19 at 12.19 -21.38 width 1 height 2.15
+        stairs stairs_21 at 14.55 -21.45 yaw 180
+        cyberfall:lift lift_22 at 12.19 -20.28 yaw 180
+        base:ceiling_light light_23 at 14.55 -22.25 above 3.2 yaw 180
+    storey floor_21 level 73.53 height 3.2 floor cyberfall:hall_terrazzo walls cyberfall:hall_wallpaper ceiling cyberfall:hall_ceiling
+        room hall_21 0.74 -24.4  5.1 -28.76  13.9 -28.76  18.26 -24.4  18.26 -23.2  11.02 -23.2  11.02 -17.83  18.26 -17.83  18.26 -15.6  13.9 -11.24  5.1 -11.24  0.74 -15.6
+        room stairwell_20 15.73 -17.98  13.37 -17.98  13.36 -21.45  11.18 -21.45  11.17 -23.05  15.73 -23.05
+        opening stair_door_way_20 at 13.45 -23.12 width 1.2 height 2.15
+        cyberfall:building_door stair_door_20 at 14.055 -23.125 yaw 180 scale 1.06
+        room shaft_20 13.22 -19.26  11.18 -19.26  11.18 -21.3  13.22 -21.3
+        opening lift_door_20 at 12.19 -21.38 width 1 height 2.15
+        stairs stairs_22 at 14.55 -21.45 yaw 180
+        cyberfall:lift lift_23 at 12.19 -20.28 yaw 180
+        base:ceiling_light light_24 at 14.55 -22.25 above 3.2 yaw 180
+    storey floor_22 level 77.03 height 3.2 floor cyberfall:hall_terrazzo walls cyberfall:hall_wallpaper ceiling cyberfall:hall_ceiling
+        room hall_22 0.97 -24.29  5.21 -28.53  13.79 -28.53  18.03 -24.29  18.03 -23.2  11.02 -23.2  11.02 -17.83  18.03 -17.83  18.03 -15.71  13.79 -11.47  5.21 -11.47  0.97 -15.71
+        room stairwell_21 15.73 -17.98  13.37 -17.98  13.36 -21.45  11.18 -21.45  11.17 -23.05  15.73 -23.05
+        opening stair_door_way_21 at 13.45 -23.12 width 1.2 height 2.15
+        cyberfall:building_door stair_door_21 at 14.055 -23.125 yaw 180 scale 1.06
+        room shaft_21 13.22 -19.26  11.18 -19.26  11.18 -21.3  13.22 -21.3
+        opening lift_door_21 at 12.19 -21.38 width 1 height 2.15
+        stairs stairs_23 at 14.55 -21.45 yaw 180
+        cyberfall:lift lift_24 at 12.19 -20.28 yaw 180
+        base:ceiling_light light_25 at 14.55 -22.25 above 3.2 yaw 180
+    storey floor_23 level 80.53 height 3.2 floor cyberfall:hall_terrazzo walls cyberfall:hall_wallpaper ceiling cyberfall:hall_ceiling
+        room hall_23 1.19 -24.17  5.33 -28.31  13.67 -28.31  17.81 -24.17  17.81 -23.2  11.02 -23.2  11.02 -17.83  17.81 -17.83  17.81 -15.83  13.67 -11.69  5.33 -11.69  1.19 -15.83
+        room stairwell_22 15.73 -17.98  13.37 -17.98  13.36 -21.45  11.18 -21.45  11.17 -23.05  15.73 -23.05
+        opening stair_door_way_22 at 13.45 -23.12 width 1.2 height 2.15
+        cyberfall:building_door stair_door_22 at 14.055 -23.125 yaw 180 scale 1.06
+        room shaft_22 13.22 -19.26  11.18 -19.26  11.18 -21.3  13.22 -21.3
+        opening lift_door_22 at 12.19 -21.38 width 1 height 2.15
+        stairs stairs_24 at 14.55 -21.45 yaw 180
+        cyberfall:lift lift_25 at 12.19 -20.28 yaw 180
+        base:ceiling_light light_26 at 14.55 -22.25 above 3.2 yaw 180
+    storey floor_24 level 84.03 height 3.2 floor cyberfall:hall_terrazzo walls cyberfall:hall_wallpaper ceiling cyberfall:hall_ceiling
+        room hall_24 1.42 -24.06  5.44 -28.08  13.56 -28.08  17.58 -24.06  17.58 -23.2  11.02 -23.2  11.02 -17.83  17.58 -17.83  17.58 -15.94  13.56 -11.92  5.44 -11.92  1.42 -15.94
+        room stairwell_23 15.73 -17.98  13.37 -17.98  13.36 -21.45  11.18 -21.45  11.17 -23.05  15.73 -23.05
+        opening stair_door_way_23 at 13.45 -23.12 width 1.2 height 2.15
+        cyberfall:building_door stair_door_23 at 14.055 -23.125 yaw 180 scale 1.06
+        room shaft_23 13.22 -19.26  11.18 -19.26  11.18 -21.3  13.22 -21.3
+        opening lift_door_23 at 12.19 -21.38 width 1 height 2.15
+        stairs stairs_25 at 14.55 -21.45 yaw 180
+        cyberfall:lift lift_26 at 12.19 -20.28 yaw 180
+        base:ceiling_light light_27 at 14.55 -22.25 above 3.2 yaw 180
+    storey floor_25 level 87.53 height 3.2 floor cyberfall:hall_terrazzo walls cyberfall:hall_wallpaper ceiling cyberfall:hall_ceiling
+        room hall_25 1.65 -23.95  5.55 -27.85  13.45 -27.85  17.35 -23.95  17.35 -23.2  11.02 -23.2  11.02 -17.83  17.35 -17.83  17.35 -16.05  13.45 -12.15  5.55 -12.15  1.65 -16.05
+        room stairwell_24 15.73 -17.98  13.37 -17.98  13.36 -21.45  11.18 -21.45  11.17 -23.05  15.73 -23.05
+        opening stair_door_way_24 at 13.45 -23.12 width 1.2 height 2.15
+        cyberfall:building_door stair_door_24 at 14.055 -23.125 yaw 180 scale 1.06
+        room shaft_24 13.22 -19.26  11.18 -19.26  11.18 -21.3  13.22 -21.3
+        opening lift_door_24 at 12.19 -21.38 width 1 height 2.15
+        stairs stairs_26 at 14.55 -21.45 yaw 180
+        cyberfall:lift lift_27 at 12.19 -20.28 yaw 180
+        base:ceiling_light light_28 at 14.55 -22.25 above 3.2 yaw 180
+    storey floor_26 level 91.03 height 3.2 floor cyberfall:hall_terrazzo walls cyberfall:hall_wallpaper ceiling cyberfall:hall_ceiling
+        room hall_26 1.87 -23.84  5.66 -27.63  13.34 -27.63  17.13 -23.84  17.13 -23.2  11.02 -23.2  11.02 -17.83  17.13 -17.83  17.13 -16.16  13.34 -12.37  5.66 -12.37  1.87 -16.16
+        room stairwell_25 15.73 -17.98  13.37 -17.98  13.36 -21.45  11.18 -21.45  11.17 -23.05  15.73 -23.05
+        opening stair_door_way_25 at 13.45 -23.12 width 1.2 height 2.15
+        cyberfall:building_door stair_door_25 at 14.055 -23.125 yaw 180 scale 1.06
+        room shaft_25 13.22 -19.26  11.18 -19.26  11.18 -21.3  13.22 -21.3
+        opening lift_door_25 at 12.19 -21.38 width 1 height 2.15
+        stairs stairs_27 at 14.55 -21.45 yaw 180
+        cyberfall:lift lift_28 at 12.19 -20.28 yaw 180
+        base:ceiling_light light_29 at 14.55 -22.25 above 3.2 yaw 180
+    storey floor_27 level 94.53 height 3.2 floor cyberfall:hall_terrazzo walls cyberfall:hall_wallpaper ceiling cyberfall:hall_ceiling
+        room hall_27 2.1 -23.72  5.78 -27.4  13.22 -27.4  16.9 -23.72  16.9 -23.2  11.02 -23.2  11.02 -17.83  16.9 -17.83  16.9 -16.28  13.22 -12.6  5.78 -12.6  2.1 -16.28
+        room stairwell_26 15.73 -17.98  13.37 -17.98  13.36 -21.45  11.18 -21.45  11.17 -23.05  15.73 -23.05
+        opening stair_door_way_26 at 13.45 -23.12 width 1.2 height 2.15
+        cyberfall:building_door stair_door_26 at 14.055 -23.125 yaw 180 scale 1.06
+        room shaft_26 13.22 -19.26  11.18 -19.26  11.18 -21.3  13.22 -21.3
+        opening lift_door_26 at 12.19 -21.38 width 1 height 2.15
+        stairs stairs_28 at 14.55 -21.45 yaw 180
+        cyberfall:lift lift_29 at 12.19 -20.28 yaw 180
+        base:ceiling_light light_30 at 14.55 -22.25 above 3.2 yaw 180
+    storey floor_28 level 98.03 height 3.2 floor cyberfall:hall_terrazzo walls cyberfall:hall_wallpaper ceiling cyberfall:hall_ceiling
+        room hall_28 2.32 -23.61  5.89 -27.18  13.11 -27.18  16.68 -23.61  16.68 -23.2  11.02 -23.2  11.02 -17.83  16.68 -17.83  16.68 -16.39  13.11 -12.82  5.89 -12.82  2.32 -16.39
+        room stairwell_27 15.73 -17.98  13.37 -17.98  13.36 -21.45  11.18 -21.45  11.17 -23.05  15.73 -23.05
+        opening stair_door_way_27 at 13.45 -23.12 width 1.2 height 2.15
+        cyberfall:building_door stair_door_27 at 14.055 -23.125 yaw 180 scale 1.06
+        room shaft_27 13.22 -19.26  11.18 -19.26  11.18 -21.3  13.22 -21.3
+        opening lift_door_27 at 12.19 -21.38 width 1 height 2.15
+        stairs stairs_29 at 14.55 -21.45 yaw 180
+        cyberfall:lift lift_30 at 12.19 -20.28 yaw 180
+        base:ceiling_light light_31 at 14.55 -22.25 above 3.2 yaw 180
+    storey floor_29 level 101.53 height 3.2 floor cyberfall:hall_terrazzo walls cyberfall:hall_wallpaper ceiling cyberfall:hall_ceiling
+        room hall_29 2.55 -23.5  6 -26.95  13 -26.95  16.45 -23.5  16.45 -23.2  11.02 -23.2  11.02 -17.83  16.45 -17.83  16.45 -16.5  13 -13.05  6 -13.05  2.55 -16.5
+        room stairwell_28 15.73 -17.98  13.37 -17.98  13.36 -21.45  11.18 -21.45  11.17 -23.05  15.73 -23.05
+        opening stair_door_way_28 at 13.45 -23.12 width 1.2 height 2.15
+        cyberfall:building_door stair_door_28 at 14.055 -23.125 yaw 180 scale 1.06
+        room shaft_28 13.22 -19.26  11.18 -19.26  11.18 -21.3  13.22 -21.3
+        opening lift_door_28 at 12.19 -21.38 width 1 height 2.15
+        stairs stairs_30 at 14.55 -21.45 yaw 180
+        cyberfall:lift lift_31 at 12.19 -20.28 yaw 180
+        base:ceiling_light light_32 at 14.55 -22.25 above 3.2 yaw 180
+    storey floor_30 level 105.03 height 3.2 floor cyberfall:hall_terrazzo walls cyberfall:hall_wallpaper ceiling cyberfall:hall_ceiling
+        room hall_30 2.77 -23.38  6.12 -26.73  12.88 -26.73  16.23 -23.38  16.23 -23.2  11.02 -23.2  11.02 -17.83  16.23 -17.83  16.23 -16.62  12.88 -13.27  6.12 -13.27  2.77 -16.62
+        room stairwell_29 15.73 -17.98  13.37 -17.98  13.36 -21.45  11.18 -21.45  11.17 -23.05  15.73 -23.05
+        opening stair_door_way_29 at 13.45 -23.12 width 1.2 height 2.15
+        cyberfall:building_door stair_door_29 at 14.055 -23.125 yaw 180 scale 1.06
+        room shaft_29 13.22 -19.26  11.18 -19.26  11.18 -21.3  13.22 -21.3
+        opening lift_door_29 at 12.19 -21.38 width 1 height 2.15
+        stairs stairs_31 at 14.55 -21.45 yaw 180
+        cyberfall:lift lift_32 at 12.19 -20.28 yaw 180
+        base:ceiling_light light_33 at 14.55 -22.25 above 3.2 yaw 180
+    storey floor_31 level 108.53 height 3.2 floor cyberfall:hall_terrazzo walls cyberfall:hall_wallpaper ceiling cyberfall:hall_ceiling
+        room hall_31 3 -23.27  6.23 -26.5  12.77 -26.5  16 -23.27  16 -23.2  11.02 -23.2  11.02 -17.83  16 -17.83  16 -16.73  12.77 -13.5  6.23 -13.5  3 -16.73
+        room stairwell_30 15.73 -17.98  13.37 -17.98  13.36 -21.45  11.18 -21.45  11.17 -23.05  15.73 -23.05
+        opening stair_door_way_30 at 13.45 -23.12 width 1.2 height 2.15
+        cyberfall:building_door stair_door_30 at 14.055 -23.125 yaw 180 scale 1.06
+        room shaft_30 13.22 -19.26  11.18 -19.26  11.18 -21.3  13.22 -21.3
+        opening lift_door_30 at 12.19 -21.38 width 1 height 2.15
+        stairs stairs_32 at 14.55 -21.45 yaw 180
+        cyberfall:lift lift_33 at 12.19 -20.28 yaw 180
+        base:ceiling_light light_34 at 14.55 -22.25 above 3.2 yaw 180
+    storey floor_32 level 112.03 height 3.2 floor cyberfall:hall_terrazzo walls cyberfall:hall_wallpaper ceiling cyberfall:hall_ceiling
+        room hall_32 3.23 -23.16  6.34 -26.27  12.66 -26.27  15.77 -23.16  15.77 -16.84  12.66 -13.73  6.34 -13.73  3.23 -16.84  3.23 -17.55  10.16 -17.55  10.16 -22.92  3.23 -22.92
+        cyberfall:lift lift_34 at 12.19 -20.28 yaw 180
+        base:ceiling_light light_35 at 14.55 -22.25 above 3.2 yaw 180
+        room stairwell_31 10.01 -17.7  7.65 -17.7  7.65 -21.17  5.45 -21.17  5.45 -22.77  10.01 -22.77
+        opening stair_door_way_31 at 7.73 -22.85 width 1.2 height 2.15
+        cyberfall:building_door stair_door_31 at 8.335 -22.845 yaw 180 scale 1.06
+        room shaft_31 7.5 -18.98  5.45 -18.98  5.45 -21.02  7.49 -21.02
+        opening lift_door_31 at 6.47 -21.1 width 1 height 2.15
+        stairs stairs_33 at 8.83 -21.17 yaw 180
+        cyberfall:lift lift_35 at 6.48 -20 yaw 180
+        base:ceiling_light light_36 at 8.83 -21.97 above 3.2 yaw 180
+    storey floor_33 level 115.53 height 3.2 floor cyberfall:hall_terrazzo walls cyberfall:hall_wallpaper ceiling cyberfall:hall_ceiling
+        room hall_33 3.45 -23.05  6.45 -26.05  12.55 -26.05  15.55 -23.05  15.55 -16.95  12.55 -13.95  6.45 -13.95  3.45 -16.95  3.45 -17.55  10.16 -17.55  10.16 -22.92  3.45 -22.92
+        room stairwell_32 10.01 -17.7  7.65 -17.7  7.65 -21.17  5.45 -21.17  5.45 -22.77  10.01 -22.77
+        opening stair_door_way_32 at 7.73 -22.85 width 1.2 height 2.15
+        cyberfall:building_door stair_door_32 at 8.335 -22.845 yaw 180 scale 1.06
+        room shaft_32 7.5 -18.98  5.45 -18.98  5.45 -21.02  7.49 -21.02
+        opening lift_door_32 at 6.47 -21.1 width 1 height 2.15
+        stairs stairs_34 at 8.83 -21.17 yaw 180
+        cyberfall:lift lift_36 at 6.48 -20 yaw 180
+        base:ceiling_light light_37 at 8.83 -21.97 above 3.2 yaw 180
+    storey floor_34 level 119.03 height 3.2 floor cyberfall:hall_terrazzo walls cyberfall:hall_wallpaper ceiling cyberfall:hall_ceiling
+        room hall_34 6.57 -25.82  12.43 -25.82  15.32 -22.93  15.32 -17.07  12.43 -14.18  6.57 -14.18  3.68 -17.07  3.68 -17.55  10.16 -17.55  10.16 -22.92  3.68 -22.92
+        room stairwell_33 10.01 -17.7  7.65 -17.7  7.65 -21.17  5.45 -21.17  5.45 -22.77  10.01 -22.77
+        opening stair_door_way_33 at 7.73 -22.85 width 1.2 height 2.15
+        cyberfall:building_door stair_door_33 at 8.335 -22.845 yaw 180 scale 1.06
+        room shaft_33 7.5 -18.98  5.45 -18.98  5.45 -21.02  7.49 -21.02
+        opening lift_door_33 at 6.47 -21.1 width 1 height 2.15
+        stairs stairs_35 at 8.83 -21.17 yaw 180
+        cyberfall:lift lift_37 at 6.48 -20 yaw 180
+        base:ceiling_light light_38 at 8.83 -21.97 above 3.2 yaw 180
+    storey floor_35 level 122.53 height 3.2 floor cyberfall:hall_terrazzo walls cyberfall:hall_wallpaper ceiling cyberfall:hall_ceiling
+        room hall_35 3.9 -22.82  6.68 -25.6  12.32 -25.6  15.1 -22.82  15.1 -17.18  12.32 -14.4  6.68 -14.4  3.9 -17.18  3.9 -20.16  5.31 -20.16  5.31 -17.55  10.16 -17.55  10.16 -22.92  5.3 -22.92  5.31 -20.31  3.9 -20.31
+        room stairwell_34 10.01 -17.7  7.65 -17.7  7.65 -21.17  5.45 -21.17  5.45 -22.77  10.01 -22.77
+        opening stair_door_way_34 at 7.73 -22.85 width 1.2 height 2.15
+        cyberfall:building_door stair_door_34 at 8.335 -22.845 yaw 180 scale 1.06
+        room shaft_34 7.5 -18.98  5.45 -18.98  5.45 -21.02  7.49 -21.02
+        opening lift_door_34 at 6.47 -21.1 width 1 height 2.15
+        stairs stairs_36 at 8.83 -21.17 yaw 180
+        cyberfall:lift lift_38 at 6.48 -20 yaw 180
+        base:ceiling_light light_39 at 8.83 -21.97 above 3.2 yaw 180
+    storey floor_36 level 126.03 height 3.2 floor cyberfall:hall_terrazzo walls cyberfall:hall_wallpaper ceiling cyberfall:hall_ceiling
+        room hall_36 4.13 -22.71  6.79 -25.37  12.21 -25.37  14.87 -22.71  14.87 -17.29  12.21 -14.63  6.79 -14.63  4.13 -17.29  4.13 -20.16  5.31 -20.16  5.31 -17.55  10.16 -17.55  10.16 -22.92  5.3 -22.92  5.31 -20.31  4.13 -20.31
+        room stairwell_35 10.01 -17.7  7.65 -17.7  7.65 -21.17  5.45 -21.17  5.45 -22.77  10.01 -22.77
+        opening stair_door_way_35 at 7.73 -22.85 width 1.2 height 2.15
+        cyberfall:building_door stair_door_35 at 8.335 -22.845 yaw 180 scale 1.06
+        room shaft_35 7.5 -18.98  5.45 -18.98  5.45 -21.02  7.49 -21.02
+        opening lift_door_35 at 6.47 -21.1 width 1 height 2.15
+        stairs stairs_37 at 8.83 -21.17 yaw 180
+        cyberfall:lift lift_39 at 6.48 -20 yaw 180
+        base:ceiling_light light_40 at 8.83 -21.97 above 3.2 yaw 180
+    storey floor_37 level 129.53 height 3.2 floor cyberfall:hall_terrazzo walls cyberfall:hall_wallpaper ceiling cyberfall:hall_ceiling
+        room hall_37 4.36 -22.59  6.91 -25.14  12.09 -25.14  14.64 -22.59  14.64 -17.41  12.09 -14.86  6.91 -14.86  4.36 -17.41  4.36 -20.16  5.31 -20.16  5.31 -17.55  10.16 -17.55  10.16 -22.92  5.3 -22.92  5.31 -20.31  4.36 -20.31
+        room stairwell_36 10.01 -17.7  7.65 -17.7  7.65 -21.17  5.45 -21.17  5.45 -22.77  10.01 -22.77
+        opening stair_door_way_36 at 7.73 -22.85 width 1.2 height 2.15
+        cyberfall:building_door stair_door_36 at 8.335 -22.845 yaw 180 scale 1.06
+        room shaft_36 7.5 -18.98  5.45 -18.98  5.45 -21.02  7.49 -21.02
+        opening lift_door_36 at 6.47 -21.1 width 1 height 2.15
+        stairs stairs_38 at 8.83 -21.17 yaw 180
+        cyberfall:lift lift_40 at 6.48 -20 yaw 180
+        base:ceiling_light light_41 at 8.83 -21.97 above 3.2 yaw 180
+    storey floor_38 level 133.03 height 3.2 floor cyberfall:hall_terrazzo walls cyberfall:hall_wallpaper ceiling cyberfall:hall_ceiling
+        room hall_38 4.58 -22.48  7.02 -24.92  11.98 -24.92  14.42 -22.48  14.42 -17.52  11.98 -15.08  7.02 -15.08  4.58 -17.52  4.58 -20.16  5.31 -20.16  5.31 -17.55  10.16 -17.55  10.16 -22.92  5.3 -22.92  5.31 -20.31  4.58 -20.31
+        room stairwell_37 10.01 -17.7  7.65 -17.7  7.65 -21.17  5.45 -21.17  5.45 -22.77  10.01 -22.77
+        opening stair_door_way_37 at 7.73 -22.85 width 1.2 height 2.15
+        cyberfall:building_door stair_door_37 at 8.335 -22.845 yaw 180 scale 1.06
+        room shaft_37 7.5 -18.98  5.45 -18.98  5.45 -21.02  7.49 -21.02
+        opening lift_door_37 at 6.47 -21.1 width 1 height 2.15
+        stairs stairs_39 at 8.83 -21.17 yaw 180
+        cyberfall:lift lift_41 at 6.48 -20 yaw 180
+        base:ceiling_light light_42 at 8.83 -21.97 above 3.2 yaw 180
+    storey floor_39 level 136.53 height 3.2 floor cyberfall:hall_terrazzo walls cyberfall:hall_wallpaper ceiling cyberfall:hall_ceiling
+        room hall_39 4.81 -22.37  7.13 -24.69  11.87 -24.69  14.19 -22.37  14.19 -17.63  11.87 -15.31  7.13 -15.31  4.81 -17.63
+        cyberfall:lift lift_42 at 6.48 -20 yaw 180
+        base:ceiling_light light_43 at 8.83 -21.97 above 3.2 yaw 180
+
+inside cyberfall:downtown/entrance_4 anew
+    storey ground level 0.06 height 2.8 floor cyberfall:hall_terrazzo walls cyberfall:hall_wallpaper ceiling cyberfall:hall_ceiling
+        room room_1 -2.5 -5.3  2.5 -5.3  2.5 -0.3  -2.5 -0.3
+        cyberfall:building_door street_door at -0.555 -0.110 scale 1.04
+        room passage_1 -0.4 -7.95  1.3 -7.95  1.3 -5.45  -0.4 -5.45
+        opening passage_door_1 at 0.45 -5.38 width 1.2
+        base:ceiling_light light_1 at 0.45 -6.7 above 2.8
+        room stairwell_1 -1.83 -13.17  0.53 -13.17  0.53 -9.7  2.73 -9.7  2.73 -8.1  -1.83 -8.1
+        opening stair_door_way_1 at 0.45 -8.02 width 1.2 height 2.15
+        cyberfall:building_door stair_door_1 at -0.155 -8.025 scale 1.06
+        room shaft_1 0.69 -11.89  2.73 -11.89  2.73 -9.85  0.69 -9.85
+        opening lift_door_1 at 1.71 -9.77 width 1 height 2.15
+        stairs stairs_1 at -0.65 -9.7
+        cyberfall:lift lift_1 at 1.71 -10.87
+        base:ceiling_light light_2 at -0.65 -8.9 above 2.8
+    storey floor_1 level 3.57 height 3.2 floor cyberfall:hall_terrazzo walls cyberfall:hall_wallpaper ceiling cyberfall:hall_ceiling
+        room hall_1 3.22 -0.42  3.2 -0.25  -27.08 -0.25  -27.08 -28.15  3.22 -28.15  3.22 -13.32  -1.98 -13.32  -1.98 -7.95  3.22 -7.95
+        room stairwell_2 -1.83 -13.17  0.53 -13.17  0.53 -9.7  2.73 -9.7  2.73 -8.1  -1.83 -8.1
+        opening stair_door_way_2 at 0.45 -8.02 width 1.2 height 2.15
+        cyberfall:building_door stair_door_2 at -0.155 -8.025 scale 1.06
+        room shaft_2 0.69 -11.89  2.73 -11.89  2.73 -9.85  0.69 -9.85
+        opening lift_door_2 at 1.71 -9.77 width 1 height 2.15
+        stairs stairs_2 at -0.65 -9.7
+        cyberfall:lift lift_2 at 1.71 -10.87
+        base:ceiling_light light_3 at -0.65 -8.9 above 3.2
+    storey floor_2 level 7.07 height 3.2 floor cyberfall:hall_terrazzo walls cyberfall:hall_wallpaper ceiling cyberfall:hall_ceiling
+        room hall_2 -28.68 -0.25  -28.68 -29.75  4.82 -29.75  4.82 -13.32  -1.98 -13.32  -1.98 -7.95  4.82 -7.95  4.82 -0.25
+        room stairwell_3 -1.83 -13.17  0.53 -13.17  0.53 -9.7  2.73 -9.7  2.73 -8.1  -1.83 -8.1
+        opening stair_door_way_3 at 0.45 -8.02 width 1.2 height 2.15
+        cyberfall:building_door stair_door_3 at -0.155 -8.025 scale 1.06
+        room shaft_3 0.69 -11.89  2.73 -11.89  2.73 -9.85  0.69 -9.85
+        opening lift_door_3 at 1.71 -9.77 width 1 height 2.15
+        stairs stairs_3 at -0.65 -9.7
+        cyberfall:lift lift_3 at 1.71 -10.87
+        base:ceiling_light light_4 at -0.65 -8.9 above 3.2
+    storey floor_3 level 10.57 height 3.2 floor cyberfall:hall_terrazzo walls cyberfall:hall_wallpaper ceiling cyberfall:hall_ceiling repeat 3 every 3.5
+        room hall_3 -28.68 -20.14  -28.68 -29.75  4.82 -29.75  4.82 -13.32  -1.98 -13.32  -1.98 -7.95  4.82 -7.95  4.82 -0.8  2.37 -4.04  -7.66 -13.02  -11.89 -15.87  -16.54 -18.04  -21.46 -19.48  -26.55 -20.14
+        room stairwell_4 -1.83 -13.17  0.53 -13.17  0.53 -9.7  2.73 -9.7  2.73 -8.1  -1.83 -8.1
+        opening stair_door_way_4 at 0.45 -8.02 width 1.2 height 2.15
+        cyberfall:building_door stair_door_4 at -0.155 -8.025 scale 1.06
+        room shaft_4 0.69 -11.89  2.73 -11.89  2.73 -9.85  0.69 -9.85
+        opening lift_door_4 at 1.71 -9.77 width 1 height 2.15
+        stairs stairs_4 at -0.65 -9.7
+        cyberfall:lift lift_4 at 1.71 -10.87
+        base:ceiling_light light_5 at -0.65 -8.9 above 3.2
+    storey floor_4 level 21.07 height 3.2 floor cyberfall:hall_terrazzo walls cyberfall:hall_wallpaper ceiling cyberfall:hall_ceiling
+        room hall_4 -28.68 -0.25  -28.68 -29.75  4.82 -29.75  4.82 -13.32  -1.98 -13.32  -1.98 -7.95  4.82 -7.95  4.82 -0.25
+        room stairwell_5 -1.83 -13.17  0.53 -13.17  0.53 -9.7  2.73 -9.7  2.73 -8.1  -1.83 -8.1
+        opening stair_door_way_5 at 0.45 -8.02 width 1.2 height 2.15
+        cyberfall:building_door stair_door_5 at -0.155 -8.025 scale 1.06
+        room shaft_5 0.69 -11.89  2.73 -11.89  2.73 -9.85  0.69 -9.85
+        opening lift_door_5 at 1.71 -9.77 width 1 height 2.15
+        stairs stairs_5 at -0.65 -9.7
+        cyberfall:lift lift_5 at 1.71 -10.87
+        base:ceiling_light light_6 at -0.65 -8.9 above 3.2
+    storey floor_5 level 24.57 height 3.2 floor cyberfall:hall_terrazzo walls cyberfall:hall_wallpaper ceiling cyberfall:hall_ceiling
+        room hall_5 -28.68 -12.25  -28.68 -29.75  4.82 -29.75  4.82 -13.32  -1.98 -13.32  -1.98 -7.95  4.82 -7.95  4.82 -0.25  -19.68 -0.25  -19.68 -12.25
+        room stairwell_6 -1.83 -13.17  0.53 -13.17  0.53 -9.7  2.73 -9.7  2.73 -8.1  -1.83 -8.1
+        opening stair_door_way_6 at 0.45 -8.02 width 1.2 height 2.15
+        cyberfall:building_door stair_door_6 at -0.155 -8.025 scale 1.06
+        room shaft_6 0.69 -11.89  2.73 -11.89  2.73 -9.85  0.69 -9.85
+        opening lift_door_6 at 1.71 -9.77 width 1 height 2.15
+        stairs stairs_6 at -0.65 -9.7
+        cyberfall:lift lift_6 at 1.71 -10.87
+        base:ceiling_light light_7 at -0.65 -8.9 above 3.2
+    storey floor_6 level 28.07 height 3.2 floor cyberfall:hall_terrazzo walls cyberfall:hall_wallpaper ceiling cyberfall:hall_ceiling
+        room hall_6 -28.68 -12.25  -28.68 -29.75  -4.88 -29.75  -4.88 -21.67  -8.83 -21.67  -8.83 -16.82  -3.46 -16.82  -3.46 -21.67  -4.73 -21.67  -4.73 -29.75  4.82 -29.75  4.82 -13.32  -1.98 -13.32  -1.98 -7.95  4.82 -7.95  4.82 -0.25  -19.68 -0.25  -19.68 -12.25
+        room stairwell_7 -1.83 -13.17  0.53 -13.17  0.53 -9.7  2.73 -9.7  2.73 -8.1  -1.83 -8.1
+        opening stair_door_way_7 at 0.45 -8.02 width 1.2 height 2.15
+        cyberfall:building_door stair_door_7 at -0.155 -8.025 scale 1.06
+        room shaft_7 0.69 -11.89  2.73 -11.89  2.73 -9.85  0.69 -9.85
+        opening lift_door_7 at 1.71 -9.77 width 1 height 2.15
+        cyberfall:lift lift_7 at 1.71 -10.87
+        base:ceiling_light light_8 at -0.65 -8.9 above 3.2
+        room stairwell_8 -3.61 -21.52  -3.61 -19.17  -7.08 -19.17  -7.08 -16.98  -8.68 -16.98  -8.68 -21.52
+        opening stair_door_way_8 at -8.76 -19.25 width 1.2 height 2.15
+        cyberfall:building_door stair_door_8 at -8.755 -19.855 yaw 270 scale 1.06
+        room shaft_8 -4.89 -19.01  -4.89 -16.98  -6.93 -16.98  -6.93 -19.01
+        opening lift_door_8 at -7.01 -17.99 width 1 height 2.15
+        stairs stairs_7 at -7.08 -20.34 yaw 270
+        cyberfall:lift lift_8 at -5.91 -17.99 yaw 270
+        base:ceiling_light light_9 at -7.88 -20.34 above 3.2 yaw 270
+    storey floor_7 level 31.57 height 3.2 floor cyberfall:hall_terrazzo walls cyberfall:hall_wallpaper ceiling cyberfall:hall_ceiling
+        room hall_7 -28.68 -29.75  -3.18 -29.75  -3.18 -21.67  -8.83 -21.67  -8.83 -16.83  -3.18 -16.83  -3.18 -12.25  -28.68 -12.25
+        room stairwell_9 -3.61 -21.52  -3.61 -19.17  -7.08 -19.17  -7.08 -16.98  -8.68 -16.98  -8.68 -21.52
+        opening stair_door_way_9 at -8.76 -19.25 width 1.2 height 2.15
+        cyberfall:building_door stair_door_9 at -8.755 -19.855 yaw 270 scale 1.06
+        room shaft_9 -4.89 -19.01  -4.89 -16.98  -6.93 -16.98  -6.93 -19.01
+        opening lift_door_9 at -7.01 -17.99 width 1 height 2.15
+        stairs stairs_8 at -7.08 -20.34 yaw 270
+        cyberfall:lift lift_9 at -5.91 -17.99 yaw 270
+        base:ceiling_light light_10 at -7.88 -20.34 above 3.2 yaw 270
+    storey floor_8 level 35.07 height 3.2 floor cyberfall:hall_terrazzo walls cyberfall:hall_wallpaper ceiling cyberfall:hall_ceiling repeat 8 every 3.5
+        room hall_8 -30.68 -7.25  -30.68 -30.75  -3.18 -30.75  -3.18 -21.67  -8.83 -21.67  -8.83 -16.83  -3.18 -16.83  -3.18 -7.25
+        room stairwell_10 -3.61 -21.52  -3.61 -19.17  -7.08 -19.17  -7.08 -16.98  -8.68 -16.98  -8.68 -21.52
+        opening stair_door_way_10 at -8.76 -19.25 width 1.2 height 2.15
+        cyberfall:building_door stair_door_10 at -8.755 -19.855 yaw 270 scale 1.06
+        room shaft_10 -4.89 -19.01  -4.89 -16.98  -6.93 -16.98  -6.93 -19.01
+        opening lift_door_10 at -7.01 -17.99 width 1 height 2.15
+        stairs stairs_9 at -7.08 -20.34 yaw 270
+        cyberfall:lift lift_10 at -5.91 -17.99 yaw 270
+        base:ceiling_light light_11 at -7.88 -20.34 above 3.2 yaw 270
+    storey floor_9 level 63.07 height 3.2 floor cyberfall:hall_terrazzo walls cyberfall:hall_wallpaper ceiling cyberfall:hall_ceiling
+        room hall_9 -19.68 -21.75  -8.83 -21.75  -8.83 -16.82  -3.46 -16.82  -3.46 -21.75  -3.18 -21.75  -3.18 -7.25  -19.68 -7.25
+        room stairwell_11 -3.61 -21.52  -3.61 -19.17  -7.08 -19.17  -7.08 -16.98  -8.68 -16.98  -8.68 -21.52
+        opening stair_door_way_11 at -8.76 -19.25 width 1.2 height 2.15
+        cyberfall:building_door stair_door_11 at -8.755 -19.855 yaw 270 scale 1.06
+        room shaft_11 -4.89 -19.01  -4.89 -16.98  -6.93 -16.98  -6.93 -19.01
+        opening lift_door_11 at -7.01 -17.99 width 1 height 2.15
+        stairs stairs_10 at -7.08 -20.34 yaw 270
+        cyberfall:lift lift_11 at -5.91 -17.99 yaw 270
+        base:ceiling_light light_12 at -7.88 -20.34 above 3.2 yaw 270
+    storey floor_10 level 66.57 height 3.2 floor cyberfall:hall_terrazzo walls cyberfall:hall_wallpaper ceiling cyberfall:hall_ceiling repeat 10 every 3.5
+        room hall_10 -19.68 -4.25  -19.68 -21.75  -8.83 -21.75  -8.83 -16.82  -3.46 -16.82  -3.46 -21.75  -0.18 -21.75  -0.18 -4.25
+        room stairwell_12 -3.61 -21.52  -3.61 -19.17  -7.08 -19.17  -7.08 -16.98  -8.68 -16.98  -8.68 -21.52
+        opening stair_door_way_12 at -8.76 -19.25 width 1.2 height 2.15
+        cyberfall:building_door stair_door_12 at -8.755 -19.855 yaw 270 scale 1.06
+        room shaft_12 -4.89 -19.01  -4.89 -16.98  -6.93 -16.98  -6.93 -19.01
+        opening lift_door_12 at -7.01 -17.99 width 1 height 2.15
+        stairs stairs_11 at -7.08 -20.34 yaw 270
+        cyberfall:lift lift_12 at -5.91 -17.99 yaw 270
+        base:ceiling_light light_13 at -7.88 -20.34 above 3.2 yaw 270

@@ -1,25 +1,18 @@
 #include "../shared/oasis.as"
 
-const float half_view     = 80;
-const float fading        = 18;
-const float aim           = 5;
-const float nearly_far    = 400;
-const float covering      = 28;
-const float storey        = 3.5;
-const float worth_known   = 200;
-const float worth_unknown = 70;
+const float half_view  = 80;
+const float fading     = 18;
+const float aim        = 5;
+const float nearly_far = 400;
+const float covering   = 28;
+const float storey     = 3.5;
 
 const uint sand  = 0xe8deccff;
 const uint north = 0xebb96eff;
 
-bool IsFollowed(Map::Mark mark)
-{
-    return mark.is_quest || mark.is_waypoint;
-}
-
 bool IsShown(Map::Mark mark)
 {
-    return !mark.is_inside && (IsFollowed(mark) || mark.distance < (mark.is_discovered ? worth_known : worth_unknown));
+    return !mark.is_inside && !mark.is_quest;
 }
 
 float StripTall()
@@ -47,11 +40,11 @@ string LetterOf(int angle)
     return angle == 0 ? "N" : angle == 45 ? "NE" : angle == 90 ? "E" : angle == 135 ? "SE" : angle == 180 ? "S" : angle == 225 ? "SW" : angle == 270 ? "W" : angle == 315 ? "NW" : "";
 }
 
-bool IsCovered(float place)
+bool IsCovered(float place, float nearer)
 {
     foreach (Map::Mark mark : Map::around)
     {
-        if (IsShown(mark) && Math::Absolute(PlaceOf(Math::TurnBetween(Map::heading, mark.bearing)) - place) < covering)
+        if (IsShown(mark) && Math::Absolute(PlaceOf(Math::TurnBetween(Map::heading, mark.bearing)) - place) < nearer)
         {
             return true;
         }
@@ -69,13 +62,17 @@ void DrawDirections(float top)
         {
             continue;
         }
+        if (IsCovered(PlaceOf(turn), letter == "" ? covering * 0.5 : covering))
+        {
+            continue;
+        }
         if (letter == "")
         {
             Ui::Rectangle(PlaceOf(turn), top + StripTall() * 0.5 - 4, 1, 8, Ui::Faded(sand, ShareOf(turn) * 0.45));
         }
         else
         {
-            Ui::Text(PlaceOf(turn) - Ui::TextWidth(letter) * 0.5, top + (StripTall() - Ui::line_height) * 0.5, letter, Ui::Faded(angle == 0 ? north : sand, ShareOf(turn) * (IsCovered(PlaceOf(turn)) ? 0.2 : 0.8)));
+            Ui::Text(PlaceOf(turn) - Ui::TextWidth(letter) * 0.5, top + (StripTall() - Ui::line_height) * 0.5, letter, Ui::Faded(angle == 0 ? north : sand, ShareOf(turn) * 0.8));
         }
     }
 }
@@ -90,11 +87,11 @@ void DrawMark(Map::Mark mark, float top)
 {
     float turn   = Math::TurnBetween(Map::heading, mark.bearing);
     float middle = top + StripTall() * 0.5;
-    float size   = IsFollowed(mark) ? 24 : Math::Mix(22, 15, Math::Minimum(mark.distance / nearly_far, 1));
-    uint  colour = IsFollowed(mark) ? (mark.is_waypoint ? lime : rose) : Ui::Faded(amber, (mark.is_discovered ? 0.95 : 0.45) * ShareOf(turn));
+    float size   = mark.is_waypoint ? 24 : Math::Mix(22, 15, Math::Minimum(mark.distance / nearly_far, 1));
+    uint  colour = mark.is_waypoint ? amber : Ui::Faded(amber, (mark.is_discovered ? 0.95 : 0.6) * ShareOf(turn));
     if (Math::Absolute(turn) > half_view)
     {
-        if (IsFollowed(mark))
+        if (mark.is_waypoint)
         {
             Ui::Picture("map_arrow", PlaceOf(turn) + (turn > 0 ? 6 : -24), middle - 9, 18, 18, colour, turn > 0 ? 0 : 180);
         }
@@ -114,7 +111,7 @@ string DistanceOf(Map::Mark mark)
 
 string CaptionOf(Map::Mark mark)
 {
-    return (mark.is_waypoint ? "Your mark" : mark.is_discovered ? mark.title : "Undiscovered") + "   " + DistanceOf(mark);
+    return (mark.is_waypoint ? "Your mark" : mark.is_discovered ? mark.title : mark.kind != "" ? mark.kind : "Undiscovered") + "   " + DistanceOf(mark) + (mark.more > 0 ? "   +" + mark.more : "");
 }
 
 void DrawCompass()
@@ -134,7 +131,7 @@ void DrawCompass()
             continue;
         }
         DrawMark(mark, top);
-        if (turn < nearest || (IsFollowed(mark) && turn < aim))
+        if (turn < nearest || (mark.is_waypoint && turn < aim))
         {
             nearest = turn;
             aimed   = mark;
@@ -144,7 +141,7 @@ void DrawCompass()
     {
         string caption = Fitted(CaptionOf(aimed).upper, ThirdWide() - 24);
         Ui::Claim((Ui::width - Ui::TextWidth(caption)) * 0.5, top + StripTall() + 6, Ui::TextWidth(caption), Ui::line_height);
-        Ui::Centered(Ui::width * 0.5, top + StripTall() + 6, caption, IsFollowed(aimed) ? amber : sand);
+        Ui::Centered(Ui::width * 0.5, top + StripTall() + 6, caption, aimed.is_waypoint ? amber : sand);
     }
 }
 

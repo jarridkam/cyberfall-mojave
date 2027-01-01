@@ -61,9 +61,9 @@ scene cyberfall:street_corner
     cyberfall:shop_entrance store_door at 1014.1 1033.8 yaw 90 above 0.24
     cyberfall:slab_ground apron_east around 818 1037.3 818 1035.8 1014 1035.8 1014 1037.3 from -0.4 to 0.27
     cyberfall:slab_ground apron_west around 818 1056.2 818 1054.7 1014 1054.7 1014 1056.2 from -0.4 to 0.27
-    cyberfall:street_projector stop_side along 1020.6 1026.6 2.7 wall 180 1019.2 1026.6 2.7 tall 1.4
-    cyberfall:street_projector stop_east along 1041 1039.8 2.7 wall 90 1041 1041.2 2.7 tall 1.4
-    cyberfall:street_projector stop_west along 1007 1052.2 2.7 wall 270 1007 1050.8 2.7 tall 1.4
+    cyberfall:street_projector stop_side along 1020.6 1026.6 2.27 wall 180 1019.2 1026.6 2.27 tall 1.4
+    cyberfall:street_projector stop_east along 1041 1039.8 2.27 wall 90 1041 1041.2 2.27 tall 1.4
+    cyberfall:street_projector stop_west along 1007 1052.2 2.27 wall 270 1007 1050.8 2.27 tall 1.4
     cyberfall:parrys_agave at 1015.6 1023 above 0.93 yaw 309
     cyberfall:engelmann_prickly_pear at 1015.5 1019.6 above 0.93 yaw 74
     cyberfall:soaptree_yucca at 1015.6 1006.5 above 0.93 yaw 199
@@ -96,41 +96,64 @@ scene cyberfall:street_corner
     cyberfall:work_pickup parked_work_pickup_1082 at 1060 1042.4 above 0.13 yaw 270
     cyberfall:rancho_pickup parked_rancho_pickup_1000 at 978 1042.4 above 0.13 yaw 270
     human:town_office_man town_office_man at 1016.4 1033.6 above 0.27 yaw 110
+    human:scrunchie_girl scrunchie_girl at 1009 1038 above 0.27 yaw 260
     human:town_miner town_miner at 990 1039 above 0.27 yaw 100
+    human:polo_moustache polo_moustache at 1000 1057.2 above 0.27 yaw 270
     cyberfall:guide_pad pad_1041 around 1018.2 1033.9 1018.2 1030.7 1019.8 1030.7 1019.8 1033.9 from -0.2 to 0.285
     cyberfall:guide_pad pad_1051 around 1028.2 1033.9 1028.2 1030.7 1029.8 1030.7 1029.8 1033.9 from -0.2 to 0.285
     cyberfall:street_lamp lamp_1 at 1016.4 1039.4 yaw 0 above 0.27
     cyberfall:street_lamp lamp_2 at 988 1053 yaw 180 above 0.27
     cyberfall:street_lamp lamp_3 at 963 1039.4 yaw 0 above 0.27
-    cyberfall:street_projector route_north along 926 1038.85 2.7 wall 90 926 1040.35 2.7 tall 1.5 shows cyberfall:projected_route
+    cyberfall:street_projector route_north along 926 1038.85 2.27 wall 90 926 1040.35 2.27 tall 1.5 shows cyberfall:projected_route
     cyberfall:wall_mural mural_mesa along 1037 1020.1 4.3 wall 0 1044 1020.1 4.3 tall 7 shows cyberfall:mural_mesa
     cyberfall:wall_mural mural_band along 1050 1020.1 4.3 wall 0 1057 1020.1 4.3 tall 7 shows cyberfall:mural_band
 
 inside cyberfall:street_corner/store_door anew
-    storey ground level 0.06 height 3 floor cyberfall:room_floor_tiles walls cyberfall:raw_concrete ceiling cyberfall:room_dark_ceiling
+    storey ground level 0.06 height 3 floor cyberfall:room_floor_tiles walls cyberfall:room_stucco ceiling cyberfall:room_stucco
         room shop -1.95 -9.6  7.45 -9.6  7.45 -0.3  -1.95 -0.3
-        cyberfall:shop_door street_door at -0.53 -0.11
-        cyberfall:shop_shelves shelf_1 at 1.97 -2.2 yaw 270
-        cyberfall:shop_shelves shelf_2 at 2.43 -2.2 yaw 90
-        cyberfall:shop_shelves shelf_3 at 1.97 -3.48 yaw 270
-        cyberfall:shop_shelves shelf_4 at 2.43 -3.48 yaw 90
-        cyberfall:shop_shelves shelf_5 at 1.97 -4.76 yaw 270
-        cyberfall:shop_shelves shelf_6 at 2.43 -4.76 yaw 90
-        cyberfall:shop_shelves shelf_7 at 1.97 -6.04 yaw 270
-        cyberfall:shop_shelves shelf_8 at 2.43 -6.04 yaw 90
-        cyberfall:shop_shelves shelf_9 at 4.37 -2.2 yaw 270
-        cyberfall:shop_shelves shelf_10 at 4.83 -2.2 yaw 90
-        cyberfall:shop_shelves shelf_11 at 4.37 -3.48 yaw 270
-        cyberfall:shop_shelves shelf_12 at 4.83 -3.48 yaw 90
-        cyberfall:shop_shelves shelf_13 at 4.37 -4.76 yaw 270
-        cyberfall:shop_shelves shelf_14 at 4.83 -4.76 yaw 90
-        cyberfall:shop_shelves shelf_15 at 4.37 -6.04 yaw 270
-        cyberfall:shop_shelves shelf_16 at 4.83 -6.04 yaw 90
-        cyberfall:shop_shelves shelf_17 at 1.2 -9.3 yaw 0
-        cyberfall:shop_shelves shelf_18 at 2.48 -9.3 yaw 0
-        cyberfall:shop_shelves shelf_19 at 3.76 -9.3 yaw 0
-        cyberfall:shop_shelves shelf_20 at 5.04 -9.3 yaw 0
-        cyberfall:shop_shelves shelf_21 at 6.32 -9.3 yaw 0
+        cyberfall:shop_door street_door at -0.555 -0.110 scale 0.935
+        cyberfall:bare_shop_shelves shelf_1 at 1.97 -2.2 yaw 270
+        cyberfall:goods_shelf_tins_4 shelf_1_goods at 1.97 -2.2 yaw 270
+        cyberfall:bare_shop_shelves shelf_2 at 2.43 -2.2 yaw 90
+        cyberfall:goods_shelf_tins_1 shelf_2_goods at 2.43 -2.2 yaw 90
+        cyberfall:bare_shop_shelves shelf_3 at 1.97 -3.48 yaw 270
+        cyberfall:goods_shelf_tins_2 shelf_3_goods at 1.97 -3.48 yaw 270
+        cyberfall:bare_shop_shelves shelf_4 at 2.43 -3.48 yaw 90
+        cyberfall:goods_shelf_tins_3 shelf_4_goods at 2.43 -3.48 yaw 90
+        cyberfall:bare_shop_shelves shelf_5 at 1.97 -4.76 yaw 270
+        cyberfall:goods_shelf_tins_4 shelf_5_goods at 1.97 -4.76 yaw 270
+        cyberfall:bare_shop_shelves shelf_6 at 2.43 -4.76 yaw 90
+        cyberfall:goods_shelf_boxes_3 shelf_6_goods at 2.43 -4.76 yaw 90
+        cyberfall:bare_shop_shelves shelf_7 at 1.97 -6.04 yaw 270
+        cyberfall:goods_shelf_boxes_4 shelf_7_goods at 1.97 -6.04 yaw 270
+        cyberfall:bare_shop_shelves shelf_8 at 2.43 -6.04 yaw 90
+        cyberfall:goods_shelf_boxes_1 shelf_8_goods at 2.43 -6.04 yaw 90
+        cyberfall:bare_shop_shelves shelf_9 at 4.37 -2.2 yaw 270
+        cyberfall:goods_shelf_boxes_2 shelf_9_goods at 4.37 -2.2 yaw 270
+        cyberfall:bare_shop_shelves shelf_10 at 4.83 -2.2 yaw 90
+        cyberfall:goods_shelf_drinks_3 shelf_10_goods at 4.83 -2.2 yaw 90
+        cyberfall:bare_shop_shelves shelf_11 at 4.37 -3.48 yaw 270
+        cyberfall:goods_shelf_drinks_4 shelf_11_goods at 4.37 -3.48 yaw 270
+        cyberfall:bare_shop_shelves shelf_12 at 4.83 -3.48 yaw 90
+        cyberfall:goods_shelf_drinks_1 shelf_12_goods at 4.83 -3.48 yaw 90
+        cyberfall:bare_shop_shelves shelf_13 at 4.37 -4.76 yaw 270
+        cyberfall:goods_shelf_drinks_2 shelf_13_goods at 4.37 -4.76 yaw 270
+        cyberfall:bare_shop_shelves shelf_14 at 4.83 -4.76 yaw 90
+        cyberfall:goods_shelf_drinks_3 shelf_14_goods at 4.83 -4.76 yaw 90
+        cyberfall:bare_shop_shelves shelf_15 at 4.37 -6.04 yaw 270
+        cyberfall:goods_shelf_jars_2 shelf_15_goods at 4.37 -6.04 yaw 270
+        cyberfall:bare_shop_shelves shelf_16 at 4.83 -6.04 yaw 90
+        cyberfall:goods_shelf_jars_1 shelf_16_goods at 4.83 -6.04 yaw 90
+        cyberfall:bare_shop_shelves shelf_17 at 1.2 -9.3 yaw 0
+        cyberfall:goods_shelf_jars_2 shelf_17_goods at 1.2 -9.3 yaw 0
+        cyberfall:bare_shop_shelves shelf_18 at 2.48 -9.3 yaw 0
+        cyberfall:goods_shelf_household_2 shelf_18_goods at 2.48 -9.3 yaw 0
+        cyberfall:bare_shop_shelves shelf_19 at 3.76 -9.3 yaw 0
+        cyberfall:goods_shelf_household_1 shelf_19_goods at 3.76 -9.3 yaw 0
+        cyberfall:bare_shop_shelves shelf_20 at 5.04 -9.3 yaw 0
+        cyberfall:goods_shelf_household_2 shelf_20_goods at 5.04 -9.3 yaw 0
+        cyberfall:bare_shop_shelves shelf_21 at 6.32 -9.3 yaw 0
+        cyberfall:goods_shelf_kitchen_1 shelf_21_goods at 6.32 -9.3 yaw 0
         cyberfall:cold_drink_machine drinks at 6.95 -4 yaw 270
         cyberfall:snack_machine snacks at 6.95 -5.4 yaw 270
         cyberfall:office_lamp at 0.2 -2.4 above 3

@@ -1,0 +1,7 @@
+scene cyberfall:oasis_city
+cyberfall:oasis city_area around 1540 1826 2262 1826 2262 2580 1540 2580
+cyberfall:glassward glassward_area around 1862 1846 2232 1846 2232 2190 1862 2208
+cyberfall:lowtown lowtown_area around 1770 2208 1862 2208 2012 2201 2160 2201 2180 2345 2126 2400 2060 2412 1960 2418 1860 2412 1770 2400
+
+scene cyberfall:new_town
+cyberfall:new_town_streets new_town_area around 870 880 1250 880 1250 1170 870 1170

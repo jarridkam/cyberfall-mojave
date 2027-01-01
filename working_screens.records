@@ -1,0 +1,483 @@
+# Screens of machines that were painted into the picture of their model. left, top, wide and high say where a screen
+# lies in that picture (as shares of it, from its upper left corner); measure them again when a model is made anew.
+
+finish cyberfall:street_kiosk_screen
+    lit      = "street_kiosk/colour"
+    tiling   = 0
+    red      = 1
+    green    = 0.42
+    blue     = 0.68
+    glow     = 300
+    shader   = "screen_countdown"
+    settings = "left 0.4473 top 0.8574 wide 0.1672 high 0.0278 face_left 0.7207 face_top 0.5332 face_wide 0.1436 face_high 0.1436"
+    words    = "FOTO#AL MINUTO#SONRIE=PHOTO#IN A MINUTE#SMILE"
+    font     = cyberfall:sign_tube
+
+patch cyberfall:street_kiosk
+    coat screen
+        surface = "street_kiosk_glow"
+        finish  = cyberfall:street_kiosk_screen
+
+finish cyberfall:kiosk_screen
+    lit      = "kiosk/colour"
+    tiling   = 0
+    red      = 1
+    green    = 0.6
+    blue     = 0.16
+    glow     = 300
+    shader   = "screen_wave"
+    settings = "left 0.3379 top 0.8496 wide 0.167 high 0.0353 face_left 0.9238 face_top 0.7441 face_wide 0.0383 face_high 0.0383"
+    words    = "CORREO#CARTAS#CINTAS=MAIL#LETTERS#TAPES"
+    font     = cyberfall:sign_plain
+
+patch cyberfall:kiosk
+    coat screen
+        surface = "kiosk_glow"
+        finish  = cyberfall:kiosk_screen
+
+finish cyberfall:snack_machine_screen
+    lit      = "snack_machine/colour"
+    tiling   = 0
+    red      = 1
+    green    = 0.42
+    blue     = 0.68
+    glow     = 300
+    shader   = "screen_board"
+    settings = "left 0.8262 top 0.8887 wide 0.1682 high 0.0076 face_left 0.2988 face_top 0.8926 face_wide 0.0229 face_high 0.0047"
+    words    = "ABIERTO 24 HORAS#BOCADOS=OPEN 24 HOURS#SNACKS=LISTO#READY"
+
+patch cyberfall:snack_machine
+    coat screen
+        surface = "snack_machine_glow"
+        finish  = cyberfall:snack_machine_screen
+
+finish cyberfall:cold_drink_machine_screen
+    lit      = "cold_drink_machine/colour"
+    tiling   = 0
+    red      = 0.45
+    green    = 1
+    blue     = 0.5
+    glow     = 300
+    shader   = "screen_board"
+    settings = "left 0.8262 top 0.8887 wide 0.1682 high 0.0076 face_left 0.2988 face_top 0.8926 face_wide 0.0229 face_high 0.0047"
+    words    = "ABIERTO 24 HORAS#BIEN FRIO=OPEN 24 HOURS#ICE COLD=LISTO#READY"
+
+patch cyberfall:cold_drink_machine
+    coat screen
+        surface = "cold_drink_machine_glow"
+        finish  = cyberfall:cold_drink_machine_screen
+
+finish cyberfall:vending_screen
+    lit      = "vending/colour"
+    tiling   = 0
+    red      = 1
+    green    = 0.45
+    blue     = 0.1
+    glow     = 300
+    shader   = "screen_board"
+    settings = "left 0.4111 top 0.7236 wide 0.189 high 0.0415 face_left 0.2881 face_top 0.8096 face_wide 0.0189 face_high 0.0143"
+    words    = "BEBIDAS#BIEN FRIAS=DRINKS#ICE COLD=ELIJA#PAGUE#RECOJA"
+    font     = cyberfall:sign_tube
+
+patch cyberfall:vending
+    coat screen
+        surface = "vending_glow"
+        finish  = cyberfall:vending_screen
+
+finish cyberfall:terminal_screen
+    lit      = "terminal/colour"
+    tiling   = 0
+    red      = 1
+    green    = 0.92
+    blue     = 0.78
+    glow     = 200
+    shader   = "screen_terminal"
+    settings = "left 0.8398 top 0.3711 wide 0.1496 high 0.1021"
+    words    = "RED PUBLICA#CONECTADO#> LISTO=PUBLIC NET#CONNECTED#> READY"
+    font     = cyberfall:sign_tube
+
+patch cyberfall:terminal
+    coat screen
+        surface = "terminal_glow"
+        finish  = cyberfall:terminal_screen
+
+finish cyberfall:cream_terminal_screen
+    lit      = "cream_terminal/colour"
+    tiling   = 0
+    red      = 0.45
+    green    = 1
+    blue     = 0.5
+    glow     = 200
+    shader   = "screen_terminal"
+    settings = "left 0.8398 top 0.1602 wide 0.1479 high 0.101"
+    words    = "RED DE OASIS#TIENE CORREO#> LEER=OASIS NET#YOU HAVE MAIL#> READ"
+    font     = cyberfall:sign_tube
+
+patch cyberfall:cream_terminal
+    coat screen
+        surface = "cream_terminal_glow"
+        finish  = cyberfall:cream_terminal_screen
+
+finish cyberfall:teal_terminal_screen
+    lit      = "teal_terminal/colour"
+    tiling   = 0
+    red      = 1
+    green    = 0.6
+    blue     = 0.16
+    glow     = 200
+    shader   = "screen_terminal"
+    settings = "left 0.8398 top 0.1602 wide 0.1479 high 0.101"
+    words    = "SERVICIO#PRESION 98#> SEGUIR=SERVICE#PRESSURE 98#> GO ON"
+    font     = cyberfall:service_text
+
+patch cyberfall:teal_terminal
+    coat screen
+        surface = "teal_terminal_glow"
+        finish  = cyberfall:teal_terminal_screen
+
+finish cyberfall:desk_monitor_screen
+    lit      = "desk_monitor/colour"
+    tiling   = 0
+    red      = 1
+    green    = 0.6
+    blue     = 0.16
+    glow     = 200
+    shader   = "screen_attract"
+    settings = "left 0.7148 top 0.6289 wide 0.1842 high 0.1284"
+    words    = "OASIS#BIENVENIDO=OASIS#WELCOME"
+    font     = cyberfall:sign_plain
+
+patch cyberfall:desk_monitor
+    coat screen
+        surface = "desk_monitor_glow"
+        finish  = cyberfall:desk_monitor_screen
+
+finish cyberfall:tech_desk_screen
+    lit      = "tech_desk/colour"
+    tiling   = 0
+    red      = 0.45
+    green    = 1
+    blue     = 0.5
+    glow     = 200
+    shader   = "screen_terminal"
+    settings = "left 0.3945 top 0.8711 wide 0.1496 high 0.0442 depth 0.3"
+    words    = "EN LINEA#> LISTO=ON LINE#> READY"
+    font     = cyberfall:service_text
+
+patch cyberfall:tech_desk
+    coat screen
+        surface = "tech_desk_glow"
+        finish  = cyberfall:tech_desk_screen
+
+finish cyberfall:computer_screen
+    lit      = "computer/colour"
+    tiling   = 0
+    red      = 1
+    green    = 0.6
+    blue     = 0.16
+    glow     = 200
+    shader   = "screen_wave"
+    settings = "left 0.8008 top 0.6758 wide 0.1011 high 0.0272 face_left 0.9414 face_top 0.6133 face_wide 0.0441 face_high 0.0441"
+    words    = "CARGA 62#TEMP 41=LOAD 62#HEAT 41"
+
+patch cyberfall:computer
+    coat screen
+        surface = "computer_glow"
+        finish  = cyberfall:computer_screen
+
+finish cyberfall:server_rack_screen
+    lit      = "server_rack/colour"
+    tiling   = 0
+    red      = 1
+    green    = 0.6
+    blue     = 0.16
+    glow     = 200
+    shader   = "screen_wave"
+    settings = "left 0.834 top 0.2832 wide 0.0438 high 0.0311 face_left 0.9551 face_top 0.1973 face_wide 0.0386 face_high 0.0386"
+    words    = "NODO 7#CARGA 62#ESTABLE=NODE 7#LOAD 62#STABLE"
+    font     = cyberfall:service_text
+
+patch cyberfall:server_rack
+    coat screen
+        surface = "server_rack_glow"
+        finish  = cyberfall:server_rack_screen
+
+finish cyberfall:field_handheld_screen
+    lit      = "field_handheld/colour"
+    tiling   = 0
+    red      = 0.45
+    green    = 1
+    blue     = 0.5
+    glow     = 200
+    shader   = "screen_wave"
+    settings = "left 0 top 0 wide 0 high 0 face_left 0.0078 face_top 0.3047 face_wide 0.071 face_high 0.0435"
+
+patch cyberfall:field_handheld
+    coat screen
+        surface = "field_handheld_glow"
+        finish  = cyberfall:field_handheld_screen
+
+finish cyberfall:deck_screen
+    lit      = "deck/colour"
+    tiling   = 0
+    red      = 1
+    green    = 0.92
+    blue     = 0.78
+    glow     = 200
+    shader   = "screen_terminal"
+    settings = "left 0.6289 top 0.3633 wide 0.1897 high 0.1121"
+    words    = "CINTA 9#COPIA LISTA#> GRABAR=TAPE 9#COPY READY#> RECORD"
+    font     = cyberfall:service_text
+
+patch cyberfall:deck
+    coat screen
+        surface = "deck_glow"
+        finish  = cyberfall:deck_screen
+
+finish cyberfall:coal_deck_screen
+    lit      = "coal_deck/colour"
+    tiling   = 0
+    red      = 0.45
+    green    = 1
+    blue     = 0.5
+    glow     = 200
+    shader   = "screen_terminal"
+    settings = "left 0.582 top 0.4102 wide 0.1825 high 0.1077"
+    words    = "VALVULA 598#CERRADA#> ABRIR=VALVE 598#SHUT#> OPEN"
+    font     = cyberfall:sign_tube
+
+patch cyberfall:coal_deck
+    coat screen
+        surface = "coal_deck_glow"
+        finish  = cyberfall:coal_deck_screen
+
+finish cyberfall:teal_deck_screen
+    lit      = "teal_deck/colour"
+    tiling   = 0
+    red      = 1
+    green    = 0.42
+    blue     = 0.68
+    glow     = 200
+    shader   = "screen_terminal"
+    settings = "left 0.582 top 0.4102 wide 0.1825 high 0.1077"
+    words    = "BOMBA 12#AGUA BAJA#> LLENAR=PUMP 12#WATER LOW#> FILL"
+    font     = cyberfall:sign_tube
+
+patch cyberfall:teal_deck
+    coat screen
+        surface = "teal_deck_glow"
+        finish  = cyberfall:teal_deck_screen
+
+finish cyberfall:nineties_stereo_screen
+    lit      = "nineties_stereo/colour"
+    tiling   = 0
+    red      = 1
+    green    = 0.3
+    blue     = 0.16
+    glow     = 200
+    shader   = "screen_terminal"
+    settings = "left 0.4609 top 0.6641 wide 0.4375 high 0.0312 depth 0 types 9"
+    words    = "RADIO 98.4 FM=TUNED 98.4 FM"
+
+patch cyberfall:nineties_stereo
+    coat screen
+        surface = "nineties_stereo_glow"
+        finish  = cyberfall:nineties_stereo_screen
+
+finish cyberfall:motel_television_screen
+    lit      = "motel_television/colour"
+    tiling   = 0
+    red      = 1
+    green    = 1
+    blue     = 1
+    glow     = 260
+    shader   = "screen_attract"
+    settings = "left 0 top 0 wide 0 high 0"
+
+patch cyberfall:motel_television
+    coat screen
+        surface = "motel_television_glow"
+        finish  = cyberfall:motel_television_screen
+
+finish cyberfall:wells_fuel_sign_screen
+    lit      = "wells_fuel"
+    tiling   = 0
+    red      = 1
+    green    = 0.92
+    blue     = 0.78
+    glow     = 420
+    shader   = "screen_terminal"
+    settings = "left 0.46 top 0.47 wide 0.52 high 0.28 types 0 depth 0 glass 0"
+    words    = "CREDITOS#POR GALON=CREDITS#A GALLON"
+    font     = cyberfall:sign_plain
+
+patch cyberfall:wells_fuel_sign
+    coat screen
+        surface = "fuel"
+        finish  = cyberfall:wells_fuel_sign_screen
+
+finish cyberfall:kiosk_1_screen
+    lit      = "kiosk_1/colour"
+    tiling   = 0
+    red      = 1
+    green    = 0.6
+    blue     = 0.16
+    glow     = 300
+    shader   = "screen_wave"
+    settings = "left 0.3379 top 0.8496 wide 0.167 high 0.0353 face_left 0.9238 face_top 0.7441 face_wide 0.0383 face_high 0.0383"
+    words    = "CORREO#CARTAS#CINTAS=MAIL#LETTERS#TAPES"
+    font     = cyberfall:sign_plain
+
+patch cyberfall:kiosk_1
+    coat screen
+        surface = "kiosk_1_glow"
+        finish  = cyberfall:kiosk_1_screen
+
+finish cyberfall:kiosk_2_screen
+    lit      = "kiosk_2/colour"
+    tiling   = 0
+    red      = 0.45
+    green    = 1
+    blue     = 0.5
+    glow     = 300
+    shader   = "screen_board"
+    settings = "left 0.1309 top 0.8262 wide 0.1795 high 0.03"
+    words    = "MAPA#USTED ESTA AQUI=MAP#YOU ARE HERE"
+
+patch cyberfall:kiosk_2
+    coat screen
+        surface = "kiosk_2_glow"
+        finish  = cyberfall:kiosk_2_screen
+
+finish cyberfall:kiosk_4_screen
+    lit      = "kiosk_4/colour"
+    tiling   = 0
+    red      = 1
+    green    = 0.42
+    blue     = 0.68
+    glow     = 300
+    shader   = "screen_board"
+    settings = "left 0.002 top 0.7988 wide 0.1656 high 0.0275"
+    words    = "NOTICIAS#CLIMA#DEPORTES=NEWS#WEATHER#SPORTS"
+    font     = cyberfall:sign_tube
+
+patch cyberfall:kiosk_4
+    coat screen
+        surface = "kiosk_4_glow"
+        finish  = cyberfall:kiosk_4_screen
+
+finish cyberfall:vending_1_screen
+    lit      = "vending_1/colour"
+    tiling   = 0
+    red      = 1
+    green    = 0.45
+    blue     = 0.1
+    glow     = 300
+    shader   = "screen_board"
+    settings = "left 0.4111 top 0.7236 wide 0.189 high 0.0415 face_left 0.2881 face_top 0.8096 face_wide 0.0189 face_high 0.0143"
+    words    = "BEBIDAS#BIEN FRIAS=DRINKS#ICE COLD=ELIJA#PAGUE#RECOJA"
+    font     = cyberfall:sign_tube
+
+patch cyberfall:vending_1
+    coat screen
+        surface = "vending_1_glow"
+        finish  = cyberfall:vending_1_screen
+
+finish cyberfall:vending_2_screen
+    lit      = "vending_2/colour"
+    tiling   = 0
+    red      = 1
+    green    = 0.42
+    blue     = 0.68
+    glow     = 300
+    shader   = "screen_board"
+    settings = "left 0.542 top 0.7959 wide 0.2087 high 0.0396 face_left 0.2217 face_top 0.8389 face_wide 0.0475 face_high 0.0164"
+    words    = "COMIDA#CALIENTE=HOT FOOD#ALL NIGHT=LISTO#READY"
+    font     = cyberfall:sign_tube
+
+patch cyberfall:vending_2
+    coat screen
+        surface = "vending_2_glow"
+        finish  = cyberfall:vending_2_screen
+
+finish cyberfall:vending_4_screen
+    lit      = "vending_4/colour"
+    tiling   = 0
+    red      = 1
+    green    = 0.92
+    blue     = 0.78
+    glow     = 300
+    shader   = "screen_board"
+    settings = "left 0.7363 top 0.8223 wide 0.2001 high 0.0396 face_left 0.9434 face_top 0.6035 face_wide 0.047 face_high 0.0384"
+    words    = "NOTICIAS#DE HOY=NEWS#OF TODAY=CLIMA#LUCHA#BOLSA#CINE"
+    font     = cyberfall:sign_tube
+
+patch cyberfall:vending_4
+    coat screen
+        surface = "vending_4_glow"
+        finish  = cyberfall:vending_4_screen
+
+finish cyberfall:computer_1_screen
+    lit      = "computer_1/colour"
+    tiling   = 0
+    red      = 1
+    green    = 0.6
+    blue     = 0.16
+    glow     = 200
+    shader   = "screen_wave"
+    settings = "left 0.8008 top 0.6758 wide 0.1011 high 0.0272 face_left 0.9414 face_top 0.6133 face_wide 0.0441 face_high 0.0441"
+    words    = "CARGA 62#TEMP 41=LOAD 62#HEAT 41"
+
+patch cyberfall:computer_1
+    coat screen
+        surface = "computer_1_glow"
+        finish  = cyberfall:computer_1_screen
+
+finish cyberfall:rack_2_screen
+    lit      = "rack_2/colour"
+    tiling   = 0
+    red      = 1
+    green    = 0.6
+    blue     = 0.16
+    glow     = 200
+    shader   = "screen_wave"
+    settings = "left 0.002 top 0.8809 wide 0.0843 high 0.0226 face_left 0.9316 face_top 0.8457 face_wide 0.0225 face_high 0.0225"
+    words    = "NODO 12#ESTABLE=NODE 12#STABLE"
+
+patch cyberfall:rack_2
+    coat screen
+        surface = "rack_2_glow"
+        finish  = cyberfall:rack_2_screen
+
+finish cyberfall:rack_4_screen
+    lit      = "rack_4/colour"
+    tiling   = 0
+    red      = 0.45
+    green    = 1
+    blue     = 0.5
+    glow     = 200
+    shader   = "screen_wave"
+    settings = "left 0.9004 top 0.7324 wide 0.065 high 0.0164 face_left 0 face_top 0 face_wide 0 face_high 0"
+    words    = "CINTA 4#COPIA=TAPE 4#COPY"
+
+patch cyberfall:rack_4
+    coat screen
+        surface = "rack_4_glow"
+        finish  = cyberfall:rack_4_screen
+
+finish cyberfall:terminal_1_screen
+    lit      = "terminal_1/colour"
+    tiling   = 0
+    red      = 1
+    green    = 0.92
+    blue     = 0.78
+    glow     = 200
+    shader   = "screen_terminal"
+    settings = "left 0.832 top 0.4258 wide 0.158 high 0.1247"
+    words    = "MAPA DE ZONA#CALLE 4#> BUSCAR=AREA MAP#STREET 4#> SEARCH"
+    font     = cyberfall:sign_tube
+
+patch cyberfall:terminal_1
+    coat screen
+        surface = "terminal_1_glow"
+        finish  = cyberfall:terminal_1_screen

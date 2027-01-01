@@ -1,6 +1,6 @@
 quest cyberfall:rider
     name            = "Rider South of Town"
-    journal_start   = "The sergeant at the crossing pays for the Night Rider who waits on the south road."
+    journal_start   = "The sergeant at Oasis PD pays for the Night Rider who waits by the south road of New Town, almost 200 metres past the last street."
     journal_success = "The Night Rider is dead and the sergeant has paid."
     pay             = 150
 
@@ -9,13 +9,13 @@ quest cyberfall:rider
         standing = 10
 
     objective find_rider
-        text   = "Deal with the Night Rider"
+        text   = "Deal with the Night Rider south of New Town"
         target = cyberfall:new_town/night_rider
         done   = open report
 
     objective report
-        text    = "Tell the sergeant"
-        journal = "The rider will not trouble the south road again. The sergeant owes me 150 credits."
+        text    = "Tell the sergeant at the desk of Oasis PD"
+        journal = "The rider will not trouble the south road again. The sergeant owes me 150 credits and sits at the desk of Oasis PD from seven in the morning until eleven at night."
         target  = cyberfall:sergeant
         done    = succeed
 

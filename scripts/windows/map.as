@@ -270,7 +270,7 @@ void DrawDestination(float x, float y, float width, float height)
     float row = Head(x + u * 7, y + u * 5, width - u * 14, "Destination");
     if (!IsFollowed(goal))
     {
-        Words(x + u * 7, row, width - u * 14, "None. Click the map to set a mark, or follow a quest in the journal.", faint);
+        Words(x + u * 7, row, width - u * 14, Quest::followed.exists ? "You do not know the way yet. The journal says where. Ask people how to get there, or click the map to set a mark." : "None. Click the map to set a mark, or follow a quest in the journal.", faint);
         return;
     }
     if (goal.is_quest)

@@ -1,0 +1,54 @@
+picture_size cyberfall:car_pictures
+    pictures = "black_blade_body/colour bubble_wedge_body/colour buggy_body/colour chrome_wedge_wheel_2/colour city_car_wheel/colour coyote_coupe_wheel/colour desert_cabrio_body/colour desert_muscle_wheel/colour dune_buggy_wheel/colour green_racer_wheel/colour hauler/colour lowrider_wheel/colour mesa_wagon/colour mint_lowrider_wheel_2/colour night_cab_body/colour open_motor_muscle_body/colour patrol_car_body/colour pickup/colour rancho_pickup_wheel_2/colour rusty_hatchback_body/colour six_wheel_saloon_body/colour sundown_lowrider_wheel/colour taxi/colour teal_hatchback_wheel/colour van_body/colour water_van_wheel/colour wedge_wheel_2/colour work_pickup/colour"
+    size     = 2048
+
+picture_size cyberfall:house_pictures
+    pictures = "adobe_inn/colour advert_tower/colour black_mirror_tower/colour blue_motel/colour brick_lofts/colour cocktail_bar/colour copper_tower_block/colour glass_tower/colour market_tower/colour mirror_tower/colour ochre_flats/colour ribbed_offices/colour saguaro_tower/colour shifted_boxes/colour skull_tower/colour terracotta_house/colour terracotta_megablock/colour yellow_cantina/colour yellow_megablock/colour"
+    size     = 2048
+
+picture_size cyberfall:faces
+    pictures = "human_skin_*"
+    size     = 1024
+
+picture_size cyberfall:player_pictures
+    pictures = "human_look_player_* human_player_southwest_drifter_hand human_bare_hand human_cloth_brawler_arm_*"
+    size     = 0
+    halves   = false
+
+picture_size cyberfall:weapon_pictures
+    pictures = "border_carbine/* gila_shotgun/* salt_flat_rifle/*"
+    size     = 1024
+
+picture_size cyberfall:street_pictures
+    pictures = "bar_counter_1/colour boiler_yard/colour bronze_bin/colour cactus_works/colour cold_drink_machine/colour correo_box/colour desert_post_box/colour diner_table_1/colour dispatch_desk/colour green_bin/colour hooded_phone/colour kiosk/colour mesa_news_box/colour old_sofa_1/colour pink_phone/colour plaza_lamp/colour pump_yard/colour ranch_road_lamp/colour road_works/colour server_rack/colour snack_machine/colour steel_door_1/colour steel_locker_1/colour steel_stairs_1/colour steel_stairs_2/colour street_kiosk/colour tank_yard/colour traffic_cabinet/colour tram_stop/colour vending_1/colour vending_2/colour vending_4/colour walkway_suspended/colour walkway_suspended_end/colour"
+    size     = 1024
+
+picture_size cyberfall:sign_pictures
+    pictures = "*_sign/colour *_crown/colour"
+    size     = 1024
+
+picture_size cyberfall:ground_pictures
+    pictures = "road_asphalt* road_slabs* room_* street_square_slabs* paint_hatch"
+    size     = 1024
+
+picture_size cyberfall:wall_pictures
+    pictures = "glass_tower/hull_grey_19 glass_tower/hull_grey_20 ribbed_offices/steel_sheets_1 ribbed_offices/steel_sheets_2 shifted_boxes/glass_panes_15 shifted_boxes/glass_panes_16 tower_4/banded_glass_19"
+    size     = 1024
+
+picture_size cyberfall:dial_pictures
+    pictures = "wells_dials"
+    size     = 0
+    halves   = false
+
+picture_size cyberfall:town_sign_pictures
+    pictures = "wells_arroyo wells_diner_band wells_fuel wells_goods wells_lease wells_motel wells_repairs wells_trade wells_water guide_signs small_signs verse_signs gate_plates"
+    size     = 1024
+
+picture_size cyberfall:window_pictures
+    pictures = "icon_* item_* outline_* map_* monitor_* human_player_southwest_drifter*_picture portrait_night_rider rust_plate saguaro saguaro_mark sunset_seal scan_lines"
+    size     = 0
+    halves   = false
+
+picture_size cyberfall:plain_pictures
+    pictures = "advert_tower/evening_pane_24_lights black_mirror_tower/black_pane_22 black_mirror_tower/evening_pane_4 block_9/dark_window_10 copper_tower_block/bronze_pane_18 copper_tower_block/evening_bronze_pane_21_lights copper_tower_block/evening_bronze_pane_22_lights copper_tower_block/evening_pane_4_lights glass_tower/blue_pane_18 glass_tower/evening_blue_pane_22 glass_tower/evening_blue_pane_22_lights mirror_tower/evening_blue_pane_25_lights ribbed_offices/evening_green_pane_26 ribbed_offices/green_pane_22 skull_tower/evening_bronze_pane_30 facade_metal street_rocks_normal teal_metal_normal cardboard"
+    size     = 256

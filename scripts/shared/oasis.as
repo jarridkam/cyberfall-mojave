@@ -403,7 +403,7 @@ void ItemPicture(Content::Prototype kind, float x, float y, float width, float h
 
 bool IsBusy()
 {
-    return Input::is_paused || Input::menu_open || Inventory::is_open || Dialogue::is_active || Message::is_open || Computer::is_open || Lift::is_open || Law::is_open || Implant::is_open || player.is_down;
+    return Input::is_paused || Input::menu_open || Inventory::is_open || Dialogue::is_active || Message::is_open || Computer::is_open || Lift::is_open || Law::is_open || Implant::is_open || player.is_down || Game::at_title;
 }
 
 float ThirdWide()

@@ -1,0 +1,66 @@
+// A machine that takes pictures of people: words that change their language above, and a round glass that waits, counts from three, flashes and shows whom it took. In the words = begins the other language and # the next line. Each has four sliders that say where it lies in the picture of the model; a width of 0 leaves it out.
+slider left      = 0 from 0 to 1
+slider top       = 0 from 0 to 1
+slider wide      = 0 from 0 to 1
+slider high      = 0 from 0 to 1
+slider face_left = 0 from 0 to 1
+slider face_top  = 0 from 0 to 1
+slider face_wide = 1 from 0 to 1
+slider face_high = 1 from 0 to 1
+
+const float whole_turn = 6.2832;
+
+float oval(vec2 at, vec2 middle, vec2 reach, float fine) { return smoothstep(1.0 + fine / reach.y, 1.0 - fine / reach.y, length((at - middle) / reach)); }
+
+float person(vec2 at, float fine)
+{
+    float body  = max(oval(at, vec2(0.0, -0.92), vec2(0.58, 0.62), fine), oval(at, vec2(0.0, 0.02), vec2(0.25, 0.34), fine));
+    float hat   = max(oval(at, vec2(0.0, 0.3), vec2(0.56, 0.075), fine), oval(at, vec2(0.0, 0.42), vec2(0.27, 0.2), fine));
+    float eyes  = max(oval(at, vec2(-0.1, 0.08), vec2(0.035, 0.045), fine), oval(at, vec2(0.1, 0.08), vec2(0.035, 0.045), fine));
+    float mouth = oval(at, vec2(0.0, -0.1), vec2(0.12, 0.07), fine) * step(at.y, -0.1);
+    return max(body * 0.6 * (1.0 - max(eyes, mouth)), hat);
+}
+
+vec3 seen(screen_place face, float seconds)
+{
+    vec2  at     = face.share * 2.0 - 1.0;
+    float fine   = max(face.fine / face.size.y * 2.0, 0.004);
+    float turn   = fract(seconds / 14.0 + dot(face.middle, vec3(0.11, 0.05, 0.13))) * 14.0;
+    float far    = length(at);
+    float angle  = atan(at.x, at.y) / whole_turn + 0.5;
+    float ring   = smoothstep(0.84 - fine, 0.84, far) * smoothstep(0.94, 0.94 - fine, far);
+    float counts = step(6.0, turn) * step(turn, 9.0);
+    float shows  = step(9.0, turn);
+    float second = clamp(turn - 6.0, 0.0, 2.999);
+    vec2  dots   = at / 0.15 + vec2(2.5, 3.5);
+    float digit_ = all(greaterThan(dots, vec2(0.0))) && all(lessThan(dots, vec2(5.0, 7.0))) ? letter_dot(51 - int(second), ivec2(dots)) : 0.0;
+    float dashes = step(0.35, fract(angle * 24.0 + seconds * 0.25));
+    float scan   = smoothstep(0.03 + fine, 0.0, abs(at.y - 1.6 * (abs(fract(seconds * 0.16) * 2.0 - 1.0) - 0.5)));
+    float marks  = smoothstep(0.012 + fine, 0.012, min(abs(at.x), abs(at.y))) * step(0.5, far) * step(far, 0.8);
+    float waits  = (1.0 - counts) * (1.0 - shows) * (0.28 * person(at, fine) + 0.3 * marks + 0.35 * scan);
+    float comes  = smoothstep(0.0, 0.05, at.y - 1.0 + (turn - 9.4) * 1.5);
+    float taken  = shows * person(at, fine) * comes * (0.85 + 0.15 * cos(at.y * 90.0));
+    float flash  = shows * exp(-(turn - 9.0) * 5.0);
+    float rim    = ring * (counts > 0.0 ? step(fract(second), angle) : dashes * 0.6);
+    return finish_color() * (waits + taken + rim + counts * digit_ + 0.03) + vec3(flash * 2.0);
+}
+
+void surface(spot here, inout look shown)
+{
+    vec3         around = lit_picture(here.at);
+    screen_place title  = screen_at(here, left, top, wide, high);
+    screen_place face   = screen_at(here, face_left, face_top, face_wide, face_high);
+    shown.color         = around;
+    shown.glow          = around;
+    if (face.inside)
+    {
+        shown.glow  = seen(face, here.seconds);
+        shown.color = min(shown.glow, vec3(1.0)) * 0.35;
+    }
+    if (title.inside)
+    {
+        vec2 ink    = screen_ink(title, -1, 7.0, 0.0, here.seconds);
+        shown.color = finish_color() * (0.01 + 0.4 * ink.x);
+        shown.glow  = finish_color() * (ink.x + 0.03 + 0.35 * ink.y);
+    }
+}

@@ -1,0 +1,302 @@
+# What a city block has at its foot where no shop is: lobbies, flats behind blinds, stairs, garages, docks, workshops. Sorts before the files that use it.
+
+part ground_floor
+    bay      : number = 5.6 m
+    plinth   : number = 0.7 m
+    heading "How Often"
+    lobby    : number = 1
+    flats    : number = 1
+    stairs   : number = 1
+    garage   : number = 1
+    dock     : number = 0
+    workshop : number = 0.5
+    utility  : number = 0.7
+    mural    : number = 0.5
+    machines : number = 0.5
+    plain    : number = 0.3
+    heading "Finishes"
+    trim     : finish       = cyberfall:dark_trim
+    steel    : finish       = cyberfall:foot_steel
+    dark     : finish       = cyberfall:foot_dark
+    concrete : finish       = cyberfall:raw_concrete
+    hazard   : finish       = cyberfall:foot_hazard
+    rubber   : finish       = cyberfall:foot_rubber
+    grille   : finish       = cyberfall:foot_grille
+    louvre   : finish       = cyberfall:foot_louvre
+    label    : finish       = cyberfall:foot_label
+    numbers  : finish       = cyberfall:foot_label
+    light    : finish       = cyberfall:lamp_warm
+    shut     : finish       = cyberfall:shut_blinds
+    hall     : finish       = cyberfall:lit_hall
+    wired    : finish       = cyberfall:wired_glass
+    floor    : finish       = cyberfall:street_slabs
+    heading "Chosen for Each House"
+    foot_1   : finish       = cyberfall:foot_terracotta
+    foot_2   : finish       = cyberfall:foot_stone
+    foot_3   : finish       = cyberfall:foot_turquoise
+    door_1   : finish       = cyberfall:door_green
+    door_2   : finish       = cyberfall:door_red
+    door_3   : finish       = cyberfall:door_cream
+    door_4   : finish       = cyberfall:door_plum
+    gate_1   : finish       = cyberfall:gate_steel
+    gate_2   : finish       = cyberfall:gate_rust
+    gate_3   : finish       = cyberfall:gate_green
+    mural_1  : finish       = cyberfall:mural_mesa
+    mural_2  : finish       = cyberfall:wall_desert_jackrabbit
+    mural_3  : finish       = cyberfall:wall_magtram_city
+    mural_4  : finish       = cyberfall:mural_skyline
+    mural_5  : finish       = cyberfall:wall_mesa_steps
+    heading "Things"
+    lamp     : prototype    = cyberfall:door_glow
+    drinks   : prototype    = cyberfall:cold_drink_machine
+    snacks   : prototype    = cyberfall:snack_machine
+    phone    : prototype    = cyberfall:hooded_phone
+    bin      : prototype    = cyberfall:bronze_bin
+    bench    : prototype    = cyberfall:plaza_bench
+    green_1  : prototype    = cyberfall:potted_agave
+    green_2  : prototype    = cyberfall:potted_rosemary
+    green_3  : prototype    = cyberfall:potted_geranium
+
+finish cyberfall:shut_blinds
+    tiling   = 1
+    red      = 1
+    green    = 1
+    blue     = 1
+    surface  = base:stone
+    glow     = 190
+    shader   = "shut_window"
+    settings = "light 1 empty 0.38 pale 0.55"
+
+finish cyberfall:wired_glass
+    tiling   = 1
+    red      = 1
+    green    = 1
+    blue     = 1
+    surface  = base:stone
+    glow     = 190
+    shader   = "shut_window"
+    settings = "light 0.9 empty 0.3 kind 4 pale 0.6"
+
+finish cyberfall:lit_hall
+    tiling   = 1
+    red      = 1
+    green    = 1
+    blue     = 1
+    surface  = base:stone
+    glow     = 170
+    shader   = "room_window"
+    settings = "wide 3.4 high 3 deep 5 light 1.1 empty 0 blinds 0"
+
+finish cyberfall:door_green
+    texture   = "used_green"
+    normal    = "used_paint_normal"
+    tiling    = 1.5
+    surface   = base:metal
+    roughness = 0.5
+
+finish cyberfall:door_red
+    texture   = "used_red"
+    normal    = "used_paint_normal"
+    tiling    = 1.5
+    red       = 0.62
+    green     = 0.5
+    blue      = 0.45
+    surface   = base:metal
+    roughness = 0.5
+
+finish cyberfall:door_cream
+    texture   = "worn_cream"
+    normal    = "worn_paint_normal"
+    tiling    = 1.5
+    red       = 0.8
+    green     = 0.76
+    blue      = 0.68
+    surface   = base:metal
+    roughness = 0.55
+
+finish cyberfall:door_plum
+    texture   = "worn_plum"
+    normal    = "worn_paint_normal"
+    tiling    = 1.5
+    red       = 1.5
+    green     = 1.3
+    blue      = 1.3
+    surface   = base:metal
+    roughness = 0.5
+
+finish cyberfall:gate_steel
+    texture   = "sheet_shutter"
+    tiling    = 1.6
+    red       = 0.62
+    green     = 0.58
+    blue      = 0.52
+    surface   = base:metal
+    roughness = 0.6
+
+finish cyberfall:gate_rust
+    texture   = "sheet_shutter"
+    tiling    = 1.6
+    red       = 0.62
+    green     = 0.25
+    blue      = 0.13
+    surface   = base:metal
+    roughness = 0.65
+
+finish cyberfall:gate_green
+    texture   = "sheet_shutter"
+    tiling    = 1.6
+    red       = 0.2
+    green     = 0.34
+    blue      = 0.24
+    surface   = base:metal
+    roughness = 0.6
+
+finish cyberfall:foot_terracotta
+    texture   = "terracotta_tile"
+    tiling    = 0.9
+    red       = 0.85
+    green     = 0.8
+    blue      = 0.78
+    surface   = base:stone
+    roughness = 0.45
+
+finish cyberfall:foot_turquoise
+    texture   = "turquoise_tile"
+    tiling    = 0.9
+    red       = 0.8
+    green     = 0.8
+    blue      = 0.78
+    surface   = base:stone
+    roughness = 0.45
+
+finish cyberfall:foot_stone
+    texture   = "stone_paving"
+    tiling    = 1.8
+    surface   = base:stone
+    roughness = 0.8
+
+finish cyberfall:foot_louvre
+    texture   = "louvre"
+    normal    = "louvre_normal"
+    tiling    = 1
+    red       = 1.5
+    green     = 1.35
+    blue      = 1.15
+    surface   = base:metal
+    roughness = 0.6
+
+finish cyberfall:foot_rubber
+    texture   = "rubber"
+    normal    = "rubber_normal"
+    tiling    = 0.8
+    surface   = base:stone
+    roughness = 0.9
+
+finish cyberfall:foot_hazard
+    texture   = "worn_hazard"
+    tiling    = 0.9
+    surface   = base:metal
+    roughness = 0.65
+
+finish cyberfall:foot_steel
+    texture   = "brushed_steel"
+    tiling    = 1.1
+    red       = 0.75
+    green     = 0.72
+    blue      = 0.68
+    surface   = base:metal
+    roughness = 0.42
+    metalness = 0.6
+
+finish cyberfall:foot_dark
+    texture   = "graphite_panels"
+    tiling    = 2.2
+    red       = 1.1
+    green     = 1
+    blue      = 0.9
+    surface   = base:metal
+    roughness = 0.7
+
+finish cyberfall:foot_label
+    texture   = "used_cream"
+    tiling    = 0.7
+    surface   = base:metal
+    roughness = 0.6
+
+finish cyberfall:foot_grille
+    texture   = "intake_grille"
+    surface   = base:metal
+    roughness = 0.6
+
+patch cyberfall:cold_drink_machine
+    container
+
+    trade
+        stock = cyberfall:machine_drinks
+        money = 0
+        buys  = "none"
+
+patch cyberfall:snack_machine
+    container
+
+    trade
+        stock = cyberfall:machine_snacks
+        money = 0
+        buys  = "none"
+
+loot_list cyberfall:machine_drinks
+    name = "Cold Drinks"
+
+    loot cola
+        item       = cyberfall:soda_cola
+        count      = 2
+        count_most = 5
+
+    loot lime
+        item       = cyberfall:soda_lime
+        count      = 2
+        count_most = 5
+
+    loot orange
+        item       = cyberfall:soda_orange
+        count      = 1
+        count_most = 4
+
+    loot water
+        item       = cyberfall:water_bottle
+        count      = 2
+        count_most = 5
+
+loot_list cyberfall:machine_snacks
+    name = "Snacks"
+
+    loot crackers
+        item       = cyberfall:crackers
+        count      = 2
+        count_most = 5
+
+    loot meat
+        item       = cyberfall:tin_meat
+        count      = 1
+        count_most = 2
+
+    loot tacos
+        item       = cyberfall:taco_box
+        count      = 1
+        count_most = 3
+
+prototype cyberfall:door_glow
+    copy_of = cyberfall:awning_glow
+    name    = "Door Glow"
+
+    lamp tube
+        candela = 46
+        reach   = 5.5
+
+prototype cyberfall:face_glow
+    copy_of = cyberfall:awning_glow
+    name    = "Sign Glow"
+
+    lamp tube
+        candela = 26
+        reach   = 4.5

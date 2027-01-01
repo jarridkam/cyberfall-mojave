@@ -1,0 +1,22 @@
+// A screen that writes its page by itself, first in one language and then in the other. In the words = begins the other language and # a new line. The first four sliders say where the screen lies in the picture of the model, the rest of the model stays as it is.
+slider left   = 0 from 0 to 1
+slider top    = 0 from 0 to 1
+slider wide   = 1 from 0 to 1
+slider high   = 1 from 0 to 1
+slider period = 7 from 3 to 30
+slider types  = 24 from 0 to 200
+slider depth  = 0.5 from 0 to 1
+slider glass  = 0.03 from 0 to 0.4
+
+void surface(spot here, inout look shown)
+{
+    vec3         around = lit_picture(here.at);
+    screen_place screen = screen_at(here, left, top, wide, high);
+    shown.color         = around;
+    shown.glow          = around;
+    if (!screen.inside) { return; }
+    vec2         ink    = screen_ink(screen, -1, period, types, here.seconds);
+    float        rim    = smoothstep(0.0, 0.06, min(min(screen.share.x, 1.0 - screen.share.x), min(screen.share.y, 1.0 - screen.share.y)));
+    shown.color         = finish_color() * (0.01 + 0.4 * ink.x);
+    shown.glow          = finish_color() * (ink.x + glass * rim + 0.3 * ink.y) * mix(1.0, 0.5 + 0.7 * screen_lines(screen, 48.0), depth);
+}

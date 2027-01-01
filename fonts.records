@@ -68,7 +68,7 @@ font cyberfall:till_text
 
 font cyberfall:gauge_words
     face       = "Silkscreen"
-    share      = 0.032
+    share      = 0.0195
     grid       = 8
     glow       = 0.15
     glow_share = 0.3
@@ -200,3 +200,19 @@ font cyberfall:clinic_text
     share      = 0.0255
     glow       = 0.35
     glow_share = 0.5
+
+font cyberfall:title_words
+    face       = "Chakra Petch SemiBold"
+    share      = 0.17
+    spacing    = 0.08
+    glow       = 0.2
+    glow_share = 0.55
+
+font cyberfall:ammo_number
+    face        = "DSEG7 Classic"
+    share       = 0.028
+    bold        = true
+    glow        = 0.45
+    glow_share  = 0.9
+    unlit       = "8"
+    unlit_share = 0.13

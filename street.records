@@ -52,23 +52,14 @@ record cyberfall:plaza_wall mass
     under = cyberfall:concrete
     inner = cyberfall:concrete
 
-record cyberfall:tram_car prototype
-    name          = "Tram Car"
-    mesh          = "tram_car"
-    texture       = "street_concrete"
-    layer         = 1
-    scatter       = 0
-    red           = 1.5
-    green         = 0.45
-    blue          = 0.35
-    collision     = "mesh"
-    draw_distance = 4
-
 record cyberfall:downtown_loop transit
     name   = "Downtown Loop"
     route  = "cyberfall:downtown/loop"
-    car    = cyberfall:tram_car
+    car    = cyberfall:mesa_metro
+    lift   = 0.1
+    half_width  = 1.25
+    half_length = 5.6
     trains = 3
     speed  = 9
     wait   = 10
-    stops  = "1088 1034 965 1016 1025 990"
+    stops  = "1088 1028.5 965 1018 1025 990"

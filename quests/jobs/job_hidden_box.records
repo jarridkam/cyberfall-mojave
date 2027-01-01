@@ -48,7 +48,7 @@ quest cyberfall:job_hidden_box "Out Past [landmark]"
         target = "none"
         done   = "open bring"
 
-    objective bring "Bring the bundle to [giver], or keep it"
+    objective bring "Bring the bundle to [giver] ([giver.usual]), or keep it"
         waits  = true
         target = "giver"
 

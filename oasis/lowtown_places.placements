@@ -1,0 +1,625 @@
+scene cyberfall:oasis_city
+    cyberfall:entrance low_gun_shop_door at 1915.900 2243.350 above 0.270 yaw 0
+    cyberfall:entrance low_mercado_door at 1855.000 2243.350 above 0.270 yaw 0
+    cyberfall:entrance low_cafe_door at 1934.400 2243.350 above 0.270 yaw 0
+    cyberfall:entrance low_clinic_door at 1910.700 2260.650 above 0.270 yaw 180
+    cyberfall:entrance low_repairs_door at 1871.600 2243.350 above 0.270 yaw 0
+    cyberfall:entrance low_pawnbroker_door at 1870.900 2260.650 above 0.270 yaw 180
+    cyberfall:entrance low_hotel_door at 1892.900 2260.650 above 0.270 yaw 180
+    cyberfall:entrance low_flats_door at 1925.000 2243.350 above 0.270 yaw 0
+    cyberfall:bare_store_rack at 1839.100 2218.450 above 0.130 yaw 180
+    cyberfall:goods_rack_tech_1 market_stall_1_rack_1 at 1839.100 2218.450 above 0.130 yaw 180
+    cyberfall:bare_store_rack at 1839.900 2218.450 above 0.130 yaw 180
+    cyberfall:goods_rack_parts_1 market_stall_1_rack_2 at 1839.900 2218.450 above 0.130 yaw 180
+    cyberfall:bare_store_rack at 1840.700 2218.450 above 0.130 yaw 180
+    cyberfall:goods_rack_tech_2 market_stall_1_rack_3 at 1840.700 2218.450 above 0.130 yaw 180
+    cyberfall:bare_store_rack at 1841.500 2218.450 above 0.130 yaw 180
+    cyberfall:goods_rack_parts_3 market_stall_1_rack_4 at 1841.500 2218.450 above 0.130 yaw 180
+    cyberfall:stall_radio_1 market_stall_1_ware_1 at 1839.150 2216.880 above 1.010 yaw 172
+    cyberfall:stall_radio_2 market_stall_1_ware_2 at 1839.950 2216.900 above 1.010 yaw 186
+    cyberfall:stall_handheld market_stall_1_ware_3 at 1841.900 2216.820 above 1.010 yaw 30
+    cyberfall:stall_handheld market_stall_1_ware_4 at 1842.100 2216.940 above 1.010 yaw 200
+    cyberfall:radio_tube market_stall_1_ware_5 at 1842.350 2216.800 above 1.010 yaw 0
+    cyberfall:radio_tube market_stall_1_ware_6 at 1842.430 2216.860 above 1.010 yaw 0
+    cyberfall:cable_coil market_stall_1_ware_7 at 1842.600 2216.940 above 1.010 yaw 40
+    cyberfall:staff_lockers market_stall_1_safe at 1842.580 2218.420 above 0.130 yaw 180 lock.level 35 lock.locked true
+    cyberfall:wells_stand at 1845.020 2218.340 above 0.130 yaw 180
+    cyberfall:plant_chile market_stall_2_ware_1 at 1844.400 2218.340 above 0.510 yaw 0
+    cyberfall:plant_geranium market_stall_2_ware_2 at 1845.020 2218.340 above 0.510 yaw 40
+    cyberfall:plant_rosemary market_stall_2_ware_3 at 1845.640 2218.340 above 0.510 yaw 80
+    cyberfall:plant_aloe market_stall_2_ware_4 at 1844.500 2216.900 above 1.010 yaw 20
+    cyberfall:plant_hens market_stall_2_ware_5 at 1845.050 2216.900 above 1.010 yaw 110
+    cyberfall:plant_barrel market_stall_2_ware_6 at 1847.100 2216.900 above 1.010 yaw 250
+    cyberfall:plant_san_pedro market_stall_2_ware_7 at 1844.450 2216.300 above 0.130 yaw 0
+    cyberfall:plant_chile market_stall_2_ware_8 at 1845.150 2216.300 above 0.130 yaw 70
+    cyberfall:plant_agave market_stall_2_ware_9 at 1847.150 2216.300 above 0.130 yaw 140
+    cyberfall:staff_lockers market_stall_2_safe at 1847.180 2218.420 above 0.130 yaw 180 lock.level 20 lock.locked true
+    cyberfall:ranch_stove market_stall_3_stove at 1855.620 2218.300 above 0.130 yaw 180
+    cyberfall:wells_stand at 1857.140 2218.380 above 0.130 yaw 180
+    cyberfall:crate_of_green_chile market_stall_3_crate_1 at 1856.530 2218.380 above 0.510 yaw 174
+    cyberfall:crate_of_tomatoes market_stall_3_crate_2 at 1857.140 2218.380 above 0.510 yaw 179
+    cyberfall:crate_of_onions market_stall_3_crate_3 at 1857.750 2218.380 above 0.510 yaw 184
+    cyberfall:taco_box market_stall_3_ware_1 at 1855.500 2216.880 above 1.010 yaw 351
+    cyberfall:taco_box market_stall_3_ware_2 at 1855.860 2216.930 above 1.010 yaw 3
+    cyberfall:taco_box market_stall_3_ware_3 at 1856.200 2216.880 above 1.010 yaw 15
+    cyberfall:hot_sauce market_stall_3_sauce at 1857.550 2216.800 above 1.010 yaw 0
+    cyberfall:napkins market_stall_3_napkins at 1857.800 2216.860 above 1.010 yaw 15
+    cyberfall:soda_lime market_stall_3_soda_1 at 1858.050 2216.940 above 1.010 yaw 0
+    cyberfall:soda_orange market_stall_3_soda_2 at 1858.160 2216.880 above 1.010 yaw 50
+    cyberfall:staff_lockers market_stall_3_safe at 1858.180 2218.420 above 0.130 yaw 180 lock.level 20 lock.locked true
+    cyberfall:cold_drink_machine market_stall_4_drinks at 1869.200 2218.220 above 0.130 yaw 180
+    cyberfall:snack_machine market_stall_4_snacks at 1870.300 2218.220 above 0.130 yaw 180
+    cyberfall:low_bench market_stall_4_bench at 1871.550 2218.300 above 0.130 yaw 180
+    cyberfall:wells_picnic market_stall_5_table at 1885.200 2217.600 above 0.130 yaw 0
+    cyberfall:cold_drink_machine market_stall_6_drinks at 1898.800 2218.220 above 0.130 yaw 180
+    cyberfall:snack_machine market_stall_6_snacks at 1899.900 2218.220 above 0.130 yaw 180
+    cyberfall:low_bench market_stall_6_bench at 1901.350 2218.300 above 0.130 yaw 180
+    cyberfall:wells_picnic market_stall_7_table at 1916.000 2217.600 above 0.130 yaw 0
+    cyberfall:cold_drink_machine market_stall_8_drinks at 1920.200 2218.220 above 0.130 yaw 180
+    cyberfall:snack_machine market_stall_8_snacks at 1921.300 2218.220 above 0.130 yaw 180
+    cyberfall:low_bench market_stall_8_bench at 1922.350 2218.300 above 0.130 yaw 180
+    cyberfall:wells_picnic market_stall_9_table at 1931.800 2217.600 above 0.130 yaw 0
+    cyberfall:cold_drink_machine market_stall_10_drinks at 1942.800 2218.220 above 0.130 yaw 180
+    cyberfall:snack_machine market_stall_10_snacks at 1943.900 2218.220 above 0.130 yaw 180
+    cyberfall:low_bench market_stall_10_bench at 1945.150 2218.300 above 0.130 yaw 180
+    cyberfall:wells_picnic market_stall_11_table at 1956.300 2217.600 above 0.130 yaw 0
+    cyberfall:low_gunsmith low_gunsmith at 1911.100 2237.800 above 0.330 yaw 0 day.routine cyberfall:low_shop day.home cyberfall:oasis_city/low_gun_shop_door/bed day.work cyberfall:oasis_city/low_gun_shop_door/counter day.leisure cyberfall:oasis_city/low_cafe_door/stool_6 trade.stock cyberfall:low_gun_goods trade.store cyberfall:oasis_city/low_gun_shop_door/safe trade.money 900
+    cyberfall:low_grocer low_grocer at 1849.050 2239.850 above 0.330 yaw 90 day.routine cyberfall:low_early day.home cyberfall:oasis_city/low_mercado_door/bed day.work cyberfall:oasis_city/low_mercado_door/counter day.leisure cyberfall:oasis_city/low_cafe_door/booth_2 trade.stock cyberfall:low_mercado_goods trade.store cyberfall:oasis_city/low_mercado_door/safe trade.money 260
+    cyberfall:low_cook low_cook at 1939.900 2236.600 above 0.330 yaw 0 day.routine cyberfall:low_long day.home cyberfall:oasis_city/low_flats_door/flat_2_bed day.work cyberfall:oasis_city/low_cafe_door/counter day.leisure cyberfall:oasis_city/low_hotel_door/sofa trade.stock cyberfall:low_cafe_food trade.store cyberfall:oasis_city/low_cafe_door/larder trade.money 120
+    cyberfall:low_barkeep low_barkeep at 1942.100 2236.600 above 0.330 yaw 0 day.routine cyberfall:low_night day.home cyberfall:oasis_city/low_flats_door/flat_3_bed day.work cyberfall:oasis_city/low_cafe_door/behind_bar day.leisure cyberfall:oasis_city/low_cafe_door/booth_6 trade.stock cyberfall:low_cafe_drinks trade.store cyberfall:oasis_city/low_cafe_door/safe trade.money 160
+    cyberfall:low_doctor low_doctor at 1916.700 2264.550 above 0.330 yaw 180 day.routine cyberfall:low_long day.home cyberfall:oasis_city/low_clinic_door/bed day.work cyberfall:oasis_city/low_clinic_door/counter day.leisure cyberfall:oasis_city/low_cafe_door/booth_4 trade.stock cyberfall:low_clinic_goods trade.store cyberfall:oasis_city/low_clinic_door/safe trade.money 340
+    cyberfall:low_mechanic low_mechanic at 1869.400 2237.900 above 0.330 yaw 0 day.routine cyberfall:low_short day.home cyberfall:oasis_city/low_repairs_door/bed day.work cyberfall:oasis_city/low_repairs_door/counter day.leisure cyberfall:oasis_city/low_cafe_door/stool_2 trade.stock cyberfall:low_repair_goods trade.store cyberfall:oasis_city/low_repairs_door/safe trade.money 300
+    cyberfall:low_pawnbroker low_pawnbroker at 1866.000 2266.950 above 0.330 yaw 180 day.routine cyberfall:low_shop day.home cyberfall:oasis_city/low_hotel_door/bed_3 day.work cyberfall:oasis_city/low_pawnbroker_door/counter day.leisure cyberfall:oasis_city/low_cafe_door/stool_7 trade.stock cyberfall:low_pawn_goods trade.store cyberfall:oasis_city/low_pawnbroker_door/safe trade.money 700
+    cyberfall:low_innkeeper low_innkeeper at 1896.800 2264.950 above 0.330 yaw 180 day.routine cyberfall:low_long day.home cyberfall:oasis_city/low_hotel_door/bed_5 day.work cyberfall:oasis_city/low_hotel_door/counter day.leisure cyberfall:oasis_city/low_hotel_door/sofa
+    marker market_stall_1_counter at 1841.150 2217.660 above 0.130 yaw 0
+    cyberfall:market_radios market_radios at 1841.150 2217.660 above 0.150 yaw 180 day.routine cyberfall:low_market day.home cyberfall:oasis_city/low_hotel_door/bed_4 day.work cyberfall:oasis_city/market_stall_1_counter day.leisure cyberfall:oasis_city/low_cafe_door/stool_3 trade.stock cyberfall:market_radio_goods trade.store cyberfall:oasis_city/market_stall_1_safe trade.money 240
+    marker market_stall_2_counter at 1846.150 2217.660 above 0.130 yaw 0
+    cyberfall:market_plants market_plants at 1846.150 2217.660 above 0.150 yaw 180 day.routine cyberfall:low_market day.home cyberfall:oasis_city/low_flats_door/flat_3_other_bed day.work cyberfall:oasis_city/market_stall_2_counter day.leisure cyberfall:oasis_city/market_stall_5_table trade.stock cyberfall:market_plant_goods trade.store cyberfall:oasis_city/market_stall_2_safe trade.money 90
+    marker market_stall_3_counter at 1857.150 2217.660 above 0.130 yaw 0
+    cyberfall:market_tacos market_tacos at 1857.150 2217.660 above 0.150 yaw 180 day.routine cyberfall:low_market day.home cyberfall:oasis_city/low_flats_door/flat_2_other_bed day.work cyberfall:oasis_city/market_stall_3_counter day.leisure cyberfall:oasis_city/market_stall_7_table trade.stock cyberfall:market_taco_goods trade.store cyberfall:oasis_city/market_stall_3_safe trade.money 110
+    cyberfall:low_landlady low_landlady at 1925.100 2229.350 above 0.330 yaw 0 day.routine cyberfall:low_early day.home cyberfall:oasis_city/low_flats_door/flat_1_bed day.work cyberfall:oasis_city/low_flats_door/hall_chair day.leisure cyberfall:oasis_city/low_flats_door/flat_1_sofa
+    cyberfall:place_market_stall_1 market_stall_1_area around 1838.30 2216.00 1843.30 2216.00 1843.30 2219.20 1838.30 2219.20
+    cyberfall:place_market_stall_2 market_stall_2_area around 1843.70 2216.00 1847.90 2216.00 1847.90 2219.20 1843.70 2219.20
+    cyberfall:place_market_stall_3 market_stall_3_area around 1854.70 2216.00 1858.90 2216.00 1858.90 2219.20 1854.70 2219.20
+    cyberfall:lowtown_market market_area around 1826.60 2209.00 1974.60 2209.00 1974.60 2219.80 1826.60 2219.80
+    cyberfall:place_low_gun_shop low_gun_shop_area around 1908.05 2243.70 1917.95 2243.70 1917.95 2228.15 1908.05 2228.15
+    cyberfall:place_low_mercado low_mercado_area around 1848.05 2243.70 1861.95 2243.70 1861.95 2228.15 1848.05 2228.15
+    cyberfall:place_low_cafe low_cafe_area around 1932.05 2243.70 1943.95 2243.70 1943.95 2228.15 1932.05 2228.15
+    cyberfall:place_low_clinic low_clinic_area around 1919.95 2260.30 1908.25 2260.30 1908.25 2275.85 1919.95 2275.85
+    cyberfall:place_low_repairs low_repairs_area around 1862.15 2243.70 1873.85 2243.70 1873.85 2228.15 1862.15 2228.15
+    cyberfall:place_low_pawnbroker low_pawnbroker_area around 1872.95 2260.30 1863.05 2260.30 1863.05 2275.85 1872.95 2275.85
+    cyberfall:place_low_hotel low_hotel_area around 1899.75 2260.30 1886.05 2260.30 1886.05 2275.85 1899.75 2275.85
+    cyberfall:place_low_flats low_flats_area around 1918.15 2243.70 1931.85 2243.70 1931.85 2228.15 1918.15 2228.15
+
+inside cyberfall:oasis_city/low_gun_shop_door anew
+    storey ground level 0.06 height 3.2 floor cyberfall:room_floor_boards walls cyberfall:room_stucco ceiling cyberfall:room_stucco
+        room shop -7.600 -7.600 1.800 -7.600 1.800 -0.300 -7.600 -0.300 look cyberfall:low_look_arms
+        room store -7.600 -11.000 -2.300 -11.000 -2.300 -7.750 -7.600 -7.750 floor cyberfall:room_concrete
+        room washroom -2.150 -11.000 1.800 -11.000 1.800 -7.750 -2.150 -7.750 floor cyberfall:room_floor_tiles
+        room home -7.600 -15.000 1.800 -15.000 1.800 -11.150 -7.600 -11.150 look cyberfall:low_look_home
+        opening store_way at -5.900 -7.675 width 1.16 height 2.13
+        opening wash_way at -2.225 -9.900 width 1.16 height 2.13
+        opening home_way at -3.900 -11.075 width 1.16 height 2.13
+        cyberfall:shop_door street_door at -0.555 -0.110 yaw 0 scale 0.935
+        cyberfall:building_door store_way_leaf at -6.477 -7.675 yaw 0 lock.level 35 lock.key cyberfall:key_low_gunsmith
+        cyberfall:building_door wash_way_leaf at -2.225 -9.323 yaw 90
+        cyberfall:building_door home_way_leaf at -4.477 -11.075 yaw 0
+        cyberfall:goods_counter till at -6.850 -4.500 yaw 0
+        cyberfall:low_counter_rounds till_goods at -6.850 -4.500 yaw 0
+        cyberfall:goods_case case_1 at -5.770 -4.500 yaw 0
+        cyberfall:goods_case_pistols_2 case_1_goods at -5.770 -4.500 yaw 0
+        cyberfall:goods_case case_2 at -4.830 -4.500 yaw 0
+        cyberfall:low_case_pistols case_2_goods at -4.830 -4.500 yaw 0
+        cyberfall:goods_case case_3 at -3.890 -4.500 yaw 0
+        cyberfall:goods_case_rounds case_3_goods at -3.890 -4.500 yaw 0
+        cyberfall:goods_counter counter_2 at -2.800 -4.500 yaw 0
+        cyberfall:low_counter_rounds counter_2_goods at -2.800 -4.500 yaw 0
+        marker counter at -4.800 -5.550 yaw 180
+        cyberfall:small_computer till_screen at -6.800 -4.550 yaw 180 above 0.980 computer.look cyberfall:screen_till computer.files cyberfall:low_gunsmith_files computer.level 45 computer.opens cyberfall:oasis_city/low_gun_shop_door/safe
+        cyberfall:low_shelf_of_rifles shelf_1 at -4.600 -7.360 yaw 0
+        cyberfall:low_shelf_of_shotguns shelf_2 at -3.320 -7.360 yaw 0
+        cyberfall:low_shelf_of_rounds shelf_3 at -2.040 -7.360 yaw 0
+        cyberfall:staff_lockers safe at 1.380 -7.300 yaw 0 lock.level 55 lock.locked true
+        cyberfall:low_shelf_of_rounds wall_1 at -7.360 -1.500 yaw 90
+        cyberfall:low_shelf_of_shotguns wall_2 at -7.360 -2.800 yaw 90
+        cyberfall:emblem_vires_pd at -3.320 -7.590 yaw 0 above 1.720
+        cyberfall:low_bench bench at 1.520 -4.300 yaw 270
+        cyberfall:wells_workbench workbench at -6.300 -10.550 yaw 0
+        cyberfall:low_shelf_of_rounds spare_1 at -2.540 -8.550 yaw 270
+        cyberfall:crate_old at -7.300 -8.300 yaw 84
+        cyberfall:clerk_chair at -6.100 -9.600 yaw 160
+        cyberfall:motel_toilet at -0.600 -10.600 yaw 0
+        cyberfall:motel_basin at 0.500 -10.680 yaw 0
+        cyberfall:soap soap at 0.740 -10.600 yaw 40 above 0.860
+        cyberfall:towel towel at 0.500 -9.600 yaw 90
+        cyberfall:ranch_bed bed at -6.620 -13.800 yaw 0 seat.places 1 seat.front 0 seat.side 1.15
+        cyberfall:motel_wardrobe closet at -4.900 -14.660 yaw 0 container.contents cyberfall:belongings_low_gunsmith container.owner cyberfall:oasis_city/low_gunsmith
+        cyberfall:nineties_fridge fridge at 1.300 -14.540 yaw 0
+        cyberfall:flat_kitchen at 0.600 -14.600 yaw 0
+        cyberfall:radio_2 at -4.900 -14.640 yaw 0 above 1.900
+        cyberfall:ranch_armchair armchair at 1.220 -12.800 yaw 270
+        cyberfall:plain_lamp at -4.900 -9.300 yaw 0 above 3.070
+        cyberfall:plain_lamp at -0.200 -9.300 yaw 0 above 3.070
+
+inside cyberfall:oasis_city/low_mercado_door anew
+    storey ground level 0.06 height 3.2 floor cyberfall:room_floor_tiles walls cyberfall:room_stucco ceiling cyberfall:room_stucco
+        room shop -6.700 -9.200 6.700 -9.200 6.700 -0.300 -6.700 -0.300 look cyberfall:low_look_mercado
+        room store -1.200 -15.000 6.700 -15.000 6.700 -9.350 -1.200 -9.350 floor cyberfall:room_concrete
+        room washroom -6.700 -11.600 -3.400 -11.600 -3.400 -9.350 -6.700 -9.350 floor cyberfall:room_floor_tiles
+        room passage -3.250 -11.600 -1.350 -11.600 -1.350 -9.350 -3.250 -9.350 floor cyberfall:room_floor_tiles
+        room home -6.700 -15.000 -1.350 -15.000 -1.350 -11.750 -6.700 -11.750 look cyberfall:low_look_home
+        opening passage_way at -2.300 -9.275 width 1.16 height 2.13
+        opening wash_way at -3.325 -10.500 width 1.16 height 2.13
+        opening store_way at -1.275 -10.500 width 1.16 height 2.13
+        opening home_way at -2.300 -11.675 width 1.16 height 2.13
+        cyberfall:shop_door street_door at -0.555 -0.110 yaw 0 scale 0.935
+        cyberfall:building_door passage_way_leaf at -2.877 -9.275 yaw 0
+        cyberfall:building_door wash_way_leaf at -3.325 -9.923 yaw 90
+        cyberfall:building_door store_way_leaf at -1.275 -9.923 yaw 90
+        cyberfall:building_door home_way_leaf at -2.877 -11.675 yaw 0
+        cyberfall:eighties_bar till at -4.900 -2.600 yaw 90
+        cyberfall:eighties_bar till_2 at -4.900 -5.050 yaw 90
+        marker counter at -5.950 -3.500 yaw 90
+        cyberfall:small_computer till_screen at -4.950 -4.300 yaw 270 above 1.070 computer.look cyberfall:screen_till computer.files cyberfall:low_grocer_files computer.level 20 computer.opens cyberfall:oasis_city/low_mercado_door/safe
+        cyberfall:basket_of_bread bread at -4.850 -5.300 yaw 80 above 1.070
+        cyberfall:matches matches_1 at -4.750 -2.200 yaw 30 above 1.070
+        cyberfall:cheese cheese_1 at -4.850 -4.850 yaw 20 above 1.070
+        cyberfall:staff_lockers safe at -6.420 -6.900 yaw 90 lock.level 35 lock.locked true
+        cyberfall:shelf_of_bottles bottles at -6.460 -1.600 yaw 90
+        cyberfall:shelf_of_tins row_0_a at 0.220 -3.300 yaw 90
+        cyberfall:shelf_of_boxes row_0_b at -0.220 -3.300 yaw 270
+        cyberfall:shelf_of_drinks row_1_a at 0.220 -4.600 yaw 90
+        cyberfall:shelf_of_tins row_1_b at -0.220 -4.600 yaw 270
+        cyberfall:shelf_of_household row_2_a at 0.220 -5.900 yaw 90
+        cyberfall:low_shelf_of_water row_2_b at -0.220 -5.900 yaw 270
+        cyberfall:wells_stand at 6.350 -1.700 yaw 270
+        cyberfall:crate_of_oranges in_crate_of_oranges at 6.350 -2.310 yaw 85 above 0.380
+        cyberfall:crate_of_lemons in_crate_of_lemons at 6.350 -1.700 yaw 89 above 0.380
+        cyberfall:crate_of_apples in_crate_of_apples at 6.350 -1.090 yaw 93 above 0.380
+        cyberfall:wells_stand at 6.350 -3.750 yaw 270
+        cyberfall:crate_of_tomatoes in_crate_of_tomatoes at 6.350 -4.360 yaw 85 above 0.380
+        cyberfall:crate_of_avocados in_crate_of_avocados at 6.350 -3.750 yaw 89 above 0.380
+        cyberfall:crate_of_green_chile in_crate_of_green_chile at 6.350 -3.140 yaw 93 above 0.380
+        cyberfall:wells_stand at 6.350 -5.800 yaw 270
+        cyberfall:crate_of_potatoes in_crate_of_potatoes at 6.350 -6.410 yaw 85 above 0.380
+        cyberfall:crate_of_onions in_crate_of_onions at 6.350 -5.800 yaw 89 above 0.380
+        cyberfall:crate_of_red_chile in_crate_of_red_chile at 6.350 -5.190 yaw 93 above 0.380
+        cyberfall:crate_of_melons melons at 3.000 -8.920 yaw 354
+        cyberfall:crate_of_squash squash at 3.750 -8.900 yaw 5
+        cyberfall:crate_of_corn corn at 4.500 -8.920 yaw 2
+        cyberfall:basket_of_eggs eggs at 2.350 -8.950 yaw 10
+        cyberfall:cold_drink_machine drinks at 1.200 -8.780 yaw 0
+        cyberfall:wells_coffee at -4.900 -1.750 yaw 90 above 1.070
+        cyberfall:carton_of_tins spare_0 at 6.380 -14.500 yaw 90
+        cyberfall:carton_of_soda spare_1 at 6.360 -13.860 yaw 95
+        cyberfall:crate_of_beer spare_2 at 6.340 -13.220 yaw 100
+        cyberfall:carton_of_tins spare_3 at 6.320 -12.580 yaw 105
+        cyberfall:carton_of_soda spare_4 at 6.300 -11.940 yaw 110
+        cyberfall:low_shelf_of_water spare_water at 1.000 -14.760 yaw 0
+        cyberfall:shelf_of_tins spare_tins at 2.300 -14.760 yaw 0
+        cyberfall:bare_shelf at 3.600 -14.760 yaw 0
+        cyberfall:motel_toilet at -6.100 -11.200 yaw 0
+        cyberfall:motel_basin at -5.000 -11.280 yaw 0
+        cyberfall:soap soap at -4.760 -11.200 yaw 40 above 0.860
+        cyberfall:towel towel at -5.000 -10.200 yaw 90
+        cyberfall:ranch_bed bed at -5.720 -13.800 yaw 0 seat.places 1 seat.front 0 seat.side 1.15
+        cyberfall:motel_wardrobe closet at -4.000 -14.660 yaw 0 container.contents cyberfall:belongings_low_grocer container.owner cyberfall:oasis_city/low_grocer
+        cyberfall:nineties_fridge fridge at -1.850 -14.540 yaw 0
+        cyberfall:flat_kitchen at -2.550 -14.600 yaw 0
+        cyberfall:radio_2 at -4.000 -14.640 yaw 0 above 1.900
+        cyberfall:plain_lamp at 0.800 -12.000 yaw 0 above 3.070
+        cyberfall:plain_lamp at 4.000 -12.000 yaw 0 above 3.070
+        cyberfall:plain_lamp at -2.300 -10.400 yaw 0 above 3.070
+        cyberfall:plain_lamp at -5.000 -10.400 yaw 0 above 3.070
+
+inside cyberfall:oasis_city/low_cafe_door anew
+    storey ground level 0.06 height 3.2 floor cyberfall:room_floor_tiles walls cyberfall:room_stucco ceiling cyberfall:room_stucco
+        room guests -2.100 -8.600 9.300 -8.600 9.300 -0.300 -2.100 -0.300 look cyberfall:low_look_cafe
+        room kitchen 2.000 -13.200 9.300 -13.200 9.300 -8.750 2.000 -8.750 floor cyberfall:room_floor_tiles
+        room washroom -2.100 -12.200 1.850 -12.200 1.850 -8.750 -2.100 -8.750 floor cyberfall:room_floor_tiles
+        opening kitchen_way at 4.200 -8.675 width 1.16 height 2.13
+        opening wash_way at -1.300 -8.675 width 1.16 height 2.13
+        cyberfall:shop_door street_door at -0.555 -0.110 yaw 0 scale 0.935
+        cyberfall:building_door kitchen_way_leaf at 3.623 -8.675 yaw 0
+        cyberfall:building_door wash_way_leaf at -1.877 -8.675 yaw 0
+        cyberfall:eighties_bar bar_1 at 2.900 -5.700 yaw 0
+        cyberfall:eighties_bar bar_2 at 5.320 -5.700 yaw 0
+        cyberfall:eighties_bar bar_3 at 7.740 -5.700 yaw 0
+        cyberfall:cantina_bar_stool stool_1 at 2.100 -4.900 yaw 180
+        cyberfall:cantina_bar_stool stool_2 at 3.020 -4.900 yaw 180
+        cyberfall:cantina_bar_stool stool_3 at 3.940 -4.900 yaw 180
+        cyberfall:cantina_bar_stool stool_4 at 4.860 -4.900 yaw 180
+        cyberfall:cantina_bar_stool stool_5 at 5.780 -4.900 yaw 180
+        cyberfall:cantina_bar_stool stool_6 at 6.700 -4.900 yaw 180
+        cyberfall:cantina_bar_stool stool_7 at 7.620 -4.900 yaw 180
+        marker counter at 5.500 -6.750 yaw 180
+        marker behind_bar at 7.700 -6.750 yaw 180
+        cyberfall:bare_back_bar back_bar_1 at 5.900 -8.300 yaw 0
+        cyberfall:goods_bar_1 bottles_1 at 5.900 -8.300 yaw 0
+        cyberfall:bare_back_bar back_bar_2 at 6.940 -8.300 yaw 0
+        cyberfall:goods_bar_2 bottles_2 at 6.940 -8.300 yaw 0
+        cyberfall:staff_lockers safe at 8.880 -8.300 yaw 0 lock.level 35 lock.locked true
+        cyberfall:nineties_fridge bar_fridge at 8.000 -8.180 yaw 0
+        cyberfall:bowl on_bar_0 at 2.300 -5.500 yaw 0 above 1.070
+        cyberfall:mug_red on_bar_1 at 4.100 -5.500 yaw 40 above 1.070
+        cyberfall:bowl on_bar_2 at 5.300 -5.500 yaw 80 above 1.070
+        cyberfall:beer on_bar_3 at 6.500 -5.500 yaw 120 above 1.070
+        cyberfall:mug_cream on_bar_4 at 7.800 -5.500 yaw 160 above 1.070
+        cyberfall:hot_sauce sauce_1 at 3.300 -5.550 yaw 0 above 1.070
+        cyberfall:napkins napkins_1 at 3.700 -5.600 yaw 15 above 1.070
+        cyberfall:hot_sauce sauce_2 at 5.900 -5.550 yaw 0 above 1.070
+        cyberfall:cantina_booth booth_1 at 1.720 -1.100 yaw 90
+        cyberfall:laid_table table_1 at 2.700 -1.100 yaw 90
+        cyberfall:cantina_booth booth_2 at 3.680 -1.100 yaw 270
+        cyberfall:cantina_booth booth_3 at 4.340 -1.100 yaw 90
+        cyberfall:laid_table table_2 at 5.320 -1.100 yaw 90
+        cyberfall:cantina_booth booth_4 at 6.300 -1.100 yaw 270
+        cyberfall:cantina_booth booth_5 at 6.960 -1.100 yaw 90
+        cyberfall:laid_table table_3 at 7.940 -1.100 yaw 90
+        cyberfall:cantina_booth booth_6 at 8.920 -1.100 yaw 270
+        cyberfall:ranch_table at -1.000 -5.600 yaw 12
+        cyberfall:ranch_chair chair_1 at -1.000 -4.750 yaw 180
+        cyberfall:ranch_chair chair_2 at -1.000 -6.450 yaw 0
+        cyberfall:bowl bowl_9 at -1.000 -5.450 yaw 0 above 0.760
+        cyberfall:hot_sauce sauce_3 at -1.150 -5.700 yaw 0 above 0.760
+        cyberfall:wells_coffee at 8.500 -5.750 yaw 0 above 1.070
+        cyberfall:wells_grill grill at 6.600 -12.720 yaw 0
+        cyberfall:ranch_stove stove at 8.350 -12.840 yaw 0
+        cyberfall:shelf_of_kitchen_things pans at 4.800 -12.960 yaw 0
+        cyberfall:nineties_fridge fridge at 2.420 -12.780 yaw 0
+        cyberfall:nineties_desk at 6.500 -10.900 yaw 0
+        cyberfall:tray_of_steaks steaks at 6.300 -10.900 yaw 10 above 0.730
+        cyberfall:bowl bowl_10 at 6.800 -10.850 yaw 0 above 0.730
+        cyberfall:crate_of_red_chile kitchen_crate_of_red_chile at 9.020 -9.150 yaw 90
+        cyberfall:crate_of_green_chile kitchen_crate_of_green_chile at 9.020 -9.780 yaw 94
+        cyberfall:crate_of_onions kitchen_crate_of_onions at 9.020 -10.410 yaw 98
+        cyberfall:crate_of_corn kitchen_crate_of_corn at 9.020 -11.040 yaw 102
+        cyberfall:staff_lockers larder at 2.260 -9.900 yaw 90
+        cyberfall:carton_of_soda spare_soda at 2.300 -11.400 yaw 84
+        cyberfall:crate_of_beer spare_beer at 2.300 -10.800 yaw 92
+        cyberfall:bar_poster at -2.060 -3.400 yaw 90 above 1.500
+        cyberfall:bar_poster at 9.260 -4.000 yaw 270 above 1.500
+        cyberfall:motel_toilet at -1.500 -11.800 yaw 0
+        cyberfall:motel_basin at -0.400 -11.880 yaw 0
+        cyberfall:soap soap at -0.160 -11.800 yaw 40 above 0.860
+        cyberfall:towel towel at -0.400 -10.800 yaw 90
+        cyberfall:plain_lamp at 4.600 -10.800 yaw 0 above 3.070
+        cyberfall:plain_lamp at 7.600 -10.800 yaw 0 above 3.070
+        cyberfall:plain_lamp at -0.100 -10.400 yaw 0 above 3.070
+
+inside cyberfall:oasis_city/low_clinic_door anew
+    storey ground level 0.06 height 3.2 floor cyberfall:room_floor_tiles walls cyberfall:room_stucco ceiling cyberfall:room_stucco
+        room waiting -9.000 -4.800 2.200 -4.800 2.200 -0.300 -9.000 -0.300 look cyberfall:low_look_clinic
+        room treatment -9.000 -10.600 -2.000 -10.600 -2.000 -4.950 -9.000 -4.950 look cyberfall:low_look_clinic
+        room store -1.850 -10.600 2.200 -10.600 2.200 -4.950 -1.850 -4.950 floor cyberfall:room_floor_tiles
+        room washroom -1.850 -15.000 2.200 -15.000 2.200 -10.750 -1.850 -10.750 floor cyberfall:room_floor_tiles
+        room home -9.000 -15.000 -2.000 -15.000 -2.000 -10.750 -9.000 -10.750 look cyberfall:low_look_home
+        opening treat_way at -3.100 -4.875 width 1.16 height 2.13
+        opening store_way at -1.925 -7.200 width 1.16 height 2.13
+        opening home_way at -3.600 -10.675 width 1.16 height 2.13
+        opening wash_way at -1.925 -12.200 width 1.16 height 2.13
+        cyberfall:shop_door street_door at -0.555 -0.110 yaw 0 scale 0.935
+        cyberfall:building_door treat_way_leaf at -3.677 -4.875 yaw 0
+        cyberfall:building_door store_way_leaf at -1.925 -6.623 yaw 90 lock.level 30
+        cyberfall:building_door home_way_leaf at -4.177 -10.675 yaw 0
+        cyberfall:building_door wash_way_leaf at -1.925 -11.623 yaw 90
+        cyberfall:eighties_bar desk at -6.000 -2.900 yaw 0
+        marker counter at -6.000 -3.900 yaw 180
+        cyberfall:small_computer desk_screen at -5.300 -2.950 yaw 180 above 1.070 computer.look cyberfall:screen_medical computer.files cyberfall:low_doctor_files computer.level 30 computer.opens cyberfall:oasis_city/low_clinic_door/safe
+        cyberfall:eighties_phone at -6.700 -2.900 yaw 0 above 1.070
+        cyberfall:velvet_sofa sofa at 1.700 -3.200 yaw 270
+        cyberfall:ranch_chair chair_1 at -8.700 -1.400 yaw 90
+        cyberfall:ranch_chair chair_2 at -8.700 -2.200 yaw 90
+        cyberfall:potted_snake_plant at 1.800 -0.750 yaw 0
+        cyberfall:bar_poster at -8.960 -3.400 yaw 90 above 1.500
+        cyberfall:motel_bed table at -7.300 -9.450 yaw 0
+        cyberfall:server_rack at -8.600 -9.900 yaw 0
+        cyberfall:nineties_desk tools at -5.400 -10.240 yaw 0
+        cyberfall:desk_monitor at -5.700 -10.250 yaw 0 above 0.740
+        cyberfall:clerk_chair at -5.400 -9.200 yaw 180
+        cyberfall:motel_basin at -8.680 -6.300 yaw 90
+        cyberfall:goods_case medicine at -8.300 -7.600 yaw 90
+        cyberfall:low_case_of_medicine medicine_goods at -8.300 -7.600 yaw 90
+        cyberfall:staff_lockers safe at -2.300 -9.200 yaw 270 lock.level 45 lock.locked true
+        cyberfall:bare_store_rack at 1.960 -5.500 yaw 270
+        cyberfall:goods_rack_medicine_1 rack_1 at 1.960 -5.500 yaw 270
+        cyberfall:bare_store_rack at 1.960 -6.350 yaw 270
+        cyberfall:goods_rack_linen_1 rack_2 at 1.960 -6.350 yaw 270
+        cyberfall:bare_store_rack at 1.960 -7.200 yaw 270
+        cyberfall:goods_rack_medicine_3 rack_3 at 1.960 -7.200 yaw 270
+        cyberfall:bare_store_rack at 1.960 -8.050 yaw 270
+        cyberfall:goods_rack_medicine_2 rack_4 at 1.960 -8.050 yaw 270
+        cyberfall:bare_blue_crate at -1.400 -10.300 yaw 6
+        cyberfall:goods_blue_crate_medicine spare_medicine at -1.400 -10.300 yaw 6
+        cyberfall:motel_toilet at 0.200 -14.600 yaw 0
+        cyberfall:motel_basin at 1.300 -14.680 yaw 0
+        cyberfall:soap soap at 1.540 -14.600 yaw 40 above 0.860
+        cyberfall:towel towel at 1.300 -13.600 yaw 90
+        cyberfall:ranch_bed bed at -8.020 -13.800 yaw 0 seat.places 1 seat.front 0 seat.side 1.15
+        cyberfall:motel_wardrobe closet at -6.300 -14.660 yaw 0 container.contents cyberfall:belongings_low_doctor container.owner cyberfall:oasis_city/low_doctor
+        cyberfall:nineties_fridge fridge at -2.500 -14.540 yaw 0
+        cyberfall:flat_kitchen at -3.200 -14.600 yaw 0
+        cyberfall:radio_2 at -6.300 -14.640 yaw 0 above 1.900
+        cyberfall:plain_lamp at 0.200 -7.800 yaw 0 above 3.070
+        cyberfall:plain_lamp at 0.200 -12.800 yaw 0 above 3.070
+
+inside cyberfall:oasis_city/low_repairs_door anew
+    storey ground level 0.06 height 3.2 floor cyberfall:room_concrete walls cyberfall:room_stucco ceiling cyberfall:room_stucco
+        room works -9.200 -9.400 2.000 -9.400 2.000 -0.300 -9.200 -0.300 look cyberfall:low_look_works
+        room store -9.200 -11.900 -2.400 -11.900 -2.400 -9.550 -9.200 -9.550 floor cyberfall:room_concrete
+        room washroom -2.250 -11.900 2.000 -11.900 2.000 -9.550 -2.250 -9.550 floor cyberfall:room_floor_tiles
+        room home -9.200 -15.000 2.000 -15.000 2.000 -12.050 -9.200 -12.050 look cyberfall:low_look_home
+        opening store_way at -3.400 -9.475 width 1.16 height 2.13
+        opening wash_way at -2.325 -10.700 width 1.16 height 2.13
+        opening home_way at -3.400 -11.975 width 1.16 height 2.13
+        cyberfall:shop_door street_door at -0.555 -0.110 yaw 0 scale 0.935
+        cyberfall:building_door store_way_leaf at -3.977 -9.475 yaw 0
+        cyberfall:building_door wash_way_leaf at -2.325 -10.123 yaw 90
+        cyberfall:building_door home_way_leaf at -3.977 -11.975 yaw 0
+        cyberfall:goods_counter till at -1.600 -4.400 yaw 0
+        cyberfall:goods_counter_tech till_goods at -1.600 -4.400 yaw 0
+        cyberfall:goods_counter till_2 at -2.820 -4.400 yaw 0
+        cyberfall:goods_counter_tech till_2_goods at -2.820 -4.400 yaw 0
+        marker counter at -2.200 -5.450 yaw 180
+        cyberfall:small_computer till_screen at -1.300 -4.450 yaw 180 above 0.980 computer.look cyberfall:screen_service computer.files cyberfall:low_mechanic_files computer.level 30 computer.opens cyberfall:oasis_city/low_repairs_door/safe
+        cyberfall:wells_workbench workbench_1 at -8.750 -2.200 yaw 90
+        cyberfall:clerk_chair at -7.500 -2.200 yaw 250
+        cyberfall:wells_workbench workbench_2 at -8.750 -5.100 yaw 90
+        cyberfall:clerk_chair at -7.500 -5.100 yaw 250
+        cyberfall:ranch_table job_table at -5.200 -2.600 yaw 0
+        cyberfall:jackrabbit_smg job_gun at -5.200 -2.600 yaw 70 above 0.760 weapon.wear 0.8
+        cyberfall:wrench job_wrench at -4.900 -2.350 yaw 20 above 0.760
+        cyberfall:screwdriver job_screwdriver at -4.900 -2.950 yaw 80 above 0.760
+        cyberfall:bare_store_rack at -8.800 -9.160 yaw 0
+        cyberfall:goods_rack_parts_1 rack_1 at -8.800 -9.160 yaw 0
+        cyberfall:bare_store_rack at -7.950 -9.160 yaw 0
+        cyberfall:goods_rack_tech_1 rack_2 at -7.950 -9.160 yaw 0
+        cyberfall:bare_store_rack at -7.100 -9.160 yaw 0
+        cyberfall:goods_rack_parts_2 rack_3 at -7.100 -9.160 yaw 0
+        cyberfall:bare_store_rack at -6.250 -9.160 yaw 0
+        cyberfall:goods_rack_tech_2 rack_4 at -6.250 -9.160 yaw 0
+        cyberfall:bare_store_rack at -5.400 -9.160 yaw 0
+        cyberfall:goods_rack_parts_3 rack_5 at -5.400 -9.160 yaw 0
+        cyberfall:server_rack at 1.400 -7.600 yaw 270
+        cyberfall:staff_lockers safe at 1.300 -9.100 yaw 0 lock.level 45 lock.locked true
+        cyberfall:carton_of_parts parts_1 at -1.000 -8.900 yaw 12
+        cyberfall:carton_of_parts parts_2 at -0.300 -9.000 yaw 352
+        cyberfall:tower_computer job_computer at -4.800 -5.900 yaw 200 above 0.760
+        cyberfall:ranch_table job_table_2 at -4.900 -6.000 yaw 0
+        cyberfall:bare_shelf at -8.500 -11.660 yaw 0
+        cyberfall:shelf_for_cars oils at -7.200 -11.660 yaw 0
+        cyberfall:carton_of_parts parts_3 at -5.900 -11.500 yaw 4
+        cyberfall:motel_toilet at -0.700 -11.500 yaw 0
+        cyberfall:motel_basin at 0.400 -11.580 yaw 0
+        cyberfall:soap soap at 0.640 -11.500 yaw 40 above 0.860
+        cyberfall:towel towel at 0.400 -10.500 yaw 90
+        cyberfall:ranch_bed bed at -8.220 -13.800 yaw 0 seat.places 1 seat.front 0 seat.side 1.15
+        cyberfall:motel_wardrobe closet at -6.500 -14.660 yaw 0 container.contents cyberfall:belongings_low_mechanic container.owner cyberfall:oasis_city/low_mechanic
+        cyberfall:nineties_fridge fridge at 1.500 -14.540 yaw 0
+        cyberfall:flat_kitchen at 0.800 -14.600 yaw 0
+        cyberfall:radio_2 at -6.500 -14.640 yaw 0 above 1.900
+        cyberfall:ranch_armchair armchair at 1.420 -12.800 yaw 270
+        cyberfall:plain_lamp at -6.100 -10.700 yaw 0 above 3.070
+        cyberfall:plain_lamp at -0.100 -10.700 yaw 0 above 3.070
+
+inside cyberfall:oasis_city/low_pawnbroker_door anew
+    storey ground level 0.06 height 3.2 floor cyberfall:room_floor_boards walls cyberfall:room_stucco ceiling cyberfall:room_stucco
+        room shop -1.800 -8.600 7.600 -8.600 7.600 -0.300 -1.800 -0.300 look cyberfall:low_look_pawn
+        room store -1.800 -13.400 7.600 -13.400 7.600 -8.750 -1.800 -8.750 floor cyberfall:room_concrete
+        opening store_way at -0.700 -8.675 width 1.16 height 2.13
+        cyberfall:shop_door street_door at -0.555 -0.110 yaw 0 scale 0.935
+        cyberfall:building_door store_way_leaf at -1.277 -8.675 yaw 0 lock.level 50 lock.key cyberfall:key_low_pawnbroker
+        cyberfall:goods_counter till at 6.800 -5.200 yaw 0
+        cyberfall:goods_counter_3 till_goods at 6.800 -5.200 yaw 0
+        cyberfall:goods_case case_1 at 5.720 -5.200 yaw 0
+        cyberfall:goods_case_odds case_1_goods at 5.720 -5.200 yaw 0
+        cyberfall:goods_case case_2 at 4.780 -5.200 yaw 0
+        cyberfall:goods_case_tech case_2_goods at 4.780 -5.200 yaw 0
+        cyberfall:goods_case case_3 at 3.840 -5.200 yaw 0
+        cyberfall:goods_case_blades case_3_goods at 3.840 -5.200 yaw 0
+        cyberfall:goods_case case_4 at 2.900 -5.200 yaw 0
+        cyberfall:goods_case_odds case_4_goods at 2.900 -5.200 yaw 0
+        marker counter at 4.900 -6.300 yaw 180
+        cyberfall:small_computer till_screen at 6.800 -5.250 yaw 180 above 0.980 computer.look cyberfall:screen_till computer.files cyberfall:low_pawnbroker_files computer.level 40 computer.opens cyberfall:oasis_city/low_pawnbroker_door/safe
+        cyberfall:bare_store_rack at 7.380 -1.200 yaw 270
+        cyberfall:goods_rack_odds_1 rack_1 at 7.380 -1.200 yaw 270
+        cyberfall:bare_store_rack at 7.380 -2.050 yaw 270
+        cyberfall:goods_rack_tech_3 rack_2 at 7.380 -2.050 yaw 270
+        cyberfall:bare_store_rack at 7.380 -2.900 yaw 270
+        cyberfall:goods_rack_odds_2 rack_3 at 7.380 -2.900 yaw 270
+        cyberfall:nineties_desk at -1.450 -4.000 yaw 90
+        cyberfall:eighties_television at -1.500 -4.280 yaw 90 above 0.730
+        cyberfall:orange_radio at -1.520 -3.720 yaw 90 above 0.730
+        cyberfall:nineties_desk at -1.450 -5.200 yaw 90
+        cyberfall:coal_deck at -1.520 -4.870 yaw 90 above 0.730
+        cyberfall:olive_radio at -1.520 -5.420 yaw 90 above 0.730
+        cyberfall:bare_store_rack at 3.500 -8.360 yaw 0
+        cyberfall:goods_rack_odds_3 behind_1 at 3.500 -8.360 yaw 0
+        cyberfall:bare_store_rack at 4.350 -8.360 yaw 0
+        cyberfall:goods_rack_records_2 behind_2 at 4.350 -8.360 yaw 0
+        cyberfall:bare_store_rack at 5.200 -8.360 yaw 0
+        cyberfall:goods_rack_tech_2 behind_3 at 5.200 -8.360 yaw 0
+        cyberfall:staff_lockers safe at 7.200 -8.300 yaw 0 lock.level 60 lock.locked true
+        cyberfall:ranch_armchair at 3.300 -2.200 yaw 200
+        cyberfall:eighties_lamp at 4.200 -2.400 yaw 0
+        cyberfall:bare_store_rack at 7.380 -9.300 yaw 270
+        cyberfall:goods_rack_odds_2 spare_1 at 7.380 -9.300 yaw 270
+        cyberfall:bare_store_rack at 7.380 -10.150 yaw 270
+        cyberfall:goods_rack_records_1 spare_2 at 7.380 -10.150 yaw 270
+        cyberfall:bare_store_rack at 7.380 -11.000 yaw 270
+        cyberfall:goods_rack_odds_1 spare_3 at 7.380 -11.000 yaw 270
+        cyberfall:bare_store_rack at 7.380 -11.850 yaw 270
+        cyberfall:goods_rack_stock_2 spare_4 at 7.380 -11.850 yaw 270
+        cyberfall:crate_old at -1.400 -12.900 yaw 8
+        cyberfall:bare_shelf at 0.300 -13.160 yaw 0
+        cyberfall:old_sofa_1 sofa at 3.500 -12.850 yaw 0
+        cyberfall:plain_lamp at 0.900 -11.000 yaw 0 above 3.070
+        cyberfall:plain_lamp at 4.900 -11.000 yaw 0 above 3.070
+
+inside cyberfall:oasis_city/low_hotel_door anew
+    storey ground level 0.06 height 3.2 floor cyberfall:room_floor_boards walls cyberfall:room_stucco ceiling cyberfall:room_stucco
+        room lobby -6.600 -5.000 6.600 -5.000 6.600 -0.300 -6.600 -0.300 look cyberfall:low_look_hotel
+        room corridor -0.850 -15.000 0.850 -15.000 0.850 -5.150 -0.850 -5.150 look cyberfall:low_look_hotel
+        room room_1 -6.600 -8.350 -1.000 -8.350 -1.000 -5.150 -6.600 -5.150 look cyberfall:low_look_home
+        room room_2 1.000 -8.350 6.600 -8.350 6.600 -5.150 1.000 -5.150 look cyberfall:low_look_hotel
+        room room_3 -6.600 -11.675 -1.000 -11.675 -1.000 -8.475 -6.600 -8.475 look cyberfall:low_look_home
+        room room_4 1.000 -11.675 6.600 -11.675 6.600 -8.475 1.000 -8.475 look cyberfall:low_look_hotel
+        room room_5 -6.600 -15.000 -1.000 -15.000 -1.000 -11.800 -6.600 -11.800 look cyberfall:low_look_home
+        room room_6 1.000 -15.000 6.600 -15.000 6.600 -11.800 1.000 -11.800 floor cyberfall:room_floor_tiles
+        opening corridor_way at 0.000 -5.075 width 1.5 height 2.4
+        opening room_door_1 at -0.925 -6.750 width 1.16 height 2.13
+        opening room_door_2 at 0.925 -6.750 width 1.16 height 2.13
+        opening room_door_3 at -0.925 -10.075 width 1.16 height 2.13
+        opening room_door_4 at 0.925 -10.075 width 1.16 height 2.13
+        opening room_door_5 at -0.925 -13.400 width 1.16 height 2.13
+        opening room_door_6 at 0.925 -13.400 width 1.16 height 2.13
+        cyberfall:shop_door street_door at -0.555 -0.110 yaw 0 scale 0.935
+        cyberfall:building_door room_door_1_leaf at -0.925 -6.173 yaw 90 lock.locked true lock.level 30 lock.key cyberfall:key_low_room_1
+        cyberfall:low_hotel_bed_1 bed_1 at -5.500 -7.550 yaw 90
+        cyberfall:motel_wardrobe closet_1 at -3.500 -8.030 yaw 0
+        cyberfall:ranch_chair chair_1 at -6.300 -5.650 yaw 90
+        cyberfall:nineties_desk at -5.300 -5.510 yaw 180
+        cyberfall:radio_2 at -5.200 -5.400 yaw 180 above 0.730
+        cyberfall:eighties_lamp at -4.350 -5.450 yaw 0
+        cyberfall:building_door room_door_2_leaf at 0.925 -7.327 yaw 270 lock.locked true lock.level 30 lock.key cyberfall:key_low_room_2
+        cyberfall:low_hotel_bed_2 bed_2 at 5.500 -7.550 yaw 270
+        cyberfall:motel_wardrobe closet_2 at 3.500 -8.030 yaw 0
+        cyberfall:ranch_chair chair_2 at 6.300 -5.650 yaw 270
+        cyberfall:nineties_desk at 5.300 -5.510 yaw 180
+        cyberfall:radio_2 at 5.200 -5.400 yaw 180 above 0.730
+        cyberfall:eighties_lamp at 4.350 -5.450 yaw 0
+        cyberfall:building_door room_door_3_leaf at -0.925 -9.498 yaw 90 lock.level 30 lock.key cyberfall:key_low_pawnbroker
+        cyberfall:motel_bed bed_3 at -5.500 -10.875 yaw 90
+        cyberfall:motel_wardrobe closet_3 at -3.500 -11.355 yaw 0 container.contents cyberfall:belongings_low_pawnbroker container.owner cyberfall:oasis_city/low_pawnbroker
+        cyberfall:ranch_chair chair_3 at -6.300 -8.975 yaw 90
+        cyberfall:nineties_desk at -5.300 -8.835 yaw 180
+        cyberfall:radio_2 at -5.200 -8.725 yaw 180 above 0.730
+        cyberfall:eighties_lamp at -4.350 -8.775 yaw 0
+        cyberfall:building_door room_door_4_leaf at 0.925 -10.652 yaw 270 lock.level 30 lock.key cyberfall:key_market_radios
+        cyberfall:motel_bed bed_4 at 5.500 -10.875 yaw 270
+        cyberfall:motel_wardrobe closet_4 at 3.500 -11.355 yaw 0 container.contents cyberfall:belongings_market_radios container.owner cyberfall:oasis_city/market_radios
+        cyberfall:ranch_chair chair_4 at 6.300 -8.975 yaw 270
+        cyberfall:nineties_desk at 5.300 -8.835 yaw 180
+        cyberfall:radio_2 at 5.200 -8.725 yaw 180 above 0.730
+        cyberfall:eighties_lamp at 4.350 -8.775 yaw 0
+        cyberfall:building_door room_door_5_leaf at -0.925 -12.823 yaw 90 lock.level 30 lock.key cyberfall:key_low_innkeeper
+        cyberfall:motel_bed bed_5 at -5.500 -14.200 yaw 90
+        cyberfall:motel_wardrobe closet_5 at -3.500 -14.680 yaw 0 container.contents cyberfall:belongings_low_innkeeper container.owner cyberfall:oasis_city/low_innkeeper
+        cyberfall:ranch_chair chair_5 at -6.300 -12.300 yaw 90
+        cyberfall:nineties_desk at -5.300 -12.160 yaw 180
+        cyberfall:radio_2 at -5.200 -12.050 yaw 180 above 0.730
+        cyberfall:eighties_lamp at -4.350 -12.100 yaw 0
+        cyberfall:building_door room_door_6_leaf at 0.925 -13.977 yaw 270
+        cyberfall:motel_toilet at 6.200 -14.500 yaw 270
+        cyberfall:motel_toilet at 6.200 -13.400 yaw 270
+        cyberfall:motel_basin at 2.600 -14.680 yaw 0
+        cyberfall:motel_basin at 3.700 -14.680 yaw 0
+        cyberfall:towel towel_1 at 4.700 -14.700 yaw 90
+        cyberfall:soap soap_1 at 2.850 -14.600 yaw 20 above 0.860
+        cyberfall:eighties_bar desk at -3.900 -3.300 yaw 0
+        marker counter at -3.900 -4.300 yaw 180
+        cyberfall:eighties_phone at -4.600 -3.300 yaw 0 above 1.070
+        cyberfall:small_computer desk_screen at -3.200 -3.350 yaw 180 above 1.070 computer.look cyberfall:screen_service computer.files cyberfall:low_innkeeper_files computer.level 20 computer.opens cyberfall:oasis_city/low_hotel_door/safe
+        cyberfall:staff_lockers safe at -6.200 -4.720 yaw 0 lock.level 35 lock.locked true
+        cyberfall:velvet_sofa sofa at 6.100 -2.400 yaw 270
+        cyberfall:glass_coffee_table at 4.900 -2.400 yaw 90
+        cyberfall:ranch_armchair armchair at 3.700 -2.400 yaw 90
+        cyberfall:potted_rubber_plant at 6.100 -0.800 yaw 0
+        cyberfall:cold_drink_machine drinks at 2.600 -4.580 yaw 0
+        cyberfall:snack_machine snacks at 3.800 -4.580 yaw 0
+        cyberfall:potted_snake_plant at -6.200 -0.800 yaw 0
+        cyberfall:ranch_bookshelf at 5.900 -4.800 yaw 0
+        cyberfall:plain_lamp at 3.800 -13.400 yaw 0 above 3.070
+
+inside cyberfall:oasis_city/low_flats_door anew
+    storey ground level 0.06 height 3.2 floor cyberfall:hall_terrazzo walls cyberfall:hall_wallpaper ceiling cyberfall:hall_ceiling
+        room hall -1.000 -15.000 1.000 -15.000 1.000 -0.300 -1.000 -0.300 floor cyberfall:hall_terrazzo walls cyberfall:hall_wallpaper ceiling cyberfall:hall_ceiling
+        room flat_1 -6.600 -7.550 -1.150 -7.550 -1.150 -2.800 -6.600 -2.800 look cyberfall:low_look_home
+        room flat_1_bath -6.600 -2.650 -3.700 -2.650 -3.700 -0.300 -6.600 -0.300 floor cyberfall:room_floor_tiles
+        room flat_1_way -3.550 -2.650 -1.150 -2.650 -1.150 -0.300 -3.550 -0.300 floor cyberfall:room_floor_boards
+        room flat_2 1.150 -7.550 6.600 -7.550 6.600 -2.800 1.150 -2.800 look cyberfall:low_look_cafe
+        room flat_2_bath 3.700 -2.650 6.600 -2.650 6.600 -0.300 3.700 -0.300 floor cyberfall:room_floor_tiles
+        room flat_2_way 1.150 -2.650 3.550 -2.650 3.550 -0.300 1.150 -0.300 floor cyberfall:room_floor_boards
+        room flat_3 -6.600 -15.000 -1.150 -15.000 -1.150 -10.200 -6.600 -10.200 look cyberfall:low_look_flat
+        room flat_3_bath -6.600 -10.050 -3.700 -10.050 -3.700 -7.700 -6.600 -7.700 floor cyberfall:room_floor_tiles
+        room flat_3_way -3.550 -10.050 -1.150 -10.050 -1.150 -7.700 -3.550 -7.700 floor cyberfall:room_floor_boards
+        room flat_4 1.150 -15.000 6.600 -15.000 6.600 -10.200 1.150 -10.200 look cyberfall:low_look_flat
+        room flat_4_bath 3.700 -10.050 6.600 -10.050 6.600 -7.700 3.700 -7.700 floor cyberfall:room_floor_tiles
+        room flat_4_way 1.150 -10.050 3.550 -10.050 3.550 -7.700 1.150 -7.700 floor cyberfall:room_floor_boards
+        opening flat_door_1 at -1.075 -1.800 width 1.16 height 2.13
+        opening flat_1_in at -2.200 -2.725 width 1.1 height 2.2
+        opening flat_1_wash at -3.625 -1.500 width 1.16 height 2.13
+        opening flat_door_2 at 1.075 -1.800 width 1.16 height 2.13
+        opening flat_2_in at 2.200 -2.725 width 1.1 height 2.2
+        opening flat_2_wash at 3.625 -1.500 width 1.16 height 2.13
+        opening flat_door_3 at -1.075 -9.200 width 1.16 height 2.13
+        opening flat_3_in at -2.200 -10.125 width 1.1 height 2.2
+        opening flat_3_wash at -3.625 -8.900 width 1.16 height 2.13
+        opening flat_door_4 at 1.075 -9.200 width 1.16 height 2.13
+        opening flat_4_in at 2.200 -10.125 width 1.1 height 2.2
+        opening flat_4_wash at 3.625 -8.900 width 1.16 height 2.13
+        cyberfall:building_door street_door at -0.577 -0.110 yaw 0 scale 1.0
+        cyberfall:building_door flat_door_1_leaf at -1.075 -1.223 yaw 90 lock.level 35 lock.key cyberfall:key_low_landlady
+        cyberfall:building_door flat_1_wash_leaf at -3.625 -0.923 yaw 90
+        cyberfall:motel_toilet at -6.100 -2.150 yaw 0
+        cyberfall:motel_basin at -5.100 -0.640 yaw 180
+        cyberfall:soap flat_1_soap at -4.900 -0.700 yaw 20 above 0.860
+        cyberfall:ranch_bed flat_1_bed at -5.700 -6.350 yaw 0 seat.places 1 seat.front 0 seat.side 1.15
+        cyberfall:motel_wardrobe flat_1_closet at -3.900 -7.210 yaw 0 container.contents cyberfall:belongings_low_landlady container.owner cyberfall:oasis_city/low_landlady
+        cyberfall:nineties_fridge flat_1_fridge at -1.620 -7.090 yaw 0
+        cyberfall:ranch_stove flat_1_stove at -2.550 -7.170 yaw 0
+        cyberfall:old_sofa_1 flat_1_sofa at -5.950 -4.050 yaw 90
+        cyberfall:motel_television at -1.500 -4.700 yaw 270
+        cyberfall:radio_2 at -3.900 -7.190 yaw 0 above 1.900
+        cyberfall:plain_lamp at -2.300 -1.500 yaw 0 above 3.070
+        cyberfall:plain_lamp at -5.100 -1.500 yaw 0 above 3.070
+        cyberfall:building_door flat_door_2_leaf at 1.075 -2.377 yaw 270 lock.level 35 lock.key cyberfall:key_low_cook
+        cyberfall:building_door flat_2_wash_leaf at 3.625 -0.923 yaw 90
+        cyberfall:motel_toilet at 6.100 -2.150 yaw 0
+        cyberfall:motel_basin at 5.100 -0.640 yaw 180
+        cyberfall:soap flat_2_soap at 4.900 -0.700 yaw 20 above 0.860
+        cyberfall:ranch_bed flat_2_bed at 5.700 -6.350 yaw 0 seat.places 1 seat.front 0 seat.side -1.15
+        cyberfall:motel_wardrobe flat_2_closet at 3.900 -7.210 yaw 0 container.contents cyberfall:belongings_low_cook container.owner cyberfall:oasis_city/low_cook
+        cyberfall:nineties_fridge flat_2_fridge at 1.620 -7.090 yaw 0
+        cyberfall:ranch_stove flat_2_stove at 2.550 -7.170 yaw 0
+        cyberfall:ranch_bed flat_2_other_bed at 5.700 -4.050 yaw 0 seat.places 1 seat.front 0 seat.side -1.15
+        cyberfall:motel_wardrobe flat_2_other_closet at 3.900 -3.140 yaw 180 container.contents cyberfall:belongings_market_tacos container.owner cyberfall:oasis_city/market_tacos
+        cyberfall:motel_television at 1.500 -4.700 yaw 90
+        cyberfall:radio_2 at 3.900 -7.190 yaw 0 above 1.900
+        cyberfall:plain_lamp at 2.300 -1.500 yaw 0 above 3.070
+        cyberfall:plain_lamp at 5.100 -1.500 yaw 0 above 3.070
+        cyberfall:building_door flat_door_3_leaf at -1.075 -8.623 yaw 90 lock.level 35 lock.key cyberfall:key_low_barkeep
+        cyberfall:building_door flat_3_wash_leaf at -3.625 -8.323 yaw 90
+        cyberfall:motel_toilet at -6.100 -9.550 yaw 0
+        cyberfall:motel_basin at -5.100 -8.040 yaw 180
+        cyberfall:soap flat_3_soap at -4.900 -8.100 yaw 20 above 0.860
+        cyberfall:ranch_bed flat_3_bed at -5.700 -13.800 yaw 0 seat.places 1 seat.front 0 seat.side 1.15
+        cyberfall:motel_wardrobe flat_3_closet at -3.900 -14.660 yaw 0 container.contents cyberfall:belongings_low_barkeep container.owner cyberfall:oasis_city/low_barkeep
+        cyberfall:nineties_fridge flat_3_fridge at -1.620 -14.540 yaw 0
+        cyberfall:ranch_stove flat_3_stove at -2.550 -14.620 yaw 0
+        cyberfall:ranch_bed flat_3_other_bed at -5.700 -11.500 yaw 0 seat.places 1 seat.front 0 seat.side 1.15
+        cyberfall:motel_wardrobe flat_3_other_closet at -3.900 -10.540 yaw 180 container.contents cyberfall:belongings_market_plants container.owner cyberfall:oasis_city/market_plants
+        cyberfall:motel_television at -1.500 -12.100 yaw 270
+        cyberfall:radio_2 at -3.900 -14.640 yaw 0 above 1.900
+        cyberfall:plain_lamp at -2.300 -8.900 yaw 0 above 3.070
+        cyberfall:plain_lamp at -5.100 -8.900 yaw 0 above 3.070
+        cyberfall:building_door flat_door_4_leaf at 1.075 -9.777 yaw 270 lock.locked true lock.level 35 lock.key cyberfall:key_low_flat
+        cyberfall:building_door flat_4_wash_leaf at 3.625 -8.323 yaw 90
+        cyberfall:motel_toilet at 6.100 -9.550 yaw 0
+        cyberfall:motel_basin at 5.100 -8.040 yaw 180
+        cyberfall:soap flat_4_soap at 4.900 -8.100 yaw 20 above 0.860
+        cyberfall:low_flat_bed flat_4_bed at 5.700 -13.800 yaw 0 seat.places 1 seat.front 0 seat.side -1.15
+        cyberfall:motel_wardrobe flat_4_closet at 3.900 -14.660 yaw 0
+        cyberfall:nineties_fridge flat_4_fridge at 1.620 -14.540 yaw 0
+        cyberfall:ranch_stove flat_4_stove at 2.550 -14.620 yaw 0
+        cyberfall:ranch_armchair flat_4_armchair at 6.100 -11.100 yaw 270
+        cyberfall:plain_lamp at 2.300 -8.900 yaw 0 above 3.070
+        cyberfall:plain_lamp at 5.100 -8.900 yaw 0 above 3.070
+        marker hall_end at 0.100 -14.000 yaw 180
+        cyberfall:ranch_chair hall_chair at 0.100 -14.680 yaw 0
+        cyberfall:low_own_flat at 3.900 -11.000
+        cyberfall:bar_poster at 0.960 -6.400 yaw 270 above 1.500
+        cyberfall:bronze_bin at -0.680 -14.600 yaw 90
+        cyberfall:office_lamp at 0.000 -2.400 yaw 0 above 3.070
+        cyberfall:office_lamp at 0.000 -7.500 yaw 0 above 3.070
+        cyberfall:office_lamp at 0.000 -12.600 yaw 0 above 3.070

@@ -1,0 +1,33 @@
+// A lit board over a machine whose words change their language, with lights that run towards them where there is room, and a small display below. In the words = begins the other language, a second = what the small display says, and # the next line. Each has four sliders that say where it lies in the picture of the model; a width of 0 leaves it out.
+slider left      = 0 from 0 to 1
+slider top       = 0 from 0 to 1
+slider wide      = 1 from 0 to 1
+slider high      = 1 from 0 to 1
+slider face_left = 0 from 0 to 1
+slider face_top  = 0 from 0 to 1
+slider face_wide = 0 from 0 to 1
+slider face_high = 0 from 0 to 1
+
+void surface(spot here, inout look shown)
+{
+    vec3         around = lit_picture(here.at);
+    screen_place board  = screen_at(here, left, top, wide, high);
+    screen_place face   = screen_at(here, face_left, face_top, face_wide, face_high);
+    shown.color         = around;
+    shown.glow          = around;
+    if (face.inside)
+    {
+        vec2 ink    = screen_ink(face, 2, 5.0, 0.0, here.seconds);
+        shown.color = finish_color() * (0.01 + 0.4 * ink.x);
+        shown.glow  = finish_color() * (ink.x + 0.03 + 0.2 * ink.y);
+    }
+    if (board.inside)
+    {
+        vec2  ink    = screen_ink(board, -1, 7.0, 0.0, here.seconds);
+        float away   = abs(board.share.x - 0.5);
+        float arrow  = fract(away * board.size.x / board.size.y * 0.5 + abs(board.share.y - 0.5) * 0.9 + here.seconds * 0.8);
+        float lights = step(12.0, board.size.x / board.size.y) * step(0.34, away) * step(away, 0.49) * smoothstep(0.5, 0.42, abs(board.share.y - 0.5)) * mix(smoothstep(0.55, 0.6, arrow), 0.4, smoothstep(0.15, 0.4, board.fine / board.size.y));
+        shown.color  = finish_color() * (0.01 + 0.4 * ink.x);
+        shown.glow   = finish_color() * (ink.x + 0.6 * lights + 0.03 + 0.35 * ink.y);
+    }
+}

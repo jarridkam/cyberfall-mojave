@@ -7,7 +7,7 @@ quest cyberfall:job_message "Word for Word"
     stays           = 24
     hours           = 24
     late            = "add_liking giver -5; fail_quest"
-    journal_start   = "[giver] wants [neighbour] to hear something, word for word."
+    journal_start   = "[giver] wants [neighbour] to hear something, word for word. Most days [neighbour] is at [neighbour.usual]."
     journal_success = "[neighbour] has heard it."
     journal_failure = "[neighbour] never heard what [giver] had to say."
 
@@ -26,7 +26,7 @@ quest cyberfall:job_message "Word for Word"
         target = "neighbour"
         done   = "open answer"
 
-    objective answer "Tell [giver] how it went"
+    objective answer "Tell [giver] ([giver.usual]) how it went"
         waits  = true
         target = "giver"
         done   = "succeed"

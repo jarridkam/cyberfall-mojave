@@ -1,0 +1,47 @@
+// What a screen shows while nobody uses it: a sun sinking over a field of lines that comes closer, with words that change their language. In the words = begins the other language and # the next line. The first four sliders say where the screen lies in the picture of the model; with a width of 0 the model keeps its own picture, which then rolls, snows and is lost for a moment now and then.
+slider left    = 0 from 0 to 1
+slider top     = 0 from 0 to 1
+slider wide    = 1 from 0 to 1
+slider high    = 1 from 0 to 1
+slider horizon = 0.4 from 0.1 to 0.7
+slider speed   = 0.7 from 0 to 4
+slider letters = 0.2 from 0.05 to 0.5
+slider sunset  = 0.6 from 0 to 1
+
+vec3 received(vec3 light, spot here)
+{
+    float roll = smoothstep(0.7, 1.0, fract(here.world.y * 0.9 + here.seconds * 0.13));
+    float snow = random(vec2(floor((here.world.x + here.world.z) * 280.0), floor(here.world.y * 280.0)) + floor(here.seconds * 18.0) * vec2(7.0, 3.0));
+    float lost = step(0.94, fract(here.seconds * 0.071));
+    return mix(light * (0.8 + 0.45 * roll) * (0.9 + 0.2 * snow), vec3(snow * snow * 0.8), lost);
+}
+
+void surface(spot here, inout look shown)
+{
+    vec3         around = lit_picture(here.at);
+    screen_place screen = screen_at(here, left, top, wide, high);
+    shown.color         = around;
+    shown.glow          = wide > 0.0 ? around : received(around, here);
+    if (!screen.inside) { return; }
+    vec2  at     = vec2((screen.share.x - 0.5) * screen.size.x / screen.size.y, screen.share.y - horizon);
+    float fine   = screen.fine / screen.size.y;
+    vec2  sun    = at - vec2(0.0, 0.16);
+    float slit   = smoothstep(0.2, 0.3, fract(at.y * 16.0 + here.seconds * 0.35)) + smoothstep(0.1, 0.24, at.y);
+    float disc   = smoothstep(0.25 + fine, 0.25, length(sun)) * step(0.0, at.y) * clamp(slit, 0.0, 1.0);
+    float deep   = max(-at.y, 0.0) + 0.03;
+    float row    = abs(fract(0.45 / deep + here.seconds * speed) - 0.5);
+    float column = abs(fract(at.x * 1.1 / deep) - 0.5);
+    float rows   = smoothstep(0.006 + fine, 0.003, (0.5 - row) * deep * deep / 0.45);
+    float lines  = smoothstep(0.006 + fine, 0.003, (0.5 - column) * deep / 1.1);
+    float field  = at.y < 0.0 ? max(rows, lines) * smoothstep(0.02, 0.12, deep) : 0.0;
+    float edge   = smoothstep(0.008 + fine, 0.004, abs(at.y));
+    vec3  warm   = mix(finish_color(), vec3(1.0, 0.22, 0.3), clamp((0.34 - at.y) * 2.6, 0.0, 1.0) * sunset);
+    vec3  light  = warm * disc * 0.9 + finish_color() * (0.55 * field + 0.7 * edge + 0.02);
+
+    screen_place words = screen;
+    words.share.y      = (screen.share.y - 1.0 + letters) / letters;
+    words.size.y      *= letters;
+    vec2  ink          = words.share.y > 0.0 ? screen_ink(words, -1, 7.0, 0.0, here.seconds) : vec2(0.0);
+    shown.glow         = (light + finish_color() * (ink.x + 0.25 * ink.y)) * (0.7 + 0.4 * screen_lines(screen, 60.0));
+    shown.color        = shown.glow * 0.3;
+}

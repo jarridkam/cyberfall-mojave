@@ -1,3 +1,14 @@
+const float farthest_wall = 4;
+
+void AddArm(Part::Boardwork given, Strand path, float at, float side, float away, float wall_side)
+{
+    float gap = path.Free(path.Position(at, wall_side, away), path.Position(at, wall_side, away - farthest_wall));
+    if (gap < farthest_wall)
+    {
+        path.Beam(given.back, path.Position(at, wall_side, away - gap - 0.06f), path.Position(at, side, away + 0.02f), 0.14f, 0.14f);
+    }
+}
+
 void BuildBoardwork(Part::Boardwork given, Strand path)
 {
     float half = path.tall * 0.5f;
@@ -25,7 +36,11 @@ void BuildBoardwork(Part::Boardwork given, Strand path)
         {
             for (int edge = -1; edge <= 1; edge += 2)
             {
-                path.Beam(given.back, path.Position(at, edge * half * 0.6f, -face - path.gap - 0.1f), path.Position(at, edge * half * 0.6f, -face + 0.02f), 0.16f, 0.16f);
+                AddArm(given, path, at, edge * half * 0.6f, -face, edge * half * 0.6f);
+            }
+            if (path.Free(path.Position(at, half * 0.6f, -face), path.Position(at, half * 0.6f, -face - farthest_wall)) > 0.6f)
+            {
+                AddArm(given, path, at, -half * 0.6f, -face, half * 0.6f);
             }
         }
     }

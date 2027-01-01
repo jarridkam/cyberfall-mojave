@@ -1,0 +1,77 @@
+// A window one cannot look into, laid on a wall once: slats, a roller shade, drapes or wired glass, lit from behind on some evenings and with light at its edges.
+slider light = 1 from 0 to 4
+slider empty = 0.4 from 0 to 1
+slider kind  = 0 from 0 to 4
+slider pale  = 0.5 from 0 to 1
+
+float weave(vec2 at, float close) { return mix(1.0, 0.82 + 0.36 * noise(at * vec2(190.0, 60.0)) * noise(at * vec2(40.0, 210.0)) * 2.0, close); }
+
+void surface(spot here, inout look shown)
+{
+    vec3  place  = here.toward_eye * here.distance;
+    vec3  right  = normalize(cross(vec3(0.0, 1.0, 0.0), here.normal) + vec3(1e-5, 0.0, 0.0));
+    float wide   = clamp(length(vec2(dot(dFdx(place), right), dot(dFdy(place), right))) / max(length(vec2(dFdx(here.at.x), dFdy(here.at.x))), 1e-7), 0.3, 12.0);
+    float tall   = clamp(length(vec2(dFdx(place.y), dFdy(place.y))) / max(length(vec2(dFdx(here.at.y), dFdy(here.at.y))), 1e-7), 0.3, 8.0);
+    vec2  own    = floor(here.at) + floor(here.normal.xz * 3.0 + 0.5) * 9.0;
+    vec2  share  = fract(here.at);
+    vec2  at     = vec2(share.x * wide, (1.0 - share.y) * tall);
+    float taste  = kind > 0.5 ? floor(kind + 0.5) : 1.0 + step(0.42, random(own + 8.3)) + step(0.7, random(own + 8.3));
+    float cloth  = random(own + 17.9);
+    float lamp   = random(own + 29.4);
+    float on     = step(empty, random(own + 3.1)) * (0.55 + 0.45 * random(own + 5.7));
+    float close  = smoothstep(26.0, 6.0, here.distance);
+    float middle = smoothstep(60.0, 18.0, here.distance);
+
+    vec3  tint   = lamp < 0.62 ? vec3(1.0, 0.55, 0.2) : lamp < 0.84 ? vec3(1.0, 0.7, 0.4) : lamp < 0.94 ? vec3(1.0, 0.42, 0.2) : vec3(0.8, 0.88, 0.95);
+    vec3  dyed   = cloth < 0.28 ? vec3(0.62, 0.50, 0.34) : cloth < 0.46 ? vec3(0.55, 0.22, 0.12) : cloth < 0.62 ? vec3(0.42, 0.40, 0.22) : cloth < 0.8 ? vec3(0.68, 0.62, 0.52) : vec3(0.34, 0.2, 0.3);
+    vec2  bulb   = vec2(wide * (0.2 + 0.6 * random(own + 51.0)), tall * (0.35 + 0.5 * random(own + 53.0)));
+    float halo   = 0.16 + 0.84 * exp(-length((at - bulb) * vec2(0.95, 1.05)) * 1.25);
+
+    vec3  colour = dyed;
+    float passes = 0.5;
+    float gap    = 0.0;
+    if (taste < 1.5)
+    {
+        float bent  = step(0.985, random(own * 3.7 + floor(at.y / 0.05))) * smoothstep(0.35, 0.0, abs(share.x - random(own * 1.9 + floor(at.y / 0.05))));
+        float slat  = fract(at.y / 0.05 + 0.02 * sin(at.x * 2.0 + cloth * 9.0) + bent * 0.4);
+        float edge  = smoothstep(0.0, 0.14, slat) * (1.0 - 0.45 * smoothstep(0.5, 1.0, slat));
+        float cord  = 1.0 - 0.4 * smoothstep(0.012, 0.004, min(abs(at.x - wide * 0.2), abs(at.x - wide * 0.8)));
+        colour      = mix(vec3(0.66, 0.60, 0.50), dyed, 0.35 * step(0.6, cloth)) * mix(0.78, 0.35 + 0.65 * edge, middle) * cord;
+        gap         = mix(0.1, smoothstep(0.1, 0.0, slat) + bent, middle) * 0.9;
+        passes      = 0.34;
+    }
+    else if (taste < 2.5)
+    {
+        float low   = tall * 0.16 * random(own + 61.0);
+        float hem   = smoothstep(0.03, 0.02, abs(at.y - low - 0.04));
+        float stain = noise(at * 1.9 + cloth * 30.0) * 0.55 + noise(at * 6.0) * 0.25;
+        colour      = dyed * (0.72 + 0.4 * stain) * weave(at, close) * (1.0 - 0.35 * hem);
+        gap         = smoothstep(low, low - 0.01, at.y) * 1.25 + smoothstep(0.035, 0.01, min(at.x, wide - at.x)) * 0.7;
+        passes      = 0.62 * (0.8 + 0.3 * stain);
+    }
+    else if (taste < 3.5)
+    {
+        float wave  = at.x * 27.0 + 1.9 * sin(at.x * 6.0 + cloth * 20.0) + 0.5 * sin(at.y * 1.3 + cloth * 7.0);
+        float fold  = mix(0.72, 0.5 + 0.5 * sin(wave), middle);
+        float parts = abs(at.x - wide * (0.42 + 0.16 * random(own + 71.0)) - 0.02 * sin(at.y * 3.0));
+        colour      = dyed * (0.45 + 0.75 * fold) * weave(at, close);
+        gap         = smoothstep(0.03, 0.012, parts) * 1.1;
+        passes      = 0.3 + 0.35 * fold;
+    }
+    else
+    {
+        vec2  wire  = abs(fract(vec2(at.x + at.y, at.x - at.y) / 0.072) - 0.5);
+        float grid  = mix(0.12, smoothstep(0.455, 0.485, max(wire.x, wire.y)), close);
+        float cloud = noise(at * 1.3 + cloth * 40.0) * 0.6 + noise(at * 34.0) * 0.4 * close + 0.2 * (1.0 - close);
+        colour      = mix(vec3(0.16, 0.18, 0.17), vec3(0.36, 0.36, 0.32), cloud * pale + 0.25) * (1.0 - 0.6 * grid);
+        passes      = (0.4 + 0.5 * cloud) * (1.0 - 0.7 * grid);
+    }
+
+    float dirt   = smoothstep(0.16, 0.0, at.y) * 0.5 + smoothstep(0.08, 0.0, min(at.x, wide - at.x)) * 0.35 + 0.35 * smoothstep(0.55, 0.85, noise(at * 2.4 + cloth * 11.0));
+    vec3  behind = tint * (colour * passes * 2.1 + vec3(gap) * 0.75) * halo * (1.0 - 0.45 * dirt);
+
+    shown.color     = mix(colour * mix(0.34, 0.62, pale) * (1.0 - clamp(gap, 0.0, 1.0) * 0.8), vec3(0.23, 0.17, 0.11), dirt * 0.4);
+    shown.glow      = behind * on * light;
+    shown.roughness = mix(0.12, 0.5, clamp(dirt, 0.0, 1.0));
+    shown.metalness = 0.0;
+}

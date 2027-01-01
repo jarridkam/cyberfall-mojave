@@ -7,7 +7,7 @@ quest cyberfall:job_owed "What [debtor] Owes"
     stays           = 36
     hours           = 48
     late            = "add_liking giver -8; fail_quest"
-    journal_start   = "[debtor] owes [giver] 60 credits and has run out of excuses."
+    journal_start   = "[debtor] owes [giver] 60 credits and has run out of excuses. Most days [debtor] is at [debtor.usual]."
     journal_success = "[giver] has the 60 credits."
     journal_failure = "[giver] will not see those 60 credits again."
 
@@ -22,11 +22,11 @@ quest cyberfall:job_owed "What [debtor] Owes"
         nearest  = 5
         likelier = "debt 1; money -0.4; lies 0.2"
 
-    objective ask "Ask [debtor] for the 60 credits"
+    objective ask "Ask [debtor] ([debtor.usual]) for the 60 credits"
         target = "debtor"
         done   = "open bring"
 
-    objective bring "Go back to [giver]"
+    objective bring "Go back to [giver] ([giver.usual])"
         waits  = true
         target = "giver"
 

@@ -1,0 +1,218 @@
+prefab cyberfall:low_shelf_of_rifles
+cyberfall:bare_shelf at 0 0
+cyberfall:salt_flat_rifle at -0.1158 -0.0419 above 1.1711 yaw 87.2 pitch 1.0 roll -8.9
+cyberfall:border_carbine at -0.4250 -0.0283 above 0.8283 yaw 87.2 pitch 3.8 roll -3.6
+cyberfall:cartridge_box at 0.3236 -0.0626 above 0.8319 yaw 0.6
+cyberfall:cartridge_box at 0.2541 0.0311 above 0.8319 yaw -0.3
+cyberfall:cartridge_box at 0.3826 0.0656 above 0.8319 yaw 1.8
+cyberfall:cartridge_box at 0.4370 -0.0134 above 0.8319 yaw -3.4
+cyberfall:cartridge_box at 0.4915 -0.1086 above 0.8319 yaw 2.2
+cyberfall:cartridge_box at 0.4900 0.0612 above 0.8319 yaw -2.6
+cyberfall:static_rifle at -0.2035 -0.0152 above 0.4737 yaw 89.5 pitch 1.1 roll 0.8
+cyberfall:cartridge_box at 0.3240 -0.0598 above 0.4757 yaw -1.3
+cyberfall:cartridge_box at 0.4308 0.0807 above 0.4757 yaw -3.1
+cyberfall:cartridge_box at 0.4550 -0.0062 above 0.4757 yaw 1.9
+cyberfall:cartridge_box at 0.4400 -0.0985 above 0.4757 yaw -0.6
+cyberfall:cartridge_box at 0.2367 0.0128 above 0.4757 yaw 4.4
+cyberfall:cartridge_box at 0.3162 0.0920 above 0.4757
+cyberfall:cartridge_box at -0.3885 0.0078 above 0.1196 yaw -5.7
+cyberfall:cartridge_box at 0.2541 0.0515 above 0.1196 yaw 6.8
+cyberfall:cartridge_box at -0.2259 -0.0505 above 0.1196 yaw -3.9
+cyberfall:cartridge_box at 0.3974 0.0673 above 0.1196 yaw -0.4
+cyberfall:cartridge_box at 0.2067 -0.0833 above 0.1196 yaw 5.1
+cyberfall:cartridge_box at 0.3428 -0.0279 above 0.1196 yaw -7.4
+cyberfall:cartridge_box at -0.2681 0.0639 above 0.1196 yaw -5.0
+cyberfall:cartridge_box at 0.1081 -0.0737 above 0.1196 yaw -1.2
+cyberfall:cartridge_box at 0.4866 -0.0864 above 0.1196 yaw -0.5
+cyberfall:cartridge_box at 0.0017 -0.0195 above 0.1196 yaw 4.5
+cyberfall:cartridge_box at 0.3366 -0.1067 above 0.1196 yaw 6.4
+cyberfall:cartridge_box at 0.0187 0.0850 above 0.1196 yaw 6.4
+cyberfall:cartridge_box at -0.1484 0.0221 above 0.1196 yaw -0.6
+cyberfall:cartridge_box at -0.4962 -0.0979 above 0.1196 yaw 3.8
+
+prefab cyberfall:low_shelf_of_shotguns
+cyberfall:bare_shelf at 0 0
+cyberfall:gila_shotgun at -0.4238 -0.0088 above 1.1807 yaw 91.1 pitch -0.9 roll -0.6
+cyberfall:dust_devil at 0.2807 -0.0545 above 1.1870 yaw 90.6 pitch 0.9 roll 2.1
+cyberfall:jackrabbit_smg at -0.2626 -0.0564 above 0.8305 yaw 88.2 pitch 1.1 roll 1.1
+cyberfall:coral_smg at 0.2453 -0.0547 above 0.8305 yaw 89.3 pitch 1.1 roll 1.1
+cyberfall:cartridge_box at 0.1670 0.0836 above 0.4757 yaw -2.9
+cyberfall:cartridge_box at 0.4416 0.0336 above 0.4757 yaw -4.7
+cyberfall:cartridge_box at -0.0788 -0.0669 above 0.4757 yaw -5.8
+cyberfall:cartridge_box at 0.3323 -0.0819 above 0.4757 yaw -7.1
+cyberfall:cartridge_box at -0.2549 -0.1002 above 0.4757 yaw 4.9
+cyberfall:cartridge_box at -0.2882 0.0815 above 0.4757 yaw -1.9
+cyberfall:cartridge_box at 0.1219 -0.0970 above 0.4757 yaw 1.5
+cyberfall:cartridge_box at -0.2190 -0.0149 above 0.4757 yaw -1.2
+cyberfall:cartridge_box at -0.1643 0.0745 above 0.4757 yaw -3.9
+cyberfall:cartridge_box at -0.4788 0.0802 above 0.4757 yaw 0.9
+cyberfall:cartridge_box at 0.0696 -0.0079 above 0.4757 yaw -0.1
+cyberfall:cartridge_box at 0.2494 0.0069 above 0.4757 yaw 5.0
+cyberfall:cartridge_box at -0.2180 0.0195 above 0.1196 yaw -3.1
+cyberfall:cartridge_box at -0.4219 0.0867 above 0.1196 yaw 5.1
+cyberfall:cartridge_box at 0.1490 0.0203 above 0.1196 yaw -1.6
+cyberfall:cartridge_box at -0.1017 0.0285 above 0.1196 yaw 4.4
+cyberfall:cartridge_box at -0.4533 -0.0976 above 0.1196 yaw 5.2
+cyberfall:cartridge_box at 0.0413 -0.0107 above 0.1196 yaw -6.6
+cyberfall:cartridge_box at 0.0474 -0.1058 above 0.1196 yaw 1.7
+cyberfall:cartridge_box at 0.1760 0.0958 above 0.1196 yaw -2.2
+cyberfall:cartridge_box at -0.3321 -0.0080 above 0.1196 yaw -5.4
+cyberfall:cartridge_box at -0.4766 0.0068 above 0.1196 yaw 1.3
+
+prefab cyberfall:low_shelf_of_rounds
+cyberfall:bare_shelf at 0 0
+cyberfall:cartridge_box at 0.1769 -0.0005 above 1.1881 yaw 1.3
+cyberfall:cartridge_box at -0.3514 -0.0087 above 1.1881 yaw 4.4
+cyberfall:cartridge_box at -0.0720 -0.0893 above 1.1881 yaw -1.7
+cyberfall:cartridge_box at -0.4445 -0.1131 above 1.1881 yaw -1.8
+cyberfall:cartridge_box at -0.2294 0.0334 above 1.1881 yaw -4.1
+cyberfall:cartridge_box at -0.4220 0.0954 above 1.1881 yaw 2.3
+cyberfall:cartridge_box at 0.1796 0.0871 above 1.1881 yaw -2.3
+cyberfall:cartridge_box at 0.0685 -0.0133 above 1.1881 yaw 1.9
+cyberfall:cartridge_box at 0.0844 -0.1146 above 1.1881 yaw 6.8
+cyberfall:cartridge_box at 0.3036 0.0462 above 1.1881 yaw -6.4
+cyberfall:cartridge_box at 0.3517 -0.1054 above 1.1881 yaw -2.8
+cyberfall:cartridge_box at -0.2120 -0.1172 above 1.1881 yaw -7.9
+cyberfall:cartridge_box at 0.1911 0.0461 above 0.8319 yaw 2.5
+cyberfall:cartridge_box at -0.2389 -0.0822 above 0.8319 yaw -4.4
+cyberfall:cartridge_box at -0.0451 -0.0388 above 0.8319 yaw -2.9
+cyberfall:cartridge_box at -0.3502 -0.0946 above 0.8319 yaw -2.3
+cyberfall:cartridge_box at 0.0808 -0.0236 above 0.8319 yaw -1.5
+cyberfall:cartridge_box at -0.2518 0.0144 above 0.8319 yaw 1.9
+cyberfall:cartridge_box at -0.4721 -0.0803 above 0.8319 yaw 1.8
+cyberfall:cartridge_box at 0.3009 0.0555 above 0.8319 yaw -2.3
+cyberfall:cartridge_box at 0.4992 0.0766 above 0.8319 yaw -1.8
+cyberfall:cartridge_box at 0.5015 0.0064 above 0.8319 yaw 0.9
+cyberfall:cartridge_box at 0.1829 -0.0521 above 0.8319 yaw 5.0
+cyberfall:cartridge_box at -0.4116 0.0934 above 0.8319 yaw 0.8
+cyberfall:cartridge_box at 0.4879 -0.1156 above 0.8319 yaw -5.9
+cyberfall:cartridge_box at -0.0570 -0.1126 above 0.8319 yaw -2.2
+cyberfall:cartridge_box at -0.1839 0.0965 above 0.8319 yaw -0.6
+cyberfall:cartridge_box at 0.2663 0.0336 above 0.4757 yaw 1.5
+cyberfall:cartridge_box at 0.2513 -0.0909 above 0.4757 yaw -7.7
+cyberfall:cartridge_box at -0.2069 -0.0288 above 0.4757 yaw 1.9
+cyberfall:cartridge_box at 0.4958 -0.1049 above 0.4757 yaw -2.5
+cyberfall:cartridge_box at 0.3958 0.0401 above 0.4757 yaw -6.6
+cyberfall:cartridge_box at -0.0667 -0.0695 above 0.4757 yaw 5.9
+cyberfall:cartridge_box at 0.0660 0.0230 above 0.4757 yaw -3.2
+cyberfall:cartridge_box at -0.2263 0.0842 above 0.4757 yaw -7.7
+cyberfall:cartridge_box at 0.0507 -0.0847 above 0.4757 yaw -4.2
+cyberfall:cartridge_box at -0.1253 0.0859 above 0.4757 yaw 5.1
+cyberfall:cartridge_box at -0.1956 -0.1255 above 0.4757 yaw -3.7
+cyberfall:cartridge_box at 0.3549 -0.1037 above 0.4757 yaw -4.0
+cyberfall:cartridge_box at 0.4997 0.0954 above 0.4757 yaw -0.4
+cyberfall:cartridge_box at -0.3770 0.0385 above 0.1196 yaw 7.7
+cyberfall:cartridge_box at -0.2863 -0.0763 above 0.1196 yaw 5.9
+cyberfall:cartridge_box at -0.4293 -0.0473 above 0.1196 yaw 3.0
+cyberfall:cartridge_box at -0.0344 -0.0447 above 0.1196 yaw -1.9
+cyberfall:cartridge_box at -0.1903 0.0132 above 0.1196 yaw 2.6
+cyberfall:cartridge_box at -0.1526 -0.0710 above 0.1196 yaw 4.2
+cyberfall:cartridge_box at -0.0452 0.0460 above 0.1196 yaw 6.5
+cyberfall:cartridge_box at -0.0108 -0.1271 above 0.1196 yaw 1.3
+cyberfall:cartridge_box at -0.5000 -0.1217 above 0.1196 yaw -6.9
+
+prefab cyberfall:low_counter_rounds
+cyberfall:counter_leaf glass at -0.5730 0.3515
+cyberfall:cartridge_box at -0.0048 -0.0285 above 0.5482 yaw 7.6
+cyberfall:cartridge_box at -0.3625 0.0549 above 0.5482 yaw 0.4
+cyberfall:cartridge_box at 0.4968 -0.0325 above 0.5482
+cyberfall:cartridge_box at 0.0735 0.0753 above 0.5482 yaw -6.2
+cyberfall:cartridge_box at 0.3504 0.1244 above 0.5482 yaw 4.1
+cyberfall:cartridge_box at -0.2647 0.0699 above 0.5482 yaw -6.2
+cyberfall:cartridge_box at -0.2561 -0.0586 above 0.5482 yaw 3.2
+cyberfall:cartridge_box at 0.2679 0.0184 above 0.5482 yaw -0.8
+cyberfall:cartridge_box at 0.1547 -0.0022 above 0.5482 yaw 0.7
+cyberfall:cartridge_box at -0.1752 0.0964 above 0.1060 yaw -4.5
+cyberfall:cartridge_box at -0.4979 0.0977 above 0.1060 yaw 4.3
+cyberfall:cartridge_box at -0.4444 -0.1229 above 0.1060 yaw 5.5
+cyberfall:cartridge_box at 0.0394 -0.0522 above 0.1060 yaw 3.5
+cyberfall:cartridge_box at -0.3764 -0.0414 above 0.1060 yaw -3.3
+cyberfall:cartridge_box at 0.2354 0.1365 above 0.1060 yaw 3.3
+cyberfall:cartridge_box at 0.0768 0.0806 above 0.1060 yaw 5.0
+cyberfall:cartridge_box at -0.0766 -0.1104 above 0.1060 yaw 7.9
+cyberfall:cartridge_box at 0.3612 0.1432 above 0.1060 yaw 6.9
+
+prefab cyberfall:low_case_pistols
+cyberfall:case_leaf glass at -0.4360 0.2410
+cyberfall:sunstroke at -0.1718 -0.0491 above 0.3829 yaw 57.4 pitch 41.7 roll 79.8
+cyberfall:turquoise_nine at 0.2714 -0.0571 above 0.3627 yaw 59.8 pitch 47.8 roll 76.1
+cyberfall:quiet_nine at -0.2187 -0.0424 above 0.6054 yaw 60.4 pitch 36.2 roll 84.2
+cyberfall:mesa_snub at 0.3202 -0.2120 above 0.5908 yaw 52.6 pitch 58.1 roll 68.6
+cyberfall:cartridge_box at -0.2578 -0.1563 above 0.7617 yaw -7.1
+cyberfall:cartridge_box at -0.0376 -0.1534 above 0.7617 yaw -1.6
+cyberfall:cartridge_box at -0.0904 -0.0487 above 0.7617 yaw -3.0
+cyberfall:cartridge_box at 0.1045 -0.1066 above 0.7617 yaw 3.1
+cyberfall:cartridge_box at 0.3382 -0.0660 above 0.7617 yaw 4.9
+cyberfall:cartridge_box at 0.2240 -0.1547 above 0.7617 yaw 1.3
+
+prefab cyberfall:low_case_of_medicine
+cyberfall:case_leaf glass at -0.4360 0.2410
+cyberfall:syrup at 0.0493 -0.1047 above 0.3021 yaw -66.8
+cyberfall:syrup at -0.3028 -0.1815 above 0.3021 yaw 79.3
+cyberfall:syrup at -0.2124 -0.1687 above 0.3021 yaw -79.5
+cyberfall:syrup at -0.1221 -0.0338 above 0.3021 yaw 80.9
+cyberfall:syrup at 0.0364 0.0131 above 0.3022 yaw 83.9
+cyberfall:syrup at -0.1604 0.0710 above 0.3021 yaw -85.2
+cyberfall:syrup at -0.1428 -0.1109 above 0.3021 yaw 84.1
+cyberfall:syrup at 0.3368 -0.1162 above 0.3021 yaw 25.7
+cyberfall:syrup at 0.3111 0.1675 above 0.3021 yaw -53.0
+cyberfall:tablets at 0.0046 -0.1618 above 0.5311 yaw -70.8
+cyberfall:tablets at 0.3776 -0.0816 above 0.5311 yaw -57.8
+cyberfall:tablets at -0.3793 -0.0770 above 0.5311 yaw 81.2
+cyberfall:tablets at -0.2909 -0.0737 above 0.5311 yaw -11.7
+cyberfall:tablets at 0.1589 -0.0212 above 0.5310 yaw 84.5
+cyberfall:tablets at -0.3416 -0.1838 above 0.5311 yaw -85.3
+cyberfall:tablets at -0.2720 -0.1638 above 0.5311 yaw 54.1
+cyberfall:tablets at -0.1386 -0.0530 above 0.5311 yaw 73.1
+cyberfall:tablets at 0.1059 -0.1114 above 0.5311 yaw -25.7
+cyberfall:tablets at -0.2056 -0.0721 above 0.5311 yaw 47.2
+cyberfall:tablets at 0.2574 -0.0544 above 0.5310 yaw 37.0
+cyberfall:tablets at -0.0729 -0.1472 above 0.5310 yaw 19.2
+cyberfall:dressings at -0.3037 -0.0588 above 0.7617 yaw -6.1
+cyberfall:dressings at 0.1687 -0.1539 above 0.7617 yaw 4.5
+
+prefab cyberfall:low_shelf_of_water
+cyberfall:bare_shelf at 0 0
+cyberfall:water_bottle at 0.3632 0.0178 above 1.1881 yaw -34.9
+cyberfall:water_bottle at -0.0953 0.0236 above 1.1881 yaw -2.1
+cyberfall:water_bottle at -0.5105 0.0701 above 1.1881 yaw -21.5
+cyberfall:water_bottle at -0.2804 0.0615 above 1.1881 yaw -6.3
+cyberfall:water_bottle at 0.1860 -0.0127 above 1.1881 yaw -15.7
+cyberfall:water_bottle at -0.2330 -0.0494 above 1.1881 yaw 8.3
+cyberfall:water_bottle at 0.1040 -0.0721 above 1.1881 yaw -9.0
+cyberfall:water_bottle at -0.4238 0.0910 above 1.1881 yaw -2.5
+cyberfall:water_bottle at 0.5026 -0.0178 above 1.1881 yaw 8.7
+cyberfall:water_bottle at -0.2028 -0.1238 above 1.1881 yaw 1.2
+cyberfall:water_bottle at -0.0607 -0.1125 above 1.1881 yaw -21.8
+cyberfall:water_bottle at 0.2955 -0.0889 above 1.1881 yaw 21.6
+cyberfall:water_bottle at 0.3197 0.0545 above 0.8319 yaw 12.9
+cyberfall:water_bottle at -0.3607 -0.0373 above 0.8319 yaw -14.5
+cyberfall:water_bottle at -0.1272 0.0318 above 0.8319 yaw -2.8
+cyberfall:water_bottle at 0.3708 -0.1313 above 0.8319 yaw 37.5
+cyberfall:water_bottle at -0.4623 -0.0180 above 0.8319 yaw -0.7
+cyberfall:water_bottle at 0.4041 0.0410 above 0.8319 yaw -39.1
+cyberfall:water_bottle at -0.4062 -0.1103 above 0.8319 yaw 9.1
+cyberfall:water_bottle at -0.3641 0.0682 above 0.8319 yaw -23.3
+cyberfall:water_bottle at -0.2141 -0.0788 above 0.8319 yaw -10.0
+cyberfall:water_bottle at 0.2207 -0.0708 above 0.8319 yaw 38.3
+cyberfall:water_bottle at 0.2942 -0.1056 above 0.8319 yaw 33.9
+cyberfall:water_bottle at -0.0284 -0.0364 above 0.8319 yaw 34.9
+cyberfall:water_bottle at -0.1212 -0.0469 above 0.8319 yaw 10.6
+cyberfall:water_bottle at 0.1021 -0.0950 above 0.8319 yaw 9.9
+cyberfall:water_bottle at 0.4953 -0.0122 above 0.8319 yaw 24.2
+cyberfall:water_bottle at -0.2905 0.0705 above 0.8319 yaw 1.1
+cyberfall:water_bottle at -0.4408 -0.0182 above 0.4757 yaw 2.6
+cyberfall:water_bottle at 0.1393 -0.0303 above 0.4757 yaw 31.3
+cyberfall:water_bottle at -0.0060 0.0508 above 0.4757 yaw 10.1
+cyberfall:water_bottle at 0.1104 0.0879 above 0.4757 yaw 15.8
+cyberfall:water_bottle at 0.2496 -0.0766 above 0.4757 yaw 14.9
+cyberfall:water_bottle at 0.1454 -0.1216 above 0.4757 yaw -15.7
+cyberfall:water_bottle at 0.2625 0.0783 above 0.4757 yaw -22.1
+cyberfall:water_bottle at -0.2442 -0.0290 above 0.4757 yaw -35.5
+cyberfall:water_bottle at -0.4796 -0.1034 above 0.4757 yaw -3.2
+cyberfall:water_bottle at -0.3845 0.0640 above 0.4757 yaw 33.5
+cyberfall:water_bottle at -0.1572 0.0282 above 0.4757 yaw -32.3
+cyberfall:water_bottle at -0.0892 -0.1085 above 0.4757 yaw -31.1
+cyberfall:water_bottle at -0.3406 -0.0916 above 0.4757 yaw 30.5
+cyberfall:bucket at -0.0786 -0.0215 above 0.1195 yaw 87.3
+cyberfall:bucket at -0.3937 -0.0310 above 0.1195 yaw 77.3

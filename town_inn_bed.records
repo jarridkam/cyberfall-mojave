@@ -1,0 +1,32 @@
+prototype cyberfall:key_inn_bed
+    copy_of = base:strongbox_key
+    name    = "Inn Key, Back Room"
+
+prototype cyberfall:inn_bed
+    copy_of = cyberfall:ranch_bed
+    name    = "Guest Bed"
+
+    rented_bed
+        key = cyberfall:key_inn_bed
+
+people cyberfall:inn_desk "Inn Desk"
+    about     = "Whoever rents out the guest bed of the Adobe Inn, while standing in it."
+    condition = "speaker is cyberfall:new_town/innkeeper"
+    location  = cyberfall:new_inn
+    within    = cyberfall:town_residents
+    always    = true
+
+    topic room "I need a bed for the night."
+        subject    = "room"
+        importance = 80
+        condition  = "not carrying cyberfall:key_inn_bed"
+        line "Twenty credits. The one by the wall in the back room, behind me."
+            choice pay "Here are twenty."
+                condition = "money >= 20"
+                trigger   = rented
+                line "Leave the key in the room when you go."
+            choice no "Not tonight."
+                then = topics
+
+    trigger rented
+        effect = "take base:coin 20; give cyberfall:key_inn_bed 1"

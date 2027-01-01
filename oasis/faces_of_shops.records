@@ -1,0 +1,34 @@
+# The street side of a place one can enter: windows that really open to the room behind, a door, a sign. Sorts before the files that use it.
+
+part shop_face
+    heading "Shape"
+    door        : number    = 0 m
+    door_width  : number    = 1.28 m
+    door_height : number    = 2.2 m
+    sill        : number    = 0.72 m
+    top         : number    = 2.5 m
+    band        : number    = 2.95 m
+    widest      : number    = 4.4 m
+    barred      : boolean   = false
+    opens       : boolean   = true
+    heading "Sign"
+    words       : text      = ""
+    font        : font
+    size        : number    = 0.5 m
+    small       : text      = ""
+    small_font  : font
+    heading "Finishes"
+    walls       : finish
+    foot        : finish
+    awning      : finish
+    shutter     : finish
+    glass       : finish    = cyberfall:wells_window
+    trim        : finish    = cyberfall:dark_trim
+    step        : finish    = cyberfall:raw_concrete
+    floor       : finish    = cyberfall:street_slabs
+    board       : finish    = cyberfall:foot_dark
+    letters     : finish    = cyberfall:lamp_warm
+    line        : finish    = cyberfall:line_amber
+    light       : finish    = cyberfall:lamp_warm
+    heading "Things"
+    lamp        : prototype = cyberfall:face_glow

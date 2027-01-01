@@ -1,0 +1,569 @@
+part deck_edge
+    heading "Shape"
+    depth   : number = 1.9 m
+    curb    : number = 0.16 m
+    every   : number = 4 m
+    heading "Finishes"
+    concrete : finish
+    panel    : finish
+    steel    : finish
+    light    : finish
+    drain    : finish
+
+part deck_rail
+    metal  : finish
+    foot   : finish
+    panel  : finish
+    height : number = 1.1 m
+    every  : number = 1.8 m
+
+part deck_post
+    stone  : finish
+    hazard : finish
+    steel  : finish
+    size   : number = 0.9 m
+
+part kerb_guard
+    heading "Shape"
+    low        : number = 0.45 m
+    high       : number = 1.02 m
+    wide       : number = 0.3 m
+    every      : number = 1.5 m
+    heading "Ways Through"
+    gate_every : number = 0 m
+    gate       : number = 1.4 m
+    heading "Finishes"
+    stone      : finish
+    metal      : finish
+    hazard     : finish
+    light      : finish
+
+strand cyberfall:deck_edge
+    name       = "Edge of a Deck"
+    group      = "Lowtown"
+    thickness  = 0.05
+    gap        = 0
+    bend       = 0
+    into_walls = false
+    deck_edge
+        concrete = cyberfall:raw_concrete
+        panel    = cyberfall:freeway_beam
+        steel    = cyberfall:dark_trim
+        light    = cyberfall:guideway_amber
+        drain    = cyberfall:pipe_copper
+
+strand cyberfall:deck_rail
+    name       = "Rail of a Deck"
+    group      = "Lowtown"
+    thickness  = 0.05
+    gap        = 0
+    bend       = 0
+    into_walls = false
+    deck_rail
+        metal = cyberfall:rail_yellow
+        foot  = cyberfall:dark_trim
+        panel = cyberfall:gallery_glass
+
+strand cyberfall:deck_post
+    name       = "Column under a Deck"
+    group      = "Lowtown"
+    thickness  = 0.9
+    gap        = 0
+    bend       = 0
+    into_walls = false
+    deck_post
+        stone  = cyberfall:under_stone
+        hazard = base:lane_hazard
+        steel  = cyberfall:freeway_beam
+
+strand cyberfall:kerb_guard
+    name       = "Guard at the Kerb"
+    group      = "Lowtown"
+    thickness  = 0.05
+    gap        = 0
+    bend       = 0
+    into_walls = false
+    kerb_guard
+        stone  = cyberfall:under_stone
+        metal  = cyberfall:rail_yellow
+        hazard = base:lane_hazard
+        light  = cyberfall:street_violet_light
+
+strand cyberfall:kerb_guard_gates
+    name       = "Guard at the Kerb with Ways Through"
+    group      = "Lowtown"
+    thickness  = 0.05
+    gap        = 0
+    bend       = 0
+    into_walls = false
+    kerb_guard
+        stone      = cyberfall:under_stone
+        metal      = cyberfall:rail_yellow
+        hazard     = base:lane_hazard
+        light      = cyberfall:street_violet_light
+        gate_every = 13
+
+mass cyberfall:lowtown_deck
+    name  = "Deck over Lowtown"
+    group = "Lowtown"
+    walls = cyberfall:raw_concrete
+    roof  = cyberfall:street_slabs
+    under = cyberfall:under_soffit
+    inner = cyberfall:under_stone
+    platform
+        edge       = cyberfall:deck_edge
+        rail       = cyberfall:deck_rail
+        rim        = cyberfall:deck_rail
+        ceiling    = cyberfall:under_deck
+        crossing   = cyberfall:under_deck_corner
+        post       = cyberfall:deck_post
+        post_every = 13
+
+mass cyberfall:under_ground
+    name  = "Floor of Lowtown"
+    group = "Lowtown"
+    walls = cyberfall:under_stone
+    roof  = cyberfall:under_paving
+    under = cyberfall:under_stone
+    inner = cyberfall:under_paving
+
+curve cyberfall:freeway_ramp
+    frontage  = false
+    must_lead_on = true
+    name      = "Oasis Freeway Ramp"
+    group     = "Oasis Roads"
+    corner    = 12
+    bend      = 60
+    grade     = 0.07
+    rank      = 1
+    clearance = 4.8
+    tunnel    = 6.2
+    lanes
+        ground    = cyberfall:street_asphalt
+        paint     = cyberfall:street_pink
+        kerb      = cyberfall:raw_concrete
+        concrete  = cyberfall:guideway_concrete
+        crossing  = cyberfall:street_orange
+        crossings = false
+        wall      = 0
+        lining    = cyberfall:raw_concrete
+        fascia    = cyberfall:rail_yellow
+    lane left_barrier "Barrier"
+        width  = 0.25
+        rise   = 0.95
+        lean   = 0.11
+        finish = cyberfall:guideway_concrete
+        edge   = cyberfall:guideway_concrete
+    lane left_shoulder "Shoulder"
+        width = 1.2
+        line  = cyberfall:street_orange
+    lane lane "Car Lane"
+        width = 3.8
+        line  = cyberfall:street_purple
+    lane right_shoulder "Shoulder"
+        width = 2.4
+    lane right_barrier "Barrier"
+        width  = 0.25
+        rise   = 0.95
+        lean   = 0.11
+        finish = cyberfall:guideway_concrete
+        edge   = cyberfall:guideway_concrete
+
+curve cyberfall:under_main
+    name      = "Main Street Below"
+    group     = "Lowtown"
+    corner    = 6
+    bend      = 60
+    grade     = 0.08
+    rank      = 2
+    clearance = 5.5
+    frontage  = true
+    must_lead_on = true
+    lanes
+        ground       = cyberfall:street_asphalt
+        paint        = cyberfall:street_pink
+        kerb         = cyberfall:kerb_purple
+        concrete     = cyberfall:raw_concrete
+        crossing     = cyberfall:street_orange
+        crossing_bar = cyberfall:dark_panel
+        lining       = cyberfall:raw_concrete
+        crossing_light = cyberfall:crossing_light_2
+        crossing_lamp  = cyberfall:crossing_lamp_2
+        landing      = cyberfall:guide_dots
+        gantry       = cyberfall:gantry_steel
+        gantry_ribs  = cyberfall:gantry_ribs
+        gantry_foot  = base:lane_hazard
+        gantry_up    = 5.2
+        gantry_head  = cyberfall:signal_head_low_2
+        walk_sign    = cyberfall:walk_sign_2
+        walk_button  = cyberfall:walk_button
+    lane left_walk "Pavement"
+        width  = 5.6
+        rise   = 0.15
+        finish = cyberfall:under_paving
+    lane left_bays "Parking"
+        width      = 2.4
+        oncoming   = true
+        line       = cyberfall:street_purple
+        line_width = 0.2
+    lane left "Car Lane"
+        width      = 3.5
+        oncoming   = true
+        line       = cyberfall:street_pink
+        line_width = 0.14
+        dash       = 1.6
+        gap        = 2.4
+    lane right "Car Lane"
+        width      = 3.5
+        line       = cyberfall:street_purple
+        line_width = 0.2
+    lane right_bays "Parking"
+        width = 2.4
+    lane right_walk "Pavement"
+        width  = 5.6
+        rise   = 0.15
+        finish = cyberfall:under_paving
+
+mass cyberfall:deck_quarter
+    name  = "Houses on the Deck"
+    group = "Districts"
+    district
+        narrow     = 12
+        wide       = 24
+        deep       = 15
+        least_deep = 8
+        gaps       = 0.12
+        peak       = 0.3
+        rows       = 1
+        alley      = 2.4
+        roof_share = 0.55
+        fills_gaps = false
+    lot terracotta
+        kind    = cyberfall:barrio_terracotta
+        weight  = 2
+        lowest  = 11
+        highest = 25
+        works   = cyberfall:metal_block
+    lot crimson
+        kind    = cyberfall:old_crimson
+        weight  = 1.4
+        lowest  = 11
+        highest = 28
+        works   = cyberfall:metal_block
+    lot yellow
+        kind    = cyberfall:old_yellow
+        weight  = 1.3
+        lowest  = 14
+        highest = 25
+        works   = cyberfall:metal_block
+    lot plum
+        kind    = cyberfall:old_plum
+        weight  = 1.2
+        lowest  = 11
+        highest = 32
+        works   = cyberfall:metal_block
+    lot sand
+        kind    = cyberfall:barrio_sand
+        weight  = 1.4
+        lowest  = 11
+        highest = 21
+        works   = cyberfall:metal_block
+    lot rust
+        kind    = cyberfall:barrio_rust
+        weight  = 1.4
+        lowest  = 14
+        highest = 28
+        works   = cyberfall:metal_block
+    lot clay_tower
+        kind    = cyberfall:clay_plate
+        weight  = 0.8
+        lowest  = 32
+        highest = 49
+        works   = cyberfall:metal_block
+    lot teal_tower
+        kind    = cyberfall:teal_plate
+        weight  = 0.7
+        lowest  = 28
+        highest = 46
+        works   = cyberfall:metal_block
+    lot black_tower
+        kind    = cyberfall:black_plate
+        weight  = 0.5
+        lowest  = 39
+        highest = 60
+        works   = cyberfall:metal_block
+    rooftop hut
+        kind      = cyberfall:roof_hut
+        weight    = 1.6
+        corners   = 4
+        wide      = 2.4
+        most_wide = 3.6
+        deep      = 2.6
+        most_deep = 4.6
+        tall      = 2.4
+        most_tall = 3.2
+    rooftop duct
+        kind      = cyberfall:roof_duct
+        weight    = 2.2
+        corners   = 4
+        wide      = 1.1
+        most_wide = 1.5
+        deep      = 4.2
+        most_deep = 5
+        tall      = 0.8
+        most_tall = 1.3
+    rooftop cooler
+        kind      = cyberfall:roof_cooler
+        weight    = 2.4
+        corners   = 4
+        wide      = 1.6
+        most_wide = 3.2
+        deep      = 1.6
+        most_deep = 2.6
+        tall      = 1.2
+        most_tall = 2.0
+    rooftop tank
+        kind      = cyberfall:roof_tank
+        weight    = 1.3
+        corners   = 12
+        wide      = 2.4
+        most_wide = 3.8
+        deep      = 2.4
+        most_deep = 3.8
+        tall      = 2.6
+        most_tall = 4.4
+    rooftop red_tank
+        kind      = cyberfall:roof_red_tank
+        weight    = 0.6
+        corners   = 12
+        wide      = 2.6
+        most_wide = 3.6
+        deep      = 2.6
+        most_deep = 3.6
+        tall      = 3.2
+        most_tall = 4.8
+    rooftop skylight
+        kind      = cyberfall:roof_skylight
+        weight    = 0.9
+        corners   = 4
+        wide      = 2
+        most_wide = 3.4
+        deep      = 3
+        most_deep = 4.8
+        tall      = 0.7
+        most_tall = 1.1
+    rooftop mast
+        kind      = cyberfall:roof_mast
+        weight    = 0.35
+        corners   = 4
+        wide      = 1.2
+        most_wide = 1.2
+        deep      = 1.2
+        most_deep = 1.2
+        tall      = 9
+        most_tall = 17
+    billboard saguaro_board
+        kind    = cyberfall:framed_board_yellow
+        shows   = cyberfall:board_saguaro
+        share   = 0.1
+        upright = false
+        across  = 8
+        upwards = 4.6
+        lowest  = 7
+        highest = 16
+        away    = 0.45
+    billboard asteroid_board
+        kind    = cyberfall:framed_board_black
+        shows   = cyberfall:board_asteroid_blues
+        share   = 0.09
+        upright = false
+        across  = 8
+        upwards = 4.6
+        lowest  = 7
+        highest = 16
+        away    = 0.45
+    billboard spur_board
+        kind    = cyberfall:framed_board_red
+        shows   = cyberfall:board_neon_spur
+        share   = 0.09
+        upright = false
+        across  = 8
+        upwards = 4.6
+        lowest  = 7
+        highest = 16
+        away    = 0.45
+    billboard titan_poster
+        kind    = cyberfall:tall_poster
+        shows   = cyberfall:poster_titan
+        share   = 0.12
+        upright = true
+        across  = 6
+        upwards = 18
+        lowest  = 14
+        highest = 70
+        away    = 0.28
+    billboard helix_poster
+        kind    = cyberfall:tall_poster
+        shows   = cyberfall:poster_helix
+        share   = 0.1
+        upright = true
+        across  = 5
+        upwards = 15
+        lowest  = 8
+        highest = 50
+        away    = 0.28
+    billboard slice_poster
+        kind    = cyberfall:tall_poster
+        shows   = cyberfall:poster_slice
+        share   = 0.1
+        upright = true
+        across  = 5
+        upwards = 15
+        lowest  = 8
+        highest = 50
+        away    = 0.28
+    billboard saguaro_poster
+        kind    = cyberfall:tall_poster
+        shows   = cyberfall:poster_saguaro
+        share   = 0.1
+        upright = true
+        across  = 4
+        upwards = 12
+        lowest  = 6
+        highest = 30
+        away    = 0.28
+
+mass cyberfall:under_quarter
+    name  = "Houses under the Deck"
+    group = "Districts"
+    district
+        narrow     = 12
+        wide       = 26
+        deep       = 17
+        least_deep = 7
+        gaps       = 0.06
+        peak       = 0
+        rows       = 2
+        alley      = 2.4
+        roof_share = 0
+        fills_gaps = true
+        fills_up   = true
+        floor      = cyberfall:under_ground
+    lot terracotta
+        kind    = cyberfall:old_terracotta
+        weight  = 1.6
+        lowest  = 9
+        highest = 10
+    lot crimson
+        kind    = cyberfall:old_crimson
+        weight  = 1.4
+        lowest  = 9
+        highest = 10
+    lot plum
+        kind    = cyberfall:old_plum
+        weight  = 1.3
+        lowest  = 9
+        highest = 10
+    lot yellow
+        kind    = cyberfall:old_yellow
+        weight  = 1.1
+        lowest  = 9
+        highest = 10
+    lot dark
+        kind    = cyberfall:old_dark
+        weight  = 1.4
+        lowest  = 9
+        highest = 10
+    lot rust
+        kind    = cyberfall:barrio_rust
+        weight  = 1.2
+        lowest  = 9
+        highest = 10
+
+location cyberfall:city_filling_station "Filling Station"
+    kind  = cyberfall:shops
+    owner = cyberfall:oasis_city/city_pump_keeper
+
+prototype cyberfall:key_city_pump_keeper
+    copy_of = base:strongbox_key
+    name    = "Car Key, Work Pickup"
+
+loot_list cyberfall:pockets_city_pump_keeper
+    name = "Pockets"
+
+    loot coin
+        item       = base:coin
+        count      = 14
+        count_most = 30
+
+    loot smokes
+        item  = cyberfall:smokes
+        count = 1
+
+    loot key
+        item = cyberfall:key_city_pump_keeper
+
+loot_list cyberfall:belongings_city_pump_keeper
+    name = "Belongings"
+
+    loot can
+        item  = base:fuel_can
+        count = 1
+
+    loot coin
+        item       = base:coin
+        count      = 60
+        count_most = 110
+
+    loot photographs
+        item  = cyberfall:photographs
+        count = 1
+
+    loot whiskey
+        item  = cyberfall:whiskey
+        count = 1
+
+character cyberfall:city_pump_keeper
+    name       = "Pump Keeper"
+    look       = human_looks:polo_moustache
+    animations = human_sets:man
+
+    day
+
+    talk
+        job   = "pump keeper"
+        names = cyberfall:men
+
+    health
+        most = 70
+
+    hands
+        bare = base:fists
+
+    temper
+        fights  = true
+        nerve   = 0.6
+        faction = cyberfall:residents
+
+    container
+        contents = cyberfall:pockets_city_pump_keeper
+
+    trade
+
+prototype cyberfall:stair_tube
+    copy_of   = cyberfall:ceiling_tube_1
+    name      = "Stairwell Tube"
+    group     = "Lights"
+    collision = "none"
+
+    lamp tube
+        offset_y = -0.12
+        red      = 1
+        green    = 0.82
+        blue     = 0.58
+        candela  = 150
+        reach    = 9
+        length   = 1.1
+        casts    = true
+        halo     = false
+        replaces_glow = true

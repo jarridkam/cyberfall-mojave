@@ -556,83 +556,21 @@ finish cyberfall:old_shop_wall
     surface = base:stone
 
 front cyberfall:old_shops
-    name   = "Old Oasis Shops"
+    name   = "Old Oasis Foot"
     height = 3.9
-    depth  = 2
-    crowded_shop
-        shop        = 6.4
-        shut        = 0.22
-        walls       = cyberfall:wall_terracotta
-        band_low    = cyberfall:wall_teal
-        band_line   = cyberfall:wall_yellow
-        floor       = cyberfall:street_slabs
-        frame       = cyberfall:dark_trim
-        glass       = base:shop_glass
-        shutter     = cyberfall:sheet_shutter
-        board       = cyberfall:dark_panel
-        letters     = cyberfall:sign_amber
-        goods       = cyberfall:old_goods
-        other_goods = cyberfall:wall_teal
-        room        = cyberfall:shop_room_warm
-        tube        = cyberfall:shop_tube_warm
-        under_light = cyberfall:sign_amber
-        lamp        = cyberfall:crowded_shop_lamp
-    shop_name "CANTINA"
-        font    = cyberfall:sign_round
-        letters = cyberfall:sign_pink
-        size    = 0.55
-        rim     = cyberfall:sign_pink
-        ware    = cyberfall:ware_lounge
-    shop_name "PAWN"
-        font    = cyberfall:sign_tall
-        letters = cyberfall:ink_dark
-        size    = 0.7
-        board   = cyberfall:board_yellow
-        ware    = cyberfall:ware_electronics
-    shop_name "TORTAS"
-        font    = cyberfall:sign_round
-        letters = cyberfall:sign_amber
-        size    = 0.55
-        ware    = cyberfall:ware_taqueria
-    shop_name "BARBER"
-        font    = cyberfall:sign_plain
-        letters = cyberfall:ink_dark
-        size    = 0.5
-        board   = cyberfall:wall_cream
-        ware    = cyberfall:ware_office
-    shop_name "RADIO"
-        font    = cyberfall:sign_wide
-        letters = cyberfall:sign_green
-        size    = 0.45
-        ware    = cyberfall:ware_sounds
-    shop_name "LIQUOR"
-        font    = cyberfall:sign_tall
-        letters = cyberfall:sign_red
-        size    = 0.6
-        rim     = cyberfall:sign_red
-        ware    = cyberfall:ware_liquor
-    shop_name "KEYS CUT"
-        font    = cyberfall:sign_plain
-        letters = cyberfall:ink_dark
-        size    = 0.5
-        board   = cyberfall:wall_teal
-        ware    = cyberfall:ware_parts
-    shop_name "24 HOURS"
-        font    = cyberfall:sign_segments
-        letters = cyberfall:sign_amber
-        size    = 0.5
-        ware    = cyberfall:ware_mercado
-    shop_name "TIRES"
-        font    = cyberfall:sign_tall
-        letters = cyberfall:ink_dark
-        size    = 0.72
-        board   = cyberfall:wall_cream
-        ware    = cyberfall:ware_tyres
-    shop_name "LOANS"
-        font    = cyberfall:sign_wide
-        letters = cyberfall:sign_violet
-        size    = 0.42
-        ware    = cyberfall:ware_office
+    depth  = 1.6
+    ground_floor
+        bay      = 5.6
+        lobby    = 0.9
+        flats    = 1.4
+        stairs   = 0.7
+        garage   = 0.9
+        dock     = 0.3
+        workshop = 0.6
+        utility  = 0.6
+        mural    = 0.6
+        machines = 0.5
+        plain    = 0.3
 
 
 mass cyberfall:core_quarter
@@ -843,7 +781,7 @@ mass cyberfall:core_quarter
         upwards = 9
         lowest  = 16
         highest = 70
-        away    = 1.35
+        away    = 0.45
     billboard slice_wall
         kind    = cyberfall:framed_board_red
         shows   = cyberfall:board_slice
@@ -853,7 +791,7 @@ mass cyberfall:core_quarter
         upwards = 8
         lowest  = 14
         highest = 60
-        away    = 1.35
+        away    = 0.45
     billboard helix_wall
         kind    = cyberfall:framed_board_teal
         shows   = cyberfall:board_helix
@@ -863,7 +801,7 @@ mass cyberfall:core_quarter
         upwards = 7
         lowest  = 12
         highest = 50
-        away    = 1.35
+        away    = 0.45
     billboard mirador_wall
         kind    = cyberfall:framed_board_black
         shows   = cyberfall:board_mirador
@@ -873,7 +811,7 @@ mass cyberfall:core_quarter
         upwards = 7.5
         lowest  = 14
         highest = 70
-        away    = 1.35
+        away    = 0.45
     billboard saguaro_board
         kind    = cyberfall:framed_board_yellow
         shows   = cyberfall:board_saguaro
@@ -883,7 +821,7 @@ mass cyberfall:core_quarter
         upwards = 4.6
         lowest  = 7
         highest = 16
-        away    = 1.35
+        away    = 0.45
     billboard asteroid_board
         kind    = cyberfall:framed_board_black
         shows   = cyberfall:board_asteroid_blues
@@ -893,7 +831,7 @@ mass cyberfall:core_quarter
         upwards = 4.6
         lowest  = 7
         highest = 16
-        away    = 1.35
+        away    = 0.45
     billboard spur_board
         kind    = cyberfall:framed_board_red
         shows   = cyberfall:board_neon_spur
@@ -903,7 +841,7 @@ mass cyberfall:core_quarter
         upwards = 4.6
         lowest  = 7
         highest = 16
-        away    = 1.35
+        away    = 0.45
     billboard titan_poster
         kind    = cyberfall:tall_poster
         shows   = cyberfall:poster_titan
@@ -913,7 +851,7 @@ mass cyberfall:core_quarter
         upwards = 18
         lowest  = 14
         highest = 70
-        away    = 1.15
+        away    = 0.28
     billboard helix_poster
         kind    = cyberfall:tall_poster
         shows   = cyberfall:poster_helix
@@ -923,7 +861,7 @@ mass cyberfall:core_quarter
         upwards = 15
         lowest  = 8
         highest = 50
-        away    = 1.15
+        away    = 0.28
     billboard slice_poster
         kind    = cyberfall:tall_poster
         shows   = cyberfall:poster_slice
@@ -933,7 +871,7 @@ mass cyberfall:core_quarter
         upwards = 15
         lowest  = 8
         highest = 50
-        away    = 1.15
+        away    = 0.28
     billboard saguaro_poster
         kind    = cyberfall:tall_poster
         shows   = cyberfall:poster_saguaro
@@ -943,7 +881,7 @@ mass cyberfall:core_quarter
         upwards = 12
         lowest  = 6
         highest = 30
-        away    = 1.15
+        away    = 0.28
     overhead rooms
         kind      = cyberfall:hung_rooms
         every     = 60
@@ -1111,6 +1049,7 @@ prototype cyberfall:underpass_lamp
 
 curve cyberfall:oasis_freeway
     frontage  = false
+    must_lead_on = true
     name      = "Oasis Freeway"
     group     = "Oasis Roads"
     corner    = 12
@@ -1434,95 +1373,21 @@ strand cyberfall:gallery_stairs_upper
         columns = false
 
 front cyberfall:gallery_shops
-    name   = "Gallery Shops"
+    name   = "Gallery Foot"
     height = 3.1
     depth  = 1.6
-    crowded_shop
-        shop        = 5.6
-        pillar      = 0.4
-        door        = 1.15
-        sill        = 0.45
-        band        = 0.68
-        shut        = 0.16
-        walls       = cyberfall:raw_concrete
-        band_low    = cyberfall:wall_plum
-        band_line   = cyberfall:street_pink
-        floor       = cyberfall:street_slabs
-        frame       = cyberfall:dark_trim
-        glass       = base:shop_glass
-        shutter     = cyberfall:sheet_shutter
-        board       = cyberfall:dark_panel
-        letters     = cyberfall:sign_amber
-        goods       = cyberfall:old_goods
-        other_goods = cyberfall:wall_teal
-        room        = cyberfall:shop_room_warm
-        tube        = cyberfall:shop_tube_warm
-        under_light = cyberfall:sign_amber
-        lamp        = cyberfall:crowded_shop_lamp
-    shop_name "KEYS CUT"
-        font    = cyberfall:sign_plain
-        letters = cyberfall:sign_amber
-        size    = 0.4
-        ware    = cyberfall:ware_parts
-    shop_name "TATTOO"
-        font    = cyberfall:sign_round
-        letters = cyberfall:sign_pink
-        size    = 0.45
-        rim     = cyberfall:sign_pink
-        ware    = cyberfall:ware_office
-    shop_name "REPAIRS"
-        font    = cyberfall:sign_tall
-        letters = cyberfall:ink_dark
-        size    = 0.52
-        board   = cyberfall:board_yellow
-        ware    = cyberfall:ware_electronics
-    shop_name "OPTICS"
-        font    = cyberfall:sign_wide
-        letters = cyberfall:sign_teal
-        size    = 0.36
-        ware    = cyberfall:ware_office
-    shop_name "VIDEO"
-        font    = cyberfall:sign_pixel
-        letters = cyberfall:sign_red
-        size    = 0.42
-        ware    = cyberfall:ware_video
-    shop_name "DENTIST"
-        font    = cyberfall:sign_plain
-        letters = cyberfall:ink_teal
-        size    = 0.36
-        board   = cyberfall:board_white
-        ware    = cyberfall:ware_clinic
-    shop_name "SYNTHS"
-        font    = cyberfall:sign_tube
-        letters = cyberfall:sign_green
-        size    = 0.5
-        ware    = cyberfall:ware_sounds
-    shop_name "WIGS"
-        font    = cyberfall:sign_round
-        letters = cyberfall:sign_amber
-        size    = 0.45
-        ware    = cyberfall:ware_clothes
-    shop_name "LAW"
-        font    = cyberfall:sign_tall
-        letters = cyberfall:sign_white
-        size    = 0.52
-        ware    = cyberfall:ware_office
-    shop_name "BATTERIES"
-        font    = cyberfall:sign_square
-        letters = cyberfall:ink_dark
-        size    = 0.38
-        board   = cyberfall:board_red
-        ware    = cyberfall:ware_parts
-    shop_name "BOOKS"
-        font    = cyberfall:sign_plain
-        letters = cyberfall:sign_green
-        size    = 0.4
-        ware    = cyberfall:ware_books
-    shop_name "CHAIRS"
-        font    = cyberfall:sign_segments
-        letters = cyberfall:sign_pink
-        size    = 0.38
-        ware    = cyberfall:ware_chairs
+    ground_floor
+        bay      = 5.2
+        lobby    = 0.8
+        flats    = 2
+        stairs   = 0.5
+        garage   = 0
+        dock     = 0
+        workshop = 0.5
+        utility  = 0.7
+        mural    = 0
+        machines = 0.6
+        plain    = 0.3
 
 finish cyberfall:gallery_room
     tiling = 1
@@ -1561,7 +1426,7 @@ routine cyberfall:street_life
         place = "leisure"
 
 scene cyberfall:oasis_city
-    name                = "Oasis City"
+    name                = "Oasis"
     biome               = "desert"
     scatter             = 1
     size                = 6144
@@ -1571,9 +1436,9 @@ scene cyberfall:oasis_city
     height_range        = 448
     scatter_ceiling     = 260
     scatter_slope       = 0.55
-    spawn_x             = 2010
-    spawn_z             = 2067
-    spawn_yaw           = 72
+    spawn_x             = 1920
+    spawn_z             = 2246.3
+    spawn_yaw           = 270
     hour                = 18.62
     day_minutes         = 48
     weather             = cyberfall:dusk_haze

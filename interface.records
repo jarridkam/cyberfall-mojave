@@ -120,7 +120,10 @@ patch base:bandits
 fact cyberfall:first_steps
 
 patch base:map_rules
-    notice = 90
+    notice      = 40
+    reach       = 400
+    apart       = 8
+    exact_marks = false
 
 event cyberfall:open_page
 

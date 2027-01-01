@@ -70,8 +70,12 @@ void AddColumn(Part::Undercity given, Strand path, float at, float side, int num
     }
     string words = "C-" + (number < 10 ? "0" : "") + number;
     float  plate = Text::Width(words, 0.26, given.font) + 0.2;
-    path.Box(given.steel, at - plate * 0.5, at + plate * 0.5, side + away * (size * 0.5 + 0.17), 3.24, 0.03, 0.4);
+    path.Box(given.steel, at - plate * 0.5, at + plate * 0.5, side + away * (size * 0.5 + 0.08), 3.24, 0.21, 0.4);
     path.Write(given.letters, words, at, side + away * (size * 0.5 + 0.195), 3.31, 0.26, 0.02, given.font);
+    for (float end = -1; end < 2; end += 2)
+    {
+        path.Beam(given.steel, path.Level(at + end * (plate * 0.5 - 0.06), side + away * (size * 0.5 - 0.02), 3.44), path.Level(at + end * (plate * 0.5 - 0.06), side + away * (size * 0.5 + 0.17), 3.44), 0.05, 0.3);
+    }
     Upright(path, given.steel, at, side - away * (size * 0.5 + 0.05), 2.6, top - 3.5, 0.1, 0.24, 0.02);
     Upright(path, given.light, at, side - away * (size * 0.5 + 0.11), 2.75, top - 3.65, 0.03, 0.11, 0);
 }
@@ -149,32 +153,40 @@ void AddTray(Part::Undercity given, Strand path, float side)
     {
         path.Box(given.steel, at - 0.03, at + 0.03, side, up, 0.56, 0.03);
     }
+    for (float at = 2; at < path.length; at += 4)
+    {
+        Upright(path, given.steel, at, side - 0.28, up + 0.1, path.tall - 1.0, 0.03, 0.03, 0);
+        Upright(path, given.steel, at, side + 0.28, up + 0.1, path.tall - 1.0, 0.03, 0.03, 0);
+    }
 }
 
 void AddCrossBeam(Part::Undercity given, Strand path, float at, float low, float width, float height, float cut)
 {
-    path.Beam(given.stone, path.Level(at, -given.half, low + height * 0.5), path.Level(at, given.half, low + height * 0.5), width, height, Vector3(0, 1, 0), cut);
+    path.Beam(given.stone, path.Level(at, -path.broad * 0.5, low + height * 0.5), path.Level(at, path.broad * 0.5, low + height * 0.5), width, height, Vector3(0, 1, 0), cut);
 }
 
 void BuildUndercity(Part::Undercity given, Strand path)
 {
     float top  = path.tall;
+    float half = path.broad * 0.5;
+    float kerb = half - given.inset;
+    float lamp = Math::Minimum(top - 2.2, given.lamp_up);
     int   bays = Math::Maximum(1, int(Math::Round(path.length / Math::Maximum(given.every, 4))));
     float bay  = path.length / bays;
-    path.Box(given.soffit, 0, path.length, 0, top - 1.06, given.half * 2, 0.12);
+    path.Box(given.soffit, 0, path.length, 0, top - 1.06, half * 2, 0.12);
     for (float side = -1; side < 2; side += 2)
     {
-        path.Box(given.stone, 0, path.length, side * given.kerb, top - 1.82, 0.62, 0.78, 0.08);
-        path.Box(given.line, 0, path.length, side * (given.kerb - 0.32), top - 1.5, 0.03, 0.12);
+        path.Box(given.stone, 0, path.length, side * kerb, top - 1.82, 0.62, 0.78, 0.08);
+        path.Box(given.line, 0, path.length, side * (kerb - 0.32), top - 1.5, 0.03, 0.12);
     }
     for (int number = 0; number <= bays; ++number)
     {
         float at = Math::Minimum(Math::Maximum(number * bay, 0.6), path.length - 0.6);
         AddCrossBeam(given, path, at, top - 1.8, 0.8, 0.76, 0.1);
-        if (given.column > 0)
+        if (given.column > 0 && kerb > 2)
         {
-            AddColumn(given, path, at, given.kerb, number * 2 + 1);
-            AddColumn(given, path, at, -given.kerb, number * 2 + 2);
+            AddColumn(given, path, at, kerb, number * 2 + 1);
+            AddColumn(given, path, at, -kerb, number * 2 + 2);
         }
         if (number == bays)
         {
@@ -184,18 +196,21 @@ void BuildUndercity(Part::Undercity given, Strand path)
         {
             AddCrossBeam(given, path, number * bay + bay * rib / 4, top - 1.42, 0.3, 0.38, 0.05);
         }
-        AddLamp(given, path, number * bay + bay * 0.25, number % 2 == 0 ? 1.6 : -1.6, top - 2.2);
-        AddLamp(given, path, number * bay + bay * 0.75, number % 2 == 0 ? -1.6 : 1.6, top - 2.2);
-        AddSkylight(given, path, number * bay + bay * 0.375, number % 2 == 0 ? given.half - 1.35 : 1.35 - given.half);
-        AddSkylight(given, path, number * bay + bay * 0.625, number % 2 == 0 ? given.half - 1.35 : 1.35 - given.half);
+        AddLamp(given, path, number * bay + bay * 0.25, number % 2 == 0 ? kerb * 0.37 : kerb * -0.37, lamp);
+        AddLamp(given, path, number * bay + bay * 0.75, number % 2 == 0 ? kerb * -0.37 : kerb * 0.37, lamp);
+        AddSkylight(given, path, number * bay + bay * 0.375, number % 2 == 0 ? half - 1.35 : 1.35 - half);
+        AddSkylight(given, path, number * bay + bay * 0.625, number % 2 == 0 ? half - 1.35 : 1.35 - half);
     }
-    AddPipe(given, path, given.pipe, given.half - 0.5, top - 2.9, 0.46, 6);
-    AddPipe(given, path, given.other_pipe, given.half - 0.98, top - 2.8, 0.28, 6);
-    AddPipe(given, path, given.steel, given.half - 0.92, top - 2.42, 0.16, 3);
-    AddPipe(given, path, given.other_pipe, given.half - 0.66, top - 2.36, 0.11, 3);
-    AddDuct(given, path, 0.72 - given.half);
+    AddPipe(given, path, given.pipe, half - 0.5, top - 2.9, 0.46, 6);
+    AddPipe(given, path, given.other_pipe, half - 0.98, top - 2.8, 0.28, 6);
+    AddPipe(given, path, given.steel, half - 0.92, top - 2.42, 0.16, 3);
+    AddPipe(given, path, given.other_pipe, half - 0.66, top - 2.36, 0.11, 3);
+    AddDuct(given, path, 0.72 - half);
     AddTray(given, path, 0.25);
 }
+
+const float farthest_deck = 12;
+const float farthest_wall = 3;
 
 void BuildHungSign(Part::HungSign given, Strand path)
 {
@@ -203,9 +218,30 @@ void BuildHungSign(Part::HungSign given, Strand path)
     path.Box(given.metal, 0, path.length, 0, 0, 0.26, path.tall, 0.05);
     path.Box(given.light, 0.1, path.length - 0.1, 0, -0.04, 0.12, 0.05);
     path.Box(given.line, 0.02, path.length - 0.02, 0, path.tall - 0.1, 0.28, 0.05);
-    for (float at = 0.3; at < path.length; at += Math::Maximum(path.length - 0.6, 0.5))
+    if (given.on_wall)
     {
-        Upright(path, given.metal, at, 0, path.tall, path.tall + given.hangs, 0.06, 0.06, 0);
+        Vector3 away  = path.Level(0) - path.Level(1);
+        Vector3 upper = path.Level(0, 0, path.tall - 0.16);
+        Vector3 lower = path.Level(0, 0, 0.16);
+        float   gap   = Math::Maximum(path.Free(upper, upper + away * farthest_wall), path.Free(lower, lower + away * farthest_wall));
+        gap           = gap < farthest_wall ? gap : 0.5;
+        path.Beam(given.metal, upper + away * gap, path.Level(0.3, 0, path.tall - 0.16), 0.12, 0.12, Vector3(0, 1, 0), 0);
+        path.Beam(given.metal, lower + away * gap, path.Level(0.3, 0, 0.16), 0.12, 0.12, Vector3(0, 1, 0), 0);
+        path.Beam(given.metal, path.Level(0, 0, -0.1) + away * (gap - 0.05), path.Level(0, 0, path.tall + 0.1) + away * (gap - 0.05), 0.4, 0.1, away, 0.02);
+    }
+    for (float at = 0.3; !given.on_wall && at < path.length; at += Math::Maximum(path.length - 0.6, 0.5))
+    {
+        Vector3 top   = path.Level(at, 0, path.tall - 0.02);
+        float   above = path.Free(top, top + Vector3(0, farthest_deck, 0));
+        if (above < farthest_deck)
+        {
+            Upright(path, given.metal, at, 0, path.tall - 0.02, path.tall + above, 0.06, 0.06, 0);
+            Upright(path, given.metal, at, 0, path.tall + above - 0.1, path.tall + above, 0.2, 0.2, 0);
+        }
+        else
+        {
+            Upright(path, given.metal, at, 0, -path.Free(path.Level(at, 0, 0), path.Level(at, 0, -farthest_deck)) - 0.1, path.tall, 0.12, 0.12, 0.02);
+        }
     }
     for (float side = given.both ? -1 : 1; side < 2; side += 2)
     {
@@ -240,24 +276,6 @@ void BuildLitBarrier(Part::LitBarrier given, Strand path)
     Upright(path, given.hazard, path.length - 0.19, 0, -0.6, 1.04, 0.44, 0.78, 0.09);
 }
 
-Content::Prototype WareOf(Content::ShopWare ware, float chance)
-{
-    return chance < 0.4 || !ware.shelf_2.exists ? ware.shelf_1 : chance < 0.75 || !ware.shelf_3.exists ? ware.shelf_2 : ware.shelf_3;
-}
-
-void LayWares(Part::MarketStall given, Strand path, int seed, float from, float to, float side, float up)
-{
-    float wide = Math::Maximum(given.ware.wide, 0.14);
-    for (float at = from + wide * 0.6; at < to - wide * 0.4; at += wide * 1.12)
-    {
-        if (path.Chance(seed) < 0.86)
-        {
-            path.Place(WareOf(given.ware, path.Chance(seed + 500)), path.Level(at, side + path.Chance(seed + 900) * 0.08, up), path.Yaw(at) + 90 + path.Chance(seed + 1300) * 30 - 15);
-        }
-        ++seed;
-    }
-}
-
 void BuildMarketStall(Part::MarketStall given, Strand path)
 {
     float   length = path.length;
@@ -270,19 +288,23 @@ void BuildMarketStall(Part::MarketStall given, Strand path)
         }
     }
     path.Beam(given.roof, path.Level(length * 0.5, -1.5, 2.36), path.Level(length * 0.5, 1.3, 2.82), length + 0.4, 0.05, upward, 0);
+    for (float at = 0.06; at < length; at += Math::Maximum(length - 0.12, 0.5))
+    {
+        path.Beam(given.steel, path.Level(at, -1.5, 2.31), path.Level(at, 1.3, 2.77), 0.05, 0.05, upward, 0);
+    }
     path.Box(given.board, -0.2, length + 0.2, -1.52, 2.06, 0.05, 0.36, 0);
     path.Box(given.trim, -0.2, length + 0.2, -1.55, 2.02, 0.05, 0.05, 0);
-    path.Write(given.letters, given.text, length * 0.5, -1.56, 2.13, 0.21, 0.02, given.font);
-    path.Box(given.counter, 0.12, length - 0.12, -0.62, 0, 0.66, 0.84, 0.03);
-    path.Box(given.trim, 0.14, length - 0.14, -0.96, 0.62, 0.02, 0.05, 0);
-    path.Box(given.steel, 0.06, length - 0.06, -0.62, 0.84, 0.8, 0.05, 0.01);
     path.Box(given.sheet, 0.1, length - 0.1, 1.08, 0.1, 0.04, 2.3, 0);
-    for (int row = 0; row < 3; ++row)
+    path.Box(given.light, 0.4, length - 0.4, -0.2, 2.44, 0.07, 0.05, 0);
+    path.Place(given.lamp, path.Level(length * 0.5, -0.3, 2.34), path.Yaw(length * 0.5));
+    if (given.text.length > 0)
     {
-        path.Box(given.steel, 0.1, length - 0.1, 0.86, 0.5 + row * 0.56, 0.42, 0.04, 0);
-        LayWares(given, path, 100 + row * 100, 0.12, length - 0.12, 0.84, 0.54 + row * 0.56);
+        path.Write(given.letters, given.text, length * 0.5, -1.56, 2.13, 0.21, 0.02, given.font);
     }
-    LayWares(given, path, 500, 0.12, length - 0.12, -0.56, 0.89);
-    path.Box(given.light, 0.4, length - 0.4, -0.2, 2.4, 0.07, 0.05, 0);
-    path.Place(given.lamp, path.Level(length * 0.5, -0.3, 2.3), path.Yaw(length * 0.5));
+    if (given.counter.exists)
+    {
+        path.Box(given.counter, 0.12, length - 0.12, -0.71, 0, 0.48, 0.84, 0.03);
+        path.Box(given.trim, 0.14, length - 0.14, -0.96, 0.62, 0.02, 0.05, 0);
+        path.Box(given.steel, 0.06, length - 0.06, -0.71, 0.84, 0.62, 0.05, 0.01);
+    }
 }

@@ -1,0 +1,2255 @@
+room_look cyberfall:low_look_arms
+    name    = "Lowtown, Gun Shop"
+    group   = "Lowtown"
+    about   = "A plastered room with bands of colour, kept up by whoever works in it"
+    floor   = cyberfall:room_floor_boards
+    walls   = cyberfall:wells_plaster_sand
+    ceiling = cyberfall:wells_plaster_cream
+
+    interior
+        style  = "stripes"
+        panel = cyberfall:wells_plaster_sand
+        second = cyberfall:wells_plaster_coffee
+        trim = cyberfall:wells_plaster_coffee
+        accent = cyberfall:wells_plaster_sunset
+        gloss = cyberfall:room_floor_boards
+        inlay = cyberfall:inside_brass
+        line = cyberfall:wells_plaster_cream
+        light = cyberfall:inside_warm_light
+        cool = cyberfall:inside_warm_light
+        glow = cyberfall:inside_white_light
+        lamp = cyberfall:ceiling_glow
+        corner = cyberfall:edge_glow
+
+room_look cyberfall:low_look_mercado
+    name    = "Lowtown, Mercado"
+    group   = "Lowtown"
+    about   = "A plastered room with bands of colour, kept up by whoever works in it"
+    floor   = cyberfall:room_floor_tiles
+    walls   = cyberfall:wells_plaster_cream
+    ceiling = cyberfall:wells_plaster_cream
+
+    interior
+        style  = "stripes"
+        panel = cyberfall:wells_plaster_cream
+        second = cyberfall:wells_plaster_sunset
+        trim = cyberfall:wells_plaster_coffee
+        accent = cyberfall:wells_plaster_mint
+        gloss = cyberfall:room_floor_tiles
+        inlay = cyberfall:inside_brass
+        line = cyberfall:wells_plaster_plum
+        light = cyberfall:inside_warm_light
+        cool = cyberfall:inside_warm_light
+        glow = cyberfall:inside_white_light
+        lamp = cyberfall:ceiling_glow
+        corner = cyberfall:edge_glow
+
+room_look cyberfall:low_look_cafe
+    name    = "Lowtown, Cafe"
+    group   = "Lowtown"
+    about   = "A plastered room with bands of colour, kept up by whoever works in it"
+    floor   = cyberfall:room_floor_tiles
+    walls   = cyberfall:wells_plaster_clay
+    ceiling = cyberfall:wells_plaster_cream
+
+    interior
+        style  = "stripes"
+        panel = cyberfall:wells_plaster_clay
+        second = cyberfall:wells_plaster_plum
+        trim = cyberfall:wells_plaster_coffee
+        accent = cyberfall:wells_plaster_sunset
+        gloss = cyberfall:room_floor_tiles
+        inlay = cyberfall:inside_brass
+        line = cyberfall:wells_plaster_mint
+        light = cyberfall:inside_warm_light
+        cool = cyberfall:inside_warm_light
+        glow = cyberfall:inside_white_light
+        lamp = cyberfall:ceiling_glow
+        corner = cyberfall:edge_glow
+
+room_look cyberfall:low_look_clinic
+    name    = "Lowtown, Clinic"
+    group   = "Lowtown"
+    about   = "A plastered room with bands of colour, kept up by whoever works in it"
+    floor   = cyberfall:room_floor_tiles
+    walls   = cyberfall:wells_plaster_cream
+    ceiling = cyberfall:wells_plaster_cream
+
+    interior
+        style  = "stripes"
+        panel = cyberfall:wells_plaster_cream
+        second = cyberfall:wells_plaster_mint
+        trim = cyberfall:wells_plaster_coffee
+        accent = cyberfall:wells_plaster_cream
+        gloss = cyberfall:room_floor_tiles
+        inlay = cyberfall:inside_brass
+        line = cyberfall:wells_plaster_clay
+        light = cyberfall:inside_warm_light
+        cool = cyberfall:inside_warm_light
+        glow = cyberfall:inside_white_light
+        lamp = cyberfall:ceiling_glow
+        corner = cyberfall:edge_glow
+
+room_look cyberfall:low_look_works
+    name    = "Lowtown, Repairs"
+    group   = "Lowtown"
+    about   = "A plastered room with bands of colour, kept up by whoever works in it"
+    floor   = cyberfall:room_concrete
+    walls   = cyberfall:wells_plaster_cream
+    ceiling = cyberfall:wells_plaster_cream
+
+    interior
+        style  = "stripes"
+        panel = cyberfall:wells_plaster_cream
+        second = cyberfall:wells_plaster_sunset
+        trim = cyberfall:wells_plaster_coffee
+        accent = cyberfall:wells_plaster_sand
+        gloss = cyberfall:room_concrete
+        inlay = cyberfall:inside_brass
+        line = cyberfall:wells_plaster_coffee
+        light = cyberfall:inside_warm_light
+        cool = cyberfall:inside_warm_light
+        glow = cyberfall:inside_white_light
+        lamp = cyberfall:ceiling_glow
+        corner = cyberfall:edge_glow
+
+room_look cyberfall:low_look_pawn
+    name    = "Lowtown, Pawnbroker"
+    group   = "Lowtown"
+    about   = "A plastered room with bands of colour, kept up by whoever works in it"
+    floor   = cyberfall:room_floor_boards
+    walls   = cyberfall:wells_plaster_cream
+    ceiling = cyberfall:wells_plaster_cream
+
+    interior
+        style  = "stripes"
+        panel = cyberfall:wells_plaster_cream
+        second = cyberfall:wells_plaster_plum
+        trim = cyberfall:wells_plaster_coffee
+        accent = cyberfall:wells_plaster_clay
+        gloss = cyberfall:room_floor_boards
+        inlay = cyberfall:inside_brass
+        line = cyberfall:wells_plaster_sand
+        light = cyberfall:inside_warm_light
+        cool = cyberfall:inside_warm_light
+        glow = cyberfall:inside_white_light
+        lamp = cyberfall:ceiling_glow
+        corner = cyberfall:edge_glow
+
+room_look cyberfall:low_look_hotel
+    name    = "Lowtown, Hotel"
+    group   = "Lowtown"
+    about   = "A plastered room with bands of colour, kept up by whoever works in it"
+    floor   = cyberfall:room_floor_boards
+    walls   = cyberfall:wells_plaster_clay
+    ceiling = cyberfall:wells_plaster_cream
+
+    interior
+        style  = "stripes"
+        panel = cyberfall:wells_plaster_clay
+        second = cyberfall:wells_plaster_navy
+        trim = cyberfall:wells_plaster_coffee
+        accent = cyberfall:wells_plaster_sand
+        gloss = cyberfall:room_floor_boards
+        inlay = cyberfall:inside_brass
+        line = cyberfall:wells_plaster_cream
+        light = cyberfall:inside_warm_light
+        cool = cyberfall:inside_warm_light
+        glow = cyberfall:inside_white_light
+        lamp = cyberfall:ceiling_glow
+        corner = cyberfall:edge_glow
+
+room_look cyberfall:low_look_home
+    name    = "Lowtown, Home"
+    group   = "Lowtown"
+    about   = "A plastered room with bands of colour, kept up by whoever works in it"
+    floor   = cyberfall:room_floor_boards
+    walls   = cyberfall:wells_plaster_cream
+    ceiling = cyberfall:wells_plaster_cream
+
+    interior
+        style  = "stripes"
+        panel = cyberfall:wells_plaster_cream
+        second = cyberfall:wells_plaster_clay
+        trim = cyberfall:wells_plaster_coffee
+        accent = cyberfall:wells_plaster_mint
+        gloss = cyberfall:room_floor_boards
+        inlay = cyberfall:inside_brass
+        line = cyberfall:wells_plaster_coffee
+        light = cyberfall:inside_warm_light
+        cool = cyberfall:inside_warm_light
+        glow = cyberfall:inside_white_light
+        lamp = cyberfall:ceiling_glow
+        corner = cyberfall:edge_glow
+
+room_look cyberfall:low_look_flat
+    name    = "Lowtown, Flat"
+    group   = "Lowtown"
+    about   = "A plastered room with bands of colour, kept up by whoever works in it"
+    floor   = cyberfall:room_floor_boards
+    walls   = cyberfall:wells_plaster_mint
+    ceiling = cyberfall:wells_plaster_cream
+
+    interior
+        style  = "stripes"
+        panel = cyberfall:wells_plaster_mint
+        second = cyberfall:wells_plaster_navy
+        trim = cyberfall:wells_plaster_coffee
+        accent = cyberfall:wells_plaster_sand
+        gloss = cyberfall:room_floor_boards
+        inlay = cyberfall:inside_brass
+        line = cyberfall:wells_plaster_cream
+        light = cyberfall:inside_warm_light
+        cool = cyberfall:inside_warm_light
+        glow = cyberfall:inside_white_light
+        lamp = cyberfall:ceiling_glow
+        corner = cyberfall:edge_glow
+
+front cyberfall:face_gun_shop
+    name   = "Guns"
+    height = 3.9
+    depth  = 0.35
+
+    shop_face
+        door = 2.9
+        words = "GUNS"
+        small = "AMMUNITION"
+        size = 0.56
+        barred = true
+        letters = cyberfall:line_red
+        line = cyberfall:line_amber
+        foot = cyberfall:foot_dark
+        shutter = cyberfall:gate_steel
+        font = cyberfall:sign_wide
+        small_font = cyberfall:sign_square
+
+front cyberfall:face_mercado
+    name   = "Mercado"
+    height = 3.9
+    depth  = 0.35
+
+    shop_face
+        door = 0
+        words = "RIO BRAVO MERCADO"
+        small = "FOOD  WATER"
+        size = 0.5
+        letters = cyberfall:line_amber
+        line = cyberfall:line_magenta
+        foot = cyberfall:foot_terracotta
+        awning = cyberfall:wells_awning_red
+        shutter = cyberfall:gate_green
+        font = cyberfall:sign_wide
+        small_font = cyberfall:sign_square
+
+front cyberfall:face_cafe
+    name   = "Cafe"
+    height = 3.9
+    depth  = 0.35
+
+    shop_face
+        door = -3.6
+        words = "EL SOL CAFE"
+        small = "OPEN"
+        size = 0.54
+        letters = cyberfall:line_magenta
+        line = cyberfall:line_amber
+        foot = cyberfall:foot_turquoise
+        awning = cyberfall:wells_awning_teal
+        font = cyberfall:sign_wide
+        small_font = cyberfall:sign_square
+
+front cyberfall:face_clinic
+    name   = "Clinic"
+    height = 3.9
+    depth  = 0.35
+
+    shop_face
+        door = 3.4
+        words = "CLINIC"
+        small = "WALK IN"
+        size = 0.56
+        letters = cyberfall:lamp_warm
+        line = cyberfall:line_red
+        foot = cyberfall:foot_stone
+        shutter = cyberfall:gate_steel
+        font = cyberfall:sign_wide
+        small_font = cyberfall:sign_square
+
+front cyberfall:face_repairs
+    name   = "Repairs"
+    height = 3.9
+    depth  = 0.35
+
+    shop_face
+        door = 3.6
+        words = "REPAIRS"
+        small = "PARTS"
+        size = 0.56
+        letters = cyberfall:line_amber
+        line = cyberfall:line_red
+        foot = cyberfall:foot_hazard
+        shutter = cyberfall:gate_rust
+        font = cyberfall:sign_wide
+        small_font = cyberfall:sign_square
+
+front cyberfall:face_pawnbroker
+    name   = "Pawnbroker"
+    height = 3.9
+    depth  = 0.35
+
+    shop_face
+        door = -2.9
+        words = "PAWN"
+        small = "LOANS"
+        size = 0.58
+        barred = true
+        letters = cyberfall:line_amber
+        line = cyberfall:line_magenta
+        foot = cyberfall:foot_dark
+        shutter = cyberfall:gate_rust
+        font = cyberfall:sign_wide
+        small_font = cyberfall:sign_square
+
+front cyberfall:face_hotel
+    name   = "Hotel"
+    height = 3.9
+    depth  = 0.35
+
+    shop_face
+        door = 0
+        words = "GRAND HOTEL"
+        small = "ROOMS"
+        size = 0.52
+        letters = cyberfall:line_magenta
+        line = cyberfall:line_amber
+        foot = cyberfall:foot_terracotta
+        font = cyberfall:sign_wide
+        small_font = cyberfall:sign_square
+
+front cyberfall:face_flats
+    name   = "Flats"
+    height = 3.9
+    depth  = 0.35
+
+    shop_face
+        door = 0
+        words = "214"
+        small = "FLAT TO LET"
+        size = 0.5
+        opens = false
+        glass = cyberfall:shut_blinds
+        letters = cyberfall:foot_label
+        line = cyberfall:line_amber
+        foot = cyberfall:foot_stone
+        font = cyberfall:sign_wide
+        small_font = cyberfall:sign_square
+
+prototype cyberfall:plant_chile
+    copy_of = cyberfall:potted_chile
+    name    = "Potted Chile"
+
+    item
+        value  = 22
+        weight = 4
+
+prototype cyberfall:plant_geranium
+    copy_of = cyberfall:potted_geranium
+    name    = "Potted Geranium"
+
+    item
+        value  = 16
+        weight = 4
+
+prototype cyberfall:plant_rosemary
+    copy_of = cyberfall:potted_rosemary
+    name    = "Potted Rosemary"
+
+    item
+        value  = 18
+        weight = 4
+
+prototype cyberfall:plant_aloe
+    copy_of = cyberfall:potted_aloe
+    name    = "Potted Aloe"
+
+    item
+        value  = 20
+        weight = 3
+
+prototype cyberfall:plant_hens
+    copy_of = cyberfall:potted_hens_and_chicks
+    name    = "Potted Hens and Chicks"
+
+    item
+        value  = 14
+        weight = 3
+
+prototype cyberfall:plant_barrel
+    copy_of = cyberfall:potted_golden_barrel
+    name    = "Potted Barrel Cactus"
+
+    item
+        value  = 26
+        weight = 5
+
+prototype cyberfall:plant_san_pedro
+    copy_of = cyberfall:potted_san_pedro
+    name    = "Potted San Pedro"
+
+    item
+        value  = 45
+        weight = 8
+
+prototype cyberfall:plant_agave
+    copy_of = cyberfall:potted_agave
+    name    = "Potted Agave"
+
+    item
+        value  = 30
+        weight = 5
+
+prototype cyberfall:stall_radio_1
+    copy_of = cyberfall:orange_radio
+    name    = "Radio"
+
+    item
+        value  = 45
+        weight = 3.5
+
+prototype cyberfall:stall_radio_2
+    copy_of = cyberfall:olive_radio
+    name    = "Radio"
+
+    item
+        value  = 45
+        weight = 3.5
+
+prototype cyberfall:stall_handheld
+    copy_of = cyberfall:field_handheld
+    name    = "Field Handheld"
+
+    item
+        value  = 60
+        weight = 0.6
+
+routine cyberfall:low_long
+    name    = "Lowtown, Long Day"
+    minutes = 10
+
+    task task_0
+        hour  = 7
+        place = "work"
+
+    task task_1
+        hour  = 21.5
+        place = "leisure"
+
+    task task_2
+        hour  = 23
+        place = "home"
+
+routine cyberfall:low_short
+    name    = "Lowtown, Until Eight"
+    minutes = 10
+
+    task task_0
+        hour  = 7.5
+        place = "work"
+
+    task task_1
+        hour  = 20
+        place = "leisure"
+
+    task task_2
+        hour  = 22.5
+        place = "home"
+
+routine cyberfall:low_shop
+    name    = "Lowtown, Shop Hours"
+    minutes = 10
+
+    task task_0
+        hour  = 9
+        place = "work"
+
+    task task_1
+        hour  = 21
+        place = "leisure"
+
+    task task_2
+        hour  = 23.5
+        place = "home"
+
+routine cyberfall:low_early
+    name    = "Lowtown, Early"
+    minutes = 10
+
+    task task_0
+        hour  = 6
+        place = "work"
+
+    task task_1
+        hour  = 20
+        place = "leisure"
+
+    task task_2
+        hour  = 22
+        place = "home"
+
+routine cyberfall:low_market
+    name    = "Lowtown, Market Hours"
+    minutes = 10
+
+    task task_0
+        hour  = 8
+        place = "work"
+
+    task task_1
+        hour  = 20
+        place = "leisure"
+
+    task task_2
+        hour  = 22.5
+        place = "home"
+
+routine cyberfall:low_night
+    name    = "Lowtown, Nights"
+    minutes = 10
+
+    task task_0
+        hour  = 3
+        place = "home"
+
+    task task_1
+        hour  = 10.5
+        place = "leisure"
+
+    task task_2
+        hour  = 12
+        place = "work"
+
+prototype cyberfall:key_low_gunsmith
+    copy_of = base:strongbox_key
+    name    = "Keys of the Gunsmith"
+
+loot_list cyberfall:pockets_low_gunsmith
+    name = "Pockets"
+
+    loot goods_0
+        item       = base:coin
+        count      = 15
+        count_most = 40
+
+    loot goods_1
+        item       = cyberfall:key_low_gunsmith
+        count      = 1
+        count_most = 1
+
+loot_list cyberfall:belongings_low_gunsmith
+    name = "Belongings"
+
+    loot goods_0
+        item       = base:coin
+        count      = 30
+        count_most = 70
+
+    loot goods_1
+        item       = cyberfall:photographs
+        count      = 1
+        count_most = 1
+
+    loot goods_2
+        item       = cyberfall:whiskey
+        count      = 1
+        count_most = 2
+
+    loot goods_3
+        item       = cyberfall:torch
+        count      = 1
+        count_most = 1
+
+character cyberfall:low_gunsmith
+    name       = "Gunsmith"
+    look       = human_looks:polo_moustache
+    animations = human_sets:man
+
+    day
+
+    talk
+        job   = "gunsmith"
+        names = cyberfall:men
+
+    health
+        most = 80
+
+    hands
+        bare = base:fists
+
+    temper
+        fights  = true
+        nerve   = 0.6
+        faction = cyberfall:lowtown_people
+
+    container
+        contents = cyberfall:pockets_low_gunsmith
+
+    life
+        plan  = cyberfall:town_life
+        age   = 33
+        fixed = "counter"
+        stays = true
+
+    trade
+        buys = "weapon"
+
+prototype cyberfall:key_low_grocer
+    copy_of = base:strongbox_key
+    name    = "Keys of the Grocer"
+
+loot_list cyberfall:pockets_low_grocer
+    name = "Pockets"
+
+    loot goods_0
+        item       = base:coin
+        count      = 19
+        count_most = 45
+
+    loot goods_1
+        item       = cyberfall:key_low_grocer
+        count      = 1
+        count_most = 1
+
+loot_list cyberfall:belongings_low_grocer
+    name = "Belongings"
+
+    loot goods_0
+        item       = base:coin
+        count      = 30
+        count_most = 76
+
+    loot goods_1
+        item       = cyberfall:old_letters
+        count      = 2
+        count_most = 3
+
+    loot goods_2
+        item       = cyberfall:tablets
+        count      = 1
+        count_most = 1
+
+character cyberfall:low_grocer
+    name       = "Grocer"
+    look       = human_looks:scarf_elder
+    animations = human_sets:woman
+
+    day
+
+    talk
+        job   = "grocer"
+        names = cyberfall:women
+
+    health
+        most = 45
+
+    hands
+        bare = base:fists
+
+    temper
+        fights  = false
+        nerve   = 0.35
+        faction = cyberfall:lowtown_people
+
+    container
+        contents = cyberfall:pockets_low_grocer
+
+    life
+        plan  = cyberfall:town_life
+        age   = 71
+        fixed = "counter"
+        stays = true
+
+    trade
+
+prototype cyberfall:key_low_cook
+    copy_of = base:strongbox_key
+    name    = "Keys of the Cook"
+
+loot_list cyberfall:pockets_low_cook
+    name = "Pockets"
+
+    loot goods_0
+        item       = base:coin
+        count      = 23
+        count_most = 50
+
+    loot goods_1
+        item       = cyberfall:key_low_cook
+        count      = 1
+        count_most = 1
+
+loot_list cyberfall:belongings_low_cook
+    name = "Belongings"
+
+    loot goods_0
+        item       = base:coin
+        count      = 30
+        count_most = 82
+
+    loot goods_1
+        item       = cyberfall:hot_sauce
+        count      = 2
+        count_most = 4
+
+    loot goods_2
+        item       = cyberfall:photographs
+        count      = 1
+        count_most = 1
+
+character cyberfall:low_cook
+    name       = "Cook"
+    look       = human_looks:diamond_vest_woman
+    animations = human_sets:woman
+
+    day
+
+    talk
+        job   = "cook"
+        names = cyberfall:women
+
+    health
+        most = 65
+
+    hands
+        bare = base:fists
+
+    temper
+        fights  = true
+        nerve   = 0.6
+        faction = cyberfall:lowtown_people
+
+    container
+        contents = cyberfall:pockets_low_cook
+
+    life
+        plan  = cyberfall:town_life
+        age   = 47
+        fixed = "feeds"
+        stays = true
+
+    trade
+        buys = "none"
+
+prototype cyberfall:key_low_barkeep
+    copy_of = base:strongbox_key
+    name    = "Keys of the Barkeep"
+
+loot_list cyberfall:pockets_low_barkeep
+    name = "Pockets"
+
+    loot goods_0
+        item       = base:coin
+        count      = 27
+        count_most = 55
+
+    loot goods_1
+        item       = cyberfall:key_low_barkeep
+        count      = 1
+        count_most = 1
+
+loot_list cyberfall:belongings_low_barkeep
+    name = "Belongings"
+
+    loot goods_0
+        item       = base:coin
+        count      = 30
+        count_most = 88
+
+    loot goods_1
+        item       = cyberfall:cassette
+        count      = 3
+        count_most = 5
+
+    loot goods_2
+        item       = cyberfall:beer
+        count      = 2
+        count_most = 4
+
+character cyberfall:low_barkeep
+    name       = "Barkeep"
+    look       = human_looks:striped_skater
+    animations = human_sets:man
+
+    day
+
+    talk
+        job   = "barkeep"
+        names = cyberfall:men
+
+    health
+        most = 70
+
+    hands
+        bare = base:fists
+
+    temper
+        fights  = true
+        nerve   = 0.6
+        faction = cyberfall:lowtown_people
+
+    container
+        contents = cyberfall:pockets_low_barkeep
+
+    life
+        plan  = cyberfall:town_life
+        age   = 24
+        fixed = "barkeep"
+        stays = true
+
+    trade
+        buys = "none"
+
+prototype cyberfall:key_low_doctor
+    copy_of = base:strongbox_key
+    name    = "Keys of the Doctor"
+
+loot_list cyberfall:pockets_low_doctor
+    name = "Pockets"
+
+    loot goods_0
+        item       = base:coin
+        count      = 31
+        count_most = 60
+
+    loot goods_1
+        item       = cyberfall:key_low_doctor
+        count      = 1
+        count_most = 1
+
+loot_list cyberfall:belongings_low_doctor
+    name = "Belongings"
+
+    loot goods_0
+        item       = base:coin
+        count      = 30
+        count_most = 94
+
+    loot goods_1
+        item       = cyberfall:book_2
+        count      = 1
+        count_most = 2
+
+    loot goods_2
+        item       = cyberfall:wine
+        count      = 1
+        count_most = 2
+
+character cyberfall:low_doctor
+    name       = "Doctor"
+    look       = human_looks:mint_doctor
+    animations = human_sets:man
+
+    day
+
+    talk
+        job   = "doctor"
+        names = cyberfall:men
+
+    health
+        most = 55
+
+    hands
+        bare = base:fists
+
+    temper
+        fights  = false
+        nerve   = 0.35
+        faction = cyberfall:lowtown_people
+
+    container
+        contents = cyberfall:pockets_low_doctor
+
+    life
+        plan  = cyberfall:town_life
+        age   = 61
+        fixed = "carer"
+        stays = true
+
+    trade
+        buys = "remedy implant"
+
+    surgeon
+        fee     = 90
+        table   = cyberfall:oasis_city/low_clinic_door/table
+        message = cyberfall:operation
+
+prototype cyberfall:key_low_mechanic
+    copy_of = base:strongbox_key
+    name    = "Keys of the Mechanic"
+
+loot_list cyberfall:pockets_low_mechanic
+    name = "Pockets"
+
+    loot goods_0
+        item       = base:coin
+        count      = 35
+        count_most = 65
+
+    loot goods_1
+        item       = cyberfall:key_low_mechanic
+        count      = 1
+        count_most = 1
+
+loot_list cyberfall:belongings_low_mechanic
+    name = "Belongings"
+
+    loot goods_0
+        item       = base:coin
+        count      = 30
+        count_most = 100
+
+    loot goods_1
+        item       = cyberfall:wrench
+        count      = 1
+        count_most = 1
+
+    loot goods_2
+        item       = cyberfall:book_4
+        count      = 1
+        count_most = 1
+
+    loot goods_3
+        item       = cyberfall:cassette
+        count      = 1
+        count_most = 2
+
+character cyberfall:low_mechanic
+    name       = "Mechanic"
+    look       = human_looks:stepped_vest_fighter
+    animations = human_sets:woman
+
+    day
+
+    talk
+        job   = "mechanic"
+        names = cyberfall:women
+
+    health
+        most = 85
+
+    hands
+        bare = base:fists
+
+    temper
+        fights  = true
+        nerve   = 0.6
+        faction = cyberfall:lowtown_people
+
+    container
+        contents = cyberfall:pockets_low_mechanic
+
+    life
+        plan  = cyberfall:town_life
+        age   = 42
+        fixed = "mechanic"
+        stays = true
+
+    trade
+        mends = true
+
+prototype cyberfall:key_low_pawnbroker
+    copy_of = base:strongbox_key
+    name    = "Keys of the Pawnbroker"
+
+loot_list cyberfall:pockets_low_pawnbroker
+    name = "Pockets"
+
+    loot goods_0
+        item       = base:coin
+        count      = 39
+        count_most = 70
+
+    loot goods_1
+        item       = cyberfall:key_low_pawnbroker
+        count      = 1
+        count_most = 1
+
+loot_list cyberfall:belongings_low_pawnbroker
+    name = "Belongings"
+
+    loot goods_0
+        item       = base:coin
+        count      = 30
+        count_most = 106
+
+    loot goods_1
+        item       = cyberfall:old_letters
+        count      = 1
+        count_most = 1
+
+    loot goods_2
+        item       = cyberfall:whiskey
+        count      = 1
+        count_most = 1
+
+    loot goods_3
+        item       = cyberfall:photographs
+        count      = 1
+        count_most = 2
+
+character cyberfall:low_pawnbroker
+    name       = "Pawnbroker"
+    look       = human_looks:corpo_pinstripe
+    animations = human_sets:man
+
+    day
+
+    talk
+        job   = "pawnbroker"
+        names = cyberfall:men
+
+    health
+        most = 60
+
+    hands
+        bare = base:fists
+
+    temper
+        fights  = true
+        nerve   = 0.6
+        faction = cyberfall:lowtown_people
+
+    container
+        contents = cyberfall:pockets_low_pawnbroker
+
+    life
+        plan  = cyberfall:town_life
+        age   = 53
+        fixed = "lender"
+        stays = true
+
+    trade
+        fence = true
+
+prototype cyberfall:key_low_innkeeper
+    copy_of = base:strongbox_key
+    name    = "Keys of the Hotel Keeper"
+
+loot_list cyberfall:pockets_low_innkeeper
+    name = "Pockets"
+
+    loot goods_0
+        item       = base:coin
+        count      = 43
+        count_most = 75
+
+    loot goods_1
+        item       = cyberfall:key_low_innkeeper
+        count      = 1
+        count_most = 1
+
+loot_list cyberfall:belongings_low_innkeeper
+    name = "Belongings"
+
+    loot goods_0
+        item       = base:coin
+        count      = 30
+        count_most = 112
+
+    loot goods_1
+        item       = cyberfall:book_1
+        count      = 1
+        count_most = 2
+
+    loot goods_2
+        item       = cyberfall:cassette
+        count      = 1
+        count_most = 1
+
+character cyberfall:low_innkeeper
+    name       = "Hotel Keeper"
+    look       = human_looks:operator
+    animations = human_sets:man
+
+    day
+
+    talk
+        job   = "hotel keeper"
+        names = cyberfall:men
+
+    health
+        most = 60
+
+    hands
+        bare = base:fists
+
+    temper
+        fights  = false
+        nerve   = 0.35
+        faction = cyberfall:lowtown_people
+
+    container
+        contents = cyberfall:pockets_low_innkeeper
+
+    life
+        plan  = cyberfall:town_life
+        age   = 45
+        fixed = "rents_beds"
+        stays = true
+
+prototype cyberfall:key_market_radios
+    copy_of = base:strongbox_key
+    name    = "Keys of the Radio Seller"
+
+loot_list cyberfall:pockets_market_radios
+    name = "Pockets"
+
+    loot goods_0
+        item       = base:coin
+        count      = 47
+        count_most = 80
+
+    loot goods_1
+        item       = cyberfall:key_market_radios
+        count      = 1
+        count_most = 1
+
+loot_list cyberfall:belongings_market_radios
+    name = "Belongings"
+
+    loot goods_0
+        item       = base:coin
+        count      = 30
+        count_most = 118
+
+    loot goods_1
+        item       = cyberfall:cassette
+        count      = 4
+        count_most = 7
+
+    loot goods_2
+        item       = cyberfall:radio_tube
+        count      = 2
+        count_most = 4
+
+character cyberfall:market_radios
+    name       = "Radio Seller"
+    look       = human_looks:utility_runner
+    animations = human_sets:man
+
+    day
+
+    talk
+        job   = "radio seller"
+        names = cyberfall:men
+
+    health
+        most = 60
+
+    hands
+        bare = base:fists
+
+    temper
+        fights  = false
+        nerve   = 0.35
+        faction = cyberfall:lowtown_people
+
+    container
+        contents = cyberfall:pockets_market_radios
+
+    life
+        plan  = cyberfall:town_life
+        age   = 29
+        fixed = "mechanic"
+        stays = true
+
+    trade
+        buys = "none"
+
+prototype cyberfall:key_market_plants
+    copy_of = base:strongbox_key
+    name    = "Keys of the Plant Seller"
+
+loot_list cyberfall:pockets_market_plants
+    name = "Pockets"
+
+    loot goods_0
+        item       = base:coin
+        count      = 51
+        count_most = 85
+
+    loot goods_1
+        item       = cyberfall:key_market_plants
+        count      = 1
+        count_most = 1
+
+loot_list cyberfall:belongings_market_plants
+    name = "Belongings"
+
+    loot goods_0
+        item       = base:coin
+        count      = 30
+        count_most = 124
+
+    loot goods_1
+        item       = cyberfall:book_2
+        count      = 1
+        count_most = 1
+
+    loot goods_2
+        item       = cyberfall:photographs
+        count      = 1
+        count_most = 1
+
+character cyberfall:market_plants
+    name       = "Plant Seller"
+    look       = human_looks:scrunchie_girl
+    animations = human_sets:woman
+
+    day
+
+    talk
+        job   = "plant seller"
+        names = cyberfall:women
+
+    health
+        most = 55
+
+    hands
+        bare = base:fists
+
+    temper
+        fights  = false
+        nerve   = 0.35
+        faction = cyberfall:lowtown_people
+
+    container
+        contents = cyberfall:pockets_market_plants
+
+    life
+        plan  = cyberfall:town_life
+        age   = 26
+        fixed = "counter"
+        stays = true
+
+    trade
+        buys = "none"
+
+prototype cyberfall:key_market_tacos
+    copy_of = base:strongbox_key
+    name    = "Keys of the Taco Seller"
+
+loot_list cyberfall:pockets_market_tacos
+    name = "Pockets"
+
+    loot goods_0
+        item       = base:coin
+        count      = 55
+        count_most = 90
+
+    loot goods_1
+        item       = cyberfall:key_market_tacos
+        count      = 1
+        count_most = 1
+
+loot_list cyberfall:belongings_market_tacos
+    name = "Belongings"
+
+    loot goods_0
+        item       = base:coin
+        count      = 30
+        count_most = 130
+
+    loot goods_1
+        item       = cyberfall:hot_sauce
+        count      = 2
+        count_most = 5
+
+    loot goods_2
+        item       = cyberfall:old_letters
+        count      = 1
+        count_most = 1
+
+character cyberfall:market_tacos
+    name       = "Taco Seller"
+    look       = human_looks:leather_vest_woman
+    animations = human_sets:woman
+
+    day
+
+    talk
+        job   = "taco seller"
+        names = cyberfall:women
+
+    health
+        most = 65
+
+    hands
+        bare = base:fists
+
+    temper
+        fights  = false
+        nerve   = 0.35
+        faction = cyberfall:lowtown_people
+
+    container
+        contents = cyberfall:pockets_market_tacos
+
+    life
+        plan  = cyberfall:town_life
+        age   = 38
+        fixed = "feeds"
+        stays = true
+
+    trade
+        buys = "none"
+
+prototype cyberfall:key_low_landlady
+    copy_of = base:strongbox_key
+    name    = "Keys of the Landlady"
+
+loot_list cyberfall:pockets_low_landlady
+    name = "Pockets"
+
+    loot goods_0
+        item       = base:coin
+        count      = 59
+        count_most = 95
+
+    loot goods_1
+        item       = cyberfall:key_low_landlady
+        count      = 1
+        count_most = 1
+
+loot_list cyberfall:belongings_low_landlady
+    name = "Belongings"
+
+    loot goods_0
+        item       = base:coin
+        count      = 30
+        count_most = 136
+
+    loot goods_1
+        item       = cyberfall:old_letters
+        count      = 2
+        count_most = 4
+
+    loot goods_2
+        item       = cyberfall:photographs
+        count      = 2
+        count_most = 3
+
+character cyberfall:low_landlady
+    name       = "Landlady"
+    look       = human_looks:pilgrim
+    animations = human_sets:woman
+
+    day
+
+    talk
+        job   = "landlady"
+        names = cyberfall:women
+
+    health
+        most = 45
+
+    hands
+        bare = base:fists
+
+    temper
+        fights  = false
+        nerve   = 0.35
+        faction = cyberfall:lowtown_people
+
+    container
+        contents = cyberfall:pockets_low_landlady
+
+    life
+        plan  = cyberfall:town_life
+        age   = 64
+        fixed = "rents_beds"
+        stays = true
+
+loot_list cyberfall:low_gun_goods
+    name = "Guns"
+
+    loot goods_0
+        item       = cyberfall:slab_pistol
+        count      = 1
+        count_most = 2
+
+    loot goods_1
+        item       = cyberfall:quiet_nine
+        count      = 1
+        count_most = 2
+
+    loot goods_2
+        item       = cyberfall:turquoise_nine
+        count      = 1
+        count_most = 2
+
+    loot goods_3
+        item       = cyberfall:saguaro_magnum
+        count      = 1
+        count_most = 1
+
+    loot goods_4
+        item       = cyberfall:dust_devil
+        count      = 1
+        count_most = 1
+
+    loot goods_5
+        item       = cyberfall:gila_shotgun
+        count      = 1
+        count_most = 1
+
+    loot goods_6
+        item       = cyberfall:coral_smg
+        count      = 1
+        count_most = 1
+
+    loot goods_7
+        item       = cyberfall:jackrabbit_smg
+        count      = 1
+        count_most = 1
+
+    loot goods_8
+        item       = cyberfall:border_carbine
+        count      = 1
+        count_most = 1
+
+    loot goods_9
+        item       = cyberfall:static_rifle
+        count      = 1
+        count_most = 1
+
+    loot goods_10
+        item       = cyberfall:salt_flat_rifle
+        count      = 1
+        count_most = 1
+
+    loot goods_11
+        item       = cyberfall:pistol_ammo
+        count      = 40
+        count_most = 90
+
+    loot goods_12
+        item       = cyberfall:rifle_ammo
+        count      = 40
+        count_most = 90
+
+    loot goods_13
+        item       = cyberfall:shell_ammo
+        count      = 40
+        count_most = 90
+
+    loot goods_14
+        item       = cyberfall:cell_ammo
+        count      = 40
+        count_most = 90
+
+loot_list cyberfall:low_mercado_goods
+    name = "Food and Water"
+
+    loot goods_0
+        item       = cyberfall:water_bottle
+        count      = 12
+        count_most = 20
+
+    loot goods_1
+        item       = cyberfall:tin_beans
+        count      = 5
+        count_most = 9
+
+    loot goods_2
+        item       = cyberfall:tin_chile
+        count      = 4
+        count_most = 8
+
+    loot goods_3
+        item       = cyberfall:tin_corn
+        count      = 4
+        count_most = 8
+
+    loot goods_4
+        item       = cyberfall:tin_meat
+        count      = 3
+        count_most = 5
+
+    loot goods_5
+        item       = cyberfall:bread
+        count      = 3
+        count_most = 6
+
+    loot goods_6
+        item       = cyberfall:tortillas
+        count      = 3
+        count_most = 6
+
+    loot goods_7
+        item       = cyberfall:cheese
+        count      = 2
+        count_most = 4
+
+    loot goods_8
+        item       = cyberfall:egg
+        count      = 6
+        count_most = 12
+
+    loot goods_9
+        item       = cyberfall:orange
+        count      = 5
+        count_most = 9
+
+    loot goods_10
+        item       = cyberfall:apple
+        count      = 5
+        count_most = 9
+
+    loot goods_11
+        item       = cyberfall:tomato
+        count      = 4
+        count_most = 8
+
+    loot goods_12
+        item       = cyberfall:potato_1
+        count      = 5
+        count_most = 9
+
+    loot goods_13
+        item       = cyberfall:onion
+        count      = 4
+        count_most = 7
+
+    loot goods_14
+        item       = cyberfall:chile_green
+        count      = 5
+        count_most = 9
+
+    loot goods_15
+        item       = cyberfall:soda_cola
+        count      = 4
+        count_most = 8
+
+    loot goods_16
+        item       = cyberfall:milk_carton
+        count      = 2
+        count_most = 4
+
+    loot goods_17
+        item       = cyberfall:tin_coffee
+        count      = 1
+        count_most = 3
+
+    loot goods_18
+        item       = cyberfall:soap
+        count      = 2
+        count_most = 4
+
+    loot goods_19
+        item       = cyberfall:matches
+        count      = 3
+        count_most = 6
+
+loot_list cyberfall:low_cafe_food
+    name = "Off the Stove"
+
+    loot goods_0
+        item       = cyberfall:taco_box
+        count      = 6
+        count_most = 10
+
+    loot goods_1
+        item       = cyberfall:steak
+        count      = 2
+        count_most = 4
+
+    loot goods_2
+        item       = cyberfall:egg
+        count      = 4
+        count_most = 8
+
+    loot goods_3
+        item       = cyberfall:tortillas
+        count      = 2
+        count_most = 4
+
+    loot goods_4
+        item       = cyberfall:bread
+        count      = 2
+        count_most = 3
+
+    loot goods_5
+        item       = cyberfall:chile_red
+        count      = 4
+        count_most = 8
+
+loot_list cyberfall:low_cafe_drinks
+    name = "Behind the Bar"
+
+    loot goods_0
+        item       = cyberfall:beer
+        count      = 8
+        count_most = 14
+
+    loot goods_1
+        item       = cyberfall:whiskey
+        count      = 2
+        count_most = 4
+
+    loot goods_2
+        item       = cyberfall:tequila
+        count      = 2
+        count_most = 4
+
+    loot goods_3
+        item       = cyberfall:wine
+        count      = 1
+        count_most = 3
+
+    loot goods_4
+        item       = cyberfall:soda_lime
+        count      = 3
+        count_most = 6
+
+    loot goods_5
+        item       = cyberfall:soda_cola
+        count      = 3
+        count_most = 6
+
+    loot goods_6
+        item       = cyberfall:water_bottle
+        count      = 4
+        count_most = 8
+
+loot_list cyberfall:low_clinic_goods
+    name = "Medicine"
+
+    loot goods_0
+        item       = base:bandage
+        count      = 6
+        count_most = 10
+
+    loot goods_1
+        item       = cyberfall:dressings
+        count      = 2
+        count_most = 4
+
+    loot goods_2
+        item       = cyberfall:tablets
+        count      = 4
+        count_most = 7
+
+    loot goods_3
+        item       = cyberfall:syrup
+        count      = 3
+        count_most = 5
+
+    loot goods_4
+        item       = cyberfall:pills
+        count      = 2
+        count_most = 4
+
+    loot goods_5
+        item       = cyberfall:night_eyes_copy
+        count      = 1
+        count_most = 1
+        chance     = 0.5
+
+    loot goods_6
+        item       = cyberfall:jump_legs_copy
+        count      = 1
+        count_most = 1
+        chance     = 0.5
+
+    loot goods_7
+        item       = cyberfall:power_cells_copy
+        count      = 1
+        count_most = 1
+
+    loot goods_8
+        item       = cyberfall:brawler_arm_copy
+        count      = 1
+        count_most = 1
+        chance     = 0.5
+
+loot_list cyberfall:low_repair_goods
+    name = "Parts"
+
+    loot goods_0
+        item       = base:spare_parts
+        count      = 6
+        count_most = 12
+
+    loot goods_1
+        item       = cyberfall:tape
+        count      = 2
+        count_most = 4
+
+    loot goods_2
+        item       = cyberfall:wrench
+        count      = 1
+        count_most = 2
+
+    loot goods_3
+        item       = cyberfall:hammer
+        count      = 1
+        count_most = 1
+
+    loot goods_4
+        item       = cyberfall:screwdriver
+        count      = 1
+        count_most = 3
+
+    loot goods_5
+        item       = cyberfall:car_battery
+        count      = 1
+        count_most = 2
+
+    loot goods_6
+        item       = cyberfall:spark_plug
+        count      = 4
+        count_most = 8
+
+    loot goods_7
+        item       = cyberfall:oil_filter
+        count      = 2
+        count_most = 4
+
+    loot goods_8
+        item       = cyberfall:motor_oil
+        count      = 2
+        count_most = 4
+
+    loot goods_9
+        item       = cyberfall:cable_coil
+        count      = 1
+        count_most = 3
+
+    loot goods_10
+        item       = cyberfall:circuit_green
+        count      = 1
+        count_most = 2
+
+loot_list cyberfall:low_pawn_goods
+    name = "Never Collected"
+
+    loot goods_0
+        item       = base:lockpick
+        count      = 4
+        count_most = 8
+
+    loot goods_1
+        item       = cyberfall:mesa_snub
+        count      = 1
+        count_most = 1
+
+    loot goods_2
+        item       = cyberfall:cartridge_knife
+        count      = 1
+        count_most = 1
+
+    loot goods_3
+        item       = cyberfall:cassette
+        count      = 2
+        count_most = 5
+
+    loot goods_4
+        item       = cyberfall:book_1
+        count      = 1
+        count_most = 2
+
+    loot goods_5
+        item       = cyberfall:book_3
+        count      = 1
+        count_most = 2
+
+    loot goods_6
+        item       = cyberfall:torch
+        count      = 1
+        count_most = 2
+
+    loot goods_7
+        item       = cyberfall:radio_tube
+        count      = 2
+        count_most = 4
+
+    loot goods_8
+        item       = cyberfall:kettle
+        count      = 1
+        count_most = 1
+
+    loot goods_9
+        item       = cyberfall:cell
+        count      = 2
+        count_most = 5
+
+loot_list cyberfall:market_radio_goods
+    name = "Radios and Parts"
+
+    loot goods_0
+        item       = cyberfall:stall_radio_1
+        count      = 1
+        count_most = 2
+
+    loot goods_1
+        item       = cyberfall:stall_radio_2
+        count      = 1
+        count_most = 2
+
+    loot goods_2
+        item       = cyberfall:stall_handheld
+        count      = 1
+        count_most = 3
+
+    loot goods_3
+        item       = cyberfall:radio_tube
+        count      = 4
+        count_most = 8
+
+    loot goods_4
+        item       = cyberfall:cable_coil
+        count      = 2
+        count_most = 4
+
+    loot goods_5
+        item       = cyberfall:circuit_green
+        count      = 2
+        count_most = 4
+
+    loot goods_6
+        item       = cyberfall:cell
+        count      = 6
+        count_most = 12
+
+    loot goods_7
+        item       = cyberfall:tape
+        count      = 1
+        count_most = 3
+
+    loot goods_8
+        item       = cyberfall:screwdriver
+        count      = 1
+        count_most = 2
+
+    loot goods_9
+        item       = cyberfall:cassette
+        count      = 3
+        count_most = 6
+
+loot_list cyberfall:market_plant_goods
+    name = "Plants"
+
+    loot goods_0
+        item       = cyberfall:plant_chile
+        count      = 1
+        count_most = 3
+
+    loot goods_1
+        item       = cyberfall:plant_geranium
+        count      = 1
+        count_most = 2
+
+    loot goods_2
+        item       = cyberfall:plant_rosemary
+        count      = 1
+        count_most = 2
+
+    loot goods_3
+        item       = cyberfall:plant_aloe
+        count      = 1
+        count_most = 3
+
+    loot goods_4
+        item       = cyberfall:plant_hens
+        count      = 1
+        count_most = 3
+
+    loot goods_5
+        item       = cyberfall:plant_barrel
+        count      = 1
+        count_most = 2
+
+    loot goods_6
+        item       = cyberfall:plant_agave
+        count      = 1
+        count_most = 2
+
+loot_list cyberfall:market_taco_goods
+    name = "Tacos"
+
+    loot goods_0
+        item       = cyberfall:taco_box
+        count      = 6
+        count_most = 12
+
+    loot goods_1
+        item       = cyberfall:soda_lime
+        count      = 3
+        count_most = 6
+
+    loot goods_2
+        item       = cyberfall:soda_orange
+        count      = 3
+        count_most = 6
+
+    loot goods_3
+        item       = cyberfall:hot_sauce
+        count      = 1
+        count_most = 3
+
+    loot goods_4
+        item       = cyberfall:chile_green
+        count      = 6
+        count_most = 10
+
+    loot goods_5
+        item       = cyberfall:tomato
+        count      = 4
+        count_most = 8
+
+location cyberfall:place_market_stall_1 "Radio Stall"
+    kind   = cyberfall:shops
+    within = cyberfall:lowtown_market
+    owner  = cyberfall:oasis_city/market_radios
+
+location cyberfall:place_market_stall_2 "Plant Stall"
+    kind   = cyberfall:shops
+    within = cyberfall:lowtown_market
+    owner  = cyberfall:oasis_city/market_plants
+
+location cyberfall:place_market_stall_3 "Taco Stall"
+    kind   = cyberfall:shops
+    within = cyberfall:lowtown_market
+    owner  = cyberfall:oasis_city/market_tacos
+
+location cyberfall:lowtown_market "Market"
+    kind    = cyberfall:shops
+    within  = cyberfall:lowtown
+    faction = cyberfall:lowtown_people
+
+location cyberfall:place_low_gun_shop "Guns"
+    kind   = cyberfall:shops
+    within = cyberfall:lowtown
+    owner  = cyberfall:oasis_city/low_gunsmith
+
+location cyberfall:place_low_mercado "Rio Bravo Mercado"
+    kind   = cyberfall:shops
+    within = cyberfall:lowtown
+    owner  = cyberfall:oasis_city/low_grocer
+
+location cyberfall:place_low_cafe "El Sol Cafe"
+    kind   = cyberfall:bars
+    within = cyberfall:lowtown
+    owner  = cyberfall:oasis_city/low_cook
+
+location cyberfall:place_low_clinic "Lowtown Clinic"
+    kind   = cyberfall:shops
+    within = cyberfall:lowtown
+    owner  = cyberfall:oasis_city/low_doctor
+
+location cyberfall:place_low_repairs "Repairs"
+    kind   = cyberfall:shops
+    within = cyberfall:lowtown
+    owner  = cyberfall:oasis_city/low_mechanic
+
+location cyberfall:place_low_pawnbroker "Pawn"
+    kind   = cyberfall:shops
+    within = cyberfall:lowtown
+    owner  = cyberfall:oasis_city/low_pawnbroker
+
+location cyberfall:place_low_hotel "Grand Hotel"
+    kind   = cyberfall:homes
+    within = cyberfall:lowtown
+    owner  = cyberfall:oasis_city/low_innkeeper
+
+location cyberfall:place_low_flats "Number 214"
+    kind   = cyberfall:homes
+    within = cyberfall:lowtown
+    owner  = cyberfall:oasis_city/low_landlady
+
+location cyberfall:low_own_flat "Your Flat"
+    kind   = cyberfall:homes
+    within = cyberfall:place_low_flats
+    owner  = player
+    hidden = true
+
+prototype cyberfall:key_low_room_1
+    copy_of = base:strongbox_key
+    name    = "Hotel Key, Room 1"
+
+prototype cyberfall:key_low_room_2
+    copy_of = base:strongbox_key
+    name    = "Hotel Key, Room 2"
+
+prototype cyberfall:key_low_flat
+    copy_of = base:strongbox_key
+    name    = "Key, Flat 4"
+
+prototype cyberfall:low_hotel_bed_1
+    copy_of = cyberfall:motel_bed
+
+    rented_bed
+        key = cyberfall:key_low_room_1
+
+prototype cyberfall:low_hotel_bed_2
+    copy_of = cyberfall:motel_bed
+
+    rented_bed
+        key = cyberfall:key_low_room_2
+
+prototype cyberfall:low_flat_bed
+    copy_of = cyberfall:ranch_bed
+
+    rented_bed
+        key = cyberfall:key_low_flat
+        keeps = true
+
+file_list cyberfall:low_gunsmith_files "Till"
+    file note_0
+        title = "Stock"
+        text  = "Long guns on the wall, short ones under glass, cartridges everywhere else. I sell nothing that does not shoot."
+        order = 1
+
+    file note_1
+        title = "Glass"
+        text  = "The cases lock by themselves when I shut them. The safe opens from here, so keep this screen off."
+        order = 2
+
+file_list cyberfall:low_grocer_files "Till"
+    file note_0
+        title = "Orders"
+        text  = "Water first. Then chile. Then everything else. When the truck is late people ask for water and chile."
+        order = 1
+
+    file note_1
+        title = "Credit"
+        text  = "No more credit for anybody who still owes for last month. This includes family."
+        order = 2
+
+file_list cyberfall:low_doctor_files "Patients"
+    file note_0
+        title = "Walk in"
+        text  = "Cuts, burns and falls before noon. Anything with a cable in it after noon, when my hands have stopped shaking."
+        order = 1
+
+    file note_1
+        title = "Parts"
+        text  = "Yes, they are copies. They are clean copies. I boil them."
+        order = 2
+
+file_list cyberfall:low_mechanic_files "Jobs"
+    file note_0
+        title = "On the table"
+        text  = "Jams after nine rounds. Not the spring. Look at the feed lip again."
+        order = 1
+
+    file note_1
+        title = "Rule"
+        text  = "Paid before it leaves the shop. The saloon was the last exception."
+        order = 2
+
+file_list cyberfall:low_pawnbroker_files "Ledger"
+    file note_0
+        title = "Loans"
+        text  = "Ninety days. On day ninety-one it is mine, and on day ninety-two it is in the case."
+        order = 1
+
+    file note_1
+        title = "Callers"
+        text  = "If the police ask, the camera has been broken since spring."
+        order = 2
+
+file_list cyberfall:low_innkeeper_files "Front Desk"
+    file note_0
+        title = "Rooms"
+        text  = "1 and 2 by the night. 3 is the pawnbroker, by the month, quiet. 4 is the man who sells radios at the market. 5 is mine."
+        order = 1
+
+    file note_1
+        title = "Water"
+        text  = "Hot from six to eight. After that they can complain to the boiler."
+        order = 2
+
+faction cyberfall:lowtown_people "Lowtown"
+    about  = "Whoever lives and works below the decks."
+    within = cyberfall:residents
+
+fact cyberfall:rent_days
+    initial = 0
+
+tick cyberfall:low_rent
+    event    = cyberfall:rent_day
+    every    = 24
+    start    = 12
+    together = true
+    most     = 60
+
+event cyberfall:rent_day
+    about = "Another day of the rent for a flat is used up, the amount says how many."
+
+event cyberfall:patched
+    about = "A doctor has looked after the wounds of the player."
+
+message cyberfall:patched_up
+    look  = "black"
+    text  = "Stitches, something that stings, and a lecture."
+    fade  = 0.8
+    hours = 1
+
+people cyberfall:lowtown_folk "Lowtown"
+    faction = cyberfall:lowtown_people
+    within  = cyberfall:town_residents
+    polite  = 3
+    blunt   = -4
+
+    topic hello
+        kind = greeting
+        line "[visits > 0 ? You again. : New down here?] [liking >= 20 ? Good to see you. | Mind the step. | What do you need?]"
+
+    topic guns "Where do I get a gun down here?"
+        importance = 6
+        subject    = "guns"
+        line "[speaker in cyberfall:low_gun_counter ? You are standing in it. : Under the sign that says guns. He sells nothing else, so you cannot get it wrong.]"
+            choice broken "And if it breaks?"
+                line "Repairs, same street. She mends what he sells."
+                then = topics
+            choice thanks "Thanks."
+                then = topics
+
+    topic live "What does one live on down here?"
+        importance = 5
+        subject    = "live"
+        line "Food and water at the Mercado, something hot at El Sol, or tacos at the market. The clinic takes whoever walks in. For a bed there is the Grand, and number 214 lets a flat by the month."
+
+people cyberfall:low_gun_counter "Gun Counter"
+    about     = "The gunsmith of Lowtown."
+    condition = "speaker is cyberfall:oasis_city/low_gunsmith"
+    within    = cyberfall:lowtown_folk
+
+people cyberfall:low_clinic_desk "Clinic Desk"
+    about     = "The doctor of Lowtown, while standing in the clinic."
+    condition = "speaker is cyberfall:oasis_city/low_doctor"
+    location  = cyberfall:place_low_clinic
+    within    = cyberfall:lowtown_folk
+    always    = true
+
+    topic patch "I am hurt."
+        subject    = "patch"
+        importance = 80
+        condition  = "health < 100"
+        line "Sit down and hold still. Forty credits, and it will be as good as new by the time the clock has gone round once."
+            choice pay "Here are forty."
+                condition = "money >= 40"
+                trigger   = patched
+                line "This will sting."
+                then = leave
+            choice no "I will live."
+                line "Most do."
+                then = topics
+
+    trigger patched
+        effect = "take base:coin 40; show cyberfall:patched_up; send cyberfall:patched to base:player"
+
+people cyberfall:low_hotel_desk "Hotel Desk"
+    about     = "Whoever rents out rooms in the Grand Hotel, while standing in it."
+    condition = "speaker is cyberfall:oasis_city/low_innkeeper"
+    location  = cyberfall:place_low_hotel
+    within    = cyberfall:lowtown_folk
+    always    = true
+
+    topic room "I need a bed for the night."
+        subject    = "room"
+        importance = 80
+        condition  = "not carrying cyberfall:key_low_room_1 and not carrying cyberfall:key_low_room_2"
+        line "Two are free. Number one is fifteen and you hear the street. Number two is twenty-five and you hear nothing."
+            choice first "Number one. Fifteen."
+                condition = "money >= 15"
+                trigger   = first_room
+                line "First door on the left. Leave the key in the room when you go."
+            choice second "Number two. Twenty-five."
+                condition = "money >= 25"
+                trigger   = second_room
+                line "First door on the right. Leave the key in the room when you go."
+            choice no "Not tonight."
+                then = topics
+
+    trigger first_room
+        effect = "take base:coin 15; give cyberfall:key_low_room_1 1; send base:lock to cyberfall:oasis_city/low_hotel_door/room_door_1_leaf"
+
+    trigger second_room
+        effect = "take base:coin 25; give cyberfall:key_low_room_2 1; send base:lock to cyberfall:oasis_city/low_hotel_door/room_door_2_leaf"
+
+people cyberfall:low_flats_desk "Number 214"
+    about     = "The landlady of number 214, while standing in it."
+    condition = "speaker is cyberfall:oasis_city/low_landlady"
+    location  = cyberfall:place_low_flats
+    within    = cyberfall:lowtown_folk
+    always    = true
+
+    topic flat "Is the flat still free?"
+        subject    = "flat"
+        importance = 80
+        condition  = "fact cyberfall:rent_days <= 0"
+        line "Number four, at the back. A bed, a stove, a door that locks. Two hundred and forty for thirty days, in advance."
+            choice pay "Two hundred and forty. Here."
+                condition = "money >= 240"
+                trigger   = moved_in
+                line "Here is the key. What is in the cupboard is yours, what is in the walls is mine."
+            choice ask "What happens when the rent runs out?"
+                line "Then the key stops being yours. Your things stay where they are until you pay again. I am not a thief."
+                then = options
+            choice no "I will think about it."
+                then = topics
+
+    topic longer "I want to pay for another month."
+        subject    = "flat"
+        importance = 80
+        condition  = "fact cyberfall:rent_days > 0"
+        line "You are good for another [fact cyberfall:rent_days] days. Two hundred and forty puts thirty on top."
+            choice pay "Two hundred and forty. Here."
+                condition = "money >= 240"
+                trigger   = paid_again
+                line "A tenant who pays early. I will have it framed."
+            choice no "Then it can wait."
+                then = topics
+
+    trigger moved_in
+        effect = "take base:coin 240; give cyberfall:key_low_flat 1; add_fact cyberfall:rent_days 30; send base:lock to cyberfall:oasis_city/low_flats_door/flat_door_4_leaf"
+
+    trigger paid_again
+        effect = "take base:coin 240; add_fact cyberfall:rent_days 30"
+
+patch cyberfall:bubble_wedge
+    lock
+        locked = false
+
+    alarm
+        armed = false
+
+patch cyberfall:rusty_hatchback
+    lock
+        locked = false
+
+    alarm
+        armed = false
+
+prefab cyberfall:low_shelf_of_rifles "Low Shelf Of Rifles"
+    group = "Goods"
+
+prefab cyberfall:low_shelf_of_shotguns "Low Shelf Of Shotguns"
+    group = "Goods"
+
+prefab cyberfall:low_shelf_of_rounds "Low Shelf Of Rounds"
+    group = "Goods"
+
+prefab cyberfall:low_counter_rounds "Low Counter Rounds"
+    group = "Goods"
+
+prefab cyberfall:low_case_pistols "Low Case Pistols"
+    group = "Goods"
+
+prefab cyberfall:low_case_of_medicine "Low Case Of Medicine"
+    group = "Goods"
+
+prefab cyberfall:low_shelf_of_water "Low Shelf Of Water"
+    group = "Goods"

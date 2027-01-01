@@ -1,0 +1,5 @@
+# A bed one may sleep in while one holds its key. Sorts before the files that use it.
+
+part rented_bed
+    key   : prototype
+    keeps : boolean = false

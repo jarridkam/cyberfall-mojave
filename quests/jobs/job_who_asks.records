@@ -7,7 +7,7 @@ quest cyberfall:job_who_asks "Who Is Asking"
     stays           = 36
     hours           = 48
     late            = "add_liking giver -10; fail_quest"
-    journal_start   = "Somebody is asking questions about [giver]. [witness] may know who."
+    journal_start   = "Somebody is asking questions about [giver]. [witness] may know who, and is at [witness.usual] most days."
     journal_success = "[giver] has an answer. Whether it was the right one is another matter."
     journal_failure = "[giver] never found out who was asking."
 
@@ -31,12 +31,12 @@ quest cyberfall:job_who_asks "Who Is Asking"
         target = "witness"
         done   = "open face"
 
-    objective face "Talk to [snoop]"
+    objective face "Talk to [snoop] ([snoop.usual])"
         waits  = true
         target = "snoop"
         done   = "open answer"
 
-    objective answer "Decide what [giver] gets to hear"
+    objective answer "Decide what [giver] ([giver.usual]) gets to hear"
         waits  = true
         target = "giver"
         done   = "succeed"

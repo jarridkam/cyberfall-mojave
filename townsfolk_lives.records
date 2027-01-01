@@ -89,7 +89,8 @@ patch cyberfall:nurse
 patch cyberfall:town_doctor
     life
         plan  = cyberfall:town_life
-        age   = 57
+        age   = 44
+        shows = "machine_part"
         fixed = "sells_parts"
         stays = true
 
@@ -111,6 +112,7 @@ patch cyberfall:town_engineer
     life
         plan  = cyberfall:town_life
         age   = 41
+        shows = "machine_part"
         fixed = "deck_mender"
         stays = true
 
@@ -126,6 +128,7 @@ patch cyberfall:town_dreamer
     life
         plan  = cyberfall:town_life
         age   = 24
+        shows = "machine_part"
         fixed = "connected"
         stays = true
 
@@ -169,7 +172,8 @@ patch cyberfall:town_rancher
 patch cyberfall:town_diver
     life
         plan  = cyberfall:town_life
-        age   = 38
+        age   = 27
+        shows = "machine_part"
         fixed = "connected"
 
 patch cyberfall:town_smuggler

@@ -1,0 +1,21 @@
+location_kind cyberfall:cities "City"
+    every_visit = true
+    icon        = "map_settlement"
+
+location_kind cyberfall:districts "District"
+    every_visit = true
+    icon        = "map_landmark"
+
+location cyberfall:oasis "Oasis"
+    kind = cyberfall:cities
+
+location cyberfall:glassward "Glassward"
+    kind   = cyberfall:districts
+    within = cyberfall:oasis
+
+location cyberfall:lowtown "Lowtown"
+    kind   = cyberfall:districts
+    within = cyberfall:oasis
+
+location cyberfall:new_town_streets "New Town"
+    kind = cyberfall:districts

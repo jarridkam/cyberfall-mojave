@@ -81,8 +81,8 @@ void DrawAmmunition(Content::Handling handling)
         return;
     }
     float u      = Unit();
-    float width  = Math::Minimum(Ui::width * 0.2, Ui::height * 0.36);
-    float height = Ui::height * 0.1;
+    float width  = Math::Minimum(Ui::width * 0.15, Ui::height * 0.27);
+    float height = Ui::height * 0.073;
     float x      = Ui::width * 0.978 - width;
     float y      = Ui::height * 0.965 - height;
     bool  shoots = handling.magazine > 0 && weapon.ammunition.exists;
@@ -92,15 +92,16 @@ void DrawAmmunition(Content::Handling handling)
     if (shoots)
     {
         uint tint = weapon.spent >= handling.magazine ? danger : amber;
-        Ui::font = "cyberfall:number_big";
+        Ui::font = "cyberfall:ammo_number";
         float digits = Ui::line_height;
-        Digits(x + width - u * 7, y + u * 7 + digits * 0.5, Padded(Math::Minimum(player.items.Count(weapon.ammunition), 999), 3), amber, true);
+        Digits(x + width - u * 7, y + u * 4 + digits * 0.5, Padded(Math::Minimum(player.items.Count(weapon.ammunition), 999), 3), amber, true);
         float edge = x + width - u * 14 - Ui::TextWidth("888");
-        Digits(edge, y + u * 7, Padded(handling.magazine - weapon.spent, handling.magazine > 99 ? 3 : 2), tint);
+        Ui::font = "cyberfall:ammo_number";
+        TextRight(edge, y + u * 4, Padded(handling.magazine - weapon.spent, handling.magazine > 99 ? 3 : 2), tint);
     }
     Ui::font = "cyberfall:font_small";
-    TextRight(x + width - u * 7, y + height - Ui::line_height - u * 5, Fitted(player.held.name, width * 0.48), cream);
-    TextRight(x + width - u * 7, y + height - Ui::line_height * 2 - u * 6, weapon.wear < 0.005 || shoots ? "" : Math::Floor((1 - weapon.wear) * 100 + 0.5) + "%", amber);
+    TextRight(x + width - u * 7, y + height - Ui::line_height - u * 4, Fitted(player.held.name, width * 0.48), cream);
+    TextRight(x + width - u * 7, y + height - Ui::line_height * 2 - u * 5, weapon.wear < 0.005 || shoots ? "" : Math::Floor((1 - weapon.wear) * 100 + 0.5) + "%", amber);
 }
 
 void OnUpdate(float seconds)

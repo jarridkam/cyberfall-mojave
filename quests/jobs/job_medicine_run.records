@@ -34,11 +34,11 @@ quest cyberfall:job_medicine_run "Before the Night Is Over"
         among   = "cyberfall:job_medicine"
         held_by = "locker"
 
-    objective fetch "Get medicine for [patient]"
+    objective fetch "Get medicine for [patient] at the Clinic"
         target = "nurse"
         done   = "open bring"
 
-    objective bring "Bring it to [patient] within [hours_left] hours"
+    objective bring "Bring it to [patient] ([patient.usual]) within [hours_left] hours"
         waits  = true
         target = "patient"
 

@@ -1,4 +1,4 @@
-#include "../shared/oasis.as"
+#include "../shared/settings.as"
 
 const float announcement = 5;
 const float quiet_after  = 60;
@@ -18,14 +18,7 @@ float             since_named   = 0;
 bool              is_discovery  = false;
 
 bool  was_paused     = false;
-string page          = "";
-bool  shows_settings = false;
-bool  asks_to_leave  = false;
 uint  entry          = 0;
-uint  chosen         = 0;
-uint  answer         = 1;
-float last_x         = 0;
-float last_y         = 0;
 bool  has_saved      = false;
 
 void OnStart()
@@ -80,11 +73,16 @@ void OnBountyChanged(Content::Faction faction, int64 change, int64 bounty)
     Ui::Notify(bounty == 0 ? faction.name + ": nothing against you any more" : (change > 0 ? "Wanted by " : "Still wanted by ") + faction.name + ": " + bounty + " " + Trade::money.name);
 }
 
+string PlaceTitle(Content::Location location)
+{
+    return location.within.exists && location.within.name != "" && location.within.kind.exists && location.within.kind.announced ? location.within.name + " : " + location.name : location.name;
+}
+
 void Announce(Content::Location location, bool discovery)
 {
-    if (is_discovery && announced.exists && announced != location && announced_for < 1)
+    if (is_discovery && announced.exists && announced != location && location.within != announced && announced_for < 1)
     {
-        Ui::Notify("You discovered: " + announced.name);
+        Ui::Notify("You discovered: " + PlaceTitle(announced));
     }
     announced     = location;
     announced_for = 0;
@@ -95,7 +93,7 @@ void Announce(Content::Location location, bool discovery)
 
 void OnLocationDiscovered(Content::Location location)
 {
-    if (location.name != "")
+    if (location.name != "" && (!location.kind.exists || location.kind.announced))
     {
         Announce(location, true);
         Sound::Play("sound:discovered");
@@ -129,7 +127,7 @@ void DrawAnnouncement()
     float  u      = Unit();
     float  middle = Ui::width * 0.5;
     float  top    = Ui::height * 0.2;
-    string words = announced.name.upper;
+    string words = PlaceTitle(announced).upper;
     ChooseAnnouncementFont(words);
     float  half  = Ui::TextWidth(words) * 0.5 + u * 30;
     float  line  = top + Ui::line_height + u * 6;
@@ -272,27 +270,6 @@ bool IsPossible(uint index)
     return index != load || Game::has_save;
 }
 
-uint RowTotal()
-{
-    return page == "" ? Setting::page_count : Setting::Count(page);
-}
-
-string RowName(uint index)
-{
-    return page == "" ? Setting::Page(index).upper : Setting::At(page, index).name.upper;
-}
-
-void ChangeRow(uint index, int way)
-{
-    if (page != "")
-    {
-        Setting::Step(Setting::At(page, index), way);
-        return;
-    }
-    page   = Setting::Page(index);
-    chosen = 0;
-}
-
 void ChooseEntry(uint index)
 {
     if (!IsPossible(index))
@@ -317,9 +294,7 @@ void ChooseEntry(uint index)
     }
     else if (index == settings)
     {
-        shows_settings = true;
-        page           = "";
-        chosen         = 0;
+        OpenSettings();
     }
     else if (Game::from_editor)
     {
@@ -327,17 +302,7 @@ void ChooseEntry(uint index)
     }
     else
     {
-        asks_to_leave = true;
-        answer        = 1;
-    }
-}
-
-void AnswerLeaving(uint index)
-{
-    asks_to_leave = false;
-    if (index == 0)
-    {
-        Game::Quit();
+        AskToLeave();
     }
 }
 
@@ -349,163 +314,6 @@ uint NextEntry(uint from, bool down)
     }
     while (!IsPossible(from));
     return from;
-}
-
-void GoBack()
-{
-    if (shows_settings && page != "")
-    {
-        page   = "";
-        chosen = 0;
-        return;
-    }
-    if (shows_settings || asks_to_leave)
-    {
-        shows_settings = false;
-        asks_to_leave  = false;
-        return;
-    }
-    Game::Resume();
-}
-
-float ListLeft()
-{
-    return Ui::width * 0.075;
-}
-
-float ListTop()
-{
-    return Ui::height * 0.23;
-}
-
-float ListWide()
-{
-    return shows_settings && page != "" ? Math::Minimum(Ui::width * 0.6, Ui::height * 1.05) : Math::Minimum(Ui::width * 0.28, Ui::height * 0.48);
-}
-
-float ListStep()
-{
-    return shows_settings && page != "" ? Ui::height * 0.062 : Ui::height * 0.082;
-}
-
-int PointedRow()
-{
-    float row = (Input::pointer_y - ListTop()) / ListStep() - (asks_to_leave ? 1 : 0);
-    return Input::pointer_x < ListLeft() || Input::pointer_x > ListLeft() + ListWide() || row < 0 ? -1 : int(Math::Floor(row));
-}
-
-void Click()
-{
-    int row = PointedRow();
-    if (row < 0)
-    {
-        return;
-    }
-    if (asks_to_leave && row < 2)
-    {
-        AnswerLeaving(uint(row));
-    }
-    else if (shows_settings && row < int(RowTotal()))
-    {
-        chosen = uint(row);
-        ChangeRow(chosen, Input::pointer_x < ListLeft() + ListWide() * 0.7 ? -1 : 1);
-        Sound::Play("sound:tick");
-    }
-    else if (shows_settings && row == int(RowTotal()))
-    {
-        GoBack();
-    }
-    else if (!shows_settings && !asks_to_leave && row < int(entries))
-    {
-        ChooseEntry(uint(row));
-    }
-}
-
-void OnPauseAction(Content::Action action)
-{
-    bool down     = action == "base:menu_down";
-    bool sideways = action == "base:menu_left" || action == "base:menu_right";
-    if (action == "base:menu_back")
-    {
-        GoBack();
-    }
-    else if (action == "base:menu_click")
-    {
-        Click();
-    }
-    else if (asks_to_leave && (down || sideways || action == "base:menu_up"))
-    {
-        answer = 1 - answer;
-    }
-    else if (asks_to_leave && action == "base:menu_select")
-    {
-        AnswerLeaving(answer);
-    }
-    else if (asks_to_leave)
-    {
-        return;
-    }
-    else if (shows_settings && (down || action == "base:menu_up"))
-    {
-        chosen = (chosen + (down ? 1 : RowTotal())) % (RowTotal() + 1);
-        Sound::Play("sound:tick");
-    }
-    else if (shows_settings && chosen == RowTotal() && action == "base:menu_select")
-    {
-        GoBack();
-    }
-    else if (shows_settings && chosen < RowTotal() && (sideways && page != "" || action == "base:menu_select"))
-    {
-        ChangeRow(chosen, action == "base:menu_left" ? -1 : 1);
-        Sound::Play("sound:tick");
-    }
-    else if (!shows_settings && (down || action == "base:menu_up"))
-    {
-        entry = NextEntry(entry, down);
-        Sound::Play("sound:tick");
-    }
-    else if (!shows_settings && action == "base:menu_select")
-    {
-        ChooseEntry(entry);
-    }
-}
-
-void DrawEntry(float y, string words, bool possible, bool live)
-{
-    float u    = Unit();
-    float tall = ListStep() - u * 5;
-    Ui::font = "cyberfall:heading";
-    Ui::Cut(ListLeft(), y, ListWide(), tall, u * 3, live && possible ? lime : espresso_low);
-    Ui::Outline(ListLeft(), y, ListWide(), tall, u * 3, Hair() * 1.3, !possible ? switched_off : live ? lime : copper);
-    Ui::Text(ListLeft() + u * 9, y + (tall - Ui::line_height) * 0.5, words, !possible ? switched_off : live ? ink : 0xe2b8e6ff);
-}
-
-void DrawSetting(uint index, float y, bool live)
-{
-    Content::Setting shown  = Setting::At(page, index);
-    float            u      = Unit();
-    float            tall   = ListStep() - u * 2;
-    float            width  = ListWide() * 0.46;
-    float            x      = ListLeft() + ListWide() - width;
-    float            middle = y + tall * 0.5;
-    Ui::font = "cyberfall:font_mid";
-    if (live)
-    {
-        Ui::Cut(ListLeft(), y, ListWide(), tall, u * 2, cyan_deep);
-        Ui::Outline(ListLeft(), y, ListWide(), tall, u * 2, Hair() * 1.2, cyan);
-    }
-    Ui::Text(ListLeft() + u * 6, middle - Ui::line_height * 0.5, Fitted(RowName(index), ListWide() - width - u * 10), live ? 0xffffffff : cream);
-    for (int side = -1; side <= 1; side += 2)
-    {
-        float tip = side < 0 ? x + u * 3 : x + width - u * 7;
-        Ui::Line(tip - side * u * 3, middle - u * 4, tip, middle, Hair() * 1.6, live ? cyan : copper);
-        Ui::Line(tip, middle, tip - side * u * 3, middle + u * 4, Hair() * 1.6, live ? cyan : copper);
-    }
-    if (shown.on == "")
-    {
-        Bar(x + u * 11, middle - u * 3.5, width * 0.52, u * 7, Setting::Share(shown), live ? cyan : lime);
-    }
-    TextRight(x + width - u * 14, middle - Ui::line_height * 0.5, Setting::Shown(shown).upper, live ? cyan : lime);
 }
 
 string TimeShown()
@@ -534,102 +342,71 @@ void DrawSaveStatus()
     Words(x + u * 20, row + u * 0.5, width - u * 28, has_saved ? "Game saved" : Game::has_save ? "There is a save to load" : "Nothing saved yet", has_saved ? lime : amber);
 }
 
-void DrawPause()
+void OnPauseAction(Content::Action action)
 {
-    float  u     = Unit();
-    float  step  = ListStep();
-    float  top   = ListTop();
-    float  shown = shows_settings ? RowTotal() + 1 : asks_to_leave ? 3 : entries;
-    string help  = shows_settings ? KeysOf("base:menu_up", "base:menu_down") + " SELECT   " + KeysOf("base:menu_left", "base:menu_right") + " CHANGE   " + KeysOf("base:menu_back") + " BACK"
-                                  : KeysOf("base:menu_up", "base:menu_down") + " SELECT   " + KeysOf("base:menu_select") + " CONFIRM   " + KeysOf("base:menu_back") + (asks_to_leave ? " BACK" : " RESUME");
-    Veil(0.6);
-    Frame(ListLeft() - u * 14, top - u * 14, ListWide() + u * 28, step * shown + u * 24);
-    Frame(ListLeft() - u * 18, Ui::height * 0.08, Math::Minimum(Ui::width * 0.36, Ui::height * 0.62), Ui::height * 0.1);
-    for (uint bar = 0; bar < 2; bar++)
+    if (Game::at_title)
     {
-        Ui::Rectangle(ListLeft() - u * 6 + bar * u * 5, Ui::height * 0.08 + u * 13, u * 2.6, Ui::height * 0.1 - u * 26, rose);
+        return;
     }
-    Ui::font = "cyberfall:heading_big";
-    Ui::Text(ListLeft() + u * 10, Ui::height * 0.13 - Ui::line_height * 0.5, shows_settings ? (page == "" ? "SETTINGS" : "SETTINGS / " + page.upper) : asks_to_leave ? "QUIT" : "PAUSE / OPTIONS", rose);
-    if (shows_settings)
+    if (HasOptionsOpen())
     {
-        for (uint index = 0; index < RowTotal(); index++)
-        {
-            if (page == "")
-            {
-                DrawEntry(top + index * step, RowName(index), true, index == chosen);
-            }
-            else
-            {
-                DrawSetting(index, top + index * step, index == chosen);
-            }
-        }
-        DrawEntry(top + RowTotal() * step, "BACK", true, chosen == RowTotal());
+        OptionAction(action);
     }
-    else if (asks_to_leave)
+    else if (action == "base:menu_back")
     {
-        Ui::font = "cyberfall:font_mid";
-        Ui::Text(ListLeft() + u * 4, top + (step - u * 5 - Ui::line_height) * 0.5, "Leave the game?", cream);
-        DrawEntry(top + step, "YES", true, answer == 0);
-        DrawEntry(top + step * 2, "NO", true, answer == 1);
+        Game::Resume();
     }
-    else
+    else if (action == "base:menu_click" && PointedRow() >= 0 && PointedRow() < int(entries))
     {
-        for (uint index = 0; index < entries; index++)
-        {
-            DrawEntry(top + index * step, EntryName(index), IsPossible(index), index == entry);
-        }
-        DrawSaveStatus();
+        ChooseEntry(uint(PointedRow()));
     }
-    Frame(ListLeft() - u * 18, Ui::height * 0.907, Ui::width - (ListLeft() - u * 18) * 2, Ui::height * 0.055);
-    Ui::font = "cyberfall:font_small";
-    Ui::Text(ListLeft() - u * 8, Ui::height * 0.9345 - Ui::line_height * 0.5, "CYBERFALL", lime);
-    TextRight(Ui::width - ListLeft() + u * 8, Ui::height * 0.9345 - Ui::line_height * 0.5, help, rose);
+    else if (action == "base:menu_down" || action == "base:menu_up")
+    {
+        entry = NextEntry(entry, action == "base:menu_down");
+        Sound::Play("sound:tick");
+    }
+    else if (action == "base:menu_select")
+    {
+        ChooseEntry(entry);
+    }
 }
 
-void FollowPointer()
+void DrawPause()
 {
-    if (Input::pointer_x == last_x && Input::pointer_y == last_y)
+    if (HasOptionsOpen())
     {
+        FollowPointerInOptions();
+        DrawOptions();
         return;
     }
-    last_x = Input::pointer_x;
-    last_y = Input::pointer_y;
-    int row = PointedRow();
-    if (row < 0)
+    if (HasPointerMoved() && PointedRow() < int(entries) && IsPossible(uint(PointedRow())))
     {
-        return;
+        entry = uint(PointedRow());
     }
-    if (asks_to_leave && row < 2)
+    OptionFrames("PAUSE / OPTIONS", entries, KeysOf("base:menu_up", "base:menu_down") + " SELECT   " + KeysOf("base:menu_select") + " CONFIRM   " + KeysOf("base:menu_back") + " RESUME");
+    for (uint index = 0; index < entries; index++)
     {
-        answer = uint(row);
+        DrawEntry(ListTop() + index * ListStep(), EntryName(index), IsPossible(index), index == entry);
     }
-    else if (shows_settings && row <= int(RowTotal()))
-    {
-        chosen = uint(row);
-    }
-    else if (!shows_settings && !asks_to_leave && row < int(entries) && IsPossible(uint(row)))
-    {
-        entry = uint(row);
-    }
+    DrawSaveStatus();
 }
 
 void OnUpdate(float seconds)
 {
     clock += seconds;
+    if (Game::at_title)
+    {
+        return;
+    }
     if (Input::is_paused && !was_paused)
     {
-        shows_settings = false;
-        asks_to_leave  = false;
-        entry          = resume;
-        has_saved      = false;
-        last_x         = Input::pointer_x;
-        last_y         = Input::pointer_y;
+        CloseOptions();
+        entry     = resume;
+        has_saved = false;
     }
     was_paused = Input::is_paused;
     if (was_paused)
     {
-        FollowPointer();
         DrawPause();
         DrawNotices();
         return;

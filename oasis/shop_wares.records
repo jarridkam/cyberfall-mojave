@@ -42,7 +42,7 @@ shop_ware cyberfall:ware_tyres
     rise      = 0.33
     room      = cyberfall:shop_room_cool
     tube      = cyberfall:shop_tube_cool
-    outside   = cyberfall:blue_crate
+    outside   = cyberfall:bare_blue_crate
 
 shop_ware cyberfall:ware_chairs
     name      = "Chairs"
@@ -76,7 +76,7 @@ shop_ware cyberfall:ware_fish
     room      = cyberfall:shop_room_cool
     tube      = cyberfall:shop_tube_cool
     stand     = cyberfall:nineties_fridge
-    outside   = cyberfall:blue_crate
+    outside   = cyberfall:bare_blue_crate
 
 shop_ware cyberfall:ware_guns
     name      = "Guns"

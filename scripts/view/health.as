@@ -86,7 +86,7 @@ void Ticks(float x, float y, float width, float height, float share, uint colour
 void Gauge(float x, float y, float width, float words, string name, float share, uint colour)
 {
     Ui::Text(x, y, name, amber);
-    Ticks(x + words, y + Ui::line_height * 0.18, width - words, Ui::line_height * 0.64, share, colour);
+    Ticks(x + words, y + Ui::line_height * 0.28, width - words, Ui::line_height * 0.44, share, colour);
 }
 
 void DrawGauges()
@@ -95,17 +95,17 @@ void DrawGauges()
     bool  tires  = Player::most_stamina > 0;
     float share  = Math::Clamped(ShareLeft(), 0, 1);
     Ui::font = "cyberfall:gauge_words";
-    float words  = Ui::TextWidth("HP") + u * 6;
-    float width  = Math::Minimum(Ui::width * 0.25, Ui::height * 0.46);
-    float row    = Ui::line_height * 1.15;
-    float height = u * 9 + row * (tires ? 2 : 1);
+    float words  = Ui::TextWidth("HP") + u * 5;
+    float width  = Math::Minimum(Ui::width * 0.15, Ui::height * 0.27);
+    float row    = Ui::line_height * 1.05;
+    float height = u * 5 + row * (tires ? 2 : 1);
     float x      = Ui::width * 0.022;
     float y      = Ui::height * 0.965 - height;
     Bracket(x, y, width, height);
-    Gauge(x + u * 7, y + u * 5, width - u * 14, words, "HP", share, ColourOfHealth(share));
+    Gauge(x + u * 5, y + u * 2.5, width - u * 10, words, "HP", share, ColourOfHealth(share));
     if (tires)
     {
-        Gauge(x + u * 7, y + u * 5 + row, width - u * 14, words, "ST", float(Player::stamina / Player::most_stamina), Player::is_winded ? Ui::Faded(amber, 0.45) : amber);
+        Gauge(x + u * 5, y + u * 2.5 + row, width - u * 10, words, "ST", float(Player::stamina / Player::most_stamina), Player::is_winded ? Ui::Faded(amber, 0.45) : amber);
     }
 }
 

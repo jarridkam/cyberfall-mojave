@@ -1,6 +1,6 @@
 quest cyberfall:machine
     name            = "Out of Order"
-    journal_start   = "The machine beside the shop at the crossing is broken. The shopkeeper pays whoever mends it."
+    journal_start   = "The vending machine in front of Corner Goods, at the main crossing of New Town, is broken. The shopkeeper inside pays whoever mends it."
     journal_success = "The machine works again."
     pay             = 60
 
@@ -9,14 +9,15 @@ quest cyberfall:machine
         points = 2
 
     objective mend
-        text   = "Repair the machine beside the shop"
+        text   = "Repair the vending machine in front of Corner Goods"
         target = cyberfall:new_town/broken_machine
         done   = open report
 
     objective report
-        text   = "Tell the shopkeeper"
-        target = cyberfall:shopkeeper_woman
-        done   = succeed
+        text    = "Tell the shopkeeper at Corner Goods"
+        journal = "The machine runs again. The shopkeeper is at Corner Goods until nine in the evening."
+        target  = cyberfall:shopkeeper_woman
+        done    = succeed
 
     trigger mended
         when   = signal base:repaired of cyberfall:new_town/broken_machine

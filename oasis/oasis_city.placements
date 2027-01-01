@@ -1,19 +1,22 @@
 scene cyberfall:oasis_city
     sculpt land oasis_city.ground
-    flatten core_ground through 1700 2060 2400 2060 radius 300 fade 160 height 40
 
-    cyberfall:oasis_boulevard mirage_boulevard through 1840 2078 1905 2062 2048 2049 2185 2045 2250 2048
-    cyberfall:oasis_avenue canyon_avenue through 2008 1836 2034 1940 2046 2049.2 2040 2140 2016 2236 2012 2252 2010 2384
-    cyberfall:oasis_collector north_street through 1840 1986 1950 1968 2136 1960 2250 1974
-    cyberfall:oasis_lane far_north_lane through 1840 1892 1956 1884 2130 1874 2250 1884
-    cyberfall:oasis_collector south_street through 1840 2166 1975 2146 2110 2140 2250 2150
+    cyberfall:oasis_avenue ring_road through 1782 1893 1774 1997 1768 2096 1765 2176 1762 2326 1796 2440 1866 2526 1946 2553 2014 2558 2098 2534 2156 2440 2172 2332 2204 2262 2250 2200 2274 2140 2281 2051 2283 1976 2282 1887
+    cyberfall:oasis_boulevard mirage_boulevard through 1768 2096 1840 2078 1905 2062 2048 2049 2185 2045 2250 2048 2281 2051
+    cyberfall:oasis_avenue canyon_avenue through 2019.1 1880.4 2034 1940 2046 2049.2 2040 2140 2022 2212 2014.6 2230 up 11.01 2012 2252 up 11.01 2011 2346 up 11.01 2010 2412 up 11.01 2014 2558
+    cyberfall:oasis_collector north_street through 1774 1997 1840 1986 1950 1968 2136 1960 2250 1974 2283 1976
+    cyberfall:oasis_lane far_north_lane through 1782 1893 1840 1892 1956 1884 2130 1874 2250 1884 2282 1887
+    cyberfall:oasis_collector south_street through 1766 2176 1826 2167.9 1975 2146 2110 2140 2250 2150 2272 2153
+    cyberfall:oasis_avenue freeway_end through 1770 2030 1640 2038 1562 2104 1562 2192 1640 2260 1763 2270
     cyberfall:oasis_lane west_lane through 1944 1884.83 1952 1967.91
     cyberfall:oasis_lane west_lane_south through 1952 1967.91 1957 2057.27
     cyberfall:oasis_lane east_lane through 2126 1874.23 2130 1960.26
     cyberfall:oasis_lane east_lane_south through 2130 1960.26 2138 2046.37
     cyberfall:oasis_lane low_lane_west through 1968 2056.27 1974 2146.15
     cyberfall:oasis_lane low_lane_east through 2116 2047.01 2110 2140
-    cyberfall:oasis_freeway mirage_freeway through 1560 2150 1700 2113 1840 2078 up 15 1905 2062 up 15 2048 2049 up 15 2185 2045 up 15 2250 2048 up 15 2540 2056 2700 2036 bend 300 2860 1972 bend 350 2960 1917
+    cyberfall:oasis_freeway mirage_freeway through 1562 2148 1620 2133.5 up 1.2 1862 2072.6 up 15 1905 2062 up 15 2048 2049 up 15 2155 2045.9 up 15 2182 2045.1 up 14.5 2210 2045.9 up 13.2 2240 2046.9 up 11.5 2298 2048.8 up 8.1 2356 2050.4 up 4.7 2395 2051.5 up 2.5 2425 2052.3 up 1.1 2455 2053.1 up 0.3 2482 2053.9 2560 2056 2700 2036 bend 300 2860 1972 bend 350 2960 1917
+    cyberfall:freeway_ramp ramp_off_east through 2548 2047.7 2475 2040.5 2390 2022 2283 2012
+    cyberfall:freeway_ramp ramp_on_east through 2279.4 2088 2390 2085 2475 2070.5 2548 2063.7
     cyberfall:walkway_suspended_line west_footbridge through 2010.68 2037.71 up 7 2013.32 2066.83 up 7
     cyberfall:walkway_suspended_line east_footbridge through 2090.57 2033.13 up 7 2091.43 2062.36 up 7
 
@@ -21,11 +24,11 @@ scene cyberfall:oasis_city
     cyberfall:desert_muscle parked_1 at 2017.7 1907.79 above 0.13 yaw 13.43
     cyberfall:six_wheel_saloon parked_2 at 2022.5 1927 above 0.13 yaw 15.23
     cyberfall:rusty_hatchback parked_3 at 2026.53 1945.25 above 0.13 yaw 5.73
-    cyberfall:desert_muscle parked_4 at 2030.85 1984.61 above 0.13 yaw 5.36
-    cyberfall:hauler parked_5 at 2031.57 1991.17 above 0.13 yaw 6.42
+    cyberfall:desert_muscle parked_4 at 2030.93 1985.31 above 0.13 yaw 5.36
+    cyberfall:work_pickup parked_5 at 2031.57 1991.17 above 0.13 yaw 6.42
     cyberfall:night_cab parked_6 at 2032.3 1997.73 above 0.13 yaw 7.29
     cyberfall:desert_muscle parked_7 at 2035.83 2081.74 above 0.13 yaw 357.61
-    cyberfall:hauler parked_8 at 2035.4 2088.33 above 0.13 yaw 357.33
+    cyberfall:work_pickup parked_8 at 2035.4 2088.33 above 0.13 yaw 357.33
     cyberfall:night_cab parked_9 at 2034.96 2094.91 above 0.13 yaw 356.51
     cyberfall:lowrider parked_10 at 2034.09 2108.08 above 0.13 yaw 357.71
     cyberfall:green_racer parked_11 at 2023.86 2171.57 above 0.13 yaw 347.2
@@ -48,7 +51,7 @@ scene cyberfall:oasis_city
     cyberfall:green_racer parked_28 at 1970.07 1970.69 above 0.13 yaw 91.27
     cyberfall:night_cab parked_29 at 1983.26 1970.12 above 0.13 yaw 92.02
     cyberfall:sundown_lowrider parked_30 at 2009.63 1968.99 above 0.13 yaw 91.73
-    cyberfall:hauler parked_31 at 2062.39 1966.72 above 0.13 yaw 91
+    cyberfall:work_pickup parked_31 at 2062.39 1966.72 above 0.13 yaw 91
     cyberfall:van parked_32 at 2068.98 1966.44 above 0.13 yaw 93.38
     cyberfall:sundown_lowrider parked_33 at 2075.57 1966.15 above 0.13 yaw 93.9
     cyberfall:mesa_wagon parked_34 at 2088.76 1965.59 above 0.13 yaw 91.4
@@ -65,7 +68,7 @@ scene cyberfall:oasis_city
     cyberfall:six_wheel_saloon parked_45 at 1937.86 2155.09 above 0.13 yaw 98.61
     cyberfall:night_cab parked_46 at 1950.92 2153.16 above 0.13 yaw 98.01
     cyberfall:desert_muscle parked_47 at 1996.46 2148.6 above 0.13 yaw 91.54
-    cyberfall:bubble_wedge parked_48 at 2062.4 2145.67 above 0.13 yaw 92.93
+    cyberfall:bubble_wedge parked_48 at 2063.8 2145.61 above 0.13 yaw 92.93
     cyberfall:taxi parked_49 at 2075.59 2145.08 above 0.13 yaw 91.12
     cyberfall:mint_lowrider parked_50 at 2082.18 2144.79 above 0.13 yaw 91.21
     cyberfall:green_racer parked_51 at 2134.48 2145.31 above 0.13 yaw 86.06
@@ -215,15 +218,15 @@ scene cyberfall:oasis_city
     cyberfall:town_office_man walker_1 at 2030.39 2065.26 above 0.28 yaw 190.19
     cyberfall:town_office_woman walker_2 at 2028.46 2066.14 above 0.28 yaw 115.19
     cyberfall:town_courier walker_3 at 2068.42 2063.21 above 0.28 yaw 291.67
-    cyberfall:town_miner walker_4 at 2014.77 2036.96 above 0.28 yaw 15.19
+    cyberfall:city_mechanic walker_4 at 2014.77 2036.96 above 0.28 yaw 15.19
     cyberfall:town_driver walker_5 at 2079.48 2031.17 above 0.28 yaw 181.67
-    cyberfall:town_diver walker_6 at 2063.53 2033.04 above 0.28 yaw 271.67
-    cyberfall:town_tinkerer walker_7 at 2031.23 2026.48 above 0.28 yaw 6.27
+    cyberfall:city_network_trader walker_6 at 2063.53 2033.04 above 0.28 yaw 271.67
+    cyberfall:city_shop_boy walker_7 at 2031.23 2026.48 above 0.28 yaw 6.27
     cyberfall:town_singer walker_8 at 2029.1 2012.63 above 0.28 yaw 186.27
     cyberfall:town_rancher walker_9 at 2028.02 2013.75 above 0.28 yaw 46.27
-    cyberfall:town_smuggler walker_10 at 2052.23 1996 above 0.28 yaw 16.27
-    cyberfall:town_engineer walker_11 at 2031.66 2078.12 above 0.28 yaw 186.22
-    cyberfall:town_dreamer walker_12 at 2055.68 2093.73 above 0.28 yaw 166.22
+    cyberfall:city_clinic_clerk walker_10 at 2052.23 1996 above 0.28 yaw 16.27
+    cyberfall:city_manager walker_11 at 2031.66 2078.12 above 0.28 yaw 186.22
+    cyberfall:city_teacher walker_12 at 2055.68 2093.73 above 0.28 yaw 166.22
     cyberfall:soaptree_yucca median_1_1 at 1887.95 2066.4 above 0.27 yaw 326 scale 1.4
     cyberfall:desert_willow median_1_2 at 1882.9 2067.44 above 0.27 yaw 310 scale 0.95
     cyberfall:desert_willow median_1_3 at 1892.5 2065.08 above 0.27 yaw 2 scale 1.1
@@ -276,131 +279,131 @@ scene cyberfall:oasis_city
     marker life_1_leisure at 2028.5 2034.1 above 7 yaw 310.19
     marker life_1_stroll at 2150.48 2062.61 above 0.28 yaw 61.67
     cyberfall:town_miner street_life_1 at 1881.03 2050.8 above 0.28 yaw 103.83 day.routine cyberfall:street_life day.home cyberfall:oasis_city/life_1_home day.work cyberfall:oasis_city/life_1_work day.leisure cyberfall:oasis_city/life_1_leisure day.stroll cyberfall:oasis_city/life_1_stroll
-    marker life_2_home at 1901.97 2079.84 above 0.28 yaw 155.83
+    marker life_2_home at 1912.5 2077.99 above 0.28 yaw 147.19
     marker life_2_work at 1961.5 2073.53 above 10.5 yaw 262.19
     marker life_2_leisure at 1908.97 2078.12 above 7 yaw 335.83
     marker life_2_stroll at 2119.52 2030.3 above 10.5 yaw 78.67
-    cyberfall:town_rancher street_life_2 at 1901.97 2079.84 above 0.28 yaw 103.83 day.routine cyberfall:street_life day.home cyberfall:oasis_city/life_2_home day.work cyberfall:oasis_city/life_2_work day.leisure cyberfall:oasis_city/life_2_leisure day.stroll cyberfall:oasis_city/life_2_stroll
+    cyberfall:city_landlady street_life_2 at 1912.5 2077.99 above 0.28 yaw 95.19 day.routine cyberfall:street_life day.home cyberfall:oasis_city/life_2_home day.work cyberfall:oasis_city/life_2_work day.leisure cyberfall:oasis_city/life_2_leisure day.stroll cyberfall:oasis_city/life_2_stroll
     marker life_3_home at 1988.5 2037.74 above 7 yaw 164.19
     marker life_3_work at 2099.52 2030.89 above 7 yaw 275.67
     marker life_3_leisure at 2190.77 2028.65 above 10.5 yaw 336.36
     marker life_3_stroll at 1918.5 2044.1 above 0.28 yaw 99.19
-    cyberfall:town_office_woman street_life_3 at 1988.5 2037.74 above 7 yaw 95.19 day.routine cyberfall:street_life day.home cyberfall:oasis_city/life_3_home day.work cyberfall:oasis_city/life_3_work day.leisure cyberfall:oasis_city/life_3_leisure day.stroll cyberfall:oasis_city/life_3_stroll
+    cyberfall:town_engineer street_life_3 at 1988.5 2037.74 above 7 yaw 95.19 day.routine cyberfall:street_life day.home cyberfall:oasis_city/life_3_home day.work cyberfall:oasis_city/life_3_work day.leisure cyberfall:oasis_city/life_3_leisure day.stroll cyberfall:oasis_city/life_3_stroll
     marker life_4_home at 2080.48 2064.66 above 0.28 yaw 177.67
     marker life_4_work at 2160.48 2062.32 above 7 yaw 292.67
     marker life_4_leisure at 2060.48 2065.24 above 10.5 yaw 357.67
     marker life_4_stroll at 1991.5 2070.8 above 7 yaw 116.19
-    cyberfall:town_tinkerer street_life_4 at 2080.48 2064.66 above 0.28 yaw 91.67 day.routine cyberfall:street_life day.home cyberfall:oasis_city/life_4_home day.work cyberfall:oasis_city/life_4_work day.leisure cyberfall:oasis_city/life_4_leisure day.stroll cyberfall:oasis_city/life_4_stroll
+    cyberfall:city_cleaning_woman street_life_4 at 2080.48 2064.66 above 0.28 yaw 91.67 day.routine cyberfall:street_life day.home cyberfall:oasis_city/life_4_home day.work cyberfall:oasis_city/life_4_work day.leisure cyberfall:oasis_city/life_4_leisure day.stroll cyberfall:oasis_city/life_4_stroll
     marker life_5_home at 2205.77 2029.34 above 0.28 yaw 190.36
     marker life_5_work at 2129.52 2030.01 above 10.5 yaw 309.67
     marker life_5_leisure at 2075.48 2064.8 above 7 yaw 14.67
     marker life_5_stroll at 1896.03 2047.11 above 7 yaw 141.83
-    cyberfall:town_dreamer street_life_5 at 2205.77 2029.34 above 0.28 yaw 87.36 day.routine cyberfall:street_life day.home cyberfall:oasis_city/life_5_home day.work cyberfall:oasis_city/life_5_work day.leisure cyberfall:oasis_city/life_5_leisure day.stroll cyberfall:oasis_city/life_5_stroll
+    cyberfall:city_door_guard street_life_5 at 2205.77 2029.34 above 0.28 yaw 87.36 day.routine cyberfall:street_life day.home cyberfall:oasis_city/life_5_home day.work cyberfall:oasis_city/life_5_work day.leisure cyberfall:oasis_city/life_5_leisure day.stroll cyberfall:oasis_city/life_5_stroll
     marker life_6_home at 1873.97 2086.73 above 7 yaw 223.83
     marker life_6_work at 1936.5 2075.8 above 0.28 yaw 330.19
     marker life_6_leisure at 2018.5 2035.01 above 10.5 yaw 35.19
     marker life_6_stroll at 2199.23 2062.27 above 7 yaw 142.36
-    cyberfall:town_driver street_life_6 at 1873.97 2086.73 above 7 yaw 103.83 day.routine cyberfall:street_life day.home cyberfall:oasis_city/life_6_home day.work cyberfall:oasis_city/life_6_work day.leisure cyberfall:oasis_city/life_6_leisure day.stroll cyberfall:oasis_city/life_6_stroll
+    cyberfall:city_contract_clerk street_life_6 at 1873.97 2086.73 above 7 yaw 103.83 day.routine cyberfall:street_life day.home cyberfall:oasis_city/life_6_home day.work cyberfall:oasis_city/life_6_work day.leisure cyberfall:oasis_city/life_6_leisure day.stroll cyberfall:oasis_city/life_6_stroll
     marker life_7_home at 1948.5 2041.38 above 10.5 yaw 232.19
     marker life_7_work at 1876.03 2052.03 above 10.5 yaw 355.83
     marker life_7_leisure at 2001.5 2069.9 above 0.28 yaw 52.19
     marker life_7_stroll at 2110.48 2063.78 above 10.5 yaw 163.67
-    cyberfall:town_smuggler street_life_7 at 1948.5 2041.38 above 10.5 yaw 95.19 day.routine cyberfall:street_life day.home cyberfall:oasis_city/life_7_home day.work cyberfall:oasis_city/life_7_work day.leisure cyberfall:oasis_city/life_7_leisure day.stroll cyberfall:oasis_city/life_7_stroll
+    cyberfall:town_tinkerer street_life_7 at 1948.5 2041.38 above 10.5 yaw 95.19 day.routine cyberfall:street_life day.home cyberfall:oasis_city/life_7_home day.work cyberfall:oasis_city/life_7_work day.leisure cyberfall:oasis_city/life_7_leisure day.stroll cyberfall:oasis_city/life_7_stroll
     marker life_8_home at 2170.48 2062.03 above 10.5 yaw 245.67
     marker life_8_work at 2214.23 2062.97 above 0.28 yaw 356.36
     marker life_8_leisure at 1968.5 2039.56 above 7 yaw 69.19
     marker life_8_stroll at 2084.52 2031.33 above 0.28 yaw 180.67
-    cyberfall:town_courier street_life_8 at 2170.48 2062.03 above 10.5 yaw 91.67 day.routine cyberfall:street_life day.home cyberfall:oasis_city/life_8_home day.work cyberfall:oasis_city/life_8_work day.leisure cyberfall:oasis_city/life_8_leisure day.stroll cyberfall:oasis_city/life_8_stroll
+    cyberfall:city_ragman street_life_8 at 2170.48 2062.03 above 10.5 yaw 91.67 day.routine cyberfall:street_life day.home cyberfall:oasis_city/life_8_home day.work cyberfall:oasis_city/life_8_work day.leisure cyberfall:oasis_city/life_8_leisure day.stroll cyberfall:oasis_city/life_8_stroll
     marker life_9_home at 1910.5 2044.83 above 7 yaw 266.19
     marker life_9_work at 1973.5 2039.1 above 0.28 yaw 21.19
     marker life_9_leisure at 2139.52 2029.72 above 7 yaw 82.67
     marker life_9_stroll at 2036.5 2066.71 above 7 yaw 201.19
-    cyberfall:town_singer street_life_9 at 1910.5 2044.83 above 7 yaw 95.19 day.routine cyberfall:street_life day.home cyberfall:oasis_city/life_9_home day.work cyberfall:oasis_city/life_9_work day.leisure cyberfall:oasis_city/life_9_leisure day.stroll cyberfall:oasis_city/life_9_stroll
+    cyberfall:town_smuggler street_life_9 at 1910.5 2044.83 above 7 yaw 95.19 day.routine cyberfall:street_life day.home cyberfall:oasis_city/life_9_home day.work cyberfall:oasis_city/life_9_work day.leisure cyberfall:oasis_city/life_9_leisure day.stroll cyberfall:oasis_city/life_9_stroll
     marker life_10_home at 2125.48 2063.34 above 7 yaw 279.67
     marker life_10_work at 2054.52 2032.2 above 10.5 yaw 34.67
-    marker life_10_leisure at 1893.97 2081.81 above 10.5 yaw 111.83
+    marker life_10_leisure at 1893.97 2081.81 above 7 yaw 111.83
     marker life_10_stroll at 1966.5 2073.08 above 0.28 yaw 218.19
-    cyberfall:town_office_man street_life_10 at 2125.48 2063.34 above 7 yaw 91.67 day.routine cyberfall:street_life day.home cyberfall:oasis_city/life_10_home day.work cyberfall:oasis_city/life_10_work day.leisure cyberfall:oasis_city/life_10_leisure day.stroll cyberfall:oasis_city/life_10_stroll
+    cyberfall:city_bus_driver street_life_10 at 2125.48 2063.34 above 7 yaw 91.67 day.routine cyberfall:street_life day.home cyberfall:oasis_city/life_10_home day.work cyberfall:oasis_city/life_10_work day.leisure cyberfall:oasis_city/life_10_leisure day.stroll cyberfall:oasis_city/life_10_stroll
     marker life_11_home at 1970.2 2039.4 above 10.5 yaw 300.19
     marker life_11_work at 2155.52 2029.25 above 7 yaw 51.67
     marker life_11_leisure at 2187.13 2061.72 above 0.28 yaw 112.36
     marker life_11_stroll at 1918.1 2044.14 above 7 yaw 235.19
-    cyberfall:town_diver street_life_11 at 1970.2 2039.4 above 10.5 yaw 95.19 day.routine cyberfall:street_life day.home cyberfall:oasis_city/life_11_home day.work cyberfall:oasis_city/life_11_work day.leisure cyberfall:oasis_city/life_11_leisure day.stroll cyberfall:oasis_city/life_11_stroll
+    cyberfall:town_dreamer street_life_11 at 1970.2 2039.4 above 10.5 yaw 95.19 day.routine cyberfall:street_life day.home cyberfall:oasis_city/life_11_home day.work cyberfall:oasis_city/life_11_work day.leisure cyberfall:oasis_city/life_11_leisure day.stroll cyberfall:oasis_city/life_11_stroll
     marker life_12_home at 2004.6 2036.28 above 0.28 yaw 317.19
     marker life_12_work at 2186.83 2061.7 above 7 yaw 64.36
     marker life_12_leisure at 2084.98 2064.53 above 7 yaw 133.67
     marker life_12_stroll at 2085.92 2031.29 above 7 yaw 248.67
-    cyberfall:town_engineer street_life_12 at 2004.6 2036.28 above 0.28 yaw 95.19 day.routine cyberfall:street_life day.home cyberfall:oasis_city/life_12_home day.work cyberfall:oasis_city/life_12_work day.leisure cyberfall:oasis_city/life_12_leisure day.stroll cyberfall:oasis_city/life_12_stroll
+    cyberfall:city_medic street_life_12 at 2004.6 2036.28 above 0.28 yaw 95.19 day.routine cyberfall:street_life day.home cyberfall:oasis_city/life_12_home day.work cyberfall:oasis_city/life_12_work day.leisure cyberfall:oasis_city/life_12_leisure day.stroll cyberfall:oasis_city/life_12_stroll
     marker life_13_home at 2085.88 2064.5 above 7 yaw 330.67
     marker life_13_work at 2119.12 2030.32 above 10.5 yaw 85.67
     marker life_13_leisure at 2187.07 2028.48 above 7 yaw 146.36
     marker life_13_stroll at 2015.2 2068.65 above 7 yaw 269.19
-    cyberfall:town_miner street_life_13 at 2085.88 2064.5 above 7 yaw 91.67 day.routine cyberfall:street_life day.home cyberfall:oasis_city/life_13_home day.work cyberfall:oasis_city/life_13_work day.leisure cyberfall:oasis_city/life_13_leisure day.stroll cyberfall:oasis_city/life_13_stroll
+    cyberfall:city_shop_girl street_life_13 at 2085.88 2064.5 above 7 yaw 91.67 day.routine cyberfall:street_life day.home cyberfall:oasis_city/life_13_home day.work cyberfall:oasis_city/life_13_work day.leisure cyberfall:oasis_city/life_13_leisure day.stroll cyberfall:oasis_city/life_13_stroll
     marker life_14_home at 1952.6 2041 above 0.28 yaw 351.19
     marker life_14_work at 1972.1 2072.57 above 0.28 yaw 106.19
     marker life_14_leisure at 1889.83 2048.64 above 7 yaw 179.83
     marker life_14_stroll at 2030.3 2033.94 above 7 yaw 286.19
-    cyberfall:town_rancher street_life_14 at 1952.6 2041 above 0.28 yaw 95.19 day.routine cyberfall:street_life day.home cyberfall:oasis_city/life_14_home day.work cyberfall:oasis_city/life_14_work day.leisure cyberfall:oasis_city/life_14_leisure day.stroll cyberfall:oasis_city/life_14_stroll
+    cyberfall:city_rocker street_life_14 at 1952.6 2041 above 0.28 yaw 95.19 day.routine cyberfall:street_life day.home cyberfall:oasis_city/life_14_home day.work cyberfall:oasis_city/life_14_work day.leisure cyberfall:oasis_city/life_14_leisure day.stroll cyberfall:oasis_city/life_14_stroll
     marker life_15_home at 1959.9 2040.34 above 10.5 yaw 8.19
     marker life_15_work at 1914.8 2077.78 above 7 yaw 123.19
     marker life_15_leisure at 2211.23 2062.83 above 7 yaw 180.36
     marker life_15_stroll at 2066.42 2031.86 above 10.5 yaw 299.67
-    cyberfall:town_office_woman street_life_15 at 1959.9 2040.34 above 10.5 yaw 95.19 day.routine cyberfall:street_life day.home cyberfall:oasis_city/life_15_home day.work cyberfall:oasis_city/life_15_work day.leisure cyberfall:oasis_city/life_15_leisure day.stroll cyberfall:oasis_city/life_15_stroll
+    cyberfall:city_hauler street_life_15 at 1959.9 2040.34 above 10.5 yaw 95.19 day.routine cyberfall:street_life day.home cyberfall:oasis_city/life_15_home day.work cyberfall:oasis_city/life_15_work day.leisure cyberfall:oasis_city/life_15_leisure day.stroll cyberfall:oasis_city/life_15_stroll
     marker life_16_home at 2132.18 2063.15 above 10.5 yaw 21.67
     marker life_16_work at 1989.7 2037.63 above 0.28 yaw 140.19
     marker life_16_leisure at 1998.6 2036.82 above 0.28 yaw 205.19
     marker life_16_stroll at 2131.42 2029.96 above 7 yaw 316.67
-    cyberfall:town_tinkerer street_life_16 at 2132.18 2063.15 above 10.5 yaw 91.67 day.routine cyberfall:street_life day.home cyberfall:oasis_city/life_16_home day.work cyberfall:oasis_city/life_16_work day.leisure cyberfall:oasis_city/life_16_leisure day.stroll cyberfall:oasis_city/life_16_stroll
+    cyberfall:city_cleaner street_life_16 at 2132.18 2063.15 above 10.5 yaw 91.67 day.routine cyberfall:street_life day.home cyberfall:oasis_city/life_16_home day.work cyberfall:oasis_city/life_16_work day.leisure cyberfall:oasis_city/life_16_leisure day.stroll cyberfall:oasis_city/life_16_stroll
     marker life_17_home at 1880.07 2085.23 above 7 yaw 50.83
     marker life_17_work at 1976.5 2072.17 above 7 yaw 157.19
     marker life_17_leisure at 2154.58 2062.5 above 0.28 yaw 218.67
     marker life_17_stroll at 1912.3 2078 above 0.28 yaw 337.19
-    cyberfall:town_dreamer street_life_17 at 1880.07 2085.23 above 7 yaw 103.83 day.routine cyberfall:street_life day.home cyberfall:oasis_city/life_17_home day.work cyberfall:oasis_city/life_17_work day.leisure cyberfall:oasis_city/life_17_leisure day.stroll cyberfall:oasis_city/life_17_stroll
+    cyberfall:city_nurse street_life_17 at 1880.07 2085.23 above 7 yaw 103.83 day.routine cyberfall:street_life day.home cyberfall:oasis_city/life_17_home day.work cyberfall:oasis_city/life_17_work day.leisure cyberfall:oasis_city/life_17_leisure day.stroll cyberfall:oasis_city/life_17_stroll
     marker life_18_home at 2124.12 2030.17 above 7 yaw 55.67
     marker life_18_work at 2033 2067.03 above 0.28 yaw 174.19
     marker life_18_leisure at 1896.33 2047.04 above 10.5 yaw 247.83
     marker life_18_stroll at 1962.6 2073.43 above 10.5 yaw 354.19
-    cyberfall:town_driver street_life_18 at 2124.12 2030.17 above 7 yaw 91.67 day.routine cyberfall:street_life day.home cyberfall:oasis_city/life_18_home day.work cyberfall:oasis_city/life_18_work day.leisure cyberfall:oasis_city/life_18_leisure day.stroll cyberfall:oasis_city/life_18_stroll
+    cyberfall:city_moneylender street_life_18 at 2124.12 2030.17 above 7 yaw 91.67 day.routine cyberfall:street_life day.home cyberfall:oasis_city/life_18_home day.work cyberfall:oasis_city/life_18_work day.leisure cyberfall:oasis_city/life_18_leisure day.stroll cyberfall:oasis_city/life_18_stroll
     marker life_19_home at 2117.22 2030.37 above 7 yaw 72.67
     marker life_19_work at 2141.98 2062.86 above 0.28 yaw 187.67
     marker life_19_leisure at 2070.92 2031.72 above 0.28 yaw 252.67
     marker life_19_stroll at 2143.42 2029.61 above 10.5 yaw 7.67
-    cyberfall:town_smuggler street_life_19 at 2117.22 2030.37 above 7 yaw 91.67 day.routine cyberfall:street_life day.home cyberfall:oasis_city/life_19_home day.work cyberfall:oasis_city/life_19_work day.leisure cyberfall:oasis_city/life_19_leisure day.stroll cyberfall:oasis_city/life_19_stroll
+    cyberfall:city_driver street_life_19 at 2117.22 2030.37 above 7 yaw 91.67 day.routine cyberfall:street_life day.home cyberfall:oasis_city/life_19_home day.work cyberfall:oasis_city/life_19_work day.leisure cyberfall:oasis_city/life_19_leisure day.stroll cyberfall:oasis_city/life_19_stroll
     marker life_20_home at 2191.23 2061.91 above 0.28 yaw 85.36
     marker life_20_work at 1865.13 2054.72 above 7 yaw 216.83
     marker life_20_leisure at 2151.58 2062.58 above 0.28 yaw 269.67
     marker life_20_stroll at 1973.7 2072.42 above 0.28 yaw 28.19
-    cyberfall:town_courier street_life_20 at 2191.23 2061.91 above 0.28 yaw 87.36 day.routine cyberfall:street_life day.home cyberfall:oasis_city/life_20_home day.work cyberfall:oasis_city/life_20_work day.leisure cyberfall:oasis_city/life_20_leisure day.stroll cyberfall:oasis_city/life_20_stroll
+    cyberfall:town_diver street_life_20 at 2191.23 2061.91 above 0.28 yaw 87.36 day.routine cyberfall:street_life day.home cyberfall:oasis_city/life_20_home day.work cyberfall:oasis_city/life_20_work day.leisure cyberfall:oasis_city/life_20_leisure day.stroll cyberfall:oasis_city/life_20_stroll
     marker life_21_home at 1923.1 2077.02 above 10.5 yaw 110.19
     marker life_21_work at 2048.88 2065.58 above 0.28 yaw 221.67
     marker life_21_leisure at 2147.02 2029.5 above 0.28 yaw 286.67
     marker life_21_stroll at 2191.87 2028.7 above 0.28 yaw 37.36
-    cyberfall:town_singer street_life_21 at 1923.1 2077.02 above 10.5 yaw 95.19 day.routine cyberfall:street_life day.home cyberfall:oasis_city/life_21_home day.work cyberfall:oasis_city/life_21_work day.leisure cyberfall:oasis_city/life_21_leisure day.stroll cyberfall:oasis_city/life_21_stroll
+    cyberfall:city_pipe_fitter street_life_21 at 1923.1 2077.02 above 10.5 yaw 95.19 day.routine cyberfall:street_life day.home cyberfall:oasis_city/life_21_home day.work cyberfall:oasis_city/life_21_work day.leisure cyberfall:oasis_city/life_21_leisure day.stroll cyberfall:oasis_city/life_21_stroll
     marker life_22_home at 2096.38 2064.19 above 7 yaw 123.67
     marker life_22_work at 2190.63 2061.88 above 0.28 yaw 234.36
     marker life_22_leisure at 2035.4 2033.48 above 7 yaw 307.19
     marker life_22_stroll at 2075.92 2031.58 above 7 yaw 58.67
-    cyberfall:town_office_man street_life_22 at 2096.38 2064.19 above 7 yaw 91.67 day.routine cyberfall:street_life day.home cyberfall:oasis_city/life_22_home day.work cyberfall:oasis_city/life_22_work day.leisure cyberfall:oasis_city/life_22_leisure day.stroll cyberfall:oasis_city/life_22_stroll
+    cyberfall:city_messenger street_life_22 at 2096.38 2064.19 above 7 yaw 91.67 day.routine cyberfall:street_life day.home cyberfall:oasis_city/life_22_home day.work cyberfall:oasis_city/life_22_work day.leisure cyberfall:oasis_city/life_22_leisure day.stroll cyberfall:oasis_city/life_22_stroll
     marker life_23_home at 2075.58 2064.8 above 7 yaw 140.67
     marker life_23_work at 2199.03 2062.27 above 0.28 yaw 251.36
     marker life_23_leisure at 2214.67 2029.75 above 0.28 yaw 316.36
     marker life_23_stroll at 2025 2067.76 above 0.28 yaw 79.19
-    cyberfall:town_diver street_life_23 at 2075.58 2064.8 above 7 yaw 91.67 day.routine cyberfall:street_life day.home cyberfall:oasis_city/life_23_home day.work cyberfall:oasis_city/life_23_work day.leisure cyberfall:oasis_city/life_23_leisure day.stroll cyberfall:oasis_city/life_23_stroll
+    cyberfall:city_guitarist street_life_23 at 2075.58 2064.8 above 7 yaw 91.67 day.routine cyberfall:street_life day.home cyberfall:oasis_city/life_23_home day.work cyberfall:oasis_city/life_23_work day.leisure cyberfall:oasis_city/life_23_leisure day.stroll cyberfall:oasis_city/life_23_stroll
     marker life_24_home at 1980.7 2038.45 above 0.28 yaw 161.19
     marker life_24_work at 2120.72 2030.27 above 7 yaw 272.67
     marker life_24_leisure at 1903.97 2079.35 above 0.28 yaw 349.83
     marker life_24_stroll at 2173.62 2028.73 above 10.5 yaw 92.67
-    cyberfall:town_engineer street_life_24 at 1980.7 2038.45 above 0.28 yaw 95.19 day.routine cyberfall:street_life day.home cyberfall:oasis_city/life_24_home day.work cyberfall:oasis_city/life_24_work day.leisure cyberfall:oasis_city/life_24_leisure day.stroll cyberfall:oasis_city/life_24_stroll
+    cyberfall:city_gate_guard street_life_24 at 1980.7 2038.45 above 0.28 yaw 95.19 day.routine cyberfall:street_life day.home cyberfall:oasis_city/life_24_home day.work cyberfall:oasis_city/life_24_work day.leisure cyberfall:oasis_city/life_24_leisure day.stroll cyberfall:oasis_city/life_24_stroll
     marker life_25_home at 2083.38 2064.57 above 7 yaw 174.67
-    marker life_25_work at 1902.17 2079.79 above 10.5 yaw 301.83
+    marker life_25_work at 1902.17 2079.79 above 7 yaw 301.83
     marker life_25_leisure at 2054.92 2032.19 above 0.28 yaw 354.67
     marker life_25_stroll at 1925.2 2043.5 above 7 yaw 113.19
-    cyberfall:town_miner street_life_25 at 2083.38 2064.57 above 7 yaw 91.67 day.routine cyberfall:street_life day.home cyberfall:oasis_city/life_25_home day.work cyberfall:oasis_city/life_25_work day.leisure cyberfall:oasis_city/life_25_leisure day.stroll cyberfall:oasis_city/life_25_stroll
+    cyberfall:city_scrap_collector street_life_25 at 2083.38 2064.57 above 7 yaw 91.67 day.routine cyberfall:street_life day.home cyberfall:oasis_city/life_25_home day.work cyberfall:oasis_city/life_25_work day.leisure cyberfall:oasis_city/life_25_leisure day.stroll cyberfall:oasis_city/life_25_stroll
     marker life_26_home at 1927.6 2043.28 above 7 yaw 195.19
     marker life_26_work at 2151.78 2062.58 above 10.5 yaw 306.67
     marker life_26_leisure at 1960.1 2040.32 above 0.28 yaw 15.19
     marker life_26_stroll at 2002.7 2069.79 above 7 yaw 130.19
-    cyberfall:town_rancher street_life_26 at 1927.6 2043.28 above 7 yaw 95.19 day.routine cyberfall:street_life day.home cyberfall:oasis_city/life_26_home day.work cyberfall:oasis_city/life_26_work day.leisure cyberfall:oasis_city/life_26_leisure day.stroll cyberfall:oasis_city/life_26_stroll
+    cyberfall:city_canner street_life_26 at 1927.6 2043.28 above 7 yaw 95.19 day.routine cyberfall:street_life day.home cyberfall:oasis_city/life_26_home day.work cyberfall:oasis_city/life_26_work day.leisure cyberfall:oasis_city/life_26_leisure day.stroll cyberfall:oasis_city/life_26_stroll
     cyberfall:lamp_string street_string_1 along 1883.52 2052.3 10.25 1889.78 2080.73 10.25 slack 0.05
     cyberfall:red_lamp_cable street_string_2 along 1911.18 2046.83 10.25 1911.11 2076.05 10.25 slack 0.05
     cyberfall:lamp_string street_string_3 along 1937.18 2044.46 10.25 1938.34 2073.58 10.25 slack 0.05

@@ -1,11 +1,56 @@
 patch cyberfall:bars
-    icon = "icon_bottle"
+    name      = "Bar"
+    icon      = "icon_bottle"
+    announced = false
+    notice    = 160
 
 patch cyberfall:shops
-    icon = "icon_credits"
+    name      = "Shop"
+    icon      = "icon_credits"
+    announced = false
+    notice    = 160
+
+location_kind cyberfall:gun_shops "Gun Shop"
+    icon      = "icon_pistol"
+    announced = false
+    notice    = 160
+
+location_kind cyberfall:food "Food"
+    icon      = "icon_food"
+    announced = false
+    notice    = 160
+
+location_kind cyberfall:clinics "Doctor"
+    icon      = "icon_health"
+    announced = false
+    notice    = 160
+
+location_kind cyberfall:garages "Repairs"
+    icon      = "icon_wrench"
+    announced = false
+    notice    = 160
+
+location_kind cyberfall:gas_stations "Gas"
+    icon      = "icon_fuel"
+    announced = false
+    notice    = 250
+
+location_kind cyberfall:lodging "Bed"
+    icon      = "icon_bed"
+    announced = false
+    notice    = 160
+
+location_kind cyberfall:stations "Tram"
+    icon      = "icon_tram"
+    announced = false
+    notice    = 250
 
 patch cyberfall:homes
-    icon = "icon_character"
+    icon       = "icon_character"
+    announced  = false
+    on_compass = false
 
 patch cyberfall:offices
-    icon = "icon_terminal"
+    icon       = "icon_terminal"
+    announced  = false
+    on_compass = false

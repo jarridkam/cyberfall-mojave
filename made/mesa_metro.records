@@ -1,0 +1,12 @@
+# Made by the workbench from mesa_metro. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:mesa_metro prototype
+    name      = "Mesa Metro"
+    mesh      = "mesa_metro"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"

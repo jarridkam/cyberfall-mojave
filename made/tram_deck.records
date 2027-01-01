@@ -1,0 +1,75 @@
+# Made by the workbench from tram_deck. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:tram_deck prototype
+    name      = "Tram Deck"
+    mesh      = "tram_deck"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"
+
+record cyberfall:tram_deck_head prototype
+    name      = "Tram Deck Head"
+    mesh      = "tram_deck_head"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"
+
+record cyberfall:tram_deck_shaft prototype
+    name      = "Tram Deck Shaft"
+    mesh      = "tram_deck_shaft"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"
+
+record cyberfall:tram_deck_foot prototype
+    name      = "Tram Deck Foot"
+    mesh      = "tram_deck_foot"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"
+
+record cyberfall:tram_deck_end prototype
+    name      = "Tram Deck End"
+    mesh      = "tram_deck_end"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"
+
+support cyberfall:tram_deck_pylon
+    name = "Tram Deck Pylon"
+    head = cyberfall:tram_deck_head
+    shaft = cyberfall:tram_deck_shaft
+    foot = cyberfall:tram_deck_foot
+    head_tall = 0.8
+    shaft_tall = 4
+    radius = 0.7268
+
+curve cyberfall:tram_deck_line
+    name = "Tram Deck"
+    bend = 7
+    repeated
+        piece  = cyberfall:tram_deck
+        length = 8
+        stiff  = false
+        ending = cyberfall:tram_deck_end
+        support = cyberfall:tram_deck_pylon
+        support_every = 24
+        support_under = 1.269

@@ -1,0 +1,55 @@
+patch cyberfall:hauler
+    vehicle
+        eye_y = 1.769
+
+patch cyberfall:van
+    vehicle
+        eye_y = 1.479
+
+patch cyberfall:water_van
+    vehicle
+        eye_y = 1.479
+
+patch cyberfall:work_pickup
+    vehicle
+        eye_y = 1.390
+
+patch cyberfall:rancho_pickup
+    vehicle
+        eye_y = 1.390
+
+patch cyberfall:patrol_car
+    vehicle
+        eye_y = 1.265
+
+patch cyberfall:teal_hatchback
+    vehicle
+        eye_y = 1.200
+
+patch cyberfall:city_car
+    vehicle
+        eye_y = 1.200
+
+patch cyberfall:desert_cabrio
+    vehicle
+        eye_y = 1.200
+
+patch cyberfall:mesa_wagon
+    vehicle
+        eye_y = 1.250
+
+patch cyberfall:night_cab
+    vehicle
+        eye_y = 1.230
+
+patch cyberfall:mint_lowrider
+    vehicle
+        eye_y = 1.170
+
+patch cyberfall:sundown_lowrider
+    vehicle
+        eye_y = 1.170
+
+patch cyberfall:lowrider
+    vehicle
+        eye_y = 1.155

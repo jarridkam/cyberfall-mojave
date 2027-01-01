@@ -1,0 +1,97 @@
+# Made by the workbench from mesa_city_bus. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:mesa_city_bus prototype
+    name      = "Mesa City Bus"
+    mesh      = "mesa_city_bus"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"
+
+    vehicle
+        handling       = base:van
+        body           = cyberfall:mesa_city_bus_body
+        steering_wheel = cyberfall:mesa_city_bus_steering
+        eye_x          = 0.6422
+        eye_y          = 1.5800
+        eye_z          = 4.9749
+        steering_x     = 0.6422
+        steering_y     = 1.3430
+        steering_z     = 5.4223
+        steering_tilt  = 52.000
+        vehicle_wheel
+            wheel  = cyberfall:mesa_city_bus_wheel
+            x      = 1.1310
+            y      = 0.4800
+            z      = 3.1343
+            radius = 0.4800
+            width  = 0.2800
+            steers = true
+            driven = false
+            left   = true
+        vehicle_wheel
+            wheel  = cyberfall:mesa_city_bus_wheel
+            x      = -1.1310
+            y      = 0.4800
+            z      = 3.1343
+            radius = 0.4800
+            width  = 0.2800
+            steers = true
+            driven = false
+            left   = false
+        vehicle_wheel
+            wheel  = cyberfall:mesa_city_bus_wheel
+            x      = 1.1310
+            y      = 0.4800
+            z      = -3.0457
+            radius = 0.4800
+            width  = 0.2800
+            steers = false
+            driven = true
+            left   = true
+        vehicle_wheel
+            wheel  = cyberfall:mesa_city_bus_wheel
+            x      = -1.1310
+            y      = 0.4800
+            z      = -3.0457
+            radius = 0.4800
+            width  = 0.2800
+            steers = false
+            driven = true
+            left   = false
+
+record cyberfall:mesa_city_bus_body prototype
+    name      = "Mesa City Bus Body"
+    mesh      = "mesa_city_bus_body"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+record cyberfall:mesa_city_bus_wheel prototype
+    name      = "Mesa City Bus Wheel"
+    mesh      = "mesa_city_bus_wheel"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+record cyberfall:mesa_city_bus_steering prototype
+    name      = "Mesa City Bus Steering Wheel"
+    mesh      = "mesa_city_bus_steering"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+        # gauge speed most 100 shown climb on body ink 1.000 0.460 0.070 at 0.517 1.387 5.570 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.130 0.076
+        # gauge fuel most 100 shown levels on body ink 1.000 0.460 0.070 at 0.642 1.387 5.570 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.130 0.076
+        # gauge route most 0 shown route on body ink 1.000 0.460 0.070 at 0.767 1.387 5.570 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.130 0.076

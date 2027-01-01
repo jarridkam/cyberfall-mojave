@@ -132,6 +132,40 @@ patch cyberfall:buggy
             green    = 0.620
             blue     = 1.000
 
+patch cyberfall:canyon_shuttle
+    vehicle
+        vehicle_gauge gauge_1
+            reads    = "speed"
+            shown    = "climb"
+            most     = 100
+            on_wheel = false
+            x        = 0.5170
+            y        = 1.3870
+            z        = 3.8230
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.1300
+            height   = 0.0760
+            red      = 1.000
+            green    = 0.460
+            blue     = 0.070
+
+        vehicle_gauge gauge_2
+            reads    = "fuel"
+            shown    = "levels"
+            most     = 100
+            on_wheel = false
+            x        = 0.6420
+            y        = 1.3870
+            z        = 3.8230
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.1300
+            height   = 0.0760
+            red      = 1.000
+            green    = 0.460
+            blue     = 0.070
+
 patch cyberfall:chrome_wedge
     vehicle
         vehicle_gauge gauge_1
@@ -278,6 +312,40 @@ patch cyberfall:city_car
             tilt     = 0.00
             width    = 0.1350
             height   = 0.0500
+            red      = 1.000
+            green    = 0.460
+            blue     = 0.070
+
+patch cyberfall:copper_works_bus
+    vehicle
+        vehicle_gauge gauge_1
+            reads    = "speed"
+            shown    = "climb"
+            most     = 100
+            on_wheel = false
+            x        = 0.5170
+            y        = 1.3870
+            z        = 5.6270
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.1300
+            height   = 0.0760
+            red      = 1.000
+            green    = 0.460
+            blue     = 0.070
+
+        vehicle_gauge gauge_2
+            reads    = "fuel"
+            shown    = "levels"
+            most     = 100
+            on_wheel = false
+            x        = 0.6420
+            y        = 1.3870
+            z        = 5.6270
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.1300
+            height   = 0.0760
             red      = 1.000
             green    = 0.460
             blue     = 0.070
@@ -620,6 +688,40 @@ patch cyberfall:lowrider
             green    = 0.560
             blue     = 0.400
             screen   = base:gauge_disc
+
+patch cyberfall:mesa_city_bus
+    vehicle
+        vehicle_gauge gauge_1
+            reads    = "speed"
+            shown    = "climb"
+            most     = 100
+            on_wheel = false
+            x        = 0.5170
+            y        = 1.3870
+            z        = 5.5700
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.1300
+            height   = 0.0760
+            red      = 1.000
+            green    = 0.460
+            blue     = 0.070
+
+        vehicle_gauge gauge_2
+            reads    = "fuel"
+            shown    = "levels"
+            most     = 100
+            on_wheel = false
+            x        = 0.6420
+            y        = 1.3870
+            z        = 5.5700
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.1300
+            height   = 0.0760
+            red      = 1.000
+            green    = 0.460
+            blue     = 0.070
 
 patch cyberfall:mesa_wagon
     vehicle
@@ -1138,6 +1240,40 @@ patch cyberfall:sundown_lowrider
             tilt     = 0.00
             width    = 0.1490
             height   = 0.0260
+            red      = 1.000
+            green    = 0.460
+            blue     = 0.070
+
+patch cyberfall:sunline_front
+    vehicle
+        vehicle_gauge gauge_1
+            reads    = "speed"
+            shown    = "climb"
+            most     = 100
+            on_wheel = false
+            x        = 0.5170
+            y        = 1.3870
+            z        = 4.8860
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.1300
+            height   = 0.0760
+            red      = 1.000
+            green    = 0.460
+            blue     = 0.070
+
+        vehicle_gauge gauge_2
+            reads    = "fuel"
+            shown    = "levels"
+            most     = 100
+            on_wheel = false
+            x        = 0.6420
+            y        = 1.3870
+            z        = 4.8860
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.1300
+            height   = 0.0760
             red      = 1.000
             green    = 0.460
             blue     = 0.070

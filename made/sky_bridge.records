@@ -1,0 +1,89 @@
+# Made by the workbench from sky_bridge. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:sky_bridge prototype
+    name      = "Sky Bridge"
+    mesh      = "sky_bridge"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"
+
+    lamp light
+        offset_x      = 0
+        offset_y      = 2.894
+        offset_z      = 0
+        red           = 0.42
+        green         = 0.09
+        blue          = 1
+        candela       = 114
+        source_radius = 0.004
+        flicker       = 0
+        casts         = true
+        flame         = false
+
+record cyberfall:sky_bridge_head prototype
+    name      = "Sky Bridge Head"
+    mesh      = "sky_bridge_head"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"
+
+record cyberfall:sky_bridge_shaft prototype
+    name      = "Sky Bridge Shaft"
+    mesh      = "sky_bridge_shaft"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"
+
+record cyberfall:sky_bridge_foot prototype
+    name      = "Sky Bridge Foot"
+    mesh      = "sky_bridge_foot"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"
+
+record cyberfall:sky_bridge_end prototype
+    name      = "Sky Bridge End"
+    mesh      = "sky_bridge_end"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"
+
+support cyberfall:sky_bridge_pylon
+    name = "Sky Bridge Pylon"
+    head = cyberfall:sky_bridge_head
+    shaft = cyberfall:sky_bridge_shaft
+    foot = cyberfall:sky_bridge_foot
+    head_tall = 0.8
+    shaft_tall = 4
+    radius = 0.7268
+
+curve cyberfall:sky_bridge_line
+    name = "Sky Bridge"
+    bend = 5
+    repeated
+        piece  = cyberfall:sky_bridge
+        length = 8
+        stiff  = false
+        ending = cyberfall:sky_bridge_end
+        support = cyberfall:sky_bridge_pylon
+        support_every = 24
+        support_under = 1.179

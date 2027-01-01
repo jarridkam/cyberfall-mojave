@@ -1,0 +1,9 @@
+scene cyberfall:oasis_city
+cyberfall:tram_stop tram_stop_lowtown at 2003.5 2220 yaw 76 above 0.24
+cyberfall:tram_lowtown tram_lowtown_area at 2003.5 2220 radius 7
+marker tram_arrival at 2005.7 2220.5 yaw 104
+marker title at 1921.5 2248.9 yaw 272
+
+scene cyberfall:new_town
+marker tram_arrival at 1104 1037.6 yaw 180
+cyberfall:tram_new_town tram_new_town_area at 1104 1035.2 radius 5

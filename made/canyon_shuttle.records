@@ -1,0 +1,97 @@
+# Made by the workbench from canyon_shuttle. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:canyon_shuttle prototype
+    name      = "Canyon Shuttle"
+    mesh      = "canyon_shuttle"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"
+
+    vehicle
+        handling       = base:van
+        body           = cyberfall:canyon_shuttle_body
+        steering_wheel = cyberfall:canyon_shuttle_steering
+        eye_x          = 0.6422
+        eye_y          = 1.5800
+        eye_z          = 3.2281
+        steering_x     = 0.6422
+        steering_y     = 1.3430
+        steering_z     = 3.6755
+        steering_tilt  = 52.000
+        vehicle_wheel
+            wheel  = cyberfall:canyon_shuttle_wheel
+            x      = 1.1310
+            y      = 0.4800
+            z      = 1.3875
+            radius = 0.4800
+            width  = 0.2800
+            steers = true
+            driven = false
+            left   = true
+        vehicle_wheel
+            wheel  = cyberfall:canyon_shuttle_wheel
+            x      = -1.1310
+            y      = 0.4800
+            z      = 1.3875
+            radius = 0.4800
+            width  = 0.2800
+            steers = true
+            driven = false
+            left   = false
+        vehicle_wheel
+            wheel  = cyberfall:canyon_shuttle_wheel
+            x      = 1.1310
+            y      = 0.4800
+            z      = -2.3925
+            radius = 0.4800
+            width  = 0.2800
+            steers = false
+            driven = true
+            left   = true
+        vehicle_wheel
+            wheel  = cyberfall:canyon_shuttle_wheel
+            x      = -1.1310
+            y      = 0.4800
+            z      = -2.3925
+            radius = 0.4800
+            width  = 0.2800
+            steers = false
+            driven = true
+            left   = false
+
+record cyberfall:canyon_shuttle_body prototype
+    name      = "Canyon Shuttle Body"
+    mesh      = "canyon_shuttle_body"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+record cyberfall:canyon_shuttle_wheel prototype
+    name      = "Canyon Shuttle Wheel"
+    mesh      = "canyon_shuttle_wheel"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+record cyberfall:canyon_shuttle_steering prototype
+    name      = "Canyon Shuttle Steering Wheel"
+    mesh      = "canyon_shuttle_steering"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+        # gauge speed most 100 shown climb on body ink 1.000 0.460 0.070 at 0.517 1.387 3.823 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.130 0.076
+        # gauge fuel most 100 shown levels on body ink 1.000 0.460 0.070 at 0.642 1.387 3.823 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.130 0.076
+        # gauge route most 0 shown route on body ink 1.000 0.460 0.070 at 0.767 1.387 3.823 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.130 0.076

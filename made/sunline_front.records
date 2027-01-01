@@ -1,0 +1,97 @@
+# Made by the workbench from sunline_front. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:sunline_front prototype
+    name      = "Sunline Front"
+    mesh      = "sunline_front"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"
+
+    vehicle
+        handling       = base:van
+        body           = cyberfall:sunline_front_body
+        steering_wheel = cyberfall:sunline_front_steering
+        eye_x          = 0.6422
+        eye_y          = 1.5800
+        eye_z          = 4.2905
+        steering_x     = 0.6422
+        steering_y     = 1.3430
+        steering_z     = 4.7379
+        steering_tilt  = 52.000
+        vehicle_wheel
+            wheel  = cyberfall:sunline_front_wheel
+            x      = 1.1310
+            y      = 0.4800
+            z      = 2.4025
+            radius = 0.4800
+            width  = 0.2800
+            steers = true
+            driven = false
+            left   = true
+        vehicle_wheel
+            wheel  = cyberfall:sunline_front_wheel
+            x      = -1.1310
+            y      = 0.4800
+            z      = 2.4025
+            radius = 0.4800
+            width  = 0.2800
+            steers = true
+            driven = false
+            left   = false
+        vehicle_wheel
+            wheel  = cyberfall:sunline_front_wheel
+            x      = 1.1310
+            y      = 0.4800
+            z      = -3.1775
+            radius = 0.4800
+            width  = 0.2800
+            steers = false
+            driven = true
+            left   = true
+        vehicle_wheel
+            wheel  = cyberfall:sunline_front_wheel
+            x      = -1.1310
+            y      = 0.4800
+            z      = -3.1775
+            radius = 0.4800
+            width  = 0.2800
+            steers = false
+            driven = true
+            left   = false
+
+record cyberfall:sunline_front_body prototype
+    name      = "Sunline Front Body"
+    mesh      = "sunline_front_body"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+record cyberfall:sunline_front_wheel prototype
+    name      = "Sunline Front Wheel"
+    mesh      = "sunline_front_wheel"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+record cyberfall:sunline_front_steering prototype
+    name      = "Sunline Front Steering Wheel"
+    mesh      = "sunline_front_steering"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+        # gauge speed most 100 shown climb on body ink 1.000 0.460 0.070 at 0.517 1.387 4.886 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.130 0.076
+        # gauge fuel most 100 shown levels on body ink 1.000 0.460 0.070 at 0.642 1.387 4.886 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.130 0.076
+        # gauge route most 0 shown route on body ink 1.000 0.460 0.070 at 0.767 1.387 4.886 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.130 0.076

@@ -1,0 +1,12 @@
+# Made by the workbench from copper_mile. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:copper_mile prototype
+    name      = "Copper Mile"
+    mesh      = "copper_mile"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"

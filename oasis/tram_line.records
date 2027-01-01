@@ -1,0 +1,41 @@
+passage cyberfall:new_town/tram_stop_oasis
+    from    = cyberfall:new_town
+    to      = cyberfall:oasis_city
+    arrival = "cyberfall:oasis_city/tram_arrival"
+    by      = "by the tram that stops"
+
+passage cyberfall:oasis_city/tram_stop_lowtown
+    from    = cyberfall:oasis_city
+    to      = cyberfall:new_town
+    arrival = "cyberfall:new_town/tram_arrival"
+    by      = "by the tram that stops"
+
+location cyberfall:tram_new_town "Tram to Lowtown"
+    kind = cyberfall:stations
+
+location cyberfall:tram_lowtown "Tram to New Town"
+    kind = cyberfall:stations
+
+forecast cyberfall:oasis_city_haze
+    scene   = cyberfall:oasis_city
+    weather = cyberfall:dusk_haze
+    weight  = 4
+    hours   = 15
+
+forecast cyberfall:oasis_city_clear
+    scene   = cyberfall:oasis_city
+    weather = base:clear
+    weight  = 2
+    hours   = 8
+
+forecast cyberfall:oasis_city_fair
+    scene   = cyberfall:oasis_city
+    weather = base:fair
+    weight  = 2
+    hours   = 7
+
+forecast cyberfall:oasis_city_rain
+    scene   = cyberfall:oasis_city
+    weather = base:rain
+    weight  = 1
+    hours   = 3

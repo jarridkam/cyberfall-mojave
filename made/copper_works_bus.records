@@ -1,0 +1,97 @@
+# Made by the workbench from copper_works_bus. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:copper_works_bus prototype
+    name      = "Copper Works Bus"
+    mesh      = "copper_works_bus"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"
+
+    vehicle
+        handling       = base:van
+        body           = cyberfall:copper_works_bus_body
+        steering_wheel = cyberfall:copper_works_bus_steering
+        eye_x          = 0.6422
+        eye_y          = 1.5800
+        eye_z          = 5.0319
+        steering_x     = 0.6422
+        steering_y     = 1.3430
+        steering_z     = 5.4793
+        steering_tilt  = 52.000
+        vehicle_wheel
+            wheel  = cyberfall:copper_works_bus_wheel
+            x      = 1.1310
+            y      = 0.4800
+            z      = 3.1439
+            radius = 0.4800
+            width  = 0.2800
+            steers = true
+            driven = false
+            left   = true
+        vehicle_wheel
+            wheel  = cyberfall:copper_works_bus_wheel
+            x      = -1.1310
+            y      = 0.4800
+            z      = 3.1439
+            radius = 0.4800
+            width  = 0.2800
+            steers = true
+            driven = false
+            left   = false
+        vehicle_wheel
+            wheel  = cyberfall:copper_works_bus_wheel
+            x      = 1.1310
+            y      = 0.4800
+            z      = -3.0361
+            radius = 0.4800
+            width  = 0.2800
+            steers = false
+            driven = true
+            left   = true
+        vehicle_wheel
+            wheel  = cyberfall:copper_works_bus_wheel
+            x      = -1.1310
+            y      = 0.4800
+            z      = -3.0361
+            radius = 0.4800
+            width  = 0.2800
+            steers = false
+            driven = true
+            left   = false
+
+record cyberfall:copper_works_bus_body prototype
+    name      = "Copper Works Bus Body"
+    mesh      = "copper_works_bus_body"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+record cyberfall:copper_works_bus_wheel prototype
+    name      = "Copper Works Bus Wheel"
+    mesh      = "copper_works_bus_wheel"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+record cyberfall:copper_works_bus_steering prototype
+    name      = "Copper Works Bus Steering Wheel"
+    mesh      = "copper_works_bus_steering"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+        # gauge speed most 100 shown climb on body ink 1.000 0.460 0.070 at 0.517 1.387 5.627 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.130 0.076
+        # gauge fuel most 100 shown levels on body ink 1.000 0.460 0.070 at 0.642 1.387 5.627 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.130 0.076
+        # gauge route most 0 shown route on body ink 1.000 0.460 0.070 at 0.767 1.387 5.627 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.130 0.076

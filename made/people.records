@@ -243,6 +243,7 @@ animation_set human_sets:man
         clip = "human_man_man_work"
         use  = "gesture"
 
+
     animation punch
         clip = "human_man_punch"
         use  = "gesture"
@@ -334,6 +335,7 @@ animation_set human_sets:woman
     animation kneel_work
         clip = "human_woman_kneel_work"
         use  = "gesture"
+
 
     animation punch
         clip = "human_woman_punch"
@@ -447,6 +449,102 @@ animation_set human_sets:woman
         clip = "human_woman_woman_work"
         use  = "gesture"
 
+record human_looks:bomber_shades prototype
+    name             = "Bomber shades"
+    mesh             = "human_bomber_shades"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:bomber_shades
+    name       = "Bomber shades"
+    look       = human_looks:bomber_shades
+    animations = human_sets:man
+
+record human_looks:buffalo_plaid_man prototype
+    name             = "Buffalo plaid man"
+    mesh             = "human_buffalo_plaid_man"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:buffalo_plaid_man
+    name       = "Buffalo plaid man"
+    look       = human_looks:buffalo_plaid_man
+    animations = human_sets:man
+
+record human_looks:bum_cardigan prototype
+    name             = "Bum cardigan"
+    mesh             = "human_bum_cardigan"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:bum_cardigan
+    name       = "Bum cardigan"
+    look       = human_looks:bum_cardigan
+    animations = human_sets:man
+
+record human_looks:bum_head_camera prototype
+    name             = "Bum head camera"
+    mesh             = "human_bum_head_camera"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:bum_head_camera
+    name       = "Bum head camera"
+    look       = human_looks:bum_head_camera
+    animations = human_sets:man
+
+record human_looks:bus_driver prototype
+    name             = "Bus driver"
+    mesh             = "human_bus_driver"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:bus_driver
+    name       = "Bus driver"
+    look       = human_looks:bus_driver
+    animations = human_sets:man
+
+record human_looks:clinic_clerk prototype
+    name             = "Clinic clerk"
+    mesh             = "human_clinic_clerk"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:clinic_clerk
+    name       = "Clinic clerk"
+    look       = human_looks:clinic_clerk
+    animations = human_sets:woman
+
 record human_looks:collector prototype
     name             = "Collector"
     mesh             = "human_collector"
@@ -463,6 +561,38 @@ character human:collector
     look       = human_looks:collector
     animations = human_sets:man
 
+record human_looks:corpo_gold_jaw prototype
+    name             = "Corpo gold jaw"
+    mesh             = "human_corpo_gold_jaw"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:corpo_gold_jaw
+    name       = "Corpo gold jaw"
+    look       = human_looks:corpo_gold_jaw
+    animations = human_sets:man
+
+record human_looks:corpo_pinstripe prototype
+    name             = "Corpo pinstripe"
+    mesh             = "human_corpo_pinstripe"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:corpo_pinstripe
+    name       = "Corpo pinstripe"
+    look       = human_looks:corpo_pinstripe
+    animations = human_sets:man
+
 record human_looks:courier prototype
     name             = "Courier"
     mesh             = "human_courier"
@@ -477,6 +607,54 @@ record human_looks:courier prototype
 character human:courier
     name       = "Courier"
     look       = human_looks:courier
+    animations = human_sets:woman
+
+record human_looks:denim_curls prototype
+    name             = "Denim curls"
+    mesh             = "human_denim_curls"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:denim_curls
+    name       = "Denim curls"
+    look       = human_looks:denim_curls
+    animations = human_sets:woman
+
+record human_looks:diamond_vest_woman prototype
+    name             = "Diamond vest woman"
+    mesh             = "human_diamond_vest_woman"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:diamond_vest_woman
+    name       = "Diamond vest woman"
+    look       = human_looks:diamond_vest_woman
+    animations = human_sets:woman
+
+record human_looks:dispatcher prototype
+    name             = "Dispatcher"
+    mesh             = "human_dispatcher"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:dispatcher
+    name       = "Dispatcher"
+    look       = human_looks:dispatcher
     animations = human_sets:woman
 
 record human_looks:diver prototype
@@ -511,6 +689,86 @@ character human:driver
     look       = human_looks:driver
     animations = human_sets:woman
 
+record human_looks:electrician prototype
+    name             = "Electrician"
+    mesh             = "human_electrician"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:electrician
+    name       = "Electrician"
+    look       = human_looks:electrician
+    animations = human_sets:man
+
+record human_looks:gang_binoculars prototype
+    name             = "Gang binoculars"
+    mesh             = "human_gang_binoculars"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:gang_binoculars
+    name       = "Gang binoculars"
+    look       = human_looks:gang_binoculars
+    animations = human_sets:man
+
+record human_looks:gang_goth prototype
+    name             = "Gang goth"
+    mesh             = "human_gang_goth"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:gang_goth
+    name       = "Gang goth"
+    look       = human_looks:gang_goth
+    animations = human_sets:man
+
+record human_looks:gang_shell_jaw prototype
+    name             = "Gang shell jaw"
+    mesh             = "human_gang_shell_jaw"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:gang_shell_jaw
+    name       = "Gang shell jaw"
+    look       = human_looks:gang_shell_jaw
+    animations = human_sets:woman
+
+record human_looks:gang_shoulder_engine prototype
+    name             = "Gang shoulder engine"
+    mesh             = "human_gang_shoulder_engine"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:gang_shoulder_engine
+    name       = "Gang shoulder engine"
+    look       = human_looks:gang_shoulder_engine
+    animations = human_sets:man
+
 record human_looks:guard prototype
     name             = "Guard"
     mesh             = "human_guard"
@@ -543,6 +801,38 @@ character human:hazard
     look       = human_looks:hazard
     animations = human_sets:man
 
+record human_looks:jumpsuit_mechanic prototype
+    name             = "Jumpsuit mechanic"
+    mesh             = "human_jumpsuit_mechanic"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:jumpsuit_mechanic
+    name       = "Jumpsuit mechanic"
+    look       = human_looks:jumpsuit_mechanic
+    animations = human_sets:woman
+
+record human_looks:leather_vest_woman prototype
+    name             = "Leather vest woman"
+    mesh             = "human_leather_vest_woman"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:leather_vest_woman
+    name       = "Leather vest woman"
+    look       = human_looks:leather_vest_woman
+    animations = human_sets:woman
+
 record human_looks:mechanic prototype
     name             = "Mechanic"
     mesh             = "human_mechanic"
@@ -573,6 +863,38 @@ record human_looks:miner prototype
 character human:miner
     name       = "Miner"
     look       = human_looks:miner
+    animations = human_sets:man
+
+record human_looks:mint_doctor prototype
+    name             = "Mint doctor"
+    mesh             = "human_mint_doctor"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:mint_doctor
+    name       = "Mint doctor"
+    look       = human_looks:mint_doctor
+    animations = human_sets:man
+
+record human_looks:mint_shirt_elder prototype
+    name             = "Mint shirt elder"
+    mesh             = "human_mint_shirt_elder"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:mint_shirt_elder
+    name       = "Mint shirt elder"
+    look       = human_looks:mint_shirt_elder
     animations = human_sets:man
 
 record human_looks:netrunner prototype
@@ -623,6 +945,54 @@ character human:pilgrim
     look       = human_looks:pilgrim
     animations = human_sets:woman
 
+record human_looks:pink_panel_blond prototype
+    name             = "Pink panel blond"
+    mesh             = "human_pink_panel_blond"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:pink_panel_blond
+    name       = "Pink panel blond"
+    look       = human_looks:pink_panel_blond
+    animations = human_sets:man
+
+record human_looks:pink_windbreaker_punk prototype
+    name             = "Pink windbreaker punk"
+    mesh             = "human_pink_windbreaker_punk"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:pink_windbreaker_punk
+    name       = "Pink windbreaker punk"
+    look       = human_looks:pink_windbreaker_punk
+    animations = human_sets:woman
+
+record human_looks:plaid_old_timer prototype
+    name             = "Plaid old timer"
+    mesh             = "human_plaid_old_timer"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:plaid_old_timer
+    name       = "Plaid old timer"
+    look       = human_looks:plaid_old_timer
+    animations = human_sets:man
+
 record human_looks:plain prototype
     name             = "Plain"
     mesh             = "human_plain"
@@ -638,6 +1008,22 @@ character human:plain
     name       = "Plain"
     look       = human_looks:plain
     animations = human_sets:woman
+
+record human_looks:polo_moustache prototype
+    name             = "Polo moustache"
+    mesh             = "human_polo_moustache"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:polo_moustache
+    name       = "Polo moustache"
+    look       = human_looks:polo_moustache
+    animations = human_sets:man
 
 record human_looks:raider prototype
     name             = "Raider"
@@ -671,6 +1057,86 @@ character human:rancher
     look       = human_looks:rancher
     animations = human_sets:man
 
+record human_looks:red_jaw_rocker prototype
+    name             = "Red jaw rocker"
+    mesh             = "human_red_jaw_rocker"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:red_jaw_rocker
+    name       = "Red jaw rocker"
+    look       = human_looks:red_jaw_rocker
+    animations = human_sets:man
+
+record human_looks:red_leg_giant prototype
+    name             = "Red leg giant"
+    mesh             = "human_red_leg_giant"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:red_leg_giant
+    name       = "Red leg giant"
+    look       = human_looks:red_leg_giant
+    animations = human_sets:man
+
+record human_looks:sanitation_worker prototype
+    name             = "Sanitation worker"
+    mesh             = "human_sanitation_worker"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:sanitation_worker
+    name       = "Sanitation worker"
+    look       = human_looks:sanitation_worker
+    animations = human_sets:man
+
+record human_looks:satchel_boy prototype
+    name             = "Satchel boy"
+    mesh             = "human_satchel_boy"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:satchel_boy
+    name       = "Satchel boy"
+    look       = human_looks:satchel_boy
+    animations = human_sets:man
+
+record human_looks:scarf_elder prototype
+    name             = "Scarf elder"
+    mesh             = "human_scarf_elder"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:scarf_elder
+    name       = "Scarf elder"
+    look       = human_looks:scarf_elder
+    animations = human_sets:woman
+
 record human_looks:scavenger prototype
     name             = "Scavenger"
     mesh             = "human_scavenger"
@@ -685,6 +1151,22 @@ record human_looks:scavenger prototype
 character human:scavenger
     name       = "Scavenger"
     look       = human_looks:scavenger
+    animations = human_sets:woman
+
+record human_looks:scrunchie_girl prototype
+    name             = "Scrunchie girl"
+    mesh             = "human_scrunchie_girl"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:scrunchie_girl
+    name       = "Scrunchie girl"
+    look       = human_looks:scrunchie_girl
     animations = human_sets:woman
 
 record human_looks:smuggler prototype
@@ -702,6 +1184,54 @@ character human:smuggler
     name       = "Smuggler"
     look       = human_looks:smuggler
     animations = human_sets:woman
+
+record human_looks:stepped_vest_fighter prototype
+    name             = "Stepped vest fighter"
+    mesh             = "human_stepped_vest_fighter"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:stepped_vest_fighter
+    name       = "Stepped vest fighter"
+    look       = human_looks:stepped_vest_fighter
+    animations = human_sets:woman
+
+record human_looks:striped_skater prototype
+    name             = "Striped skater"
+    mesh             = "human_striped_skater"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:striped_skater
+    name       = "Striped skater"
+    look       = human_looks:striped_skater
+    animations = human_sets:man
+
+record human_looks:sunset_mullet prototype
+    name             = "Sunset mullet"
+    mesh             = "human_sunset_mullet"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:sunset_mullet
+    name       = "Sunset mullet"
+    look       = human_looks:sunset_mullet
+    animations = human_sets:man
 
 record human_looks:town_barkeep prototype
     name             = "Town barkeep"
@@ -1069,6 +1599,54 @@ record human_looks:town_tinkerer prototype
 character human:town_tinkerer
     name       = "Town tinkerer"
     look       = human_looks:town_tinkerer
+    animations = human_sets:man
+
+record human_looks:track_jacket_guard prototype
+    name             = "Track jacket guard"
+    mesh             = "human_track_jacket_guard"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:track_jacket_guard
+    name       = "Track jacket guard"
+    look       = human_looks:track_jacket_guard
+    animations = human_sets:woman
+
+record human_looks:turquoise_elder prototype
+    name             = "Turquoise elder"
+    mesh             = "human_turquoise_elder"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:turquoise_elder
+    name       = "Turquoise elder"
+    look       = human_looks:turquoise_elder
+    animations = human_sets:woman
+
+record human_looks:utility_runner prototype
+    name             = "Utility runner"
+    mesh             = "human_utility_runner"
+    layer            = 1
+    scatter          = 0
+    red              = 1
+    green            = 1
+    blue             = 1
+    collision        = "cylinder"
+    collision_radius = 0.3
+
+character human:utility_runner
+    name       = "Utility runner"
+    look       = human_looks:utility_runner
     animations = human_sets:man
 
 record human_looks:welder prototype
@@ -1547,38 +2125,6 @@ record human_player:southwest_drifter_brawler_loose prototype
     collision = "none"
     surface   = base:flesh
 
-# models human_bare_feet.glb human_bare_fist_left.glb human_bare_fist_right.glb human_bare_grip_right.glb human_bare_hand.jpg human_bare_hands.glb human_bare_trigger_right.glb human_cloth_air_mask.jpg human_cloth_bandolier.jpg human_cloth_bandolier_shine.jpg human_cloth_barrel_eye.jpg human_cloth_barrel_eye_glow.jpg human_cloth_barrel_eye_shine.jpg human_cloth_bedroll_pack.jpg human_cloth_black_trench.jpg human_cloth_bob_fringe.png human_cloth_bob_hair.png human_cloth_bolo_tie.jpg human_cloth_brawler_arm_right.jpg human_cloth_brawler_arm_right_shine.jpg human_cloth_breather.jpg human_cloth_canvas_trousers.jpg human_cloth_carbon_arm_1f100b.jpg human_cloth_carbon_arm_1f100b_shine.jpg human_cloth_carbon_arm_right_2d1910.jpg human_cloth_carbon_arm_right_2d1910_shine.jpg human_cloth_cargo_trousers.jpg human_cloth_charro_jacket.jpg human_cloth_chest_rig.jpg human_cloth_chip_row.jpg human_cloth_chip_row_shine.jpg human_cloth_chrome_forearm.jpg human_cloth_chrome_forearm_glow.jpg human_cloth_chrome_forearm_shine.jpg human_cloth_cluster_eye.jpg human_cloth_cluster_eye_glow.jpg human_cloth_cluster_eye_shine.jpg human_cloth_combed_hair.png human_cloth_cowboy_boots.jpg human_cloth_crew_cut.png human_cloth_cut_shorts.jpg human_cloth_dark_glasses.jpg human_cloth_dark_glasses_shine.jpg human_cloth_denim_jacket.jpg human_cloth_denim_shirt.jpg human_cloth_desert_shutter.jpg human_cloth_desert_shutter_glow.jpg human_cloth_desert_shutter_shine.jpg human_cloth_dust_cloak.jpg human_cloth_dust_mask.jpg human_cloth_ear_receiver.jpg human_cloth_ear_receiver_glow.jpg human_cloth_ear_receiver_shine.jpg human_cloth_gas_mask.jpg human_cloth_gas_mask_shine.jpg human_cloth_gas_tanks.jpg human_cloth_gas_tanks_shine.jpg human_cloth_gauntlets.jpg human_cloth_gauntlets_shine.jpg human_cloth_gold_eye.jpg human_cloth_gold_eye_glow.jpg human_cloth_gold_eye_shine.jpg human_cloth_guayabera.jpg human_cloth_hair_bun.png human_cloth_hard_hat.jpg human_cloth_head_wrap.jpg human_cloth_high_tops.jpg human_cloth_hook_arm.jpg human_cloth_hook_arm_shine.jpg human_cloth_jaw_frame.jpg human_cloth_jaw_frame_shine.jpg human_cloth_jeans.jpg human_cloth_laced_boots.jpg human_cloth_leather_gloves.jpg human_cloth_leather_trousers.jpg human_cloth_leather_vest.jpg human_cloth_lens_eye.jpg human_cloth_lens_eye_glow.jpg human_cloth_lens_eye_shine.jpg human_cloth_light_visor.jpg human_cloth_light_visor_glow.jpg human_cloth_light_visor_shine.jpg human_cloth_linen_trousers.jpg human_cloth_linesman_arm.jpg human_cloth_linesman_arm_shine.jpg human_cloth_lone_plate.jpg human_cloth_long_duster.jpg human_cloth_long_hair.png human_cloth_long_skirt.jpg human_cloth_lowrider_arm.jpg human_cloth_lowrider_arm_shine.jpg human_cloth_messy_hair.png human_cloth_mohawk.png human_cloth_mullet.png human_cloth_neckerchief.jpg human_cloth_neon_bob.png human_cloth_neon_shirt.jpg human_cloth_overalls.jpg human_cloth_patched_vest.jpg human_cloth_peaked_cap.jpg human_cloth_plated_forearm.jpg human_cloth_plated_forearm_glow.jpg human_cloth_plated_forearm_shine.jpg human_cloth_platform_boots.jpg human_cloth_ponytail.png human_cloth_pouch_belt.jpg human_cloth_radio_pack.jpg human_cloth_radio_pack_shine.jpg human_cloth_raised_goggles.jpg human_cloth_raised_goggles_shine.jpg human_cloth_red_sash.jpg human_cloth_riot_helmet.jpg human_cloth_riot_helmet_shine.jpg human_cloth_round_goggles.jpg human_cloth_round_goggles_shine.jpg human_cloth_route_visor.jpg human_cloth_route_visor_glow.jpg human_cloth_route_visor_shine.jpg human_cloth_rust_helmet.jpg human_cloth_rust_helmet_shine.jpg human_cloth_rusty_plates.jpg human_cloth_rusty_plates_shine.jpg human_cloth_serape.jpg human_cloth_shell_forearm.jpg human_cloth_shell_leg.jpg human_cloth_short_hair.png human_cloth_side_part.png human_cloth_skull_plate.jpg human_cloth_skull_plate_shine.jpg human_cloth_slicked_back.png human_cloth_steel_collar.jpg human_cloth_steel_collar_glow.jpg human_cloth_steel_collar_shine.jpg human_cloth_strapped_boots.jpg human_cloth_straw_hat.jpg human_cloth_street_mask.jpg human_cloth_striped_tee.jpg human_cloth_suit_hood.jpg human_cloth_suit_jacket.jpg human_cloth_sun_cap.jpg human_cloth_tech_jacket.jpg human_cloth_tech_undersuit.jpg human_cloth_temple_plates.jpg human_cloth_temple_plates_glow.jpg human_cloth_temple_plates_shine.jpg human_cloth_tied_bandana.jpg human_cloth_tool_belt.jpg human_cloth_tool_belt_shine.jpg human_cloth_turquoise_arm.jpg human_cloth_turquoise_arm_shine.jpg human_cloth_two_braids.png human_cloth_undercut.png human_cloth_vest_top.jpg human_cloth_wide_hat.jpg human_cloth_wind_shell.jpg human_cloth_work_gloves.jpg human_cloth_work_shirt.jpg human_cloth_work_shoes.jpg human_cloth_wrapped_trousers.jpg human_cloth_wrist_deck.jpg human_cloth_wrist_wraps.jpg human_collector.glb human_courier.glb human_diver.glb human_driver.glb human_guard.glb human_hazard.glb human_look_player_southwest_drifter_belt.jpg human_look_player_southwest_drifter_boots.jpg human_look_player_southwest_drifter_buckle.jpg human_look_player_southwest_drifter_coat.jpg human_look_player_southwest_drifter_computer.jpg human_look_player_southwest_drifter_computer_glow.jpg human_look_player_southwest_drifter_gloves.jpg human_look_player_southwest_drifter_hat.jpg human_look_player_southwest_drifter_legs.jpg human_look_player_southwest_drifter_plates.jpg human_look_player_southwest_drifter_plates_glow.jpg human_look_player_southwest_drifter_pouches.jpg human_look_player_southwest_drifter_radio.jpg human_look_player_southwest_drifter_radio_glow.jpg human_look_player_southwest_drifter_scarf.jpg human_look_player_southwest_drifter_sling.jpg human_look_player_southwest_drifter_wires.jpg human_mechanic.glb human_miner.glb human_netrunner.glb human_operator.glb human_pilgrim.glb human_plain.glb human_player_southwest_drifter.glb human_player_southwest_drifter_body.glb human_player_southwest_drifter_boots.glb human_player_southwest_drifter_boots_worn.glb human_player_southwest_drifter_fist_left.glb human_player_southwest_drifter_fist_right.glb human_player_southwest_drifter_grip_right.glb human_player_southwest_drifter_hand.jpg human_player_southwest_drifter_hands.glb human_player_southwest_drifter_hat.glb human_player_southwest_drifter_hat_worn.glb human_player_southwest_drifter_sleeve_left.glb human_player_southwest_drifter_sleeve_right.glb human_player_southwest_drifter_trigger_right.glb human_raider.glb human_rancher.glb human_scavenger.glb human_skin_collector.jpg human_skin_courier.jpg human_skin_diver.jpg human_skin_driver.jpg human_skin_guard.jpg human_skin_hazard.jpg human_skin_mechanic.jpg human_skin_miner.jpg human_skin_netrunner.jpg human_skin_operator.jpg human_skin_pilgrim.jpg human_skin_plain.jpg human_skin_raider.jpg human_skin_rancher.jpg human_skin_scavenger.jpg human_skin_smuggler.jpg human_skin_town_barkeep.jpg human_skin_town_cactus_keeper.jpg human_skin_town_doctor.jpg human_skin_town_dreamer.jpg human_skin_town_driver.jpg human_skin_town_engineer.jpg human_skin_town_grocer.jpg human_skin_town_gun_dealer.jpg human_skin_town_innkeeper.jpg human_skin_town_market_clerk.jpg human_skin_town_matt.jpg human_skin_town_miner.jpg human_skin_town_motel_clerk.jpg human_skin_town_musician.jpg human_skin_town_nurse.jpg human_skin_town_office_man.jpg human_skin_town_office_woman.jpg human_skin_town_pawnbroker.jpg human_skin_town_sergeant.jpg human_skin_town_singer.jpg human_skin_town_spur_keeper.jpg human_skin_town_tailor.jpg human_skin_town_tinkerer.jpg human_skin_welder.jpg human_smuggler.glb human_town_barkeep.glb human_town_cactus_keeper.glb human_town_doctor.glb human_town_dreamer.glb human_town_driver.glb human_town_engineer.glb human_town_grocer.glb human_town_gun_dealer.glb human_town_innkeeper.glb human_town_market_clerk.glb human_town_matt.glb human_town_miner.glb human_town_motel_clerk.glb human_town_musician.glb human_town_nurse.glb human_town_office_man.glb human_town_office_woman.glb human_town_pawnbroker.glb human_town_sergeant.glb human_town_singer.glb human_town_spur_keeper.glb human_town_tailor.glb human_town_tinkerer.glb human_welder.glb 
-# pictures human_player_southwest_drifter_boots_picture.png human_player_southwest_drifter_gloves_picture.png human_player_southwest_drifter_hat_picture.png human_player_southwest_drifter_picture.png 
+# models human_bare_brawler_arm_hero_fist_left.glb human_bare_brawler_arm_hero_fist_right.glb human_bare_brawler_arm_hero_grip_right.glb human_bare_brawler_arm_hero_hand.jpg human_bare_brawler_arm_hero_hands.glb human_bare_brawler_arm_hero_trigger_right.glb human_bare_feet.glb human_bare_fist_left.glb human_bare_fist_right.glb human_bare_grip_right.glb human_bare_hand.jpg human_bare_hands.glb human_bare_trigger_right.glb human_bomber_shades.glb human_buffalo_plaid_man.glb human_bum_cardigan.glb human_bum_head_camera.glb human_bus_driver.glb human_clinic_clerk.glb human_cloth_air_mask.jpg human_cloth_band_tee.jpg human_cloth_bandolier.jpg human_cloth_bandolier_shine.jpg human_cloth_barrel_eye.jpg human_cloth_barrel_eye_glow.jpg human_cloth_barrel_eye_shine.jpg human_cloth_bead_chain.png human_cloth_bead_chain_shine.jpg human_cloth_bedroll_pack.jpg human_cloth_beige_double.jpg human_cloth_beige_pleated.jpg human_cloth_belt_scarf.png human_cloth_belt_scarf_shine.jpg human_cloth_big_curls.png human_cloth_big_stripe_tee.jpg human_cloth_biker_vest.jpg human_cloth_black_belt.jpg human_cloth_black_belt_shine.jpg human_cloth_black_biker_vest.jpg human_cloth_black_cargos.jpg human_cloth_black_combats.jpg human_cloth_black_jeans.jpg human_cloth_black_mane.png human_cloth_black_oxfords.jpg human_cloth_black_pleated.jpg human_cloth_black_ripped_jeans_1d0e08.jpg human_cloth_black_shirt.jpg human_cloth_black_sneakers.jpg human_cloth_black_tank.jpg human_cloth_black_trench.jpg human_cloth_black_watch.jpg human_cloth_black_watch_shine.jpg human_cloth_blond_mullet.png human_cloth_blond_swept.png human_cloth_blue_acid_jeans.jpg human_cloth_blue_elbow.jpg human_cloth_blue_elbow_shine.jpg human_cloth_blue_skull.jpg human_cloth_blue_skull_shine.jpg human_cloth_blue_spring_elbow.jpg human_cloth_blue_spring_elbow_shine.jpg human_cloth_blue_yellow_leg.jpg human_cloth_blue_yellow_leg_shine.jpg human_cloth_bob_hair.png human_cloth_bob_waves.png human_cloth_bolo_tie.jpg human_cloth_brawler_arm_hero.jpg human_cloth_brawler_arm_hero_shine.jpg human_cloth_brawler_arm_right.jpg human_cloth_brawler_arm_right_shine.jpg human_cloth_breather.jpg human_cloth_brown_belt.jpg human_cloth_brown_belt_shine.jpg human_cloth_brown_oxfords.jpg human_cloth_brown_plaid_shirt.jpg human_cloth_brown_pleated.jpg human_cloth_brown_slacks.jpg human_cloth_buffalo_shirt.jpg human_cloth_bum_jeans.jpg human_cloth_burgundy_bellows_arm.jpg human_cloth_burgundy_bellows_arm_shine.jpg human_cloth_burgundy_cream_arm.jpg human_cloth_burgundy_cream_arm_shine.jpg human_cloth_burgundy_cream_elbow.jpg human_cloth_burgundy_enamel_arm.jpg human_cloth_burgundy_enamel_arm_shine.jpg human_cloth_burgundy_high_tops.jpg human_cloth_burgundy_jaw.jpg human_cloth_burgundy_piston_elbow.jpg human_cloth_burgundy_piston_elbow_shine.jpg human_cloth_burgundy_polo.jpg human_cloth_burgundy_scarf.jpg human_cloth_burgundy_skull.jpg human_cloth_burgundy_skull_shine.jpg human_cloth_burgundy_stripe_sneakers.jpg human_cloth_burgundy_tights.jpg human_cloth_cactus_cap.jpg human_cloth_cactus_tee.jpg human_cloth_canvas_trousers.jpg human_cloth_carbon_arm_1f100b.jpg human_cloth_carbon_arm_1f100b_shine.jpg human_cloth_carbon_arm_right_2d1910.jpg human_cloth_carbon_arm_right_2d1910_shine.jpg human_cloth_cargo_pocket.jpg human_cloth_cargo_trousers.jpg human_cloth_charro_jacket.jpg human_cloth_chest_rig.jpg human_cloth_chevron_windbreaker.jpg human_cloth_chip_row.jpg human_cloth_chip_row_shine.jpg human_cloth_chrome_forearm.jpg human_cloth_chrome_forearm_glow.jpg human_cloth_chrome_forearm_shine.jpg human_cloth_clear_glasses.jpg human_cloth_clear_glasses_shine.jpg human_cloth_cluster_eye.jpg human_cloth_cluster_eye_glow.jpg human_cloth_cluster_eye_shine.jpg human_cloth_cocoa_slacks.jpg human_cloth_combed_hair.png human_cloth_concho_belt.jpg human_cloth_cowboy_boots.jpg human_cloth_cream_blouse.jpg human_cloth_cream_enamel_forearm.jpg human_cloth_cream_enamel_forearm_glow.jpg human_cloth_cream_enamel_forearm_shine.jpg human_cloth_cream_enamel_hand.jpg human_cloth_cream_jaw.jpg human_cloth_cream_pleated.jpg human_cloth_cream_red_arm.jpg human_cloth_cream_red_arm_shine.jpg human_cloth_cream_red_jaw.jpg human_cloth_cream_rolled_shirt.jpg human_cloth_cream_tee.jpg human_cloth_cream_yellow_arm.jpg human_cloth_cream_yellow_arm_shine.jpg human_cloth_crew_cut.png human_cloth_crop_denim_shirt.jpg human_cloth_crude_vest.jpg human_cloth_curly_tail.png human_cloth_cut_shorts.jpg human_cloth_dark_glasses.jpg human_cloth_dark_glasses_shine.jpg human_cloth_dark_jeans.jpg human_cloth_dark_plaid.jpg human_cloth_dark_teal_forearm.jpg human_cloth_dark_teal_forearm_glow.jpg human_cloth_dark_teal_forearm_shine.jpg human_cloth_dark_waves.png human_cloth_denim_jacket.jpg human_cloth_denim_shirt.jpg human_cloth_denim_vest.jpg human_cloth_desert_shutter.jpg human_cloth_desert_shutter_glow.jpg human_cloth_desert_shutter_shine.jpg human_cloth_diamond_cap.jpg human_cloth_diamond_vest.jpg human_cloth_dirty_jeans.jpg human_cloth_dispatcher_bomber.jpg human_cloth_driver_shirt.jpg human_cloth_dust_cloak.jpg human_cloth_dust_mask.jpg human_cloth_ear_receiver.jpg human_cloth_ear_receiver_glow.jpg human_cloth_ear_receiver_shine.jpg human_cloth_faded_plaid.jpg human_cloth_flame_boots.jpg human_cloth_flat_top.png human_cloth_frayed_coat_1f0f09.jpg human_cloth_gas_mask.jpg human_cloth_gas_mask_shine.jpg human_cloth_gas_tanks.jpg human_cloth_gas_tanks_shine.jpg human_cloth_gauntlets.jpg human_cloth_gauntlets_shine.jpg human_cloth_gold_chain.png human_cloth_gold_chain_shine.jpg human_cloth_gold_eye.jpg human_cloth_gold_eye_glow.jpg human_cloth_gold_eye_shine.jpg human_cloth_gold_hoops.jpg human_cloth_gold_hoops_shine.jpg human_cloth_gold_jaw.jpg human_cloth_gold_jaw_shine.jpg human_cloth_gold_temple.jpg human_cloth_gold_temple_shine.jpg human_cloth_gold_wrist.jpg human_cloth_gold_wrist_shine.jpg human_cloth_green_beanie.jpg human_cloth_green_enamel_arm.jpg human_cloth_green_enamel_arm_shine.jpg human_cloth_green_shoulder.jpg human_cloth_grey_acid_jeans_1d0e08.jpg human_cloth_grey_band_tee.jpg human_cloth_grey_bun.png human_cloth_grey_knit.jpg human_cloth_grey_long.png human_cloth_grey_mullet.png human_cloth_grey_slick.png human_cloth_grey_waves.png human_cloth_guard_jacket.jpg human_cloth_guayabera.jpg human_cloth_hair_bun.png human_cloth_hand_meter.jpg human_cloth_hard_hat.jpg human_cloth_head_camera.jpg human_cloth_head_camera_glow.jpg human_cloth_head_camera_shine.jpg human_cloth_head_wrap.jpg human_cloth_headset.jpg human_cloth_heavy_arm.jpg human_cloth_heavy_arm_shine.jpg human_cloth_heavy_pink_shoulder.jpg human_cloth_heavy_pink_shoulder_glow.jpg human_cloth_heavy_pink_shoulder_shine.jpg human_cloth_hidden_belt.jpg human_cloth_high_tops.jpg human_cloth_hip_chain.png human_cloth_hip_chain_shine.jpg human_cloth_hook_arm.jpg human_cloth_hook_arm_shine.jpg human_cloth_jaw_frame.jpg human_cloth_jaw_frame_shine.jpg human_cloth_jeans.jpg human_cloth_key_ring.jpg human_cloth_key_ring_shine.jpg human_cloth_khaki_cargos.jpg human_cloth_laced_boots.jpg human_cloth_leather_gloves.jpg human_cloth_leather_trousers.jpg human_cloth_leather_vest.jpg human_cloth_lens_eye.jpg human_cloth_lens_eye_glow.jpg human_cloth_lens_eye_shine.jpg human_cloth_light_visor.jpg human_cloth_light_visor_glow.jpg human_cloth_light_visor_shine.jpg human_cloth_linen_trousers.jpg human_cloth_linesman_arm.jpg human_cloth_linesman_arm_shine.jpg human_cloth_loafers.jpg human_cloth_lone_plate.jpg human_cloth_long_braid.png human_cloth_long_duster.jpg human_cloth_long_hair.png human_cloth_long_skirt.jpg human_cloth_lowrider_arm.jpg human_cloth_lowrider_arm_shine.jpg human_cloth_mesa_cap.jpg human_cloth_messy_hair.png human_cloth_meter_box.jpg human_cloth_mint_coat.jpg human_cloth_mint_shirt.jpg human_cloth_mohawk.png human_cloth_mullet.png human_cloth_navy_bomber.jpg human_cloth_navy_stripe_sneakers.jpg human_cloth_neck_bellows.jpg human_cloth_neck_headphones.jpg human_cloth_neckerchief.jpg human_cloth_neon_bob.png human_cloth_neon_shirt.jpg human_cloth_net_shirt_1c0e08.jpg human_cloth_net_sleeves_top_24120b.jpg human_cloth_overalls.jpg human_cloth_palm_tee.jpg human_cloth_patched_cargos_1c0e08.jpg human_cloth_patched_jeans.jpg human_cloth_patched_slacks.jpg human_cloth_patched_vest.jpg human_cloth_peaked_cap.jpg human_cloth_pink_enamel_arm.jpg human_cloth_pink_enamel_arm_glow.jpg human_cloth_pink_enamel_arm_shine.jpg human_cloth_pink_eye.jpg human_cloth_pink_eye_shine.jpg human_cloth_pink_panel_shirt.jpg human_cloth_pink_shoulder.jpg human_cloth_pink_stripe_sneakers.jpg human_cloth_pink_teal_temple.jpg human_cloth_pink_teal_temple_glow.jpg human_cloth_pink_teal_temple_shine.jpg human_cloth_pink_temple.jpg human_cloth_pink_windbreaker.jpg human_cloth_pink_yellow_arm.jpg human_cloth_pink_yellow_arm_glow.jpg human_cloth_pink_yellow_arm_shine.jpg human_cloth_pinstripe_jacket.jpg human_cloth_pinstripe_trousers.jpg human_cloth_plated_forearm.jpg human_cloth_plated_forearm_glow.jpg human_cloth_plated_forearm_shine.jpg human_cloth_platform_boots.jpg human_cloth_pleated_wool.jpg human_cloth_ponytail.png human_cloth_pouch_belt.jpg human_cloth_purple_bomber.jpg human_cloth_purple_high_tops.jpg human_cloth_purple_tracksuit.jpg human_cloth_radio_pack.jpg human_cloth_radio_pack_shine.jpg human_cloth_radio_set.jpg human_cloth_ragged_cardigan.jpg human_cloth_raised_goggles.jpg human_cloth_raised_goggles_shine.jpg human_cloth_red_bellows_elbow.jpg human_cloth_red_binoculars.jpg human_cloth_red_binoculars_glow.jpg human_cloth_red_binoculars_shine.jpg human_cloth_red_cream_arm.jpg human_cloth_red_cream_arm_glow.jpg human_cloth_red_cream_arm_shine.jpg human_cloth_red_enamel_leg.jpg human_cloth_red_enamel_leg_shine.jpg human_cloth_red_jaw.jpg human_cloth_red_jaw_shine.jpg human_cloth_red_sash.jpg human_cloth_red_shoulder.jpg human_cloth_red_tee.jpg human_cloth_red_wheel_arm.jpg human_cloth_red_wheel_arm_shine.jpg human_cloth_right_watch.jpg human_cloth_right_watch_shine.jpg human_cloth_riot_helmet.jpg human_cloth_riot_helmet_shine.jpg human_cloth_ripped_acid_jeans_1c0e08.jpg human_cloth_rolled_jeans.jpg human_cloth_round_goggles.jpg human_cloth_round_goggles_shine.jpg human_cloth_route_visor.jpg human_cloth_route_visor_glow.jpg human_cloth_route_visor_shine.jpg human_cloth_rust_coverall_legs.jpg human_cloth_rust_coverall_top.jpg human_cloth_rust_helmet.jpg human_cloth_rust_helmet_shine.jpg human_cloth_rust_slacks.jpg human_cloth_rusty_plates.jpg human_cloth_rusty_plates_shine.jpg human_cloth_sanitation_shirt.jpg human_cloth_satchel.jpg human_cloth_scrunchie_curls.png human_cloth_serape.jpg human_cloth_shaved_curls.png human_cloth_shell_forearm.jpg human_cloth_shell_leg.jpg human_cloth_short_curls.png human_cloth_short_hair.png human_cloth_side_part.png human_cloth_silk_tie.jpg human_cloth_silver_bracelets.jpg human_cloth_silver_bracelets_shine.jpg human_cloth_skull_plate.jpg human_cloth_skull_plate_shine.jpg human_cloth_slicked_back.png human_cloth_small_hoop.jpg human_cloth_small_hoop_shine.jpg human_cloth_spiky_mullet.png human_cloth_spiky_short.png human_cloth_square_glasses.jpg human_cloth_square_glasses_shine.jpg human_cloth_squash_blossom.jpg human_cloth_squash_blossom_shine.jpg human_cloth_steel_chain.png human_cloth_steel_chain_shine.jpg human_cloth_steel_collar.jpg human_cloth_steel_collar_glow.jpg human_cloth_steel_collar_shine.jpg human_cloth_step_band_coat.jpg human_cloth_stepped_blazer.jpg human_cloth_stepped_blazer_beige.jpg human_cloth_stepped_vest.jpg human_cloth_strapped_boots.jpg human_cloth_straw_hat.jpg human_cloth_street_mask.jpg human_cloth_stripe_polo.jpg human_cloth_striped_socks.jpg human_cloth_striped_tee.jpg human_cloth_stud_belt.jpg human_cloth_stud_cuff.jpg human_cloth_stud_cuff_shine.jpg human_cloth_suit_hood.jpg human_cloth_suit_jacket.jpg human_cloth_sun_cap.jpg human_cloth_sunset_tank.jpg human_cloth_sunset_tee.jpg human_cloth_swept_mullet.png human_cloth_swept_spikes.png human_cloth_teal_blouse.jpg human_cloth_teal_cream_arm.jpg human_cloth_teal_cream_arm_glow.jpg human_cloth_teal_cream_arm_shine.jpg human_cloth_teal_mid_tops.jpg human_cloth_teal_orange_elbow.jpg human_cloth_teal_pink_elbow.jpg human_cloth_teal_shoulder.jpg human_cloth_teal_slacks.jpg human_cloth_teal_sneakers.jpg human_cloth_teal_stripe_sneakers.jpg human_cloth_teal_temple.jpg human_cloth_teal_tie.jpg human_cloth_teal_windbreaker.jpg human_cloth_teal_yellow_arm.jpg human_cloth_teal_yellow_arm_shine.jpg human_cloth_tech_jacket.jpg human_cloth_tech_undersuit.jpg human_cloth_temple_plates.jpg human_cloth_temple_plates_glow.jpg human_cloth_temple_plates_shine.jpg human_cloth_thin_back.png human_cloth_tied_bandana.jpg human_cloth_tied_sleeves.jpg human_cloth_tight_afro.png human_cloth_tool_belt.jpg human_cloth_tool_belt_shine.jpg human_cloth_torn_black_jeans_24120b.jpg human_cloth_torn_smear_tee_24120b.jpg human_cloth_torn_tee_fringe.png human_cloth_trucker_cap.jpg human_cloth_turquoise_arm.jpg human_cloth_turquoise_arm_shine.jpg human_cloth_turquoise_bracelet.jpg human_cloth_turquoise_bracelet_shine.jpg human_cloth_turquoise_drops.jpg human_cloth_turquoise_drops_shine.jpg human_cloth_two_braids.png human_cloth_undercut.png human_cloth_utility_vest.jpg human_cloth_vest_fringe.png human_cloth_vest_fringe_shine.jpg human_cloth_vest_snaps.jpg human_cloth_vest_snaps_shine.jpg human_cloth_vest_top.jpg human_cloth_wavy_short.png human_cloth_weave_shirt.jpg human_cloth_white_badge.jpg human_cloth_white_blue_forearm.jpg human_cloth_white_blue_forearm_glow.jpg human_cloth_white_blue_forearm_shine.jpg human_cloth_white_shirt.jpg human_cloth_wide_hat.jpg human_cloth_wide_jorts.jpg human_cloth_wind_shell.jpg human_cloth_wine_elbow.jpg human_cloth_wine_stripe_sneakers.jpg human_cloth_wine_tank.jpg human_cloth_work_gloves.jpg human_cloth_work_jeans.jpg human_cloth_work_shirt.jpg human_cloth_work_shoes.jpg human_cloth_worn_jeans.jpg human_cloth_worn_red_elbow.jpg human_cloth_worn_red_yellow_leg.jpg human_cloth_worn_red_yellow_leg_shine.jpg human_cloth_wrapped_trousers.jpg human_cloth_wrist_computer.jpg human_cloth_wrist_computer_glow.jpg human_cloth_wrist_computer_shine.jpg human_cloth_wrist_deck.jpg human_cloth_wrist_wraps.jpg human_cloth_yellow_burgundy_leg.jpg human_cloth_yellow_burgundy_leg_shine.jpg human_cloth_yellow_enamel_leg.jpg human_cloth_yellow_enamel_leg_shine.jpg human_cloth_yellow_goggle.jpg human_cloth_yellow_goggle_glow.jpg human_cloth_yellow_goggle_shine.jpg human_cloth_yellow_hand.jpg human_cloth_yoke_shirt.jpg human_collector.glb human_corpo_gold_jaw.glb human_corpo_pinstripe.glb human_courier.glb human_denim_curls.glb human_diamond_vest_woman.glb human_dispatcher.glb human_diver.glb human_driver.glb human_electrician.glb human_gang_binoculars.glb human_gang_goth.glb human_gang_shell_jaw.glb human_gang_shoulder_engine.glb human_guard.glb human_hazard.glb human_jumpsuit_mechanic.glb human_leather_vest_woman.glb human_look_player_southwest_drifter_belt.jpg human_look_player_southwest_drifter_boots.jpg human_look_player_southwest_drifter_brawler_belt.jpg human_look_player_southwest_drifter_brawler_boots.jpg human_look_player_southwest_drifter_brawler_buckle.jpg human_look_player_southwest_drifter_brawler_coat.jpg human_look_player_southwest_drifter_brawler_cuffs.jpg human_look_player_southwest_drifter_brawler_gloves.jpg human_look_player_southwest_drifter_brawler_hat.jpg human_look_player_southwest_drifter_brawler_legs.jpg human_look_player_southwest_drifter_brawler_pouches.jpg human_look_player_southwest_drifter_brawler_radio.jpg human_look_player_southwest_drifter_brawler_radio_glow.jpg human_look_player_southwest_drifter_brawler_scarf.jpg human_look_player_southwest_drifter_brawler_sling.jpg human_look_player_southwest_drifter_brawler_wires.jpg human_look_player_southwest_drifter_buckle.jpg human_look_player_southwest_drifter_coat.jpg human_look_player_southwest_drifter_cuffs.jpg human_look_player_southwest_drifter_gloves.jpg human_look_player_southwest_drifter_hat.jpg human_look_player_southwest_drifter_legs.jpg human_look_player_southwest_drifter_pouches.jpg human_look_player_southwest_drifter_radio.jpg human_look_player_southwest_drifter_radio_glow.jpg human_look_player_southwest_drifter_scarf.jpg human_look_player_southwest_drifter_sling.jpg human_look_player_southwest_drifter_wires.jpg human_mechanic.glb human_miner.glb human_mint_doctor.glb human_mint_shirt_elder.glb human_netrunner.glb human_operator.glb human_pilgrim.glb human_pink_panel_blond.glb human_pink_windbreaker_punk.glb human_plaid_old_timer.glb human_plain.glb human_player_southwest_drifter.glb human_player_southwest_drifter_body.glb human_player_southwest_drifter_boots.glb human_player_southwest_drifter_boots_worn.glb human_player_southwest_drifter_brawler.glb human_player_southwest_drifter_brawler_body.glb human_player_southwest_drifter_brawler_fist_left.glb human_player_southwest_drifter_brawler_fist_right.glb human_player_southwest_drifter_brawler_grip_right.glb human_player_southwest_drifter_brawler_hand.jpg human_player_southwest_drifter_brawler_hands.glb human_player_southwest_drifter_brawler_loose.glb human_player_southwest_drifter_brawler_sleeve_left.glb human_player_southwest_drifter_brawler_sleeve_right.glb human_player_southwest_drifter_brawler_trigger_right.glb human_player_southwest_drifter_fist_left.glb human_player_southwest_drifter_fist_right.glb human_player_southwest_drifter_grip_right.glb human_player_southwest_drifter_hand.jpg human_player_southwest_drifter_hands.glb human_player_southwest_drifter_hat.glb human_player_southwest_drifter_hat_worn.glb human_player_southwest_drifter_sleeve_left.glb human_player_southwest_drifter_sleeve_right.glb human_player_southwest_drifter_trigger_right.glb human_polo_moustache.glb human_raider.glb human_rancher.glb human_red_jaw_rocker.glb human_red_leg_giant.glb human_sanitation_worker.glb human_satchel_boy.glb human_scarf_elder.glb human_scavenger.glb human_scrunchie_girl.glb human_skin_bomber_shades.jpg human_skin_buffalo_plaid_man.jpg human_skin_bum_cardigan.jpg human_skin_bum_head_camera.jpg human_skin_bus_driver.jpg human_skin_clinic_clerk.jpg human_skin_collector.jpg human_skin_corpo_gold_jaw.jpg human_skin_corpo_pinstripe.jpg human_skin_courier.jpg human_skin_denim_curls.jpg human_skin_diamond_vest_woman.jpg human_skin_dispatcher.jpg human_skin_diver.jpg human_skin_driver.jpg human_skin_electrician.jpg human_skin_gang_binoculars.jpg human_skin_gang_goth.jpg human_skin_gang_shell_jaw.jpg human_skin_gang_shoulder_engine.jpg human_skin_guard.jpg human_skin_hazard.jpg human_skin_jumpsuit_mechanic.jpg human_skin_leather_vest_woman.jpg human_skin_mechanic.jpg human_skin_miner.jpg human_skin_mint_doctor.jpg human_skin_mint_shirt_elder.jpg human_skin_netrunner.jpg human_skin_operator.jpg human_skin_pilgrim.jpg human_skin_pink_panel_blond.jpg human_skin_pink_windbreaker_punk.jpg human_skin_plaid_old_timer.jpg human_skin_plain.jpg human_skin_polo_moustache.jpg human_skin_raider.jpg human_skin_rancher.jpg human_skin_red_jaw_rocker.jpg human_skin_red_leg_giant.jpg human_skin_sanitation_worker.jpg human_skin_satchel_boy.jpg human_skin_scarf_elder.jpg human_skin_scavenger.jpg human_skin_scrunchie_girl.jpg human_skin_smuggler.jpg human_skin_stepped_vest_fighter.jpg human_skin_striped_skater.jpg human_skin_sunset_mullet.jpg human_skin_town_barkeep.jpg human_skin_town_cactus_keeper.jpg human_skin_town_doctor.jpg human_skin_town_dreamer.jpg human_skin_town_driver.jpg human_skin_town_engineer.jpg human_skin_town_grocer.jpg human_skin_town_gun_dealer.jpg human_skin_town_innkeeper.jpg human_skin_town_market_clerk.jpg human_skin_town_matt.jpg human_skin_town_miner.jpg human_skin_town_motel_clerk.jpg human_skin_town_musician.jpg human_skin_town_nurse.jpg human_skin_town_office_man.jpg human_skin_town_office_woman.jpg human_skin_town_pawnbroker.jpg human_skin_town_sergeant.jpg human_skin_town_singer.jpg human_skin_town_spur_keeper.jpg human_skin_town_tailor.jpg human_skin_town_tinkerer.jpg human_skin_track_jacket_guard.jpg human_skin_turquoise_elder.jpg human_skin_utility_runner.jpg human_skin_welder.jpg human_smuggler.glb human_stepped_vest_fighter.glb human_striped_skater.glb human_sunset_mullet.glb human_town_barkeep.glb human_town_cactus_keeper.glb human_town_doctor.glb human_town_dreamer.glb human_town_driver.glb human_town_engineer.glb human_town_grocer.glb human_town_gun_dealer.glb human_town_innkeeper.glb human_town_market_clerk.glb human_town_matt.glb human_town_miner.glb human_town_motel_clerk.glb human_town_musician.glb human_town_nurse.glb human_town_office_man.glb human_town_office_woman.glb human_town_pawnbroker.glb human_town_sergeant.glb human_town_singer.glb human_town_spur_keeper.glb human_town_tailor.glb human_town_tinkerer.glb human_track_jacket_guard.glb human_turquoise_elder.glb human_utility_runner.glb human_welder.glb 
+# pictures human_player_southwest_drifter_boots_picture.png human_player_southwest_drifter_brawler_loose_picture.png human_player_southwest_drifter_brawler_picture.png human_player_southwest_drifter_gloves_picture.png human_player_southwest_drifter_hat_picture.png human_player_southwest_drifter_picture.png 
 # movements human_man_aim.glb human_man_crouch.glb human_man_crouch_walk.glb human_man_dance.glb human_man_drive.glb human_man_fall.glb human_man_hit.glb human_man_idle.glb human_man_interact.glb human_man_jog.glb human_man_kneel_work.glb human_man_man_agree.glb human_man_man_argue.glb human_man_man_explain.glb human_man_man_listen.glb human_man_man_look_around.glb human_man_man_run.glb human_man_man_shift_weight.glb human_man_man_shrug.glb human_man_man_sit_at_table.glb human_man_man_sit_down.glb human_man_man_sit_easy.glb human_man_man_sit_looking.glb human_man_man_stand.glb human_man_man_stand_up.glb human_man_man_stroll.glb human_man_man_tell.glb human_man_man_wave.glb human_man_man_work.glb human_man_punch.glb human_man_reload.glb human_man_shoot.glb human_man_sit.glb human_man_sit_talk.glb human_man_sprint.glb human_man_swing.glb human_man_talk.glb human_man_walk.glb human_man_walk_formal.glb human_woman_aim.glb human_woman_crouch.glb human_woman_crouch_walk.glb human_woman_dance.glb human_woman_drive.glb human_woman_fall.glb human_woman_hit.glb human_woman_idle.glb human_woman_interact.glb human_woman_jog.glb human_woman_kneel_work.glb human_woman_punch.glb human_woman_reload.glb human_woman_shoot.glb human_woman_sit.glb human_woman_sit_talk.glb human_woman_sprint.glb human_woman_swing.glb human_woman_talk.glb human_woman_walk.glb human_woman_walk_formal.glb human_woman_woman_agree.glb human_woman_woman_argue.glb human_woman_woman_explain.glb human_woman_woman_listen.glb human_woman_woman_look_around.glb human_woman_woman_run.glb human_woman_woman_shift_weight.glb human_woman_woman_shrug.glb human_woman_woman_sit_at_table.glb human_woman_woman_sit_down.glb human_woman_woman_sit_easy.glb human_woman_woman_sit_looking.glb human_woman_woman_stand.glb human_woman_woman_stand_up.glb human_woman_woman_stroll.glb human_woman_woman_tell.glb human_woman_woman_wave.glb human_woman_woman_work.glb 
-
-record human_looks:bomber_shades prototype
-    name             = "Bomber shades"
-    mesh             = "human_bomber_shades"
-    layer            = 1
-    scatter          = 0
-    red              = 1
-    green            = 1
-    blue             = 1
-    collision        = "cylinder"
-    collision_radius = 0.3
-
-character human:bomber_shades
-    name       = "Bomber shades"
-    look       = human_looks:bomber_shades
-    animations = human_sets:man
-
-record human_looks:track_jacket_guard prototype
-    name             = "Track jacket guard"
-    mesh             = "human_track_jacket_guard"
-    layer            = 1
-    scatter          = 0
-    red              = 1
-    green            = 1
-    blue             = 1
-    collision        = "cylinder"
-    collision_radius = 0.3
-
-character human:track_jacket_guard
-    name       = "Track jacket guard"
-    look       = human_looks:track_jacket_guard
-    animations = human_sets:woman

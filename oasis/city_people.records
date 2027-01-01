@@ -1,0 +1,416 @@
+extend character
+    copy_of : character
+
+character cyberfall:city_person
+    name       = "Passer-by"
+    look       = human_looks:polo_moustache
+    animations = human_sets:man
+
+    day
+
+    talk
+        names = cyberfall:men
+
+    health
+        most = 60
+
+    hands
+        bare = base:fists
+
+    temper
+        nerve   = 0.4
+        faction = cyberfall:residents
+
+    container
+        contents = cyberfall:pocket_money
+
+    life
+        plan = cyberfall:town_life
+
+character cyberfall:city_bus_driver
+    copy_of    = cyberfall:city_person
+    name       = "Bus Driver"
+    look       = human_looks:bus_driver
+    animations = human_sets:man
+
+    talk
+        job   = "bus driver"
+        names = cyberfall:men
+
+    life
+        age   = 46
+        shows = "machine_part"
+        fixed = "driver"
+
+character cyberfall:city_cleaner
+    copy_of    = cyberfall:city_person
+    name       = "Cleaner"
+    look       = human_looks:sanitation_worker
+    animations = human_sets:man
+
+    talk
+        job   = "cleaner"
+        names = cyberfall:men
+
+    life
+        age   = 26
+        shows = "machine_part"
+        fixed = "cleaner"
+
+character cyberfall:city_moneylender
+    copy_of    = cyberfall:city_person
+    name       = "Moneylender"
+    look       = human_looks:corpo_pinstripe
+    animations = human_sets:man
+
+    talk
+        job   = "moneylender"
+        names = cyberfall:men
+
+    life
+        age   = 63
+        shows = "machine_part"
+        fixed = "lender"
+
+character cyberfall:city_manager
+    copy_of    = cyberfall:city_person
+    name       = "Manager"
+    look       = human_looks:corpo_gold_jaw
+    animations = human_sets:man
+
+    talk
+        job   = "manager"
+        names = cyberfall:men
+
+    life
+        age   = 32
+        shows = "machine_part"
+        fixed = "decider"
+
+character cyberfall:city_door_guard
+    copy_of    = cyberfall:city_person
+    name       = "Door Guard"
+    look       = human_looks:bomber_shades
+    animations = human_sets:man
+
+    talk
+        job   = "door guard"
+        names = cyberfall:men
+
+    life
+        age   = 30
+        shows = "machine_part"
+        fixed = "doorguard"
+
+character cyberfall:city_ragman
+    copy_of    = cyberfall:city_person
+    name       = "Scrap Collector"
+    look       = human_looks:bum_cardigan
+    animations = human_sets:man
+
+    talk
+        job   = "scrap collector"
+        names = cyberfall:men
+
+    life
+        age   = 71
+        shows = "machine_part"
+        fixed = "scrapper"
+
+character cyberfall:city_scrap_collector
+    copy_of    = cyberfall:city_person
+    name       = "Scrap Collector"
+    look       = human_looks:bum_head_camera
+    animations = human_sets:man
+
+    talk
+        job   = "scrap collector"
+        names = cyberfall:men
+
+    life
+        age   = 62
+        shows = "machine_part"
+        fixed = "scrapper"
+
+character cyberfall:city_network_trader
+    copy_of    = cyberfall:city_person
+    name       = "Network Trader"
+    look       = human_looks:gang_goth
+    animations = human_sets:man
+
+    talk
+        job   = "network trader"
+        names = cyberfall:men
+
+    life
+        age   = 24
+        shows = "machine_part"
+        fixed = "connected"
+
+character cyberfall:city_mechanic
+    copy_of    = cyberfall:city_person
+    name       = "Mechanic"
+    look       = human_looks:jumpsuit_mechanic
+    animations = human_sets:woman
+
+    talk
+        job   = "mechanic"
+        names = cyberfall:women
+
+    life
+        age   = 36
+        shows = "machine_part"
+        fixed = "mechanic"
+
+character cyberfall:city_medic
+    copy_of    = cyberfall:city_person
+    name       = "Medic"
+    look       = human_looks:mint_doctor
+    animations = human_sets:man
+
+    talk
+        job   = "medic"
+        names = cyberfall:men
+
+    life
+        age   = 66
+        shows = "machine_part"
+        fixed = "carer"
+
+character cyberfall:city_shop_boy
+    copy_of    = cyberfall:city_person
+    name       = "Shop Clerk"
+    look       = human_looks:pink_panel_blond
+    animations = human_sets:man
+
+    talk
+        job   = "shop clerk"
+        names = cyberfall:men
+
+    life
+        age   = 27
+        shows = "machine_part"
+        fixed = "counter"
+
+character cyberfall:city_rocker
+    copy_of    = cyberfall:city_person
+    name       = "Musician"
+    look       = human_looks:red_jaw_rocker
+    animations = human_sets:man
+
+    talk
+        job   = "musician"
+        names = cyberfall:men
+
+    life
+        age   = 25
+        shows = "machine_part"
+        fixed = "musician"
+
+character cyberfall:city_messenger
+    copy_of    = cyberfall:city_person
+    name       = "Messenger"
+    look       = human_looks:satchel_boy
+    animations = human_sets:man
+
+    talk
+        job   = "messenger"
+        names = cyberfall:men
+
+    life
+        age   = 21
+        shows = "machine_part"
+        fixed = "hauler"
+
+character cyberfall:city_canner
+    copy_of    = cyberfall:city_person
+    name       = "Canner"
+    look       = human_looks:striped_skater
+    animations = human_sets:man
+
+    talk
+        job   = "canner"
+        names = cyberfall:men
+
+    life
+        age   = 22
+        shows = "machine_part"
+        fixed = "canner"
+
+character cyberfall:city_guitarist
+    copy_of    = cyberfall:city_person
+    name       = "Guitarist"
+    look       = human_looks:town_musician
+    animations = human_sets:man
+
+    talk
+        job   = "guitarist"
+        names = cyberfall:men
+
+    life
+        age   = 39
+        shows = "machine_part"
+        fixed = "musician"
+
+character cyberfall:city_clinic_clerk
+    copy_of    = cyberfall:city_person
+    name       = "Clinic Clerk"
+    look       = human_looks:clinic_clerk
+    animations = human_sets:woman
+
+    talk
+        job   = "clinic clerk"
+        names = cyberfall:women
+
+    life
+        age   = 43
+        shows = "machine_part"
+        fixed = "carer"
+
+character cyberfall:city_nurse
+    copy_of    = cyberfall:city_person
+    name       = "Nurse"
+    look       = human_looks:town_nurse
+    animations = human_sets:woman
+
+    talk
+        job   = "nurse"
+        names = cyberfall:women
+
+    life
+        age   = 41
+        shows = "machine_part"
+        fixed = "carer"
+
+character cyberfall:city_contract_clerk
+    copy_of    = cyberfall:city_person
+    name       = "Contract Clerk"
+    look       = human_looks:diamond_vest_woman
+    animations = human_sets:woman
+
+    talk
+        job   = "contract clerk"
+        names = cyberfall:women
+
+    life
+        age   = 54
+        shows = "machine_part"
+        fixed = "contracts"
+
+character cyberfall:city_hauler
+    copy_of    = cyberfall:city_person
+    name       = "Hauler"
+    look       = human_looks:dispatcher
+    animations = human_sets:woman
+
+    talk
+        job   = "hauler"
+        names = cyberfall:women
+
+    life
+        age   = 37
+        shows = "machine_part"
+        fixed = "hauler"
+
+character cyberfall:city_driver
+    copy_of    = cyberfall:city_person
+    name       = "Driver"
+    look       = human_looks:gang_shell_jaw
+    animations = human_sets:woman
+
+    talk
+        job   = "driver"
+        names = cyberfall:women
+
+    life
+        age   = 49
+        shows = "machine_part"
+        fixed = "driver"
+
+character cyberfall:city_landlady
+    copy_of    = cyberfall:city_person
+    name       = "Landlady"
+    look       = human_looks:pilgrim
+    animations = human_sets:woman
+
+    talk
+        job   = "landlady"
+        names = cyberfall:women
+
+    life
+        age   = 72
+        fixed = "rents_beds"
+
+character cyberfall:city_shop_girl
+    copy_of    = cyberfall:city_person
+    name       = "Shop Clerk"
+    look       = human_looks:plain
+    animations = human_sets:woman
+
+    talk
+        job   = "shop clerk"
+        names = cyberfall:women
+
+    life
+        age   = 24
+        fixed = "counter"
+
+character cyberfall:city_teacher
+    copy_of    = cyberfall:city_person
+    name       = "Teacher"
+    look       = human_looks:scarf_elder
+    animations = human_sets:woman
+
+    talk
+        job   = "teacher"
+        names = cyberfall:women
+
+    life
+        age   = 74
+        shows = "machine_part"
+        fixed = "teacher"
+
+character cyberfall:city_cleaning_woman
+    copy_of    = cyberfall:city_person
+    name       = "Cleaner"
+    look       = human_looks:scrunchie_girl
+    animations = human_sets:woman
+
+    talk
+        job   = "cleaner"
+        names = cyberfall:women
+
+    life
+        age   = 23
+        shows = "machine_part"
+        fixed = "cleaner"
+
+character cyberfall:city_pipe_fitter
+    copy_of    = cyberfall:city_person
+    name       = "Pipe Fitter"
+    look       = human_looks:stepped_vest_fighter
+    animations = human_sets:woman
+
+    talk
+        job   = "pipe fitter"
+        names = cyberfall:women
+
+    life
+        age   = 44
+        shows = "machine_part"
+        fixed = "water_worker"
+
+character cyberfall:city_gate_guard
+    copy_of    = cyberfall:city_person
+    name       = "Gate Guard"
+    look       = human_looks:track_jacket_guard
+    animations = human_sets:woman
+
+    talk
+        job   = "gate guard"
+        names = cyberfall:women
+
+    life
+        age   = 38
+        shows = "machine_part"
+        fixed = "doorguard"

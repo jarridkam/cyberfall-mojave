@@ -41,7 +41,6 @@ cyberfall:old_yellow under_north_9_low around 1932 2228 1944 2228 1944 2243.7 19
 cyberfall:old_yellow under_north_9_high around 1932 2228 1944 2228 1944 2243.7 1932 2243.7 from 0 to 21.4 level 40
 cyberfall:old_terracotta under_north_10_low around 1944 2228 1964 2228 1964 2243.7 1944 2243.7 from 0 to 9.9 level 29 front 2 cyberfall:lowtown_shops
 cyberfall:old_terracotta under_north_10_high around 1944 2228 1964 2228 1964 2243.7 1944 2243.7 from 0 to 28.4 level 40
-cyberfall:old_terracotta under_north_11_low around 1971 2228 1988 2228 1988 2243.7 1971 2243.7 from 0 to 9.9 level 29 front 2 cyberfall:lowtown_shops
 cyberfall:old_terracotta under_north_11_high around 1971 2228 1988 2228 1988 2243.7 1971 2243.7 from 0 to 17.9 level 40
 cyberfall:barrio_sand under_south_1_low around 1834.3 2260.3 1842 2260.3 1842 2276 1834.3 2276 from 0 to 9.9 level 29 front 0 cyberfall:lowtown_shops_south
 cyberfall:barrio_sand under_south_1_high around 1834.3 2260.3 1842 2260.3 1842 2276 1834.3 2276 from 0 to 21.4 level 40
@@ -61,6 +60,7 @@ cyberfall:barrio_rust under_south_8_low around 1920 2260.3 1931 2260.3 1931 2276
 cyberfall:barrio_rust under_south_8_high around 1920 2260.3 1931 2260.3 1931 2276 1920 2276 from 0 to 17.9 level 40
 cyberfall:old_yellow under_south_9_low around 1931 2260.3 1941.7 2260.3 1941.7 2276 1931 2276 from 0 to 9.9 level 29 front 0 cyberfall:lowtown_shops_south
 cyberfall:old_yellow under_south_9_high around 1931 2260.3 1941.7 2260.3 1941.7 2276 1931 2276 from 0 to 21.4 level 40
+cyberfall:old_terracotta under_north_11_low around 1971 2228 1988 2228 1988 2243.7 1971 2243.7 from 4.2 to 9.9 level 29
 cyberfall:gate_wall west_gate around 1816.3 2243.7 1817.6 2243.7 1817.6 2260.3 1816.3 2260.3 from 0 to 9.9 level 29
 cyberfall:barrio_rust avenue_house_1 around 1978 2262.5 1991.5 2262.5 1991.5 2276 1978 2276 from 0 to 21.4 level 40
 cyberfall:old_yellow avenue_house_2 around 1978 2276 1991.5 2276 1991.5 2290 1978 2290 from 0 to 28.4 level 40
@@ -128,7 +128,8 @@ cyberfall:kerb_guard guard_first_west_right_1 along 1836 2255.65 .15 wall none 1
 cyberfall:kerb_guard guard_first_west_right_2 along 1917 2255.65 .15 wall none 1934.8 2255.65 .15
 cyberfall:kerb_guard guard_first_west_left_1 along 1836 2248.35 .15 wall none 1934.8 2248.35 .15
 cyberfall:kerb_guard guard_first_middle_right_1 along 1965.2 2255.65 .15 wall none 2074.8 2255.65 .15
-cyberfall:kerb_guard guard_first_middle_left_1 along 1965.2 2248.35 .15 wall none 2074.8 2248.35 .15
+cyberfall:kerb_guard guard_first_middle_left_1 along 1965.2 2248.35 .15 wall none 1975.4 2248.35 .15
+cyberfall:kerb_guard guard_first_middle_left_2 along 1983.2 2248.35 .15 wall none 2074.8 2248.35 .15
 cyberfall:kerb_guard guard_first_east_right_1 along 2105.2 2255.65 .15 wall none 2129 2255.65 .15
 cyberfall:kerb_guard guard_first_east_left_1 along 2105.2 2248.35 .15 wall none 2129 2248.35 .15
 cyberfall:kerb_guard_gates guard_main_1_right_1 along 1786.34 2330.74 .15 wall none 1811.22 2329.19 .15

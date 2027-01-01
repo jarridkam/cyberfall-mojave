@@ -1,0 +1,335 @@
+part driveway
+    grate : finish
+    frame : finish
+
+part parking_row
+    heading "Stalls"
+    stall     : number = 2.7 m
+    depth     : number = 5 m
+    first     : integer = 1
+    heading "Wall"
+    text      : text = "PUBLIC PARKING"
+    band_up   : number = 1.1 m
+    band_tall : number = 0.42 m
+    font       : font
+    heading "Finishes"
+    paint     : finish
+    band      : finish
+    letters   : finish
+    stop      : finish
+
+part garage_front
+    heading "Words"
+    text      : text = "PUBLIC PARKING"
+    text_at   : number = 8.5 m
+    size      : number = 0.42 m
+    clearance : text
+    mark_at   : number = 2.4 m
+    mark_size  : number = 0.54 m
+    board_up   : number = 0.36 m
+    board_tall : number = 0.7 m
+    font       : font
+    heading "Finishes"
+    board     : finish
+    letters   : finish
+    small     : finish
+    metal     : finish
+    light     : finish
+    lamp      : prototype
+
+part garage_post
+    size   : number = 0.4 m
+    guard  : number = 1.1 m
+    stone  : finish
+    hazard : finish
+
+part low_wall
+    stone : finish
+
+finish cyberfall:garage_concrete
+    texture   = "wall_concrete"
+    normal    = "wall_concrete_normal"
+    tiling    = 2.6
+    red       = 0.58
+    green     = 0.78
+    blue      = 1.15
+    surface   = base:stone
+    paint     = true
+
+finish cyberfall:garage_floor
+    texture   = "road_concrete"
+    normal    = "road_concrete_normal"
+    tiling    = 3
+    red       = 1.9
+    green     = 1.86
+    blue      = 1.84
+    surface   = base:stone
+    paint     = true
+
+finish cyberfall:garage_white
+    texture   = "room_white_stucco"
+    tiling    = 2.5
+    red       = 0.86
+    green     = 0.84
+    blue      = 0.8
+    roughness = 0.8
+    surface   = base:stone
+    paint     = true
+
+finish cyberfall:garage_purple
+    texture   = "wall_painted"
+    normal    = "wall_painted_normal"
+    tiling    = 2.6
+    red       = 0.4
+    green     = 0.16
+    blue      = 0.72
+    surface   = base:stone
+    paint     = true
+
+finish cyberfall:garage_letters
+    texture   = "wall_painted"
+    normal    = "wall_painted_normal"
+    tiling    = 2.6
+    red       = 1.1
+    green     = 1.08
+    blue      = 1
+    surface   = base:stone
+
+finish cyberfall:drain_grate
+    texture = "grate_reclaim"
+    normal  = "grate_reclaim_normal"
+    cutout  = 0.5
+    surface = base:metal
+
+prototype cyberfall:garage_tube
+    copy_of = cyberfall:stair_tube
+    name    = "Garage Tube"
+    group   = "Lights"
+
+    lamp tube
+        offset_y = -0.12
+        red      = 1
+        green    = 0.86
+        blue     = 0.64
+        candela  = 270
+        reach    = 13
+        length   = 1.1
+        casts    = true
+        halo     = false
+        replaces_glow = true
+
+mass cyberfall:garage_shell
+    name  = "Garage, Concrete"
+    group = "Building Parts"
+    walls = cyberfall:garage_concrete
+    roof  = cyberfall:garage_floor
+    under = cyberfall:garage_concrete
+    inner = cyberfall:garage_concrete
+
+mass cyberfall:garage_wall
+    name  = "Garage, White Wall"
+    group = "Building Parts"
+    walls = cyberfall:garage_white
+    roof  = cyberfall:garage_white
+    under = cyberfall:garage_white
+    inner = cyberfall:garage_white
+
+strand cyberfall:garage_post
+    name       = "Garage Post"
+    group      = "Building Parts"
+    thickness  = 0.4
+    gap        = 0
+    bend       = 0
+    into_walls = false
+    garage_post
+        stone  = cyberfall:garage_concrete
+        hazard = base:lane_hazard
+
+strand cyberfall:low_wall
+    name       = "Low Wall"
+    group      = "Building Parts"
+    thickness  = 0.05
+    gap        = 0
+    bend       = 0
+    into_walls = false
+    broad      = 0.2
+    tall       = 0.95
+    low_wall
+        stone = cyberfall:garage_concrete
+
+strand cyberfall:driveway
+    name       = "Driveway"
+    group      = "Street"
+    thickness  = 0.05
+    gap        = 0
+    bend       = 0
+    into_walls = false
+    drops_kerb = true
+    driveway
+        grate = cyberfall:drain_grate
+        frame = cyberfall:dark_panel
+
+strand cyberfall:parking_row
+    name       = "Parking Row"
+    group      = "Street"
+    thickness  = 0.05
+    gap        = 0
+    bend       = 0
+    into_walls = false
+    parking_row
+        font    = cyberfall:sign_tall
+        paint   = cyberfall:street_pink
+        band    = cyberfall:garage_purple
+        letters = cyberfall:garage_letters
+        stop    = cyberfall:garage_concrete
+
+strand cyberfall:parking_row_from_5
+    name       = "Parking Row, from 5"
+    group      = "Street"
+    thickness  = 0.05
+    gap        = 0
+    bend       = 0
+    into_walls = false
+    parking_row
+        first   = 5
+        font    = cyberfall:sign_tall
+        paint   = cyberfall:street_pink
+        band    = cyberfall:garage_purple
+        letters = cyberfall:garage_letters
+        stop    = cyberfall:garage_concrete
+
+strand cyberfall:garage_front
+    name       = "Garage Front"
+    group      = "Street"
+    thickness  = 0.05
+    gap        = 0
+    bend       = 0
+    into_walls = false
+    tall       = 1.1
+    garage_front
+        text_at   = 7.4
+        clearance = "CLEARANCE 9 FT"
+        font      = cyberfall:sign_tall
+        board     = cyberfall:garage_purple
+        letters   = cyberfall:garage_letters
+        small     = cyberfall:garage_letters
+        metal     = cyberfall:dark_panel
+        light     = cyberfall:under_lamp
+        lamp      = cyberfall:awning_glow
+
+strand cyberfall:hung_parking
+    name       = "Sign, Parking"
+    group      = "Lowtown"
+    thickness  = 0.05
+    into_walls = false
+    broad      = 0.3
+    tall       = 0.8
+    hung_sign
+        text    = "PARKING"
+        font    = cyberfall:sign_tall
+        letters = cyberfall:sign_amber
+        metal   = cyberfall:dark_panel
+        light   = cyberfall:under_lamp
+        line    = cyberfall:guideway_amber
+
+prototype cyberfall:key_garage_1
+    copy_of = base:strongbox_key
+    name    = "Car Key of the Cleaner"
+
+loot_list cyberfall:pockets_garage_1
+    name = "Pockets"
+
+    loot goods_0
+        item       = base:coin
+        count      = 10
+        count_most = 29
+
+    loot goods_1
+        item       = cyberfall:key_garage_1
+        count      = 1
+        count_most = 1
+
+prototype cyberfall:key_garage_2
+    copy_of = base:strongbox_key
+    name    = "Car Key of the Tinkerer"
+
+loot_list cyberfall:pockets_garage_2
+    name = "Pockets"
+
+    loot goods_0
+        item       = base:coin
+        count      = 14
+        count_most = 34
+
+    loot goods_1
+        item       = cyberfall:key_garage_2
+        count      = 1
+        count_most = 1
+
+prototype cyberfall:key_garage_3
+    copy_of = base:strongbox_key
+    name    = "Car Key of the Dreamer"
+
+loot_list cyberfall:pockets_garage_3
+    name = "Pockets"
+
+    loot goods_0
+        item       = base:coin
+        count      = 18
+        count_most = 39
+
+    loot goods_1
+        item       = cyberfall:key_garage_3
+        count      = 1
+        count_most = 1
+
+prototype cyberfall:key_garage_4
+    copy_of = base:strongbox_key
+    name    = "Car Key of the Rocker"
+
+loot_list cyberfall:pockets_garage_4
+    name = "Pockets"
+
+    loot goods_0
+        item       = base:coin
+        count      = 22
+        count_most = 44
+
+    loot goods_1
+        item       = cyberfall:key_garage_4
+        count      = 1
+        count_most = 1
+
+prototype cyberfall:key_garage_5
+    copy_of = base:strongbox_key
+    name    = "Car Key of the Shop Boy"
+
+loot_list cyberfall:pockets_garage_5
+    name = "Pockets"
+
+    loot goods_0
+        item       = base:coin
+        count      = 26
+        count_most = 49
+
+    loot goods_1
+        item       = cyberfall:key_garage_5
+        count      = 1
+        count_most = 1
+
+prototype cyberfall:key_garage_6
+    copy_of = base:strongbox_key
+    name    = "Car Key of the Network Trader"
+
+loot_list cyberfall:pockets_garage_6
+    name = "Pockets"
+
+    loot goods_0
+        item       = base:coin
+        count      = 30
+        count_most = 54
+
+    loot goods_1
+        item       = cyberfall:key_garage_6
+        count      = 1
+        count_most = 1

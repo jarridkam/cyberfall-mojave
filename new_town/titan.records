@@ -115,6 +115,33 @@ record cyberfall:titan_window prototype
         event = base:closed
         sound = sound:door_opens
 
+record cyberfall:titan_door prototype
+    name      = "Office Door"
+    mesh      = "titan_door"
+    surface   = base:metal
+    group     = "Doors"
+    layer     = 0
+    scatter   = 0
+    shade     = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "box"
+
+    door
+
+    lock
+        level  = 0
+        locked = false
+
+    sound_of_event opening
+        event = base:opened
+        sound = sound:door_opens
+
+    sound_of_event closing
+        event = base:closed
+        sound = sound:door_opens
+
 record cyberfall:window_cradle prototype
     name      = "Window Cleaner's Cradle"
     mesh      = "window_cradle"
@@ -534,3 +561,27 @@ routine cyberfall:titan_rounds_night
         hour  = 10
         place = "home"
 
+
+finish cyberfall:titan_ceiling
+    texture   = "office_ceiling"
+    tiling    = 2.4
+    roughness = 0.9
+    surface   = base:stone
+
+finish cyberfall:titan_terrazzo
+    texture   = "office_terrazzo"
+    tiling    = 1.8
+    red       = 0.8
+    green     = 0.78
+    blue      = 0.76
+    roughness = 0.3
+    surface   = base:stone
+
+finish cyberfall:titan_wall
+    texture   = "office_wallpaper"
+    tiling    = 2
+    red       = 0.8
+    green     = 0.74
+    blue      = 0.64
+    roughness = 0.8
+    surface   = base:stone

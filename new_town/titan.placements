@@ -2,47 +2,41 @@ scene cyberfall:new_town
 
 inside cyberfall:new_town/titan
     storey ground level 0.140 height 4.20 floor cyberfall:corpo_floor walls cyberfall:corpo_walls ceiling cyberfall:corpo_walls
-        room stairwell_1 0 -9.27  2.4 -9.27  2.4 -2.55  0 -2.55
+        room stairwell_1 0 -9.27  2.4 -9.27  2.4 -2.55  0 -2.55 walls cyberfall:titan_wall floor cyberfall:room_concrete ceiling cyberfall:titan_wall
         stairs stairs_1 at 1.2 -4.85 yaw 0
         base:ceiling_light at 1.2 -3.2 above 4.2
         room shaft_1 2.55 -9.27  4.59 -9.27  4.59 -7.23  2.55 -7.23
         opening lift_way_1 at 3.57 -7.155 width 1 height 2.15
         cyberfall:lift lift_1 at 3.57 -8.25 yaw 0 lift.alarm cyberfall:new_town/titan/prototype_case
         opening stair_door_1_way at 2.475 -3.6 width 1.08 height 1.97
-        cyberfall:house_leaf_red stair_door_1 at 2.475 -3.065 yaw 90 lock.locked true lock.level 30 lock.key cyberfall:card_titan_staff lock.faction cyberfall:titan_tech
+        cyberfall:titan_door stair_door_1 at 2.475 -3.065 yaw 90 lock.locked true lock.level 30 lock.key cyberfall:card_titan_staff lock.faction cyberfall:titan_tech
         opening stair_door_1_back_way at -0.075 -3.6 width 1.08 height 1.97
-        cyberfall:house_leaf_red stair_door_1_back at -0.075 -3.065 yaw 90
+        cyberfall:titan_door stair_door_1_back at -0.075 -3.065 yaw 90
         cyberfall:titan_workshop workshop_1 at -6 -6
         cyberfall:titan_workshop workshop_2 at 1.2 -3.2
-    storey floor_2 level 4.652 height 2.69 floor cyberfall:room_concrete walls cyberfall:room_concrete ceiling cyberfall:room_dark_ceiling
-        room stairwell_2 0 -9.27  2.4 -9.27  2.4 -2.55  0 -2.55
+    storey floor_2 level 4.652 height 2.69 floor cyberfall:titan_terrazzo walls cyberfall:titan_wall ceiling cyberfall:titan_ceiling
+        room stairwell_2 0 -9.27  2.4 -9.27  2.4 -2.55  0 -2.55 walls cyberfall:titan_wall floor cyberfall:room_concrete ceiling cyberfall:titan_wall
         stairs stairs_2 at 1.2 -4.85 yaw 0
         base:ceiling_light at 1.2 -3.2 above 2.69
         room shaft_2 2.55 -9.27  4.59 -9.27  4.59 -7.23  2.55 -7.23
         opening lift_way_2 at 3.57 -7.155 width 1 height 2.15
         cyberfall:lift lift_2 at 3.57 -8.25 yaw 0 lock.locked true lock.level 45 lock.key cyberfall:card_titan_staff lock.faction cyberfall:titan_tech lift.alarm cyberfall:new_town/titan/prototype_case
-        room hall_2 4.74 -9.27  11.27 -9.27  11.27 -2.55  2.55 -2.55  2.55 -7.08  4.74 -7.08
-        base:ceiling_light at 7 -5.9 above 2.69
-        base:ceiling_light at 3.6 -4.8 above 2.69
+        room hall_2 4.74 -9.27  11.27 -9.27  11.27 -2.55  2.55 -2.55  2.55 -7.08  4.74 -7.08 look cyberfall:faceted_petrol
         room service_2 -11.27 -9.27  -1.6 -9.27  -1.6 -7.82  -0.15 -7.82  -0.15 -2.55  -11.27 -2.55
         base:ceiling_light at -3.2 -5.2 above 2.69
         base:ceiling_light at -8.2 -5.9 above 2.69
-        room watch_room 0 -2.4  11.27 -2.4  11.27 3.4  0 3.4
-        room bunk_room 0 3.55  11.27 3.55  11.27 9.27  0 9.27
+        room watch_room 0 -2.4  11.27 -2.4  11.27 3.4  0 3.4 look cyberfall:hive_night
+        room bunk_room 0 3.55  11.27 3.55  11.27 9.27  0 9.27 look cyberfall:faceted_ember
         room store_2 -11.27 -2.4  -0.15 -2.4  -0.15 9.27  -11.27 9.27
         opening stair_door_2_way at 2.475 -3.6 width 1.08 height 1.97
-        cyberfall:house_leaf_red stair_door_2 at 2.475 -3.065 yaw 90 lock.locked true lock.level 45 lock.key cyberfall:card_titan_staff lock.faction cyberfall:titan_tech
+        cyberfall:titan_door stair_door_2 at 2.475 -3.065 yaw 90 lock.locked true lock.level 45 lock.key cyberfall:card_titan_staff lock.faction cyberfall:titan_tech
         opening stair_door_2_back_way at -0.075 -3.6 width 1.08 height 1.97
-        cyberfall:house_leaf_red stair_door_2_back at -0.075 -3.065 yaw 90 lock.locked true lock.level 30 lock.key cyberfall:card_titan_staff lock.faction cyberfall:titan_tech
+        cyberfall:titan_door stair_door_2_back at -0.075 -3.065 yaw 90 lock.locked true lock.level 30 lock.key cyberfall:card_titan_staff lock.faction cyberfall:titan_tech
         opening to_watch at 6.5 -2.475 width 1.4 height 2.2
         opening to_bunks at 3 3.475 width 1.2 height 2.2
         opening to_store at -6 -2.475 width 1.2 height 2.2
         opening store_door_way at -0.075 0.6 width 1.08 height 1.97
-        cyberfall:house_leaf_red store_door at -0.075 1.135 yaw 90 lock.locked true lock.level 35 lock.key cyberfall:card_titan_staff lock.faction cyberfall:titan_tech
-        base:ceiling_light at 3 0.5 above 2.69
-        base:ceiling_light at 8.5 0.5 above 2.69
-        base:ceiling_light at 3 6.4 above 2.69
-        base:ceiling_light at 8.5 6.4 above 2.69
+        cyberfall:titan_door store_door at -0.075 1.135 yaw 90 lock.locked true lock.level 35 lock.key cyberfall:card_titan_staff lock.faction cyberfall:titan_tech
         base:ceiling_light at -3.5 1 above 2.69
         base:ceiling_light at -8 1 above 2.69
         base:ceiling_light at -5.5 6.4 above 2.69
@@ -59,7 +53,7 @@ inside cyberfall:new_town/titan
         cyberfall:tech_chair at 5.6 2.92 yaw 180
         cyberfall:desk_monitor at 5.3 2.2 yaw 0 above 0.74
         cyberfall:small_computer alarm_desk at 8.5 2.2 yaw 0 above 0.74 computer.look cyberfall:screen_company computer.files cyberfall:titan_security_files computer.level 50 computer.locked true computer.faction cyberfall:titan_tech computer.opens cyberfall:new_town/titan/prototype_case
-        cyberfall:ranch_armchair watch_chair at 10.2 -0.6 yaw 270 seat.front 0 seat.side 1.05
+        cyberfall:ranch_armchair watch_chair at 9.3 -0.6 yaw 270
         cyberfall:server_rack at 0.5 2.8 yaw 90
         cyberfall:staff_lockers watch_locker at 0.28 -1.6 yaw 90 container.contents cyberfall:titan_guard_locker container.faction cyberfall:titan_tech lock.locked true lock.level 40 lock.key cyberfall:card_titan_staff lock.faction cyberfall:titan_tech
         cyberfall:motel_bed bunk_1 at 1.6 8.1 yaw 180 seat.side 1
@@ -69,25 +63,23 @@ inside cyberfall:new_town/titan
         cyberfall:ranch_table at 8.6 5.9 yaw 0
         cyberfall:ranch_chair table_1 at 8.6 6.62 yaw 180
         cyberfall:ranch_chair table_2 at 8.6 5.18 yaw 0
-        cyberfall:staff_lockers guard_things at 10.99 7.6 yaw 270 container.contents cyberfall:titan_guard_things container.faction cyberfall:titan_tech
-        cyberfall:store_rack at -11 1 yaw 90
+        cyberfall:staff_lockers guard_things at 0.28 6.4 yaw 90 container.contents cyberfall:titan_guard_things container.faction cyberfall:titan_tech
+        cyberfall:store_rack at -9.6 1 yaw 90
         cyberfall:store_rack at -6.2 1 yaw 90
-        cyberfall:store_rack at -11 3.2 yaw 90
+        cyberfall:store_rack at -9.6 3.2 yaw 90
         cyberfall:store_rack at -6.2 3.2 yaw 90
-        cyberfall:store_rack at -11 5.4 yaw 90
+        cyberfall:store_rack at -9.6 5.4 yaw 90
         cyberfall:store_rack at -6.2 5.4 yaw 90
         cyberfall:blue_crate at -3.2 7.6 yaw 12
         cyberfall:red_crate at -8.8 7.9 yaw -7
-    storey floor_3 level 7.652 height 2.69 floor cyberfall:room_concrete walls cyberfall:room_concrete ceiling cyberfall:room_dark_ceiling
-        room stairwell_3 0 -9.27  2.4 -9.27  2.4 -2.55  0 -2.55
+    storey floor_3 level 7.652 height 2.69 floor cyberfall:titan_terrazzo walls cyberfall:titan_wall ceiling cyberfall:titan_ceiling
+        room stairwell_3 0 -9.27  2.4 -9.27  2.4 -2.55  0 -2.55 walls cyberfall:titan_wall floor cyberfall:room_concrete ceiling cyberfall:titan_wall
         stairs stairs_3 at 1.2 -4.85 yaw 0
         base:ceiling_light at 1.2 -3.2 above 2.69
         room shaft_3 2.55 -9.27  4.59 -9.27  4.59 -7.23  2.55 -7.23
         opening lift_way_3 at 3.57 -7.155 width 1 height 2.15
         cyberfall:lift lift_3 at 3.57 -8.25 yaw 0 lock.locked true lock.level 40 lock.key cyberfall:card_titan_staff lock.faction cyberfall:titan_tech lift.alarm cyberfall:new_town/titan/prototype_case
-        room hall_3 4.74 -9.27  11.27 -9.27  11.27 -2.55  2.55 -2.55  2.55 -7.08  4.74 -7.08
-        base:ceiling_light at 7 -5.9 above 2.69
-        base:ceiling_light at 3.6 -4.8 above 2.69
+        room hall_3 4.74 -9.27  11.27 -9.27  11.27 -2.55  2.55 -2.55  2.55 -7.08  4.74 -7.08 look cyberfall:faceted_petrol
         room parts -11.27 -9.27  -1.6 -9.27  -1.6 -7.82  -0.15 -7.82  -0.15 -2.55  -11.27 -2.55
         base:ceiling_light at -3.2 -5.2 above 2.69
         base:ceiling_light at -8.2 -5.9 above 2.69
@@ -96,7 +88,7 @@ inside cyberfall:new_town/titan
         opening chute_mouth_3 at -0.8 -7.895 width 1 height 1.3
         room returns_shop -11.27 -2.4  11.27 -2.4  11.27 9.27  -11.27 9.27
         opening stair_door_3_way at 2.475 -3.6 width 1.08 height 1.97
-        cyberfall:house_leaf_red stair_door_3 at 2.475 -3.065 yaw 90 lock.locked true lock.level 40 lock.key cyberfall:card_titan_staff lock.faction cyberfall:titan_tech
+        cyberfall:titan_door stair_door_3 at 2.475 -3.065 yaw 90 lock.locked true lock.level 40 lock.key cyberfall:card_titan_staff lock.faction cyberfall:titan_tech
         opening to_returns at 6.5 -2.475 width 1.6 height 2.2
         opening to_parts at -6 -2.475 width 1.2 height 2.2
         base:ceiling_light at -8 1 above 2.69
@@ -129,23 +121,23 @@ inside cyberfall:new_town/titan
         cyberfall:tech_chair at 7.5 3.92 yaw 180
         cyberfall:tech_desk at 7.5 6.6 yaw 0
         cyberfall:tech_chair at 7.5 7.32 yaw 180
-        cyberfall:staff_lockers bin_1 at -11 0.4 yaw 90 container.contents cyberfall:titan_returned container.faction cyberfall:titan_tech lock.locked true lock.level 35 lock.key cyberfall:card_titan_staff lock.faction cyberfall:titan_tech
-        cyberfall:staff_lockers bin_2 at -11 1.2 yaw 90 container.contents cyberfall:titan_returned container.faction cyberfall:titan_tech lock.locked true lock.level 35 lock.key cyberfall:card_titan_staff lock.faction cyberfall:titan_tech
-        cyberfall:staff_lockers bin_3 at 10.99 8.4 yaw 270 container.contents cyberfall:titan_parts container.faction cyberfall:titan_tech
+        cyberfall:staff_lockers bin_1 at -9.6 -2.12 yaw 0 container.contents cyberfall:titan_returned container.faction cyberfall:titan_tech lock.locked true lock.level 35 lock.key cyberfall:card_titan_staff lock.faction cyberfall:titan_tech
+        cyberfall:staff_lockers bin_2 at -8.7 -2.12 yaw 0 container.contents cyberfall:titan_returned container.faction cyberfall:titan_tech lock.locked true lock.level 35 lock.key cyberfall:card_titan_staff lock.faction cyberfall:titan_tech
+        cyberfall:staff_lockers bin_3 at 9.6 -2.12 yaw 0 container.contents cyberfall:titan_parts container.faction cyberfall:titan_tech
         cyberfall:card_titan_staff lost_card at 7.8 6.6 yaw 20 above 0.75
-        cyberfall:store_rack at -10.98 -8.7 yaw 90
-        cyberfall:store_rack at -10.98 -3.4 yaw 90
+        cyberfall:store_rack at -9.6 -8.7 yaw 90
+        cyberfall:store_rack at -9.6 -3.4 yaw 90
         cyberfall:blue_crate at -3.4 -8.6 yaw 5
         cyberfall:red_crate at -4.6 -8.5 yaw -12
         cyberfall:blue_crate at -7.9 -8.4 yaw 30
-    storey between_4 level 10.652 height 2.69 floor cyberfall:room_concrete walls cyberfall:room_concrete ceiling cyberfall:room_dark_ceiling repeat 2 every 3
-        room stairwell_4 0 -9.27  2.4 -9.27  2.4 -2.55  0 -2.55
+    storey between_4 level 10.652 height 2.69 floor cyberfall:titan_terrazzo walls cyberfall:titan_wall ceiling cyberfall:titan_ceiling repeat 2 every 3
+        room stairwell_4 0 -9.27  2.4 -9.27  2.4 -2.55  0 -2.55 walls cyberfall:titan_wall floor cyberfall:room_concrete ceiling cyberfall:titan_wall
         stairs stairs_4 at 1.2 -4.85 yaw 0
         base:ceiling_light at 1.2 -3.2 above 2.69
         room chute_4 -1.45 -9.27  -0.15 -9.27  -0.15 -7.97  -1.45 -7.97 walls cyberfall:hull_black floor cyberfall:hull_black ceiling cyberfall:hull_black
         hatch chute_hole_4 at -0.8 -8.62 width 1.2 depth 1.2
-    storey between_6 level 16.652 height 2.69 floor cyberfall:room_concrete walls cyberfall:room_concrete ceiling cyberfall:room_dark_ceiling
-        room stairwell_6 0 -9.27  2.4 -9.27  2.4 -2.55  0 -2.55
+    storey between_6 level 16.652 height 2.69 floor cyberfall:titan_terrazzo walls cyberfall:titan_wall ceiling cyberfall:titan_ceiling
+        room stairwell_6 0 -9.27  2.4 -9.27  2.4 -2.55  0 -2.55 walls cyberfall:titan_wall floor cyberfall:room_concrete ceiling cyberfall:titan_wall
         stairs stairs_6 at 1.2 -4.85 yaw 0
         base:ceiling_light at 1.2 -3.2 above 2.69
         room chute_6 -1.45 -9.27  -0.15 -9.27  -0.15 -7.97  -1.45 -7.97 walls cyberfall:hull_black floor cyberfall:hull_black ceiling cyberfall:hull_black
@@ -153,14 +145,14 @@ inside cyberfall:new_town/titan
         room ledge_6 -2.9 -9.27  -1.6 -9.27  -1.6 -7.97  -2.9 -7.97
         opening ledge_way_6 at -1.525 -8.62 width 1.1 height 1.5
         base:ceiling_light at -2.25 -8.62 above 2.69
-    storey between_7 level 19.652 height 2.69 floor cyberfall:room_concrete walls cyberfall:room_concrete ceiling cyberfall:room_dark_ceiling repeat 2 every 3
-        room stairwell_7 0 -9.27  2.4 -9.27  2.4 -2.55  0 -2.55
+    storey between_7 level 19.652 height 2.69 floor cyberfall:titan_terrazzo walls cyberfall:titan_wall ceiling cyberfall:titan_ceiling repeat 2 every 3
+        room stairwell_7 0 -9.27  2.4 -9.27  2.4 -2.55  0 -2.55 walls cyberfall:titan_wall floor cyberfall:room_concrete ceiling cyberfall:titan_wall
         stairs stairs_7 at 1.2 -4.85 yaw 0
         base:ceiling_light at 1.2 -3.2 above 2.69
         room chute_7 -1.45 -9.27  -0.15 -9.27  -0.15 -7.97  -1.45 -7.97 walls cyberfall:hull_black floor cyberfall:hull_black ceiling cyberfall:hull_black
         hatch chute_hole_7 at -0.8 -8.62 width 1.2 depth 1.2
-    storey between_9 level 25.652 height 2.69 floor cyberfall:room_concrete walls cyberfall:room_concrete ceiling cyberfall:room_dark_ceiling
-        room stairwell_9 0 -9.27  2.4 -9.27  2.4 -2.55  0 -2.55
+    storey between_9 level 25.652 height 2.69 floor cyberfall:titan_terrazzo walls cyberfall:titan_wall ceiling cyberfall:titan_ceiling
+        room stairwell_9 0 -9.27  2.4 -9.27  2.4 -2.55  0 -2.55 walls cyberfall:titan_wall floor cyberfall:room_concrete ceiling cyberfall:titan_wall
         stairs stairs_9 at 1.2 -4.85 yaw 0
         base:ceiling_light at 1.2 -3.2 above 2.69
         room chute_9 -1.45 -9.27  -0.15 -9.27  -0.15 -7.97  -1.45 -7.97 walls cyberfall:hull_black floor cyberfall:hull_black ceiling cyberfall:hull_black
@@ -168,50 +160,39 @@ inside cyberfall:new_town/titan
         room ledge_9 -2.9 -9.27  -1.6 -9.27  -1.6 -7.97  -2.9 -7.97
         opening ledge_way_9 at -1.525 -8.62 width 1.1 height 1.5
         base:ceiling_light at -2.25 -8.62 above 2.69
-    storey between_10 level 28.652 height 2.69 floor cyberfall:room_concrete walls cyberfall:room_concrete ceiling cyberfall:room_dark_ceiling repeat 2 every 3
-        room stairwell_10 0 -9.27  2.4 -9.27  2.4 -2.55  0 -2.55
+    storey between_10 level 28.652 height 2.69 floor cyberfall:titan_terrazzo walls cyberfall:titan_wall ceiling cyberfall:titan_ceiling repeat 2 every 3
+        room stairwell_10 0 -9.27  2.4 -9.27  2.4 -2.55  0 -2.55 walls cyberfall:titan_wall floor cyberfall:room_concrete ceiling cyberfall:titan_wall
         stairs stairs_10 at 1.2 -4.85 yaw 0
         base:ceiling_light at 1.2 -3.2 above 2.69
         room chute_10 -1.45 -9.27  -0.15 -9.27  -0.15 -7.97  -1.45 -7.97 walls cyberfall:hull_black floor cyberfall:hull_black ceiling cyberfall:hull_black
         hatch chute_hole_10 at -0.8 -8.62 width 1.2 depth 1.2
-    storey floor_12 level 34.652 height 2.69 floor cyberfall:room_concrete walls cyberfall:room_concrete ceiling cyberfall:room_dark_ceiling
-        room stairwell_12 0 -9.27  2.4 -9.27  2.4 -2.55  0 -2.55
+    storey floor_12 level 34.652 height 2.69 floor cyberfall:titan_terrazzo walls cyberfall:titan_wall ceiling cyberfall:titan_ceiling
+        room stairwell_12 0 -9.27  2.4 -9.27  2.4 -2.55  0 -2.55 walls cyberfall:titan_wall floor cyberfall:room_concrete ceiling cyberfall:titan_wall
         stairs stairs_12 at 1.2 -4.85 yaw 0
         base:ceiling_light at 1.2 -3.2 above 2.69
         room shaft_12 2.55 -9.27  4.59 -9.27  4.59 -7.23  2.55 -7.23
         opening lift_way_12 at 3.57 -7.155 width 1 height 2.15
         cyberfall:lift lift_12 at 3.57 -8.25 yaw 0 lock.locked true lock.level 45 lock.key cyberfall:card_titan_staff lock.faction cyberfall:titan_tech lift.alarm cyberfall:new_town/titan/prototype_case
-        room hall_12 4.74 -9.27  11.27 -9.27  11.27 -2.55  2.55 -2.55  2.55 -7.08  4.74 -7.08
-        base:ceiling_light at 7 -5.9 above 2.69
-        base:ceiling_light at 3.6 -4.8 above 2.69
+        room hall_12 4.74 -9.27  11.27 -9.27  11.27 -2.55  2.55 -2.55  2.55 -7.08  4.74 -7.08 look cyberfall:faceted_petrol
         room records -11.27 -9.27  -1.6 -9.27  -1.6 -7.82  -0.15 -7.82  -0.15 -2.55  -11.27 -2.55
         base:ceiling_light at -3.2 -5.2 above 2.69
         base:ceiling_light at -8.2 -5.9 above 2.69
         room chute_12 -1.45 -9.27  -0.15 -9.27  -0.15 -7.97  -1.45 -7.97 walls cyberfall:hull_black floor cyberfall:hull_black ceiling cyberfall:hull_black
         hatch chute_hole_12 at -0.8 -8.62 width 1.2 depth 1.2
         opening chute_mouth_12 at -0.8 -7.895 width 1 height 1.3
-        room office_floor -4 -2.4  11.27 -2.4  11.27 9.27  -4 9.27
-        room executive -11.27 0.5  -4.15 0.5  -4.15 9.27  -11.27 9.27 floor cyberfall:room_floor_boards
-        room anteroom -10.22 -2.4  -4.15 -2.4  -4.15 0.35  -10.22 0.35
+        room office_floor -4 -2.4  11.27 -2.4  11.27 9.27  -4 9.27 look cyberfall:faceted_bone
+        room executive -11.27 0.5  -4.15 0.5  -4.15 9.27  -11.27 9.27 look cyberfall:ribbed_amber
+        room anteroom -10.22 -2.4  -4.15 -2.4  -4.15 0.35  -10.22 0.35 look cyberfall:faceted_petrol
         room duct_12 -11.27 -2.4  -10.37 -2.4  -10.37 0.35  -11.27 0.35 height 1.25 walls cyberfall:hull_black floor cyberfall:hull_black ceiling cyberfall:hull_black
         opening stair_door_12_way at 2.475 -3.6 width 1.08 height 1.97
-        cyberfall:house_leaf_red stair_door_12 at 2.475 -3.065 yaw 90 lock.locked true lock.level 55 lock.key cyberfall:card_titan_staff lock.faction cyberfall:titan_tech
+        cyberfall:titan_door stair_door_12 at 2.475 -3.065 yaw 90 lock.locked true lock.level 55 lock.key cyberfall:card_titan_staff lock.faction cyberfall:titan_tech
         opening to_offices at 6.5 -2.475 width 1.6 height 2.2
         opening to_anteroom at -7 -2.475 width 1.2 height 2.2
         opening anteroom_to_offices at -4.075 -1 width 1.4 height 2.2
         opening vent_12_in at -10.82 -2.475 width 0.85 height 1.2
         opening vent_12_out at -10.82 0.425 width 0.85 height 1.2
         opening executive_door_way at -6.5 0.425 width 1.08 height 1.97
-        cyberfall:house_leaf_red executive_door at -7.035 0.425 yaw 0 lock.locked true lock.level 60 lock.key cyberfall:card_titan_executive lock.faction cyberfall:titan_tech
-        base:ceiling_light at -7 -1 above 2.69
-        base:ceiling_light at -7.7 3 above 2.69
-        base:ceiling_light at -7.7 7 above 2.69
-        base:ceiling_light at -1.2 1 above 2.69
-        base:ceiling_light at -1.2 6.4 above 2.69
-        base:ceiling_light at 3.6 1 above 2.69
-        base:ceiling_light at 3.6 6.4 above 2.69
-        base:ceiling_light at 8.4 1 above 2.69
-        base:ceiling_light at 8.4 6.4 above 2.69
+        cyberfall:titan_door executive_door at -7.035 0.425 yaw 0 lock.locked true lock.level 60 lock.key cyberfall:card_titan_executive lock.faction cyberfall:titan_tech
         cyberfall:titan_offices offices_1 at 4 4
         cyberfall:titan_offices offices_2 at 7 -5
         cyberfall:titan_offices offices_3 at 1.2 -3.2
@@ -255,43 +236,33 @@ inside cyberfall:new_town/titan
         cyberfall:velvet_sofa at -8.4 8.8 yaw 180
         cyberfall:titan_window window at -8.05 -9.44 yaw 180 above 0.72
         marker offices_post at 6.5 -0.6 yaw 180
-    storey floor_13 level 37.652 height 2.69 floor cyberfall:room_concrete walls cyberfall:room_concrete ceiling cyberfall:room_dark_ceiling
-        room stairwell_13 0 -9.27  2.4 -9.27  2.4 -2.55  0 -2.55
+    storey floor_13 level 37.652 height 2.69 floor cyberfall:titan_terrazzo walls cyberfall:titan_wall ceiling cyberfall:titan_ceiling
+        room stairwell_13 0 -9.27  2.4 -9.27  2.4 -2.55  0 -2.55 walls cyberfall:titan_wall floor cyberfall:room_concrete ceiling cyberfall:titan_wall
         base:ceiling_light at 1.2 -3.2 above 2.69
         room shaft_13 2.55 -9.27  4.59 -9.27  4.59 -7.23  2.55 -7.23
         opening lift_way_13 at 3.57 -7.155 width 1 height 2.15
         cyberfall:lift lift_13 at 3.57 -8.25 yaw 0 lock.locked true lock.level 65 lock.key cyberfall:card_titan_executive lock.faction cyberfall:titan_tech lift.alarm cyberfall:new_town/titan/prototype_case
-        room hall_13 4.74 -9.27  11.27 -9.27  11.27 -2.55  2.55 -2.55  2.55 -7.08  4.74 -7.08
-        base:ceiling_light at 7 -5.9 above 2.69
-        base:ceiling_light at 3.6 -4.8 above 2.69
+        room hall_13 4.74 -9.27  11.27 -9.27  11.27 -2.55  2.55 -2.55  2.55 -7.08  4.74 -7.08 look cyberfall:faceted_petrol
         room preparation -11.27 -9.27  -1.6 -9.27  -1.6 -7.82  -0.15 -7.82  -0.15 -2.55  -11.27 -2.55
         base:ceiling_light at -3.2 -5.2 above 2.69
         base:ceiling_light at -8.2 -5.9 above 2.69
         room chute_13 -1.45 -9.27  -0.15 -9.27  -0.15 -7.97  -1.45 -7.97 walls cyberfall:hull_black floor cyberfall:hull_black ceiling cyberfall:hull_black
         opening chute_mouth_13 at -0.8 -7.895 width 1 height 1.3
-        room laboratory -3 -2.4  11.27 -2.4  11.27 9.27  -3 9.27 walls cyberfall:corpo_walls
-        room vault -11.27 2.6  -3.15 2.6  -3.15 9.27  -11.27 9.27 walls cyberfall:hull_black
-        room clean_room -10.22 -2.4  -3.15 -2.4  -3.15 2.45  -10.22 2.45 walls cyberfall:corpo_walls
+        room laboratory -3 -2.4  11.27 -2.4  11.27 9.27  -3 9.27 look cyberfall:ribbed_cyan
+        room vault -11.27 2.6  -3.15 2.6  -3.15 9.27  -11.27 9.27 look cyberfall:hive_night
+        room clean_room -10.22 -2.4  -3.15 -2.4  -3.15 2.45  -10.22 2.45 look cyberfall:faceted_bone
         room duct_13 -11.27 -2.4  -10.37 -2.4  -10.37 2.45  -11.27 2.45 height 1.25 walls cyberfall:hull_black floor cyberfall:hull_black ceiling cyberfall:hull_black
         opening stair_door_13_way at 2.475 -3.6 width 1.08 height 1.97
-        cyberfall:house_leaf_red stair_door_13 at 2.475 -3.065 yaw 90 lock.locked true lock.level 65 lock.key cyberfall:card_titan_staff lock.faction cyberfall:titan_tech
+        cyberfall:titan_door stair_door_13 at 2.475 -3.065 yaw 90 lock.locked true lock.level 65 lock.key cyberfall:card_titan_staff lock.faction cyberfall:titan_tech
         opening to_laboratory at 6.5 -2.475 width 1.6 height 2.2
         opening vent_13_in at -10.82 -2.475 width 0.85 height 1.2
         opening vent_13_out at -10.295 1.8 width 0.85 height 1.2
         opening clean_door_way at -6.5 -2.475 width 1.08 height 1.97
-        cyberfall:house_leaf_red clean_door at -7.035 -2.475 yaw 0 lock.locked true lock.level 50 lock.key cyberfall:card_titan_staff lock.faction cyberfall:titan_tech
+        cyberfall:titan_door clean_door at -7.035 -2.475 yaw 0 lock.locked true lock.level 50 lock.key cyberfall:card_titan_staff lock.faction cyberfall:titan_tech
         opening laboratory_door_way at -3.075 0 width 1.08 height 1.97
-        cyberfall:house_leaf_red laboratory_door at -3.075 0.535 yaw 90
+        cyberfall:titan_door laboratory_door at -3.075 0.535 yaw 90
         opening vault_way at -3.075 6 width 1.08 height 1.97
-        cyberfall:house_leaf_red vault_door at -3.075 6.535 yaw 90 lock.locked true lock.level 80 lock.key cyberfall:card_titan_executive lock.faction cyberfall:titan_tech
-        base:ceiling_light at -6.7 0 above 2.69
-        base:ceiling_light at -7.2 6 above 2.69
-        base:ceiling_light at -0.8 1 above 2.69
-        base:ceiling_light at -0.8 6.4 above 2.69
-        base:ceiling_light at 3.6 1 above 2.69
-        base:ceiling_light at 3.6 6.4 above 2.69
-        base:ceiling_light at 8.4 1 above 2.69
-        base:ceiling_light at 8.4 6.4 above 2.69
+        cyberfall:titan_door vault_door at -3.075 6.535 yaw 90 lock.locked true lock.level 80 lock.key cyberfall:card_titan_executive lock.faction cyberfall:titan_tech
         cyberfall:titan_laboratory laboratory_1 at 4 4
         cyberfall:titan_laboratory laboratory_2 at 7 -5
         cyberfall:titan_laboratory laboratory_3 at 1.2 -3.2
@@ -322,7 +293,7 @@ inside cyberfall:new_town/titan
         cyberfall:server_rack at -6.2 3.4 yaw 0
         cyberfall:server_rack at -5.4 8.6 yaw 180
         cyberfall:server_rack at -6.2 8.6 yaw 180
-        cyberfall:staff_lockers laboratory_locker at 10.99 5 yaw 270 container.contents cyberfall:titan_laboratory_locker container.faction cyberfall:titan_tech lock.locked true lock.level 50 lock.key cyberfall:card_titan_staff lock.faction cyberfall:titan_tech
+        cyberfall:staff_lockers laboratory_locker at 9.6 -2.12 yaw 0 container.contents cyberfall:titan_laboratory_locker container.faction cyberfall:titan_tech lock.locked true lock.level 50 lock.key cyberfall:card_titan_staff lock.faction cyberfall:titan_tech
         marker laboratory_post at 0.4 4.4 yaw 270
         marker hall_post at 8 -4 yaw 90
 
@@ -330,6 +301,8 @@ scene cyberfall:new_town
 
 cyberfall:window_cradle titan_cradle at 926.45 988.65 yaw 0 above 19.6
 cyberfall:van lodge_car at 923.5 1015.65 yaw 270 above 0.118 vehicle.faction cyberfall:lodge lock.locked true lock.level 60 lock.key cyberfall:key_lodge alarm.armed true alarm.level 60
+patch titan_doctor temper.fights false
+patch titan_clerk temper.fights false
 cyberfall:lodge_guard lodge_guard_1 at 950.2 994 yaw 90 above 0.27 day.routine cyberfall:titan_watch_day day.home cyberfall:new_town/titan/bunk_1 day.work cyberfall:new_town/titan/watch_chair day.leisure cyberfall:new_town/titan/table_1 day.stroll cyberfall:new_town/titan/hall_post
 cyberfall:lodge_guard_man lodge_guard_2 at 951.6 994 yaw 90 above 0.27 day.routine cyberfall:titan_watch_night day.home cyberfall:new_town/titan/bunk_2 day.work cyberfall:new_town/titan/watch_chair day.leisure cyberfall:new_town/titan/table_1 day.stroll cyberfall:new_town/titan/hall_post
 cyberfall:lodge_guard lodge_guard_3 at 953 994 yaw 90 above 0.27 day.routine cyberfall:titan_rounds_day day.home cyberfall:new_town/titan/bunk_3 day.work cyberfall:new_town/titan/laboratory_post day.leisure cyberfall:new_town/titan/table_2 day.stroll cyberfall:new_town/titan/offices_post

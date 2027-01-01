@@ -130,3 +130,4 @@ record cyberfall:hauler_steering prototype
     blue      = 1
     collision = "none"
         # gauge speed most 160 shown ruler on body ink 0.640 0.560 0.400 at 0.609 1.410 2.368 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.420 0.060
+        # gauge fuel most 100 shown levels on body ink 0.120 0.620 1.000 at -0.223 1.527 2.474 across -0.978 0.000 -0.208 up 0.000 1.000 0.000 size 0.112 0.022

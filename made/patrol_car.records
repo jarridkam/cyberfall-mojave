@@ -101,6 +101,7 @@ record cyberfall:patrol_car_steering prototype
     blue      = 1
     collision = "none"
         # gauge speed most 160 shown road on body ink 0.170 1.000 0.400 at 0.375 0.877 0.569 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.345 0.132
-        # gauge route most 0 shown route on body ink 0.170 1.000 0.400 at 0.082 0.877 0.588 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.187 0.124
+        # gauge route most 0 shown route on body ink 0.170 1.000 0.400 at 0.082 0.906 0.588 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.187 0.068
+        # gauge fuel most 100 shown levels on body ink 0.170 1.000 0.400 at 0.082 0.821 0.604 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.187 0.026
         # gauge clock most 24 shown digits on body ink 0.170 1.000 0.400 at -0.614 0.915 0.597 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.129 0.045
         # gauge clock most 24 shown digits on steering_wheel ink 0.170 1.000 0.400 at 0.000 -0.023 -0.027 across -1.000 0.000 0.000 up 0.000 1.000 -0.000 size 0.114 0.034

@@ -111,6 +111,7 @@ record cyberfall:night_cab_steering prototype
     green     = 1
     blue      = 1
     collision = "none"
-        # gauge route most 0 shown route on body ink 1.000 0.460 0.070 at -0.178 0.860 0.647 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.214 0.118
+        # gauge route most 0 shown route on body ink 1.000 0.460 0.070 at -0.178 0.886 0.647 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.214 0.084
+        # gauge fuel most 100 shown levels on body ink 1.000 0.460 0.070 at -0.178 0.810 0.647 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.214 0.027
         # gauge revs most 80 shown power on body ink 1.000 0.460 0.070 at 0.178 0.860 0.647 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.214 0.118
         # gauge speed most 160 shown road on body ink 1.000 0.460 0.070 at 0.535 0.860 0.647 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.214 0.118

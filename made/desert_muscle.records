@@ -110,3 +110,4 @@ record cyberfall:desert_muscle_steering prototype
     collision = "none"
         # gauge speed most 160 shown ruler on body ink 0.170 1.000 0.400 at 0.519 0.885 0.413 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.420 0.060
         # gauge route most 0 shown route on body ink 0.170 1.000 0.400 at 0.000 0.734 0.434 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.232 0.120
+        # gauge fuel most 100 shown levels on body ink 0.170 1.000 0.400 at -0.198 1.001 0.522 across -0.978 0.000 -0.208 up 0.000 1.000 0.000 size 0.112 0.022

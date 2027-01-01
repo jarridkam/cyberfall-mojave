@@ -110,3 +110,4 @@ record cyberfall:open_motor_muscle_steering prototype
     collision = "none"
         # gauge speed most 160 shown ruler on body ink 0.170 1.000 0.400 at 0.509 0.700 0.475 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.420 0.060
         # gauge route most 0 shown route on body ink 0.170 1.000 0.400 at 0.000 0.548 0.496 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.232 0.120
+        # gauge fuel most 100 shown levels on body ink 0.170 1.000 0.400 at -0.194 0.816 0.584 across -0.978 0.000 -0.208 up 0.000 1.000 0.000 size 0.112 0.022

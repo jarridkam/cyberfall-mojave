@@ -101,3 +101,4 @@ record cyberfall:desert_cabrio_steering prototype
         # gauge revs most 80 shown speedo on body ink 1.000 0.460 0.070 at 0.442 0.780 0.459 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.100 0.100
         # gauge speed most 160 shown speedo on body ink 1.000 0.460 0.070 at 0.559 0.780 0.459 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.100 0.100
         # gauge clock most 24 shown digits on body ink 1.000 0.460 0.070 at 0.000 0.785 0.454 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.232 0.028
+        # gauge fuel most 100 shown levels on body ink 1.000 0.460 0.070 at -0.190 0.889 0.564 across -0.978 0.000 -0.208 up 0.000 1.000 0.000 size 0.112 0.022

@@ -17,6 +17,22 @@ patch cyberfall:black_blade
             blue     = 0.060
 
         vehicle_gauge gauge_2
+            reads    = "fuel"
+            shown    = "levels"
+            most     = 100
+            on_wheel = false
+            x        = 0.0830
+            y        = 0.7310
+            z        = 1.0240
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.1900
+            height   = 0.0260
+            red      = 1.000
+            green    = 0.110
+            blue     = 0.060
+
+        vehicle_gauge gauge_3
             reads    = "clock"
             shown    = "digits"
             most     = 24
@@ -32,7 +48,7 @@ patch cyberfall:black_blade
             green    = 0.110
             blue     = 0.060
 
-        vehicle_gauge gauge_3
+        vehicle_gauge gauge_4
             reads    = "clock"
             shown    = "digits"
             most     = 24
@@ -66,6 +82,22 @@ patch cyberfall:bubble_wedge
             green    = 1.000
             blue     = 0.400
 
+        vehicle_gauge gauge_2
+            reads    = "fuel"
+            shown    = "levels"
+            most     = 100
+            on_wheel = false
+            x        = -0.1390
+            y        = 0.9070
+            z        = 0.4240
+            turn     = -12.01
+            tilt     = 0.00
+            width    = 0.1120
+            height   = 0.0220
+            red      = 0.170
+            green    = 1.000
+            blue     = 0.400
+
 patch cyberfall:buggy
     vehicle
         vehicle_gauge gauge_1
@@ -84,9 +116,41 @@ patch cyberfall:buggy
             green    = 0.560
             blue     = 0.400
 
+        vehicle_gauge gauge_2
+            reads    = "fuel"
+            shown    = "levels"
+            most     = 100
+            on_wheel = false
+            x        = -0.1590
+            y        = 0.9570
+            z        = 0.5890
+            turn     = -12.01
+            tilt     = 0.00
+            width    = 0.1120
+            height   = 0.0220
+            red      = 0.120
+            green    = 0.620
+            blue     = 1.000
+
 patch cyberfall:chrome_wedge
     vehicle
         vehicle_gauge gauge_1
+            reads    = "fuel"
+            shown    = "levels"
+            most     = 100
+            on_wheel = false
+            x        = -0.2050
+            y        = 0.7190
+            z        = 0.5110
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.2460
+            height   = 0.0280
+            red      = 0.120
+            green    = 0.620
+            blue     = 1.000
+
+        vehicle_gauge gauge_2
             reads    = "revs"
             shown    = "power"
             most     = 80
@@ -102,7 +166,7 @@ patch cyberfall:chrome_wedge
             green    = 0.620
             blue     = 1.000
 
-        vehicle_gauge gauge_2
+        vehicle_gauge gauge_3
             reads    = "speed"
             shown    = "road"
             most     = 160
@@ -118,7 +182,7 @@ patch cyberfall:chrome_wedge
             green    = 0.620
             blue     = 1.000
 
-        vehicle_gauge gauge_3
+        vehicle_gauge gauge_4
             reads    = "clock"
             shown    = "digits"
             most     = 24
@@ -187,6 +251,22 @@ patch cyberfall:city_car
             blue     = 0.070
 
         vehicle_gauge gauge_4
+            reads    = "fuel"
+            shown    = "levels"
+            most     = 100
+            on_wheel = false
+            x        = -0.1380
+            y        = 0.9390
+            z        = 0.3390
+            turn     = -12.01
+            tilt     = 0.00
+            width    = 0.1120
+            height   = 0.0220
+            red      = 1.000
+            green    = 0.460
+            blue     = 0.070
+
+        vehicle_gauge gauge_5
             reads    = "speed"
             shown    = "digits"
             most     = 160
@@ -336,6 +416,22 @@ patch cyberfall:desert_cabrio
             green    = 0.460
             blue     = 0.070
 
+        vehicle_gauge gauge_4
+            reads    = "fuel"
+            shown    = "levels"
+            most     = 100
+            on_wheel = false
+            x        = -0.1900
+            y        = 0.8890
+            z        = 0.5640
+            turn     = -12.01
+            tilt     = 0.00
+            width    = 0.1120
+            height   = 0.0220
+            red      = 1.000
+            green    = 0.460
+            blue     = 0.070
+
 patch cyberfall:desert_muscle
     vehicle
         vehicle_gauge gauge_1
@@ -354,6 +450,22 @@ patch cyberfall:desert_muscle
             green    = 1.000
             blue     = 0.400
 
+        vehicle_gauge gauge_2
+            reads    = "fuel"
+            shown    = "levels"
+            most     = 100
+            on_wheel = false
+            x        = -0.1980
+            y        = 1.0010
+            z        = 0.5220
+            turn     = -12.01
+            tilt     = 0.00
+            width    = 0.1120
+            height   = 0.0220
+            red      = 0.170
+            green    = 1.000
+            blue     = 0.400
+
 patch cyberfall:dune_buggy
     vehicle
         vehicle_gauge gauge_1
@@ -362,12 +474,28 @@ patch cyberfall:dune_buggy
             most     = 160
             on_wheel = false
             x        = -0.1570
-            y        = 1.0290
-            z        = 0.6670
+            y        = 1.0520
+            z        = 0.6690
             turn     = -12.01
             tilt     = 0.00
             width    = 0.1140
             height   = 0.0380
+            red      = 0.080
+            green    = 0.900
+            blue     = 0.780
+
+        vehicle_gauge gauge_2
+            reads    = "fuel"
+            shown    = "levels"
+            most     = 100
+            on_wheel = false
+            x        = -0.1570
+            y        = 1.0170
+            z        = 0.6680
+            turn     = -12.01
+            tilt     = 0.00
+            width    = 0.1140
+            height   = 0.0170
             red      = 0.080
             green    = 0.900
             blue     = 0.780
@@ -390,6 +518,22 @@ patch cyberfall:green_racer
             green    = 1.000
             blue     = 0.400
 
+        vehicle_gauge gauge_2
+            reads    = "fuel"
+            shown    = "levels"
+            most     = 100
+            on_wheel = false
+            x        = -0.1930
+            y        = 0.8260
+            z        = 0.6990
+            turn     = -12.01
+            tilt     = 0.00
+            width    = 0.1120
+            height   = 0.0220
+            red      = 0.170
+            green    = 1.000
+            blue     = 0.400
+
 patch cyberfall:hauler
     vehicle
         vehicle_gauge gauge_1
@@ -407,6 +551,22 @@ patch cyberfall:hauler
             red      = 0.640
             green    = 0.560
             blue     = 0.400
+
+        vehicle_gauge gauge_2
+            reads    = "fuel"
+            shown    = "levels"
+            most     = 100
+            on_wheel = false
+            x        = -0.2230
+            y        = 1.5270
+            z        = 2.4740
+            turn     = -12.01
+            tilt     = 0.00
+            width    = 0.1120
+            height   = 0.0220
+            red      = 0.120
+            green    = 0.620
+            blue     = 1.000
 
 patch cyberfall:lowrider
     vehicle
@@ -469,12 +629,28 @@ patch cyberfall:mesa_wagon
             most     = 160
             on_wheel = false
             x        = -0.1850
-            y        = 0.9490
-            z        = 0.7800
+            y        = 0.9720
+            z        = 0.7810
             turn     = -12.01
             tilt     = 0.00
             width    = 0.1140
             height   = 0.0380
+            red      = 0.080
+            green    = 0.900
+            blue     = 0.780
+
+        vehicle_gauge gauge_2
+            reads    = "fuel"
+            shown    = "levels"
+            most     = 100
+            on_wheel = false
+            x        = -0.1850
+            y        = 0.9370
+            z        = 0.7810
+            turn     = -12.01
+            tilt     = 0.00
+            width    = 0.1140
+            height   = 0.0170
             red      = 0.080
             green    = 0.900
             blue     = 0.780
@@ -497,9 +673,41 @@ patch cyberfall:mint_lowrider
             green    = 1.000
             blue     = 0.400
 
+        vehicle_gauge gauge_2
+            reads    = "fuel"
+            shown    = "levels"
+            most     = 100
+            on_wheel = false
+            x        = -0.2100
+            y        = 0.9060
+            z        = 0.7540
+            turn     = -12.01
+            tilt     = 0.00
+            width    = 0.1120
+            height   = 0.0220
+            red      = 0.170
+            green    = 1.000
+            blue     = 0.400
+
 patch cyberfall:night_cab
     vehicle
         vehicle_gauge gauge_1
+            reads    = "fuel"
+            shown    = "levels"
+            most     = 100
+            on_wheel = false
+            x        = -0.1780
+            y        = 0.8100
+            z        = 0.6470
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.2140
+            height   = 0.0270
+            red      = 1.000
+            green    = 0.460
+            blue     = 0.070
+
+        vehicle_gauge gauge_2
             reads    = "revs"
             shown    = "power"
             most     = 80
@@ -515,7 +723,7 @@ patch cyberfall:night_cab
             green    = 0.460
             blue     = 0.070
 
-        vehicle_gauge gauge_2
+        vehicle_gauge gauge_3
             reads    = "speed"
             shown    = "road"
             most     = 160
@@ -549,6 +757,22 @@ patch cyberfall:open_motor_muscle
             green    = 1.000
             blue     = 0.400
 
+        vehicle_gauge gauge_2
+            reads    = "fuel"
+            shown    = "levels"
+            most     = 100
+            on_wheel = false
+            x        = -0.1940
+            y        = 0.8160
+            z        = 0.5840
+            turn     = -12.01
+            tilt     = 0.00
+            width    = 0.1120
+            height   = 0.0220
+            red      = 0.170
+            green    = 1.000
+            blue     = 0.400
+
 patch cyberfall:patrol_car
     vehicle
         vehicle_gauge gauge_1
@@ -568,6 +792,22 @@ patch cyberfall:patrol_car
             blue     = 0.400
 
         vehicle_gauge gauge_2
+            reads    = "fuel"
+            shown    = "levels"
+            most     = 100
+            on_wheel = false
+            x        = 0.0820
+            y        = 0.8210
+            z        = 0.6040
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.1870
+            height   = 0.0260
+            red      = 0.170
+            green    = 1.000
+            blue     = 0.400
+
+        vehicle_gauge gauge_3
             reads    = "clock"
             shown    = "digits"
             most     = 24
@@ -583,7 +823,7 @@ patch cyberfall:patrol_car
             green    = 1.000
             blue     = 0.400
 
-        vehicle_gauge gauge_3
+        vehicle_gauge gauge_4
             reads    = "clock"
             shown    = "digits"
             most     = 24
@@ -704,6 +944,22 @@ patch cyberfall:rancho_pickup
             green    = 0.460
             blue     = 0.070
 
+        vehicle_gauge gauge_4
+            reads    = "fuel"
+            shown    = "levels"
+            most     = 100
+            on_wheel = false
+            x        = -0.1910
+            y        = 1.1990
+            z        = 0.8240
+            turn     = -12.01
+            tilt     = 0.00
+            width    = 0.1120
+            height   = 0.0220
+            red      = 1.000
+            green    = 0.460
+            blue     = 0.070
+
 patch cyberfall:rusty_hatchback
     vehicle
         vehicle_gauge gauge_1
@@ -718,6 +974,22 @@ patch cyberfall:rusty_hatchback
             tilt     = 0.00
             width    = 0.3750
             height   = 0.0600
+            red      = 0.170
+            green    = 1.000
+            blue     = 0.400
+
+        vehicle_gauge gauge_2
+            reads    = "fuel"
+            shown    = "levels"
+            most     = 100
+            on_wheel = false
+            x        = -0.1660
+            y        = 0.9360
+            z        = 0.4540
+            turn     = -12.01
+            tilt     = 0.00
+            width    = 0.1120
+            height   = 0.0220
             red      = 0.170
             green    = 1.000
             blue     = 0.400
@@ -954,6 +1226,22 @@ patch cyberfall:teal_hatchback
             green    = 1.000
             blue     = 0.400
 
+        vehicle_gauge gauge_2
+            reads    = "fuel"
+            shown    = "levels"
+            most     = 100
+            on_wheel = false
+            x        = -0.1660
+            y        = 0.9360
+            z        = 0.4540
+            turn     = -12.01
+            tilt     = 0.00
+            width    = 0.1120
+            height   = 0.0220
+            red      = 0.170
+            green    = 1.000
+            blue     = 0.400
+
 patch cyberfall:van
     vehicle
         vehicle_gauge gauge_1
@@ -972,6 +1260,22 @@ patch cyberfall:van
             green    = 1.000
             blue     = 0.400
 
+        vehicle_gauge gauge_2
+            reads    = "fuel"
+            shown    = "levels"
+            most     = 100
+            on_wheel = false
+            x        = -0.1920
+            y        = 1.2060
+            z        = 1.3090
+            turn     = -12.01
+            tilt     = 0.00
+            width    = 0.1120
+            height   = 0.0220
+            red      = 0.170
+            green    = 1.000
+            blue     = 0.400
+
 patch cyberfall:water_van
     vehicle
         vehicle_gauge gauge_1
@@ -986,6 +1290,22 @@ patch cyberfall:water_van
             tilt     = 0.00
             width    = 0.4200
             height   = 0.0600
+            red      = 0.170
+            green    = 1.000
+            blue     = 0.400
+
+        vehicle_gauge gauge_2
+            reads    = "fuel"
+            shown    = "levels"
+            most     = 100
+            on_wheel = false
+            x        = -0.1920
+            y        = 1.2060
+            z        = 1.3090
+            turn     = -12.01
+            tilt     = 0.00
+            width    = 0.1120
+            height   = 0.0220
             red      = 0.170
             green    = 1.000
             blue     = 0.400
@@ -1104,6 +1424,22 @@ patch cyberfall:work_pickup
             tilt     = 0.00
             width    = 0.2320
             height   = 0.0280
+            red      = 1.000
+            green    = 0.460
+            blue     = 0.070
+
+        vehicle_gauge gauge_4
+            reads    = "fuel"
+            shown    = "levels"
+            most     = 100
+            on_wheel = false
+            x        = -0.1910
+            y        = 1.1990
+            z        = 0.8240
+            turn     = -12.01
+            tilt     = 0.00
+            width    = 0.1120
+            height   = 0.0220
             red      = 1.000
             green    = 0.460
             blue     = 0.070

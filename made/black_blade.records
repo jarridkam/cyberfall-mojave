@@ -109,7 +109,8 @@ record cyberfall:black_blade_steering prototype
     blue      = 1
     collision = "none"
         # gauge speed most 160 shown road on body ink 1.000 0.110 0.060 at 0.381 0.787 0.989 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.350 0.132
-        # gauge route most 0 shown route on body ink 1.000 0.110 0.060 at 0.083 0.787 1.008 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.190 0.124
+        # gauge route most 0 shown route on body ink 1.000 0.110 0.060 at 0.083 0.816 1.008 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.190 0.068
+        # gauge fuel most 100 shown levels on body ink 1.000 0.110 0.060 at 0.083 0.731 1.024 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.190 0.026
         # gauge clock most 24 shown digits on body ink 1.000 0.110 0.060 at -0.625 0.825 1.017 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.131 0.045
         # gauge route most 0 shown route on body ink 1.000 0.110 0.060 at 0.000 0.585 1.097 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.232 0.120
         # gauge clock most 24 shown digits on steering_wheel ink 1.000 0.110 0.060 at 0.000 -0.032 -0.018 across -1.000 0.000 0.000 up 0.000 1.000 -0.000 size 0.090 0.046

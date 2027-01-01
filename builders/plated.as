@@ -52,6 +52,52 @@ void AddPlate(Part::Plated given, BuildingWall here, float along, float width, f
     }
 }
 
+void AddFoot(Part::Plated given, BuildingWall here, float along, float width, float low, int seed)
+{
+    float ground = -here.base;
+    float pick   = here.Chance(seed);
+    float middle = along + width * 0.5f;
+    here.Box(given.second, along, 0, 0.45f, low, 0.62f);
+    if (width < 3.2f)
+    {
+        return;
+    }
+    here.Box(given.line, along + 0.45f, low - 0.52f, width - 0.45f, 0.05f, 0.44f);
+    here.Box(given.second, along + 0.45f, 0, width - 0.45f, ground + 0.5f, 0.5f);
+    if (pick < 0.3f)
+    {
+        here.Box(given.trim, middle - 0.95f, ground, 1.9f, 2.62f, 0.56f);
+        here.Panel(given.second, middle - 0.72f, ground + 0.04f, 1.44f, 2.3f, 0.58f);
+        here.Box(given.trim, middle - 0.02f, ground + 0.04f, 0.04f, 2.3f, 0.6f);
+        here.Panel(given.glass, middle - 0.5f, ground + 1.45f, 0.3f, 0.5f, 0.6f);
+        here.Panel(given.glass, middle + 0.2f, ground + 1.45f, 0.3f, 0.5f, 0.6f);
+        here.Box(given.line, middle - 0.1f, ground + 1.0f, 0.03f, 0.34f, 0.07f, 0.58f);
+        here.Box(given.line, middle + 0.07f, ground + 1.0f, 0.03f, 0.34f, 0.07f, 0.58f);
+        here.Box(given.trim, middle - 1.15f, ground + 2.62f, 2.3f, 0.14f, 1.2f);
+        here.Box(given.lit_glass, middle - 0.7f, ground + 2.59f, 1.4f, 0.03f, 0.2f, 0.75f);
+    }
+    else if (pick < 0.68f)
+    {
+        int   panes = width < 3.6f ? 1 : int((width - 1.2f) / 1.8f);
+        float step  = (width - 1.25f) / panes;
+        for (int pane = 0; pane < panes; ++pane)
+        {
+            here.Window(here.Chance(seed + pane + 3) < given.lit ? given.lit_glass : given.glass, along + 0.85f + pane * step + 0.05f, ground + 0.95f, step - 0.1f, 1.9f, 0.43f);
+            here.Box(given.trim, along + 0.85f + pane * step - 0.05f, ground + 0.85f, 0.1f, 2.1f, 0.54f);
+        }
+        here.Box(given.trim, along + 0.8f, ground + 0.8f, width - 1.15f, 0.12f, 0.58f);
+        here.Box(given.trim, along + 0.8f, ground + 2.87f, width - 1.15f, 0.12f, 0.58f);
+    }
+    else
+    {
+        here.Box(given.trim, along + 0.9f, ground + 0.8f, width - 1.35f, 2.3f, 0.5f);
+        for (float up = ground + 0.95f; up < ground + 2.95f; up += 0.26f)
+        {
+            here.Box(given.second, along + 1.02f, up, width - 1.59f, 0.13f, 0.6f);
+        }
+    }
+}
+
 void BuildPlated(Part::Plated given, BuildingWall here)
 {
     if (here.is_walkway || here.is_plaza)
@@ -69,7 +115,7 @@ void BuildPlated(Part::Plated given, BuildingWall here)
         here.Box(given.trim, 0, 0, here.width, low, 0.4f);
         for (int column = 0; column < columns; ++column)
         {
-            here.Box(given.second, column * width + width * 0.5f - 0.5f, 0, 1, low - 0.3f, 0.75f);
+            AddFoot(given, here, column * width, width, low, 40000 + column * 7);
         }
     }
     for (int number = int((here.base + low) / field); low < here.height - 0.5f; ++number)

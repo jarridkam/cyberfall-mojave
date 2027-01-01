@@ -12,6 +12,7 @@ record cyberfall:pinyon_pine prototype
     biome = "desert"
     collision_radius = 0.22
     grows_above = 14
+    grows_below = 62
     grows_slope = 0.75
     grows_in = 90
 
@@ -29,6 +30,7 @@ record cyberfall:one_seed_juniper prototype
     biome = "desert"
     collision_radius = 0.35
     grows_above = 7
+    grows_below = 62
     grows_slope = 0.8
 
 record cyberfall:cottonwood prototype
@@ -93,6 +95,7 @@ record cyberfall:big_sagebrush prototype
     icon      = "tree"
     group     = "Desert Plants"
     biome = "desert"
+    grows_below = 62
     grows_slope = 0.6
     grows_in = 45
 
@@ -108,6 +111,7 @@ record cyberfall:chamisa prototype
     icon      = "tree"
     group     = "Desert Plants"
     biome = "desert"
+    grows_below = 62
     grows_slope = 0.6
     grows_in = 30
 
@@ -123,6 +127,7 @@ record cyberfall:apache_plume prototype
     icon      = "tree"
     group     = "Desert Plants"
     biome = "desert"
+    grows_below = 62
     grows_slope = 0.7
     grows_in = 30
 
@@ -185,6 +190,7 @@ record cyberfall:ocotillo prototype
     biome = "desert"
     collision_radius = 0.2
     grows_above = 5
+    grows_below = 62
     grows_slope = 0.7
     grows_in = 80
 
@@ -215,6 +221,7 @@ record cyberfall:soaptree_yucca prototype
     group     = "Desert Plants"
     biome = "desert"
     collision_radius = 0.16
+    grows_below = 62
     grows_slope = 0.4
 
 record cyberfall:tree_cholla prototype
@@ -230,6 +237,7 @@ record cyberfall:tree_cholla prototype
     group     = "Desert Plants"
     biome = "desert"
     collision_radius = 0.25
+    grows_below = 62
     grows_slope = 0.6
     grows_in = 70
 
@@ -312,6 +320,7 @@ record cyberfall:sotol prototype
     biome = "desert"
     collision_radius = 0.2
     grows_above = 10
+    grows_below = 62
     grows_slope = 0.8
     grows_in = 70
 

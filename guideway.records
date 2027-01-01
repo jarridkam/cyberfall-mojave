@@ -1,0 +1,85 @@
+finish cyberfall:guideway_concrete
+    texture = "road_asphalt_worn"
+    normal  = "road_asphalt_worn_normal"
+    tiling  = 3.2
+    red     = 0.95
+    green   = 0.87
+    blue    = 0.8
+    surface = base:stone
+
+finish cyberfall:guideway_deck
+    texture = "road_asphalt"
+    normal  = "road_asphalt_normal"
+    tiling  = 2.6
+    red     = 0.42
+    green   = 0.4
+    blue    = 0.44
+    surface = base:stone
+
+finish cyberfall:guideway_copper
+    texture = "road_asphalt_worn"
+    normal  = "road_asphalt_worn_normal"
+    tiling  = 1.6
+    red     = 1.45
+    green   = 0.5
+    blue    = 0.26
+    roughness = 0.55
+    metalness = 0.4
+    surface = base:metal
+
+finish cyberfall:guideway_rib
+    texture = "road_asphalt_worn"
+    normal  = "road_asphalt_worn_normal"
+    tiling  = 2
+    red     = 1.15
+    green   = 1.12
+    blue    = 1.1
+    surface = base:stone
+
+finish cyberfall:guideway_seam
+    red     = 0.012
+    green   = 0.011
+    blue    = 0.013
+    surface = base:stone
+
+finish cyberfall:guideway_purple
+    texture = "road_asphalt_worn"
+    normal  = "road_asphalt_worn_normal"
+    tiling  = 3.2
+    red     = 0.5
+    green   = 0.16
+    blue    = 0.85
+    surface = base:stone
+    paint   = true
+
+finish cyberfall:guideway_amber
+    red     = 1
+    green   = 0.52
+    blue    = 0.12
+    glow    = 900
+    surface = base:stone
+
+finish cyberfall:guideway_violet
+    red     = 0.5
+    green   = 0.12
+    blue    = 1
+    glow    = 500
+    surface = base:stone
+
+finish cyberfall:guideway_green
+    red     = 0.1
+    green   = 1
+    blue    = 0.45
+    glow    = 300
+    surface = base:stone
+
+finish cyberfall:guideway_steel
+    texture   = "sheet_plates"
+    tiling    = 3.4
+    red       = 0.3
+    green     = 0.29
+    blue      = 0.32
+    roughness = 0.55
+    metalness = 0.5
+    surface   = base:metal
+

@@ -1,0 +1,60 @@
+// A shop behind glass, laid on a wall once: shelves full of goods, a lower rack in front, lamp tubes on the ceiling, all moving as one walks past.
+slider light = 1 from 0 to 4
+slider warm  = 0.2 from 0 to 1
+slider deep  = 4.5 from 2 to 12
+slider below = 0.7 from 0 to 1.5
+slider bare  = 0.12 from 0 to 1
+
+vec3 goods(vec2 at, float seed)
+{
+    float row   = floor(at.y / 0.4);
+    float up    = at.y - row * 0.4;
+    float size  = 0.07 + 0.08 * random(vec2(row, seed));
+    float cell  = floor(at.x / size);
+    float kind  = random(vec2(floor(cell / 4.0) + seed, row * 7.0));
+    vec3  hue   = 0.5 + 0.5 * cos(6.2832 * (vec3(0.0, 0.33, 0.67) + kind * 0.8 + 0.05 * random(vec2(cell, row))));
+    vec3  tone  = mix(vec3(dot(hue, vec3(0.3, 0.59, 0.11))), hue, 0.5) * vec3(0.6, 0.5, 0.4) * (0.55 + 0.75 * random(vec2(cell, row + 3.0)));
+    float tall  = 0.17 + 0.14 * kind;
+    float body  = step(0.03, up) * step(up, tall) * step(0.08, fract(at.x / size)) * step(bare, random(vec2(cell, row + seed)));
+    float label = step(tall * 0.35, up) * step(up, tall * 0.65);
+    return mix(vec3(0.07, 0.065, 0.055), mix(tone, vec3(0.6, 0.55, 0.45), label * 0.45), body) * smoothstep(0.42, 0.2, up) + vec3(0.32, 0.3, 0.26) * step(up, 0.03);
+}
+
+void surface(spot here, inout look shown)
+{
+    vec3  place  = here.toward_eye * here.distance;
+    vec3  right  = normalize(cross(vec3(0.0, 1.0, 0.0), here.normal) + vec3(1e-5, 0.0, 0.0));
+    float run_x  = dot(dFdx(place), right);
+    float run_y  = dot(dFdy(place), right);
+    float at_x   = dFdx(here.at.x);
+    float at_y   = dFdy(here.at.x);
+    float wide   = clamp(length(vec2(run_x, run_y)) / max(length(vec2(at_x, at_y)), 1e-7), 0.4, 14.0);
+    float tall   = clamp(length(vec2(dFdx(place.y), dFdy(place.y))) / max(length(vec2(dFdx(here.at.y), dFdy(here.at.y))), 1e-7), 0.4, 8.0);
+    right       *= run_x * at_x + run_y * at_y > 0.0 ? -1.0 : 1.0;
+    vec2  own    = floor(here.at) + floor(here.normal.xz * 3.0 + 0.5) * 9.0;
+    vec2  share  = fract(here.at);
+    vec2  from   = vec2(share.x * wide, (1.0 - share.y) * tall + below);
+    vec3  into   = vec3(-dot(here.toward_eye, right), -here.toward_eye.y, max(dot(here.toward_eye, here.normal), 0.05));
+    float roof   = tall + below + 0.25;
+    float seed   = random(own + 5.0) * 50.0;
+    vec3  tint   = mix(vec3(0.86, 1.0, 0.7), vec3(1.0, 0.62, 0.3), warm);
+
+    float up     = (roof - from.y) / (abs(into.y) < 1e-4 ? 1e-4 : into.y);
+    float down   = -from.y / (abs(into.y) < 1e-4 ? 1e-4 : into.y);
+    float level  = into.y > 0.0 ? up : down;
+    float rack   = 1.7 / into.z;
+    float back   = deep / into.z;
+    vec3  front  = vec3(from, 0.0) + into * rack;
+    bool  racked = front.y < 1.35 && front.y > 0.0 && rack < level && fract((front.x + seed) / 3.4) > 0.3;
+    float far    = racked ? rack : min(level, back);
+    vec3  met    = vec3(from, 0.0) + into * far;
+    float tubes  = smoothstep(0.1, 0.06, abs(fract(met.z / 1.6) - 0.5) * 1.6) * step(0.14, fract((met.x + seed) / 1.5));
+    float shade  = 0.45 + 0.55 / (0.7 + 0.35 * abs(roof - met.y) * 0.8 + 0.05 * met.z);
+
+    vec3  seen   = racked ? goods(met.xy + seed, seed) : back < level ? goods(met.xy + seed * 1.7, seed + 9.0) * 0.8 : into.y > 0.0 ? vec3(0.42) + tubes * 5.0 : vec3(0.32, 0.29, 0.25) * (0.8 + 0.2 * step(0.04, fract(met.x / 0.6)) * step(0.04, fract(met.z / 0.6)));
+
+    shown.color     = vec3(0.012, 0.014, 0.013);
+    shown.glow      = seen * tint * shade * light * 0.55;
+    shown.roughness = 0.06;
+    shown.metalness = 0.0;
+}

@@ -1,17 +1,23 @@
 terrain_layer cyberfall:desert_sand
-    texture = "terrain_dirt"
+    texture = "desert_sand"
     surface = base:earth
     order   = 0
-    tiling  = 5
-    red     = 1.45
-    green   = 1.02
-    blue    = 0.92
+    tiling  = 4
     biome   = "desert"
+
+terrain_layer cyberfall:desert_stones
+    texture        = "desert_stones"
+    surface        = cyberfall:loose_rock
+    order          = 1
+    tiling         = 4
+    steepness_from = -0.24
+    steepness_to   = 0.5
+    biome          = "desert"
 
 terrain_layer cyberfall:desert_rock
     texture        = "terrain_rock"
     surface        = cyberfall:loose_rock
-    order          = 1
+    order          = 2
     tiling         = 9
     red            = 1.25
     green          = 0.95

@@ -1,0 +1,111 @@
+# What each trade puts on its shelves.
+
+shop_ware cyberfall:ware_noodles
+    name      = "Noodles"
+    shelf_1   = cyberfall:coffee_cup
+    shelf_2   = cyberfall:standing_bottle
+    shelf_3   = cyberfall:milk_carton
+    shelf_gap = 0.4
+    wide      = 0.26
+    room      = cyberfall:shop_room_warm
+    tube      = cyberfall:shop_tube_warm
+    stand     = cyberfall:cold_drink_machine
+
+shop_ware cyberfall:ware_clinic
+    name      = "Clinic"
+    shelf_1   = cyberfall:milk_carton
+    shelf_2   = cyberfall:desk_monitor
+    shelf_3   = cyberfall:eighties_phone
+    shelf_gap = 0.6
+    wide      = 0.42
+    room      = cyberfall:shop_room_cool
+    tube      = cyberfall:shop_tube_cool
+    stand     = cyberfall:server_rack
+
+shop_ware cyberfall:ware_clothes
+    name      = "Hats and Boots"
+    shelf_1   = human_player:southwest_drifter_hat
+    shelf_2   = human_player:southwest_drifter_boots
+    shelf_3   = human_player:southwest_drifter_hat
+    shelf_gap = 0.55
+    wide      = 0.46
+    room      = cyberfall:shop_room_warm
+    tube      = cyberfall:shop_tube_warm
+
+shop_ware cyberfall:ware_tyres
+    name      = "Tires"
+    shelf_1   = cyberfall:coyote_coupe_wheel
+    shelf_2   = cyberfall:open_motor_muscle_wheel
+    shelf_3   = cyberfall:desert_cabrio_wheel
+    shelf_gap = 0.8
+    wide      = 0.5
+    rise      = 0.33
+    room      = cyberfall:shop_room_cool
+    tube      = cyberfall:shop_tube_cool
+    outside   = cyberfall:blue_crate
+
+shop_ware cyberfall:ware_chairs
+    name      = "Chairs"
+    shelf_1   = cyberfall:ranch_chair
+    shelf_2   = cyberfall:tech_chair
+    shelf_3   = cyberfall:cantina_bar_stool
+    shelf_gap = 1.05
+    wide      = 0.66
+    room      = cyberfall:shop_room_warm
+    tube      = cyberfall:shop_tube_warm
+    stand     = cyberfall:ranch_armchair
+
+shop_ware cyberfall:ware_office
+    name      = "Office"
+    shelf_1   = cyberfall:eighties_phone
+    shelf_2   = cyberfall:desk_monitor
+    shelf_3   = cyberfall:eighties_phone
+    shelf_gap = 0.7
+    wide      = 0.55
+    room      = cyberfall:shop_room_cool
+    tube      = cyberfall:shop_tube_cool
+    stand     = cyberfall:clerk_chair
+
+shop_ware cyberfall:ware_fish
+    name      = "Soda"
+    shelf_1   = cyberfall:blue_crate
+    shelf_2   = cyberfall:blue_crate
+    shelf_3   = cyberfall:standing_bottle
+    shelf_gap = 0.45
+    wide      = 0.44
+    room      = cyberfall:shop_room_cool
+    tube      = cyberfall:shop_tube_cool
+    stand     = cyberfall:nineties_fridge
+    outside   = cyberfall:blue_crate
+
+shop_ware cyberfall:ware_guns
+    name      = "Guns"
+    shelf_1   = cyberfall:red_crate
+    shelf_2   = cyberfall:red_cord_katana
+    shelf_3   = cyberfall:red_crate
+    shelf_gap = 0.5
+    wide      = 0.44
+    room      = cyberfall:shop_room_warm
+    tube      = cyberfall:shop_tube_warm
+    stand     = cyberfall:gun_case
+
+shop_ware cyberfall:ware_sounds
+    name      = "Sounds"
+    shelf_1   = cyberfall:radio
+    shelf_2   = cyberfall:radio
+    shelf_3   = cyberfall:tower_computer
+    shelf_gap = 0.6
+    wide      = 0.5
+    room      = cyberfall:shop_room_pink
+    tube      = cyberfall:shop_tube_pink
+
+shop_ware cyberfall:ware_books
+    name      = "Books"
+    shelf_1   = cyberfall:ranch_bookshelf
+    shelf_2   = cyberfall:ranch_bookshelf
+    shelf_3   = cyberfall:ranch_bookshelf
+    shelf_gap = 1.15
+    wide      = 0.7
+    room      = cyberfall:shop_room_warm
+    tube      = cyberfall:shop_tube_warm
+    stand     = cyberfall:ranch_armchair

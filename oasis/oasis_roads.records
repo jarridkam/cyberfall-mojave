@@ -1,0 +1,388 @@
+curve cyberfall:oasis_boulevard
+    name      = "Oasis Boulevard"
+    group     = "Oasis Roads"
+    corner    = 7
+    bend      = 60
+    grade     = 0.07
+    rank      = 3
+    clearance = 4.8
+    tunnel    = 5.6
+    lanes
+        ground         = cyberfall:street_asphalt
+        paint          = cyberfall:street_pink
+        kerb           = cyberfall:kerb_purple
+        concrete       = cyberfall:raw_concrete
+        crossing       = cyberfall:street_orange
+        crossing_bar   = cyberfall:dark_panel
+        crossing_lamp  = cyberfall:crossing_lamp_1
+        crossing_light = cyberfall:crossing_light_1
+        gantry         = cyberfall:gantry_steel
+        gantry_ribs    = cyberfall:gantry_ribs
+        gantry_foot    = base:lane_hazard
+        gantry_head    = cyberfall:signal_head_1
+        walk_sign      = cyberfall:walk_sign_1
+        walk_button    = cyberfall:walk_button
+        landing        = cyberfall:guide_dots
+        stop_sign      = cyberfall:stop_projector
+        lining         = cyberfall:raw_concrete
+    lane left_walk "Pavement"
+        width      = 4.6
+        rise       = 0.15
+        finish     = cyberfall:street_slabs
+        row
+            thing    = cyberfall:oasis_lamp
+            every    = 32
+            one_in   = 2
+            first    = 1
+            side     = 1.75
+            turn     = -90
+            headroom = 9.5
+    lane left_outer "Car Lane"
+        width      = 3.6
+        oncoming   = true
+        line       = cyberfall:street_pink
+        line_width = 0.14
+        dash       = 3
+        gap        = 7
+    lane left_middle "Car Lane"
+        width      = 3.35
+        oncoming   = true
+        line       = cyberfall:street_pink
+        line_width = 0.14
+        dash       = 3
+        gap        = 7
+    lane left_inner "Car Lane"
+        width      = 3.35
+        oncoming   = true
+    lane island "Planted Island"
+        width      = 3.8
+        rise       = 0.15
+        finish     = cyberfall:street_gravel
+    lane right_inner "Car Lane"
+        width      = 3.35
+        line       = cyberfall:street_pink
+        line_width = 0.14
+        dash       = 3
+        gap        = 7
+    lane right_middle "Car Lane"
+        width      = 3.35
+        line       = cyberfall:street_pink
+        line_width = 0.14
+        dash       = 3
+        gap        = 7
+        mark
+            finish = cyberfall:road_shield
+            length = 3.4
+            width  = 2.5
+            every  = 140
+            start  = 20
+    lane right_outer "Car Lane"
+        width      = 3.6
+    lane right_walk "Pavement"
+        width      = 4.6
+        rise       = 0.15
+        finish     = cyberfall:street_slabs
+        row
+            thing    = cyberfall:oasis_lamp
+            every    = 32
+            one_in   = 2
+            first    = 0
+            side     = -1.75
+            turn     = 90
+            headroom = 9.5
+
+curve cyberfall:oasis_avenue
+    name      = "Oasis Avenue"
+    group     = "Oasis Roads"
+    corner    = 6
+    bend      = 40
+    grade     = 0.08
+    rank      = 2
+    clearance = 4.8
+    tunnel    = 5.6
+    lanes
+        ground         = cyberfall:street_asphalt
+        paint          = cyberfall:street_pink
+        kerb           = cyberfall:kerb_purple
+        concrete       = cyberfall:raw_concrete
+        crossing       = cyberfall:street_orange
+        crossing_bar   = cyberfall:dark_panel
+        crossing_lamp  = cyberfall:crossing_lamp_2
+        crossing_light = cyberfall:crossing_light_2
+        gantry         = cyberfall:gantry_steel
+        gantry_ribs    = cyberfall:gantry_ribs
+        gantry_foot    = base:lane_hazard
+        gantry_head    = cyberfall:signal_head_2
+        walk_sign      = cyberfall:walk_sign_2
+        walk_button    = cyberfall:walk_button
+        landing        = cyberfall:guide_dots
+        stop_sign      = cyberfall:stop_projector
+        lining         = cyberfall:raw_concrete
+    lane left_walk "Pavement"
+        width      = 4.4
+        rise       = 0.15
+        finish     = cyberfall:street_slabs
+        row
+            thing    = cyberfall:oasis_lamp
+            every    = 32
+            one_in   = 2
+            first    = 1
+            side     = 1.65
+            turn     = -90
+            headroom = 9.5
+    lane left_bays "Parking"
+        width      = 2.4
+        oncoming   = true
+        line       = cyberfall:street_purple
+        line_width = 0.2
+    lane left_outer "Car Lane"
+        width      = 3.4
+        oncoming   = true
+        line       = cyberfall:street_pink
+        line_width = 0.14
+        dash       = 3
+        gap        = 7
+    lane left_inner "Car Lane"
+        width      = 3.4
+        oncoming   = true
+        line       = cyberfall:street_orange
+        line_width = 0.18
+        twice      = true
+    lane right_inner "Car Lane"
+        width      = 3.4
+        line       = cyberfall:street_pink
+        line_width = 0.14
+        dash       = 3
+        gap        = 7
+    lane right_outer "Car Lane"
+        width      = 3.4
+        line       = cyberfall:street_purple
+        line_width = 0.2
+        mark
+            finish = cyberfall:road_shield
+            length = 3.4
+            width  = 2.5
+            every  = 140
+            start  = 20
+    lane right_bays "Parking"
+        width      = 2.4
+    lane right_walk "Pavement"
+        width      = 4.4
+        rise       = 0.15
+        finish     = cyberfall:street_slabs
+        row
+            thing    = cyberfall:oasis_lamp
+            every    = 32
+            one_in   = 2
+            first    = 0
+            side     = -1.65
+            turn     = 90
+            headroom = 9.5
+
+curve cyberfall:oasis_collector
+    name      = "Oasis Collector"
+    group     = "Oasis Roads"
+    corner    = 4.6
+    bend      = 16
+    grade     = 0.1
+    rank      = 1
+    clearance = 4.8
+    tunnel    = 5.6
+    lanes
+        ground         = cyberfall:street_asphalt
+        paint          = cyberfall:street_pink
+        kerb           = cyberfall:kerb_purple
+        concrete       = cyberfall:raw_concrete
+        crossing       = cyberfall:street_orange
+        crossing_bar   = cyberfall:dark_panel
+        crossing_lamp  = cyberfall:crossing_lamp_1
+        crossing_light = cyberfall:crossing_light_1
+        signal         = cyberfall:mast_1
+        landing        = cyberfall:guide_dots
+        stop_sign      = cyberfall:stop_projector
+        lining         = cyberfall:raw_concrete
+    lane left_walk "Pavement"
+        width      = 3.6
+        rise       = 0.15
+        finish     = cyberfall:street_slabs
+        row
+            thing    = cyberfall:oasis_lamp
+            every    = 32
+            one_in   = 2
+            first    = 1
+            side     = 1.25
+            turn     = -90
+            headroom = 9.5
+    lane left "Car Lane"
+        width      = 3.5
+        oncoming   = true
+        line       = cyberfall:street_pink
+        line_width = 0.18
+        dash       = 1.6
+        gap        = 2.4
+    lane right "Car Lane"
+        width      = 3.5
+        line       = cyberfall:street_purple
+        line_width = 0.2
+    lane right_bays "Parking"
+        width      = 2.4
+    lane right_walk "Pavement"
+        width      = 3.6
+        rise       = 0.15
+        finish     = cyberfall:street_slabs
+        row
+            thing    = cyberfall:oasis_lamp
+            every    = 32
+            one_in   = 2
+            first    = 0
+            side     = -1.25
+            turn     = 90
+            headroom = 9.5
+
+curve cyberfall:oasis_alley
+    name      = "Oasis Alley"
+    group     = "Oasis Roads"
+    corner    = 2.6
+    bend      = 8
+    grade     = 0.12
+    rank      = 0
+    clearance = 4.8
+    tunnel    = 5.6
+    frontage  = false
+    lanes
+        ground         = cyberfall:street_asphalt
+        paint          = cyberfall:street_pink
+        kerb           = cyberfall:kerb_purple
+        concrete       = cyberfall:raw_concrete
+        crossing       = cyberfall:street_orange
+        crossing_bar   = cyberfall:dark_panel
+        crossing_lamp  = cyberfall:crossing_lamp_1
+        landing        = cyberfall:guide_dots
+        crossings      = false
+        lining         = cyberfall:raw_concrete
+    lane left_walk "Edge"
+        width      = 0.6
+        rise       = 0.1
+        finish     = cyberfall:raw_concrete
+    lane left "Car Lane"
+        width      = 2.45
+        oncoming   = true
+    lane right "Car Lane"
+        width      = 2.45
+    lane right_walk "Edge"
+        width      = 0.6
+        rise       = 0.1
+        finish     = cyberfall:raw_concrete
+
+part wash
+    floor  : number = 26 m
+    slope  : number = 8 m
+    deep   : number = 6 m
+    rim    : number = 19.5 m
+    bed    : finish
+    stream : finish
+    bank   : finish
+    edge   : finish
+    walk   : finish
+
+curve cyberfall:oasis_wash
+    name      = "The Wash"
+    group     = "Oasis Roads"
+    corner    = 2
+    bend      = 90
+    grade     = 0.05
+    frontage  = false
+    wash
+        bed    = cyberfall:raw_concrete
+        stream = cyberfall:wash_stream
+        bank   = cyberfall:guideway_concrete
+        edge   = cyberfall:rail_yellow
+        walk   = cyberfall:street_slabs
+
+finish cyberfall:wash_stream
+    texture   = "road_concrete"
+    normal    = "road_concrete_normal"
+    tiling    = 3
+    red       = 0.2
+    green     = 0.17
+    blue      = 0.13
+    surface   = base:stone
+    roughness = 0.12
+
+curve cyberfall:wash_ramp
+    name      = "Wash Ramp"
+    group     = "Oasis Roads"
+    corner    = 3
+    bend      = 20
+    grade     = 0.16
+    clearance = 4.8
+    frontage  = false
+    lanes
+        ground    = cyberfall:raw_concrete
+        paint     = cyberfall:street_orange
+        kerb      = cyberfall:kerb_purple
+        concrete  = cyberfall:raw_concrete
+        crossing  = cyberfall:street_orange
+        crossings = false
+        wall      = 0.6
+        lining    = cyberfall:raw_concrete
+    lane left "Car Lane"
+        width    = 3.2
+        oncoming = true
+        line     = cyberfall:street_orange
+        dash     = 1.5
+        gap      = 1.5
+    lane right "Car Lane"
+        width = 3.2
+
+extend curve
+
+finish cyberfall:signal_lenses_1
+    lit      = "mast_signal/colour"
+    glow     = 900
+    shader   = "traffic_light"
+    settings = "turn 0"
+
+prototype cyberfall:signal_1
+    copy_of = cyberfall:mast_signal
+    name    = "Traffic Light 1"
+    coat
+        surface = "mast_signal_glow"
+        finish  = cyberfall:signal_lenses_1
+
+finish cyberfall:signal_lenses_2
+    lit      = "mast_signal/colour"
+    glow     = 900
+    shader   = "traffic_light"
+    settings = "turn 0.5"
+
+prototype cyberfall:signal_2
+    copy_of = cyberfall:mast_signal
+    name    = "Traffic Light 2"
+    coat
+        surface = "mast_signal_glow"
+        finish  = cyberfall:signal_lenses_2
+
+prototype cyberfall:stop_projector
+    name      = "Stop Sign"
+    group     = "Street"
+    mesh      = "stop_projector"
+    surface   = base:stone
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "box"
+    collision_radius = 0.4
+    lamp glow
+        offset_y      = 1.9
+        offset_z      = 0.4
+        red           = 1
+        green         = 0.2
+        blue          = 0.12
+        candela       = 24
+        reach         = 6
+        source_radius = 0.15
+        flame         = false
+        halo          = false

@@ -203,6 +203,16 @@ record cyberfall:cyan_lamp prototype
         flame         = false
         replaces_glow = true
 
+record cyberfall:cyan_glow_unseen prototype
+    copy_of = cyberfall:cyan_lamp
+    name    = "Light of a Cyan Line"
+    mesh    = "light_seed"
+
+record cyberfall:gap_glow_unseen prototype
+    copy_of = cyberfall:gap_lamp
+    name    = "Light of an Amber Line"
+    mesh    = "light_seed"
+
 strand cyberfall:light_tube
     name  = "Light Tube"
     group = "Between Buildings"
@@ -214,7 +224,7 @@ strand cyberfall:light_tube
         hull  = cyberfall:hull_black
         glass = cyberfall:tube_glass
         light = cyberfall:line_cyan
-        lamp  = cyberfall:cyan_lamp
+        lamp  = cyberfall:cyan_glow_unseen
 
 strand cyberfall:yellow_block
     name  = "Hull Block, Yellow"
@@ -273,7 +283,7 @@ strand cyberfall:lit_canopy
         panel = cyberfall:canopy_panel
         paint = cyberfall:hull_teal
         light = cyberfall:line_cyan
-        lamp  = cyberfall:gap_lamp
+        lamp  = cyberfall:gap_glow_unseen
 
 strand cyberfall:titan_bridge
     name  = "News Bridge, Titan Tech"
@@ -287,7 +297,7 @@ strand cyberfall:titan_bridge
         frame = cyberfall:hull_grey
         words = cyberfall:news_titan
         light = cyberfall:line_cyan
-        lamp  = cyberfall:cyan_lamp
+        lamp  = cyberfall:cyan_glow_unseen
 
 strand cyberfall:slice_bridge
     name  = "News Bridge, Slice Foods"
@@ -301,7 +311,7 @@ strand cyberfall:slice_bridge
         frame = cyberfall:hull_red
         words = cyberfall:news_slice
         light = cyberfall:line_amber
-        lamp  = cyberfall:gap_lamp
+        lamp  = cyberfall:gap_glow_unseen
 
 strand cyberfall:helix_bridge
     name  = "News Bridge, Helix Biotech"
@@ -315,7 +325,7 @@ strand cyberfall:helix_bridge
         frame = cyberfall:hull_teal
         words = cyberfall:news_helix
         light = cyberfall:line_magenta
-        lamp  = cyberfall:gap_lamp
+        lamp  = cyberfall:gap_glow_unseen
 
 strand cyberfall:power_trunk
     name  = "Power Trunk"

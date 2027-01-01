@@ -48,6 +48,16 @@ finish cyberfall:street_teal
     surface = base:stone
     paint   = true
 
+finish cyberfall:kerb_purple
+    texture = "paint_worn"
+    normal  = "road_concrete_normal"
+    tiling  = 2.1
+    red     = 0.3
+    green   = 0.1
+    blue    = 0.44
+    surface = base:stone
+    paint   = true
+
 finish cyberfall:kerb_red
     texture = "paint_worn"
     normal  = "road_concrete_normal"
@@ -200,23 +210,103 @@ finish cyberfall:dark_panel
     texture   = "wall_plates"
     normal    = "wall_plates_normal"
     tiling    = 3.5
-    red       = 1.12
+    red       = 1.2
     green     = 0.9
-    blue      = 0.8
+    blue      = 0.76
     surface   = base:metal
     paint     = true
-    roughness = 0.75
+    roughness = 0.78
+    shader    = "worn_metal"
+    settings  = "sand 0.55 runs 0.8 scuffs 0.3 chips 0.15 uneven 0.6 shine 0.22 plate 1.75"
 
-finish cyberfall:dark_trim
+finish cyberfall:umber_panel
     texture   = "wall_plates"
     normal    = "wall_plates_normal"
     tiling    = 3.5
-    red       = 0.62
-    green     = 0.48
-    blue      = 0.42
+    red       = 1.75
+    green     = 1.12
+    blue      = 0.78
+    surface   = base:metal
+    paint     = true
+    roughness = 0.78
+    shader    = "worn_metal"
+    settings  = "sand 0.55 runs 0.8 scuffs 0.3 chips 0.15 uneven 0.6 shine 0.22 plate 1.75"
+
+finish cyberfall:rust_panel
+    texture   = "wall_plates"
+    normal    = "wall_plates_normal"
+    tiling    = 3.5
+    red       = 2.0
+    green     = 0.86
+    blue      = 0.5
+    surface   = base:metal
+    paint     = true
+    roughness = 0.78
+    shader    = "worn_metal"
+    settings  = "sand 0.55 runs 0.8 scuffs 0.3 chips 0.15 uneven 0.6 shine 0.22 plate 1.75"
+
+finish cyberfall:plum_panel
+    texture   = "wall_plates"
+    normal    = "wall_plates_normal"
+    tiling    = 3.5
+    red       = 1.25
+    green     = 0.8
+    blue      = 1.0
+    surface   = base:metal
+    paint     = true
+    roughness = 0.78
+    shader    = "worn_metal"
+    settings  = "sand 0.55 runs 0.8 scuffs 0.3 chips 0.15 uneven 0.6 shine 0.22 plate 1.75"
+
+finish cyberfall:slate_panel
+    texture   = "wall_plates"
+    normal    = "wall_plates_normal"
+    tiling    = 3.5
+    red       = 1.15
+    green     = 1.12
+    blue      = 1.02
+    surface   = base:metal
+    paint     = true
+    roughness = 0.78
+    shader    = "worn_metal"
+    settings  = "sand 0.55 runs 0.8 scuffs 0.3 chips 0.15 uneven 0.6 shine 0.22 plate 1.75"
+
+finish cyberfall:sand_panel
+    texture   = "wall_plates"
+    normal    = "wall_plates_normal"
+    tiling    = 3.5
+    red       = 2.9
+    green     = 2.2
+    blue      = 1.6
+    surface   = base:metal
+    paint     = true
+    roughness = 0.78
+    shader    = "worn_metal"
+    settings  = "sand 0.55 runs 0.8 scuffs 0.3 chips 0.15 uneven 0.6 shine 0.22 plate 1.75"
+
+finish cyberfall:dark_trim
+    texture   = "trim_metal"
+    normal    = "trim_metal_normal"
+    tiling    = 1.4
+    red       = 0.426
+    green     = 0.286
+    blue      = 0.214
     surface   = base:metal
     paint     = true
     roughness = 0.7
+
+finish cyberfall:drain_red
+    texture   = "wall_painted"
+    normal    = "wall_painted_normal"
+    tiling    = 2.6
+    red       = 0.72
+    green     = 0.13
+    blue      = 0.06
+    surface   = base:metal
+    paint     = true
+    roughness = 0.6
+    shader    = "worn_metal"
+    settings  = "sand 0.35 runs 0.6 scuffs 0.3 chips 0.35 uneven 0.4 shine 0.3 plate 3.1"
 
 finish cyberfall:rail_yellow
     texture   = "sheet_plates"
@@ -240,24 +330,35 @@ finish cyberfall:lamp_warm
 finish cyberfall:curtained_room
     tiling   = 1
     red      = 1
-    green    = 0.5
-    blue     = 0.17
+    green    = 1
+    blue     = 1
     surface  = base:stone
     paint    = true
-    glow     = 160
-    shader   = "room_window"
-    settings = "wide 2.6 high 3 light 2.2 empty 0.05 blinds 0.7 upright 1"
+    glow     = 190
+    shader   = "home_window"
+    settings = "light 1 empty 0.42"
 
 finish cyberfall:store_room
     tiling   = 1
     red      = 1
-    green    = 0.7
-    blue     = 0.38
+    green    = 1
+    blue     = 1
     surface  = base:stone
     paint    = true
-    glow     = 160
-    shader   = "room_window"
-    settings = "wide 4 high 3 light 1.8 empty 0 blinds 0 upright 1"
+    glow     = 150
+    shader   = "shop_window"
+    settings = "light 1 warm 0.18"
+
+finish cyberfall:warm_store
+    tiling   = 1
+    red      = 1
+    green    = 1
+    blue     = 1
+    surface  = base:stone
+    paint    = true
+    glow     = 150
+    shader   = "shop_window"
+    settings = "light 1 warm 0.85"
 
 finish cyberfall:road_hatching
     texture = "paint_hatch"
@@ -634,6 +735,7 @@ prototype cyberfall:awning_glow
         candela       = 95
         reach         = 9
         length        = 0
+        casts         = false
         source_radius = 0.15
 
 prototype cyberfall:hologram_glow
@@ -715,12 +817,13 @@ part barrio
     reach       : number  = 1.9 m
     balconies   : number  = 0.18
     coolers     : number  = 0.35
-    lit         : number  = 0.55
+    blank       : number  = 0.14
     heading "Finishes"
     panel       : finish  = cyberfall:dark_panel
     trim        : finish  = cyberfall:dark_trim
     box         : finish  = cyberfall:cooler_cream
-    glass       : finish  = cyberfall:plain_glass
+    pipe        : finish  = cyberfall:drain_red
+    awning      : finish  = cyberfall:dark_panel
     lit_glass   : finish  = cyberfall:curtained_room
     lamp_glass  : finish  = cyberfall:lamp_warm
     lamp        : prototype = cyberfall:awning_glow
@@ -756,7 +859,7 @@ part projector
 mass cyberfall:barrio_terracotta
     name  = "Barrio, Terracotta"
     group = "Barrio"
-    walls = cyberfall:dark_panel
+    walls = cyberfall:umber_panel
     roof  = cyberfall:dark_trim
     under = cyberfall:dark_trim
     inner = cyberfall:raw_concrete
@@ -764,6 +867,7 @@ mass cyberfall:barrio_terracotta
         band_low  = cyberfall:wall_teal
         band_line = cyberfall:wall_cream
         band_high = cyberfall:wall_terracotta
+        panel     = cyberfall:umber_panel
 
 mass cyberfall:barrio_crimson
     name  = "Barrio, Crimson"
@@ -776,11 +880,12 @@ mass cyberfall:barrio_crimson
         band_low  = cyberfall:wall_crimson
         band_line = cyberfall:wall_yellow
         band_high = cyberfall:wall_cream
+        panel     = cyberfall:dark_panel
 
 mass cyberfall:barrio_yellow
     name  = "Barrio, Yellow"
     group = "Barrio"
-    walls = cyberfall:dark_panel
+    walls = cyberfall:plum_panel
     roof  = cyberfall:dark_trim
     under = cyberfall:dark_trim
     inner = cyberfall:raw_concrete
@@ -788,11 +893,12 @@ mass cyberfall:barrio_yellow
         band_low  = cyberfall:wall_plum
         band_line = cyberfall:wall_cream
         band_high = cyberfall:wall_yellow
+        panel     = cyberfall:plum_panel
 
 mass cyberfall:barrio_store
     name  = "Barrio, Store"
     group = "Barrio"
-    walls = cyberfall:dark_panel
+    walls = cyberfall:umber_panel
     roof  = cyberfall:dark_trim
     under = cyberfall:dark_trim
     inner = cyberfall:raw_concrete
@@ -801,11 +907,13 @@ mass cyberfall:barrio_store
         band_line = cyberfall:wall_cream
         band_high = cyberfall:wall_terracotta
         shop      = true
+        panel     = cyberfall:umber_panel
+        awning    = cyberfall:wall_terracotta
 
 mass cyberfall:barrio_tower
     name  = "Barrio, Tower"
     group = "Barrio"
-    walls = cyberfall:dark_panel
+    walls = cyberfall:slate_panel
     roof  = cyberfall:dark_trim
     under = cyberfall:dark_trim
     inner = cyberfall:raw_concrete
@@ -817,9 +925,66 @@ mass cyberfall:barrio_tower
         pods      = 0.3
         balconies = 0.05
         coolers   = 0.05
-        lit       = 0.4
         reach     = 2.2
         tall      = 0.8
+        panel     = cyberfall:slate_panel
+
+mass cyberfall:barrio_rust
+    name  = "Barrio, Rust"
+    group = "Barrio"
+    walls = cyberfall:rust_panel
+    roof  = cyberfall:dark_trim
+    under = cyberfall:dark_trim
+    inner = cyberfall:raw_concrete
+    barrio
+        band_low  = cyberfall:wall_teal
+        band_line = cyberfall:wall_yellow
+        band_high = cyberfall:wall_plum
+        panel     = cyberfall:rust_panel
+
+mass cyberfall:barrio_sand
+    name  = "Barrio, Sand"
+    group = "Barrio"
+    walls = cyberfall:sand_panel
+    roof  = cyberfall:dark_trim
+    under = cyberfall:dark_trim
+    inner = cyberfall:raw_concrete
+    barrio
+        band_low  = cyberfall:wall_terracotta
+        band_line = cyberfall:wall_cream
+        band_high = cyberfall:wall_teal
+        panel     = cyberfall:sand_panel
+
+mass cyberfall:barrio_plum_store
+    name  = "Barrio, Plum Store"
+    group = "Barrio"
+    walls = cyberfall:plum_panel
+    roof  = cyberfall:dark_trim
+    under = cyberfall:dark_trim
+    inner = cyberfall:raw_concrete
+    barrio
+        band_low  = cyberfall:wall_plum
+        band_line = cyberfall:wall_yellow
+        band_high = cyberfall:wall_plum
+        panel     = cyberfall:plum_panel
+        shop      = true
+        shop_glass = cyberfall:warm_store
+        awning    = cyberfall:wall_plum
+
+mass cyberfall:barrio_yellow_store
+    name  = "Barrio, Yellow Store"
+    group = "Barrio"
+    walls = cyberfall:sand_panel
+    roof  = cyberfall:dark_trim
+    under = cyberfall:dark_trim
+    inner = cyberfall:raw_concrete
+    barrio
+        band_low  = cyberfall:wall_teal
+        band_line = cyberfall:wall_cream
+        band_high = cyberfall:wall_yellow
+        panel     = cyberfall:sand_panel
+        shop      = true
+        awning    = cyberfall:wall_yellow
 
 mass cyberfall:planter
     name  = "Planter"
@@ -942,8 +1107,8 @@ curve cyberfall:oasis_street
     tunnel    = 5.6
     lanes
         ground   = cyberfall:street_asphalt
-        paint    = cyberfall:street_cream
-        kerb     = cyberfall:kerb_red
+        paint    = cyberfall:street_pink
+        kerb     = cyberfall:kerb_purple
         concrete = cyberfall:raw_concrete
         crossing = cyberfall:street_orange
         crossing_bar   = cyberfall:dark_panel
@@ -995,8 +1160,8 @@ curve cyberfall:oasis_lane
     clearance = 4.8
     lanes
         ground   = cyberfall:street_asphalt
-        paint    = cyberfall:street_cream
-        kerb     = cyberfall:kerb_red
+        paint    = cyberfall:street_pink
+        kerb     = cyberfall:kerb_purple
         concrete = cyberfall:raw_concrete
         crossing = cyberfall:street_orange
         crossing_bar   = cyberfall:dark_panel

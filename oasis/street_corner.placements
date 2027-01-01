@@ -8,20 +8,20 @@ scene cyberfall:street_corner
     cyberfall:barrio_store store around 1004 1036.1 1004 1026 1014 1026 1014 1036.1 from 0 to 11.2
     cyberfall:barrio_terracotta flats around 990 1026 990 996 1014 996 1014 1026 from 0 to 11.2
     cyberfall:barrio_terracotta flats_back around 986 1036.1 986 1026 1004 1026 1004 1036.1 from 0 to 14.6
-    cyberfall:barrio_crimson east_0 around 964 1036.1 964 1018 982 1018 982 1036.1 from 0 to 11
+    cyberfall:barrio_rust east_0 around 964 1036.1 964 1018 982 1018 982 1036.1 from 0 to 11
     cyberfall:barrio_yellow east_1 around 945 1036.1 945 1018 959 1018 959 1036.1 from 0 to 14.5
     cyberfall:barrio_terracotta east_2 around 916 1036.1 916 1018 936 1018 936 1036.1 from 0 to 11
     cyberfall:barrio_crimson east_3 around 897 1036.1 897 1018 913 1018 913 1036.1 from 0 to 18
-    cyberfall:barrio_terracotta east_4 around 872 1036.1 872 1018 890 1018 890 1036.1 from 0 to 14.5
+    cyberfall:barrio_sand east_4 around 872 1036.1 872 1018 890 1018 890 1036.1 from 0 to 14.5
     cyberfall:barrio_yellow east_5 around 847 1036.1 847 1018 867 1018 867 1036.1 from 0 to 11
     cyberfall:barrio_crimson east_6 around 826 1036.1 826 1018 844 1018 844 1036.1 from 0 to 21
     cyberfall:barrio_terracotta east_7 around 801 1036.1 801 1018 821 1018 821 1036.1 from 0 to 14.5
-    cyberfall:barrio_terracotta west_0 around 986 1074 986 1055.9 1004 1055.9 1004 1074 from 0 to 11
+    cyberfall:barrio_plum_store west_0 around 986 1074 986 1055.9 1004 1055.9 1004 1074 from 0 to 11
     cyberfall:barrio_crimson west_1 around 963 1074 963 1055.9 981 1055.9 981 1074 from 0 to 14.5
     cyberfall:barrio_terracotta west_2 around 940 1074 940 1055.9 958 1055.9 958 1074 from 0 to 11
     cyberfall:barrio_yellow west_3 around 917 1074 917 1055.9 935 1055.9 935 1074 from 0 to 11
     cyberfall:barrio_crimson west_4 around 894 1074 894 1055.9 912 1055.9 912 1074 from 0 to 14.5
-    cyberfall:barrio_terracotta west_5 around 871 1074 871 1055.9 889 1055.9 889 1074 from 0 to 18
+    cyberfall:barrio_rust west_5 around 871 1074 871 1055.9 889 1055.9 889 1074 from 0 to 18
     cyberfall:barrio_yellow west_6 around 848 1074 848 1055.9 866 1055.9 866 1074 from 0 to 11
     cyberfall:planter bed_1 around 1014.4 1025 1014.4 1016.4 1016.8 1016.4 1016.8 1025 from -0.3 to 1.05
     cut bed_1_soil around 1014.62 1024.78 1014.62 1016.62 1016.58 1016.62 1016.58 1024.78 from 0.93 to 2.05
@@ -32,7 +32,7 @@ scene cyberfall:street_corner
     cut bed_near_soil around 1032.62 1035.38 1032.62 1022.22 1041.78 1022.22 1041.78 1035.38 from 0.43 to 1.55
     cyberfall:slab_ground yard_near around 1030.4 1037.4 1030.4 996 1078 996 1078 1037.4 from -0.4 to 0.27
     cyberfall:barrio_crimson near_block around 1033 1020 1033 996 1078 996 1078 1020 from 0 to 14.6
-    cyberfall:barrio_terracotta south_0 around 1018 1074 1018 1055.9 1040 1055.9 1040 1074 from 0 to 14.6
+    cyberfall:barrio_yellow_store south_0 around 1018 1074 1018 1055.9 1040 1055.9 1040 1074 from 0 to 14.6
     cyberfall:barrio_yellow south_1 around 1044 1074 1044 1055.9 1068 1055.9 1068 1074 from 0 to 11
     cyberfall:barrio_crimson south_2 around 1072 1074 1072 1055.9 1098 1055.9 1098 1074 from 0 to 18
     cyberfall:barrio_tower tower_1 around 538 1060 538 1016 578 1016 578 1060 from -9 to 120

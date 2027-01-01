@@ -1,11 +1,11 @@
 // Light thrown over a crossing from both kerbs: green arrows as wide as the crossing that light one after another, a few seconds one way and then the other, while people may walk, red slashes while they may not.
 slider strength = 1 from 0 to 2
 slider turn     = 0 from 0 to 1
-slider period   = 30 from 10 to 120
-slider walking  = 12 from 4 to 60
+slider period   = 60 from 10 to 120
+slider walking  = 24 from 4 to 60
 slider wobble   = 0.7 from 0 to 1
-slider onward   = 3 from 1 to 10
-slider runs     = 3 from 1 to 6
+slider onward   = 6 from 1 to 20
+slider runs     = 1 from 1 to 6
 
 void surface(spot here, inout look shown)
 {

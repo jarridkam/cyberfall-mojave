@@ -94,7 +94,6 @@ finish cyberfall:glass_blue
     texture = "facade_blue"
     tiling  = 7
     surface = base:stone
-    surface = base:stone
 
 finish cyberfall:glass_dark
     texture = "facade_dark"
@@ -238,6 +237,7 @@ curve cyberfall:skyway
 
 terrain_layer cyberfall:city_ground
     texture = "road_slabs"
+    surface = base:stone
     order   = 0
     tiling  = 1.83
     biome   = "city"
@@ -258,94 +258,119 @@ scene cyberfall:downtown
 front cyberfall:street_shops
     name   = "Street Shops"
     height = 4.6
-    depth  = 1.2
-    shopfront
-        walls         = cyberfall:concrete
-        board         = base:shop_board
-        letters       = cyberfall:sign_red
-        other_letters = cyberfall:sign_blue
-        frame         = base:shop_frame
-        glass         = base:shop_glass
-        inside        = base:shop_inside
-        shutter       = base:shop_shutter
-        awning        = base:shop_awning
-        goods         = base:shop_goods
-        other_goods   = base:shop_other_goods
-        lamp          = base:shop_light
+    depth  = 2
+    crowded_shop
+        shop        = 6
+        pillar      = 0.5
+        door        = 1.2
+        sill        = 0.55
+        band        = 0.9
+        shut        = 0.2
+        walls       = cyberfall:raw_concrete
+        band_low    = cyberfall:dark_panel
+        band_line   = cyberfall:street_purple
+        floor       = cyberfall:street_slabs
+        frame       = cyberfall:dark_trim
+        glass       = base:shop_glass
+        shutter     = cyberfall:sheet_shutter
+        board       = cyberfall:dark_panel
+        letters     = cyberfall:sign_amber
+        goods       = cyberfall:old_goods
+        other_goods = cyberfall:wall_teal
+        room        = cyberfall:shop_room_warm
+        tube        = cyberfall:shop_tube_warm
+        under_light = cyberfall:sign_amber
+        lamp        = cyberfall:crowded_shop_lamp
     shop_name "RAMEN"
         font    = cyberfall:sign_round
         letters = cyberfall:sign_red
         size    = 0.6
         rim     = cyberfall:sign_red
+        ware    = cyberfall:ware_noodles
     shop_name "CLINIC"
         font    = cyberfall:sign_round
         letters = cyberfall:ink_teal
         size    = 0.5
         board   = cyberfall:board_white
+        ware    = cyberfall:ware_clinic
     shop_name "PAWN"
         font    = cyberfall:sign_tall
         letters = cyberfall:ink_dark
         size    = 0.72
         board   = cyberfall:board_yellow
+        ware    = cyberfall:ware_electronics
     shop_name "24 HOURS"
         font    = cyberfall:sign_segments
         letters = cyberfall:sign_amber
         size    = 0.5
+        ware    = cyberfall:ware_mercado
     shop_name "NOODLES"
         font    = cyberfall:sign_pixel
         letters = cyberfall:sign_amber
         size    = 0.55
         rim     = cyberfall:sign_red
+        ware    = cyberfall:ware_noodles
     shop_name "IMPLANTS"
         font    = cyberfall:sign_square
         letters = cyberfall:sign_teal
         size    = 0.5
         rim     = cyberfall:sign_teal
+        ware    = cyberfall:ware_cyberware
     shop_name "TAILOR"
         font    = cyberfall:sign_wide
         letters = cyberfall:sign_white
         size    = 0.4
+        ware    = cyberfall:ware_clothes
     shop_name "LOANS"
         font    = cyberfall:sign_tall
         letters = cyberfall:sign_green
-        size    = 0.72
+        size    = 0.54
         rim     = cyberfall:sign_green
+        ware    = cyberfall:ware_office
     shop_name "GUNS"
         font    = cyberfall:sign_tall
         letters = cyberfall:ink_dark
         size    = 0.74
         board   = cyberfall:board_red
+        ware    = cyberfall:ware_guns
     shop_name "PACHINKO"
         font    = cyberfall:sign_wide
         letters = cyberfall:sign_pink
         size    = 0.5
         rim     = cyberfall:sign_blue
+        ware    = cyberfall:ware_arcade
     shop_name "TEA"
         font    = cyberfall:sign_plain
         letters = cyberfall:sign_green
         size    = 0.5
+        ware    = cyberfall:ware_noodles
     shop_name "RADIO"
         font    = cyberfall:sign_wide
         letters = cyberfall:sign_amber
         size    = 0.45
+        ware    = cyberfall:ware_sounds
     shop_name "NAILS"
         font    = cyberfall:sign_round
         letters = cyberfall:sign_pink
         size    = 0.5
         rim     = cyberfall:sign_pink
+        ware    = cyberfall:ware_office
     shop_name "CHOP SHOP"
         font    = cyberfall:sign_tall
         letters = cyberfall:sign_red
         size    = 0.7
+        ware    = cyberfall:ware_tyres
     shop_name "DATA"
         font    = cyberfall:sign_tube
         letters = cyberfall:sign_green
         size    = 0.68
-    shop_name "FISH"
+        ware    = cyberfall:ware_parts
+    shop_name "SODA"
         font    = cyberfall:sign_tall
         letters = cyberfall:ink_dark
         size    = 0.72
         board   = cyberfall:board_blue
+        ware    = cyberfall:ware_fish
 
 front cyberfall:grand_shops
     name   = "Grand Shops"
@@ -370,7 +395,7 @@ front cyberfall:grand_shops
         awning        = base:shop_awning
         goods         = base:shop_goods
         other_goods   = base:shop_other_goods
-        lamp          = base:shop_light
+        lamp          = cyberfall:crowded_shop_lamp
     shop_name "ORBITAL"
         font    = cyberfall:sign_wide
         letters = cyberfall:sign_blue

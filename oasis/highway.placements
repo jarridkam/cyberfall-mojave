@@ -1,0 +1,175 @@
+scene cyberfall:oasis_city
+    cyberfall:county_highway county_highway through 2960 1917 3130 1823.5 bend 600 3370 1778 bend 700 3720 1768 bend 900 3980 1826 bend 700 4250 1836 bend 700 4500 1770 up 2.38 4536 1765.5 up 5.14 4572 1761 up 9.21 4608 1756.5 up 6.07 4644 1752 up 1.41 4740 1740 bend 600 4980 1815 bend 700 5560 1815 5760 1762 bend 600 5890 1690
+    raise arroyo_bed through 4563.39 1240 4552.66 1400 4600.56 1560 4565.76 1680 4560.81 1761 4579.52 1850 4576.18 1990 4649.9 2140 4668.34 2280 by -0.8 radius 11 fade 9 clear 1
+    cyberfall:freeway_gate sensor_gate_03 at 2950 1922.5 above 0.02 yaw 118.8
+    cyberfall:sensor_gate at 2950 1922.5 radius 13
+    cyberfall:speed_sign_65 speed_east_1 at 3045.12 1885.02 above 0 yaw 298.8
+    cyberfall:guide_sign_town guide_town at 3116.7 1854.16 above 0 yaw 290.9
+    cyberfall:roadside_board_wide_saguaro board_1 at 3310.05 1819.9 above 0 yaw 292.7
+    cyberfall:roadside_board_wide_slice board_2 at 3452.62 1744.63 above 0 yaw 79.6
+    cyberfall:verse_sign_1 verse_1 at 3826.91 1806.4 above 0 yaw 257.4
+    cyberfall:verse_sign_2 verse_2 at 3887.42 1819.9 above 0 yaw 257.4
+    cyberfall:verse_sign_3 verse_3 at 3948.9 1832.7 above 0 yaw 260.7
+    cyberfall:roadside_board_square_coupe board_3 at 4128.89 1861.54 above 0 yaw 277.9
+    cyberfall:roadside_board_wide_mirador board_4 at 4322.63 1784.37 above 0 yaw 91.7
+    cyberfall:river_sign river_east at 4481.47 1788.96 above 0 yaw 284.8
+    cyberfall:river_sign river_west at 4666.31 1735.51 above 0 yaw 97.1
+    cyberfall:guide_sign_oasis guide_oasis at 4794.89 1739.97 above 0 yaw 72.6
+    cyberfall:speed_sign_65 speed_west_1 at 4853.88 1761.97 above 0 yaw 72.6
+    cyberfall:speed_sign_35 speed_east_2 at 4846.12 1786.78 above 0 yaw 252.6
+    cyberfall:town_name_sign town_name_east at 4911.1 1808.99 above 0 yaw 255.9
+    cyberfall:roadside_board_square_diner board_5 at 4781.65 1782.35 above 0 yaw 262.6
+    cyberfall:road_closed_sign closed_sign at 5840.41 1732.56 above 0 yaw 299
+    cyberfall:road_barricade barricade_1 at 5859.3 1696.49 above 0.12 yaw 303.1
+    cyberfall:road_barricade barricade_2 at 5861.59 1698.76 above 0.12 yaw 294.6
+    cyberfall:road_barricade barricade_3 at 5862.3 1701.91 above 0.12 yaw 304.5
+    cyberfall:road_barricade barricade_4 at 5864.59 1704.19 above 0.12 yaw 295.8
+    cyberfall:road_barricade barricade_5 at 5865.31 1707.33 above 0.12 yaw 295.8
+    cyberfall:road_barricade barricade_6 at 5867.6 1709.61 above 0.12 yaw 300.5
+    cyberfall:road_barricade barricade_7 at 5868.31 1712.76 above 0.12 yaw 302.5
+    cyberfall:rancho_pickup stranded_pickup at 3902.82 1819.03 above 0.13 yaw 80.4
+    cyberfall:mesa_wagon stranded_wagon at 3202.93 1799.78 above 0.13 yaw 279.8
+    cyberfall:power_pole power_pole_1 at 2965.43 1872.93 above 0 yaw 118.8
+    cyberfall:power_pole power_pole_2 at 3003.99 1851.72 above 0 yaw 118.8
+    cyberfall:power_pole power_pole_3 at 3043.3 1830.45 above 0 yaw 117.7
+    cyberfall:power_pole power_pole_4 at 3085.63 1810.46 above 0 yaw 113.2
+    cyberfall:power_pole power_pole_5 at 3129.35 1793.64 above 0 yaw 108.6
+    cyberfall:power_pole power_pole_6 at 3174.19 1780.09 above 0 yaw 104.1
+    cyberfall:power_pole power_pole_7 at 3219.16 1769.96 above 0 yaw 100.7
+    cyberfall:power_pole power_pole_8 at 3262.39 1761.76 above 0 yaw 100.7
+    cyberfall:power_pole power_pole_9 at 3305.62 1753.56 above 0 yaw 100.7
+    cyberfall:power_pole power_pole_10 at 3350.81 1746.27 above 0 yaw 97.9
+    cyberfall:power_pole power_pole_11 at 3397.45 1741.72 above 0 yaw 93.3
+    cyberfall:power_pole power_pole_12 at 3442.48 1739.91 above 0 yaw 91.6
+    cyberfall:power_pole power_pole_13 at 3486.46 1738.66 above 0 yaw 91.6
+    cyberfall:power_pole power_pole_14 at 3530.44 1737.4 above 0 yaw 91.6
+    cyberfall:power_pole power_pole_15 at 3574.42 1736.14 above 0 yaw 91.6
+    cyberfall:power_pole power_pole_16 at 3618.96 1735.05 above 0 yaw 90.8
+    cyberfall:power_pole power_pole_17 at 3664.07 1735.33 above 0 yaw 89
+    cyberfall:power_pole power_pole_18 at 3710.22 1738.06 above 0 yaw 85.4
+    cyberfall:power_pole power_pole_19 at 3756.2 1742.94 above 0 yaw 81.9
+    cyberfall:power_pole power_pole_20 at 3800.76 1749.97 above 0 yaw 80.1
+    cyberfall:power_pole power_pole_21 at 3845.5 1759.11 above 0 yaw 77.4
+    cyberfall:power_pole power_pole_22 at 3888.44 1768.69 above 0 yaw 77.4
+    cyberfall:power_pole power_pole_23 at 3931 1778.11 above 0 yaw 78.1
+    cyberfall:power_pole power_pole_24 at 3971.86 1785.56 above 0 yaw 82
+    cyberfall:power_pole power_pole_25 at 4013.92 1790.47 above 0 yaw 84.6
+    cyberfall:power_pole power_pole_26 at 4055.8 1792.78 above 0 yaw 87.9
+    cyberfall:power_pole power_pole_27 at 4099.77 1794.41 above 0 yaw 87.9
+    cyberfall:power_pole power_pole_28 at 4143.74 1796.04 above 0 yaw 87.9
+    cyberfall:power_pole power_pole_29 at 4185.75 1796.38 above 0 yaw 91
+    cyberfall:power_pole power_pole_30 at 4227.02 1794.29 above 0 yaw 95.3
+    cyberfall:power_pole power_pole_31 at 4269.4 1789.47 above 0 yaw 97.4
+    cyberfall:power_pole power_pole_32 at 4310.05 1782.01 above 0 yaw 101.6
+    cyberfall:power_pole power_pole_33 at 4350.89 1772.13 above 0 yaw 104.8
+    cyberfall:power_pole power_pole_34 at 4393.43 1760.9 above 0 yaw 104.8
+    cyberfall:power_pole power_pole_35 at 4435.97 1749.67 above 0 yaw 104.8
+    cyberfall:power_pole power_pole_36 at 4478.52 1738.44 above 0 yaw 104.8
+    cyberfall:power_pole power_pole_37 at 4526.58 1730.4 above 0 yaw 97.1
+    cyberfall:power_pole power_pole_38 at 4657.57 1714.02 above 0 yaw 97.1
+    cyberfall:power_pole power_pole_39 at 4704.1 1708.78 above 0 yaw 92.6
+    cyberfall:power_pole power_pole_40 at 4753.82 1710.53 above 0 yaw 83.3
+    cyberfall:power_pole power_pole_41 at 4803.14 1722.01 above 0 yaw 72.6
+    cyberfall:power_pole power_pole_42 at 4845.13 1735.14 above 0 yaw 72.6
+    cyberfall:power_pole power_pole_43 at 4887.13 1748.26 above 0 yaw 72.6
+    cyberfall:power_pole power_pole_44 at 4927.56 1759.51 above 0 yaw 75.9
+    cyberfall:power_pole power_pole_45 at 4967.88 1768.21 above 0 yaw 80.2
+    cyberfall:power_pole power_pole_46 at 5010.03 1774.55 above 0 yaw 82.4
+    cyberfall:power_pole power_pole_47 at 5051.14 1777.93 above 0 yaw 86.8
+    cyberfall:power_pole power_pole_48 at 5093.09 1779 above 0 yaw 90
+    cyberfall:power_pole power_pole_49 at 5137.09 1779 above 0 yaw 90
+    cyberfall:power_pole power_pole_50 at 5181.09 1779 above 0 yaw 90
+    cyberfall:power_pole power_pole_51 at 5225.09 1779 above 0 yaw 90
+    cyberfall:power_pole power_pole_52 at 5269.09 1779 above 0 yaw 90
+    cyberfall:power_pole power_pole_53 at 5313.09 1779 above 0 yaw 90
+    cyberfall:power_pole power_pole_54 at 5357.09 1779 above 0 yaw 90
+    cyberfall:power_pole power_pole_55 at 5401.09 1779 above 0 yaw 90
+    cyberfall:power_pole power_pole_56 at 5445.09 1779 above 0 yaw 90
+    cyberfall:power_pole power_pole_57 at 5489.09 1779 above 0 yaw 90
+    cyberfall:power_pole power_pole_58 at 5533.09 1779 above 0 yaw 90
+    cyberfall:power_pole power_pole_59 at 5567.36 1775.81 above 0 yaw 104.8
+    cyberfall:power_pole power_pole_60 at 5609.89 1764.54 above 0 yaw 104.8
+    cyberfall:power_pole power_pole_61 at 5652.42 1753.27 above 0 yaw 104.8
+    cyberfall:power_pole power_pole_62 at 5694.36 1741.9 above 0 yaw 105.7
+    cyberfall:power_pole power_pole_63 at 5732.9 1728.95 above 0 yaw 111
+    cyberfall:power_wires power_wires_1 along 2965.43 1872.93 9.17 3003.99 1851.72 10.34 3043.3 1830.45 11.76 3085.63 1810.46 14.01 3129.35 1793.64 14.9 3174.19 1780.09 14.94 3219.16 1769.96 15.5 3262.39 1761.76 14.36 3305.62 1753.56 14.55
+    cyberfall:power_wires power_wires_2 along 3305.62 1753.56 9.17 3350.81 1746.27 9.96 3397.45 1741.72 11.01 3442.48 1739.91 12.05 3486.46 1738.66 13.76 3530.44 1737.4 19.37 3574.42 1736.14 18.93 3618.96 1735.05 13.34 3664.07 1735.33 21.91
+    cyberfall:power_wires power_wires_3 along 3664.07 1735.33 9.17 3710.22 1738.06 23.48 3756.2 1742.94 29.27 3800.76 1749.97 21.13 3845.5 1759.11 2.63 3888.44 1768.69 -0.42 3931 1778.11 -0.88 3971.86 1785.56 1.37 4013.92 1790.47 4.65
+    cyberfall:power_wires power_wires_4 along 4013.92 1790.47 9.17 4055.8 1792.78 7.55 4099.77 1794.41 2.68 4143.74 1796.04 1.85 4185.75 1796.38 2.63 4227.02 1794.29 1.64 4269.4 1789.47 0.13 4310.05 1782.01 -2.58 4350.89 1772.13 -0.28
+    cyberfall:power_wires power_wires_5 along 4350.89 1772.13 9.17 4393.43 1760.9 6.05 4435.97 1749.67 6.36 4478.52 1738.44 5.23 4526.58 1730.4 1.92 4657.57 1714.02 4.51 4704.1 1708.78 6.01 4753.82 1710.53 9.14 4803.14 1722.01 9.86
+    cyberfall:power_wires power_wires_6 along 4803.14 1722.01 9.17 4845.13 1735.14 9.17 4887.13 1748.26 9.17 4927.56 1759.51 9.17 4967.88 1768.21 9.17 5010.03 1774.55 9.17 5051.14 1777.93 9.17 5093.09 1779 9.17 5137.09 1779 9.17
+    cyberfall:power_wires power_wires_7 along 5137.09 1779 9.17 5181.09 1779 9.17 5225.09 1779 9.17 5269.09 1779 9.17 5313.09 1779 9.17 5357.09 1779 9.17 5401.09 1779 9.17 5445.09 1779 9.17 5489.09 1779 9.17
+    cyberfall:power_wires power_wires_8 along 5489.09 1779 9.17 5533.09 1779 9.17 5567.36 1775.81 9.17 5609.89 1764.54 9.58 5652.42 1753.27 11.64 5694.36 1741.9 15.36 5732.9 1728.95 18.62
+    cyberfall:phone_wires phone_wires_1 along 2965.43 1872.93 7.9 3003.99 1851.72 9.07 3043.3 1830.45 10.49 3085.63 1810.46 12.74 3129.35 1793.64 13.63 3174.19 1780.09 13.67 3219.16 1769.96 14.23 3262.39 1761.76 13.09 3305.62 1753.56 13.28
+    cyberfall:phone_wires phone_wires_2 along 3305.62 1753.56 7.9 3350.81 1746.27 8.69 3397.45 1741.72 9.74 3442.48 1739.91 10.78 3486.46 1738.66 12.49 3530.44 1737.4 18.1 3574.42 1736.14 17.66 3618.96 1735.05 12.07 3664.07 1735.33 20.64
+    cyberfall:phone_wires phone_wires_3 along 3664.07 1735.33 7.9 3710.22 1738.06 22.21 3756.2 1742.94 28 3800.76 1749.97 19.86 3845.5 1759.11 1.36 3888.44 1768.69 -1.69 3931 1778.11 -2.15 3971.86 1785.56 0.1 4013.92 1790.47 3.38
+    cyberfall:phone_wires phone_wires_4 along 4013.92 1790.47 7.9 4055.8 1792.78 6.28 4099.77 1794.41 1.41 4143.74 1796.04 0.58 4185.75 1796.38 1.36 4227.02 1794.29 0.37 4269.4 1789.47 -1.14 4310.05 1782.01 -3.85 4350.89 1772.13 -1.55
+    cyberfall:phone_wires phone_wires_5 along 4350.89 1772.13 7.9 4393.43 1760.9 4.78 4435.97 1749.67 5.09 4478.52 1738.44 3.96 4526.58 1730.4 0.65 4657.57 1714.02 3.24 4704.1 1708.78 4.74 4753.82 1710.53 7.87 4803.14 1722.01 8.59
+    cyberfall:phone_wires phone_wires_6 along 4803.14 1722.01 7.9 4845.13 1735.14 7.9 4887.13 1748.26 7.9 4927.56 1759.51 7.9 4967.88 1768.21 7.9 5010.03 1774.55 7.9 5051.14 1777.93 7.9 5093.09 1779 7.9 5137.09 1779 7.9
+    cyberfall:phone_wires phone_wires_7 along 5137.09 1779 7.9 5181.09 1779 7.9 5225.09 1779 7.9 5269.09 1779 7.9 5313.09 1779 7.9 5357.09 1779 7.9 5401.09 1779 7.9 5445.09 1779 7.9 5489.09 1779 7.9
+    cyberfall:phone_wires phone_wires_8 along 5489.09 1779 7.9 5533.09 1779 7.9 5567.36 1775.81 7.9 5609.89 1764.54 8.31 5652.42 1753.27 10.37 5694.36 1741.9 14.09 5732.9 1728.95 17.35
+    raise slide through 5907.15 1650.78 5926.9 1694.71 by 5 radius 8 fade 26
+    cyberfall:mesa_great_boulder slide_rock_1 at 5897.61 1684.68 above -0.3 yaw 238 scale 1.27
+    cyberfall:mesa_great_boulder slide_rock_2 at 5880.99 1673.64 above -0.3 yaw 80 scale 0.87
+    cyberfall:mesa_great_boulder slide_rock_3 at 5894.82 1687.65 above -0.3 yaw 6 scale 1.24
+    cyberfall:mesa_great_boulder slide_rock_4 at 5899.85 1699.58 above -0.3 yaw 199 scale 0.90
+    cyberfall:mesa_great_boulder slide_rock_5 at 5907.45 1691.04 above -0.3 yaw 67 scale 0.80
+    cyberfall:mesa_great_boulder slide_rock_6 at 5911.03 1691.09 above -0.3 yaw 110 scale 1.38
+    cyberfall:mesa_great_boulder slide_rock_7 at 5889.99 1695.22 above -0.3 yaw 276 scale 1.33
+    cyberfall:mesa_great_boulder slide_rock_8 at 5901.96 1692.39 above -0.3 yaw 353 scale 0.92
+    cyberfall:mesa_flat_rock slide_rock_9 at 5909.93 1677.1 above -0.3 yaw 84 scale 1.36
+    cyberfall:mesa_boulder slide_rock_10 at 5891.11 1691.06 above -0.3 yaw 154 scale 1.29
+    cyberfall:mesa_great_boulder slide_rock_11 at 5890.64 1674.14 above -0.3 yaw 158 scale 1.01
+    cyberfall:mesa_boulder slide_rock_12 at 5886.85 1681.07 above -0.3 yaw 94 scale 1.09
+    cyberfall:mesa_great_boulder slide_rock_13 at 5913.11 1707.75 above -0.3 yaw 183 scale 1.31
+    cyberfall:mesa_rock slide_rock_14 at 5885.91 1703.7 above -0.3 yaw 187 scale 1.03
+    cyberfall:mesa_great_boulder slide_rock_15 at 5896.82 1668.22 above -0.3 yaw 60 scale 1.25
+    cyberfall:mesa_flat_rock slide_rock_16 at 5910.73 1684.02 above -0.3 yaw 176 scale 1.11
+    cyberfall:mesa_boulder slide_rock_17 at 5906.52 1680.78 above -0.3 yaw 151 scale 0.82
+    cyberfall:mesa_great_boulder slide_rock_18 at 5915.03 1689.52 above -0.3 yaw 106 scale 1.00
+    cyberfall:mesa_great_boulder slide_rock_19 at 5901.82 1692.98 above -0.3 yaw 159 scale 1.21
+    cyberfall:mesa_great_boulder slide_rock_20 at 5889.09 1685.12 above -0.3 yaw 320 scale 0.89
+    cyberfall:mesa_great_boulder slide_rock_21 at 5902.77 1690.05 above -0.3 yaw 41 scale 1.39
+    cyberfall:mesa_flat_rock slide_rock_22 at 5895.97 1686.55 above -0.3 yaw 16 scale 0.94
+    cyberfall:mesa_flat_rock slide_rock_23 at 5899.98 1690.58 above -0.3 yaw 74 scale 0.83
+    cyberfall:mesa_great_boulder slide_rock_24 at 5902.69 1671.22 above -0.3 yaw 252 scale 1.00
+    cyberfall:mesa_great_boulder slide_rock_25 at 5895.47 1702.33 above -0.3 yaw 322 scale 1.34
+    cyberfall:mesa_great_boulder slide_rock_26 at 5892.82 1686.62 above -0.3 yaw 222 scale 1.02
+    cyberfall:mesa_boulder slide_rock_27 at 5881.26 1689.03 above -0.3 yaw 267 scale 1.07
+    cyberfall:mesa_boulder slide_rock_28 at 5896.42 1689.61 above -0.3 yaw 245 scale 0.96
+    cyberfall:mesa_great_boulder slide_rock_29 at 5896.73 1691.06 above -0.3 yaw 321 scale 1.36
+    cyberfall:mesa_great_boulder slide_rock_30 at 5904.05 1678.83 above -0.3 yaw 45 scale 1.10
+    cyberfall:mesa_great_boulder slide_rock_31 at 5889.9 1676.51 above -0.3 yaw 182 scale 1.22
+    cyberfall:mesa_boulder slide_rock_32 at 5897.3 1681.73 above -0.3 yaw 186 scale 1.14
+    cyberfall:mesa_boulder slide_rock_33 at 5901.24 1688.58 above -0.3 yaw 174 scale 1.19
+    cyberfall:mesa_great_boulder slide_rock_34 at 5893.65 1679.88 above -0.3 yaw 242 scale 1.13
+    cyberfall:mesa_boulder slide_rock_35 at 5887.4 1685.11 above -0.3 yaw 178 scale 0.96
+    cyberfall:mesa_flat_rock slide_rock_36 at 5887.23 1679.74 above -0.3 yaw 179 scale 1.35
+    cyberfall:mesa_boulder slide_rock_37 at 5891.71 1697.85 above -0.3 yaw 171 scale 1.11
+    cyberfall:mesa_great_boulder slide_rock_38 at 5891.82 1679.26 above -0.3 yaw 101 scale 1.30
+    cyberfall:mesa_flat_rock slide_rock_39 at 5901.12 1665.62 above -0.3 yaw 87 scale 1.17
+    cyberfall:mesa_flat_rock slide_rock_40 at 5909.88 1681.61 above -0.3 yaw 154 scale 1.17
+    cyberfall:mesa_great_boulder slide_rock_41 at 5896.9 1673.68 above -0.3 yaw 100 scale 0.90
+    cyberfall:mesa_great_boulder slide_rock_42 at 5887.97 1676.6 above -0.3 yaw 112 scale 1.26
+    cyberfall:mesa_great_boulder slide_rock_43 at 5885.28 1685.69 above -0.3 yaw 84 scale 0.83
+    cyberfall:mesa_rock slide_rock_44 at 5872.12 1665.38 above -0.3 yaw 92 scale 1.09
+    cyberfall:mesa_great_boulder slide_rock_45 at 5892.28 1679.11 above -0.3 yaw 302 scale 0.92
+    cyberfall:mesa_boulder slide_rock_46 at 5902.93 1688.49 above -0.3 yaw 0 scale 1.01
+    cyberfall:mesa_boulder slide_rock_47 at 5916.07 1690.43 above -0.3 yaw 18 scale 1.13
+    cyberfall:mesa_boulder slide_rock_48 at 5883.24 1674.8 above -0.3 yaw 279 scale 1.11
+    cyberfall:mesa_great_boulder slide_rock_49 at 5908.43 1676.8 above -0.3 yaw 214 scale 1.05
+    cyberfall:mesa_boulder slide_rock_50 at 5901.27 1694.52 above -0.3 yaw 239 scale 0.89
+    cyberfall:mesa_great_boulder slide_rock_51 at 5885.68 1664.65 above -0.3 yaw 311 scale 0.85
+    cyberfall:mesa_great_boulder slide_rock_52 at 5898.75 1673.39 above -0.3 yaw 195 scale 0.86
+    cyberfall:mesa_flat_rock slide_rock_53 at 5894.65 1682.47 above -0.3 yaw 219 scale 1.06
+    cyberfall:mesa_boulder slide_rock_54 at 5887.61 1686.95 above -0.3 yaw 245 scale 1.38
+    cyberfall:mesa_boulder slide_rock_55 at 5903.85 1708.11 above -0.3 yaw 154 scale 1.10
+    cyberfall:mesa_boulder slide_rock_56 at 5890.9 1683.08 above -0.3 yaw 157 scale 1.10
+    cyberfall:mesa_flat_rock slide_rock_57 at 5888.36 1684.85 above -0.3 yaw 125 scale 0.98
+    cyberfall:mesa_flat_rock slide_rock_58 at 5902.79 1683.8 above -0.3 yaw 6 scale 1.09
+    cyberfall:mesa_great_boulder slide_rock_59 at 5896.86 1686.76 above -0.3 yaw 125 scale 1.09
+    cyberfall:mesa_boulder slide_rock_60 at 5910.32 1692.35 above -0.3 yaw 150 scale 1.10
+    cyberfall:mesa_great_boulder slide_rock_61 at 5903.59 1658.68 above -0.3 yaw 8 scale 1.26
+    cyberfall:mesa_boulder slide_rock_62 at 5890.09 1687.21 above -0.3 yaw 314 scale 0.98
+    cyberfall:mesa_great_boulder slide_rock_63 at 5891.26 1678.22 above -0.3 yaw 18 scale 0.80
+    cyberfall:mesa_great_boulder slide_rock_64 at 5897.54 1688.35 above -0.3 yaw 351 scale 1.13

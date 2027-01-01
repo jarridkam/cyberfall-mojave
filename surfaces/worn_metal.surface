@@ -1,4 +1,4 @@
-// Metal or concrete that has stood in the desert: sand on ledges, runs below seams, scuffs, chips and plates that shine unevenly.
+// Metal or concrete that has stood in the desert: sand on ledges, runs below seams, scuffs, chips and plates that shine unevenly. Dull ones (shine below 0.1) are cast walls and show a joint between two pieces.
 slider sand    = 0.5 from 0 to 1
 slider runs    = 0.5 from 0 to 1
 slider scuffs  = 0.5 from 0 to 1
@@ -41,15 +41,18 @@ void surface(spot here, inout look shown)
 
     float drift   = broad * 0.55 + streak * 0.45;
     float settled = sand * smoothstep(0.35, 0.9, level + (broad - 0.5) * 0.7);
-    float lying   = sand * exp(-inside.y * plate * 7.0) * (0.35 + 0.65 * mid);
+    float lying   = sand * 0.7 * exp(-inside.y * plate * 16.0) * (0.35 + 0.65 * mid);
     float film    = sand * 0.42 * smoothstep(0.38, 0.8, drift) * (0.6 + 0.4 * broad);
     float dust    = clamp(max(settled, max(lying, film) * (1.0 - level)) * (0.8 + 0.4 * fine), 0.0, 0.94);
 
     vec3  paint   = shown.color * (1.0 + tone * 0.55);
+    float gap     = max(0.011, length(fwidth(at)) * 0.6);
+    float joint   = (1.0 - level) * step(shine, 0.1) * (1.0 - smoothstep(gap, gap * 1.8, edge)) * 0.011 / gap;
     paint         = mix(paint, vec3(dot(paint, vec3(0.3, 0.6, 0.1))) * 1.12, rubbed * 0.35);
     paint         = mix(paint, mix(paint * 0.45, vec3(0.13, 0.055, 0.024), 0.55), clamp(run * 0.9, 0.0, 0.8));
     paint         = mix(paint, vec3(0.30, 0.29, 0.28), chip * 0.85);
     paint         = mix(paint, paint * 1.5 + 0.045, scuff);
+    paint         = paint * (1.0 - 0.62 * joint);
     shown.color   = mix(paint, vec3(0.43, 0.29, 0.17) * (0.85 + 0.3 * fine), dust);
 
     float smooth_ = shine * (0.85 + tone * 0.9) * (1.0 - rubbed * 0.55) * (1.0 - run * 0.8);

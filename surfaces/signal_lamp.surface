@@ -1,7 +1,7 @@
 // The slit of a machine that throws a crossing light, green while people may walk and red while they may not.
 slider turn    = 0 from 0 to 1
-slider period  = 30 from 10 to 120
-slider walking = 12 from 4 to 60
+slider period  = 60 from 10 to 120
+slider walking = 24 from 4 to 60
 
 void surface(spot here, inout look shown)
 {

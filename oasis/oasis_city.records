@@ -1,0 +1,1579 @@
+part adobe
+    walls_beside : finish
+    band         : finish
+    trim         : finish    = cyberfall:dark_trim
+    wood         : finish    = cyberfall:quarter_wood
+    door         : finish    = cyberfall:wall_teal
+    shade        : finish    = cyberfall:sheet_rust
+    cooler       : finish    = cyberfall:hull_bone
+    glass        : finish    = cyberfall:plain_glass
+    lit_glass    : finish    = cyberfall:plain_glass_lit
+    dim_glass    : finish    = cyberfall:plain_glass_dim
+    shop_glass   : finish    = cyberfall:warm_store
+    lamp         : prototype = cyberfall:awning_glow
+    storey       : number    = 3.5 m
+    bay          : number    = 4.6 m
+    lit          : number    = 0.4
+    blank        : number    = 0.16
+    shops        : number    = 0
+    stairs       : number    = 0.4
+    coolers      : number    = 0.2
+    buttresses   : number    = 0.4
+
+part villa
+    walls_beside : finish
+    roof_edge    : finish
+    trim         : finish = cyberfall:dark_trim
+    wood         : finish = cyberfall:quarter_wood
+    light        : finish = cyberfall:line_amber
+    glass        : finish = cyberfall:plain_glass
+    lit_glass    : finish = cyberfall:plain_glass_lit
+    storey       : number = 3.6 m
+    bay          : number = 5 m
+    lit          : number = 0.45
+    openness     : number = 0.55
+    eaves        : number = 1.7 m
+
+part works
+    foot      : finish    = cyberfall:raw_concrete
+    trim      : finish    = cyberfall:dark_trim
+    line      : finish
+    gate      : finish    = cyberfall:sheet_shutter
+    pipe      : finish    = cyberfall:pipe_rust
+    glass     : finish    = cyberfall:plain_glass
+    lit_glass : finish    = cyberfall:plain_glass_lit
+    dim_glass : finish    = cyberfall:plain_glass_dim
+    lamp      : prototype = cyberfall:awning_glow
+    storey    : number    = 3.5 m
+    bay       : number    = 7 m
+    gates     : number    = 0.3
+    lit       : number    = 0.3
+
+finish cyberfall:quarter_wood
+    texture = "wall_painted"
+    tiling  = 2.6
+    red     = 0.24
+    green   = 0.13
+    blue    = 0.08
+    surface = base:wood
+    paint   = true
+
+finish cyberfall:adobe_sand
+    texture = "wall_painted"
+    normal  = "wall_painted_normal"
+    tiling  = 2.6
+    red     = 1.25
+    green   = 0.82
+    blue    = 0.5
+    surface = base:stone
+    paint   = true
+
+finish cyberfall:adobe_clay
+    texture = "wall_painted"
+    normal  = "wall_painted_normal"
+    tiling  = 2.6
+    red     = 0.95
+    green   = 0.42
+    blue    = 0.2
+    surface = base:stone
+    paint   = true
+
+finish cyberfall:adobe_rose
+    texture = "wall_painted"
+    normal  = "wall_painted_normal"
+    tiling  = 2.6
+    red     = 1.05
+    green   = 0.5
+    blue    = 0.36
+    surface = base:stone
+    paint   = true
+
+finish cyberfall:adobe_brown
+    texture = "wall_painted"
+    normal  = "wall_painted_normal"
+    tiling  = 2.6
+    red     = 0.55
+    green   = 0.3
+    blue    = 0.17
+    surface = base:stone
+    paint   = true
+
+finish cyberfall:adobe_bone
+    texture = "wall_painted"
+    normal  = "wall_painted_normal"
+    tiling  = 2.6
+    red     = 1.5
+    green   = 1.2
+    blue    = 0.86
+    surface = base:stone
+    paint   = true
+
+mass cyberfall:adobe_sand_block
+    name  = "Adobe Block, Sand"
+    group = "Adobe"
+    walls = cyberfall:adobe_sand
+    roof  = cyberfall:adobe_sand
+    under = cyberfall:dark_trim
+    inner = cyberfall:raw_concrete
+    adobe
+        walls_beside = cyberfall:adobe_sand
+        band         = cyberfall:wall_teal
+
+mass cyberfall:adobe_clay_block
+    name  = "Adobe Block, Clay"
+    group = "Adobe"
+    walls = cyberfall:adobe_clay
+    roof  = cyberfall:adobe_clay
+    under = cyberfall:dark_trim
+    inner = cyberfall:raw_concrete
+    adobe
+        walls_beside = cyberfall:adobe_clay
+        band         = cyberfall:wall_cream
+
+mass cyberfall:adobe_rose_block
+    name  = "Adobe Block, Rose"
+    group = "Adobe"
+    walls = cyberfall:adobe_rose
+    roof  = cyberfall:adobe_rose
+    under = cyberfall:dark_trim
+    inner = cyberfall:raw_concrete
+    adobe
+        walls_beside = cyberfall:adobe_rose
+        band         = cyberfall:wall_plum
+
+mass cyberfall:adobe_brown_block
+    name  = "Adobe Block, Brown"
+    group = "Adobe"
+    walls = cyberfall:adobe_brown
+    roof  = cyberfall:adobe_brown
+    under = cyberfall:dark_trim
+    inner = cyberfall:raw_concrete
+    adobe
+        walls_beside = cyberfall:adobe_brown
+        band         = cyberfall:wall_terracotta
+
+mass cyberfall:adobe_bone_block
+    name  = "Adobe Block, Bone"
+    group = "Adobe"
+    walls = cyberfall:adobe_bone
+    roof  = cyberfall:adobe_bone
+    under = cyberfall:dark_trim
+    inner = cyberfall:raw_concrete
+    adobe
+        walls_beside = cyberfall:adobe_bone
+        band         = cyberfall:wall_terracotta
+
+mass cyberfall:old_terracotta
+    name  = "Old Oasis, Terracotta"
+    group = "Old Oasis"
+    walls = cyberfall:adobe_clay
+    roof  = cyberfall:dark_trim
+    under = cyberfall:dark_trim
+    inner = cyberfall:raw_concrete
+    adobe
+        walls_beside = cyberfall:adobe_clay
+        band         = cyberfall:wall_teal
+        shops        = 0
+        stairs       = 0.12
+        buttresses   = 0.1
+        coolers      = 0.45
+        lit          = 0.5
+        shade        = cyberfall:sheet_red_profile
+
+mass cyberfall:old_crimson
+    name  = "Old Oasis, Crimson"
+    group = "Old Oasis"
+    walls = cyberfall:wall_crimson
+    roof  = cyberfall:dark_trim
+    under = cyberfall:dark_trim
+    inner = cyberfall:raw_concrete
+    adobe
+        walls_beside = cyberfall:wall_crimson
+        band         = cyberfall:wall_cream
+        shops        = 0
+        stairs       = 0.12
+        buttresses   = 0.1
+        coolers      = 0.45
+        lit          = 0.5
+        shade        = cyberfall:sheet_red_profile
+
+mass cyberfall:old_plum
+    name  = "Old Oasis, Plum"
+    group = "Old Oasis"
+    walls = cyberfall:wall_plum
+    roof  = cyberfall:dark_trim
+    under = cyberfall:dark_trim
+    inner = cyberfall:raw_concrete
+    adobe
+        walls_beside = cyberfall:wall_plum
+        band         = cyberfall:wall_yellow
+        shops        = 0
+        stairs       = 0.12
+        buttresses   = 0.1
+        coolers      = 0.45
+        lit          = 0.5
+        shade        = cyberfall:sheet_worn_tin
+
+mass cyberfall:old_yellow
+    name  = "Old Oasis, Yellow"
+    group = "Old Oasis"
+    walls = cyberfall:adobe_sand
+    roof  = cyberfall:dark_trim
+    under = cyberfall:dark_trim
+    inner = cyberfall:raw_concrete
+    adobe
+        walls_beside = cyberfall:adobe_sand
+        band         = cyberfall:wall_crimson
+        shops        = 0
+        stairs       = 0.12
+        buttresses   = 0.1
+        coolers      = 0.45
+        lit          = 0.5
+        shade        = cyberfall:sheet_red_profile
+
+mass cyberfall:old_dark
+    name  = "Old Oasis, Dark"
+    group = "Old Oasis"
+    walls = cyberfall:umber_panel
+    roof  = cyberfall:dark_trim
+    under = cyberfall:dark_trim
+    inner = cyberfall:raw_concrete
+    adobe
+        walls_beside = cyberfall:umber_panel
+        band         = cyberfall:wall_terracotta
+        shops        = 0
+        stairs       = 0.12
+        buttresses   = 0.1
+        coolers      = 0.45
+        lit          = 0.5
+        shade        = cyberfall:sheet_red_profile
+
+mass cyberfall:villa_sand
+    name  = "Villa, Sand"
+    group = "Villas"
+    walls = cyberfall:adobe_sand
+    roof  = cyberfall:adobe_bone
+    under = cyberfall:adobe_bone
+    inner = cyberfall:raw_concrete
+    villa
+        walls_beside = cyberfall:adobe_sand
+        roof_edge    = cyberfall:adobe_bone
+
+mass cyberfall:villa_bone
+    name  = "Villa, Bone"
+    group = "Villas"
+    walls = cyberfall:adobe_bone
+    roof  = cyberfall:quarter_wood
+    under = cyberfall:quarter_wood
+    inner = cyberfall:raw_concrete
+    villa
+        walls_beside = cyberfall:adobe_bone
+        roof_edge    = cyberfall:quarter_wood
+
+mass cyberfall:villa_clay
+    name  = "Villa, Clay"
+    group = "Villas"
+    walls = cyberfall:adobe_clay
+    roof  = cyberfall:adobe_sand
+    under = cyberfall:adobe_sand
+    inner = cyberfall:raw_concrete
+    villa
+        walls_beside = cyberfall:adobe_clay
+        roof_edge    = cyberfall:adobe_sand
+
+mass cyberfall:villa_dark
+    name  = "Villa, Dark"
+    group = "Villas"
+    walls = cyberfall:umber_panel
+    roof  = cyberfall:hull_black
+    under = cyberfall:hull_black
+    inner = cyberfall:raw_concrete
+    villa
+        walls_beside = cyberfall:umber_panel
+        roof_edge    = cyberfall:hull_black
+
+mass cyberfall:works_grey
+    name  = "Works, Grey"
+    group = "Works"
+    walls = cyberfall:hull_grey
+    roof  = cyberfall:dark_trim
+    under = cyberfall:dark_trim
+    inner = cyberfall:raw_concrete
+    works
+        line         = cyberfall:hull_yellow
+
+mass cyberfall:works_rust
+    name  = "Works, Rust"
+    group = "Works"
+    walls = cyberfall:sheet_rust
+    roof  = cyberfall:dark_trim
+    under = cyberfall:dark_trim
+    inner = cyberfall:raw_concrete
+    works
+        line         = cyberfall:hull_yellow
+
+mass cyberfall:works_bone
+    name  = "Works, Bone"
+    group = "Works"
+    walls = cyberfall:hull_bone
+    roof  = cyberfall:dark_trim
+    under = cyberfall:dark_trim
+    inner = cyberfall:raw_concrete
+    works
+        line         = cyberfall:hull_red
+
+mass cyberfall:works_clay
+    name  = "Works, Clay"
+    group = "Works"
+    walls = cyberfall:hull_clay
+    roof  = cyberfall:dark_trim
+    under = cyberfall:dark_trim
+    inner = cyberfall:raw_concrete
+    works
+        line         = cyberfall:hull_bone
+
+mass cyberfall:works_black
+    name  = "Works, Black"
+    group = "Works"
+    walls = cyberfall:hull_black
+    roof  = cyberfall:dark_trim
+    under = cyberfall:dark_trim
+    inner = cyberfall:raw_concrete
+    works
+        line         = cyberfall:hull_yellow
+
+mass cyberfall:lit_canopy_roof
+    name  = "Lit Canopy Roof"
+    group = "Building Parts"
+    walls = cyberfall:hull_black
+    roof  = cyberfall:dark_trim
+    under = cyberfall:canopy_light
+    inner = cyberfall:hull_black
+
+mass cyberfall:pool_water
+    name  = "Pool"
+    group = "Building Parts"
+    walls = cyberfall:tile_pool
+    roof  = cyberfall:pool_shine
+    under = cyberfall:pool_shine
+    inner = cyberfall:tile_pool
+
+mass cyberfall:garden_bed
+    name  = "Garden Bed"
+    group = "Building Parts"
+    walls = cyberfall:adobe_bone
+    roof  = cyberfall:verge
+    under = cyberfall:verge
+    inner = cyberfall:adobe_bone
+
+mass cyberfall:concrete_part
+    name  = "Concrete Part"
+    group = "Building Parts"
+    walls = cyberfall:raw_concrete
+    roof  = cyberfall:raw_concrete
+    under = cyberfall:raw_concrete
+    inner = cyberfall:raw_concrete
+
+mass cyberfall:tank_shell
+    name  = "Tank"
+    group = "Building Parts"
+    walls = cyberfall:hull_bone
+    roof  = cyberfall:hull_bone
+    under = cyberfall:hull_bone
+    inner = cyberfall:hull_bone
+
+mass cyberfall:tank_rust
+    name  = "Tank, Rust"
+    group = "Building Parts"
+    walls = cyberfall:sheet_rust
+    roof  = cyberfall:sheet_rust
+    under = cyberfall:sheet_rust
+    inner = cyberfall:sheet_rust
+
+mass cyberfall:stack_red
+    name  = "Chimney"
+    group = "Building Parts"
+    walls = cyberfall:hull_red
+    roof  = cyberfall:dark_trim
+    under = cyberfall:dark_trim
+    inner = cyberfall:hull_red
+
+mass cyberfall:dark_part
+    name  = "Dark Part"
+    group = "Building Parts"
+    walls = cyberfall:dark_panel
+    roof  = cyberfall:dark_trim
+    under = cyberfall:dark_trim
+    inner = cyberfall:dark_panel
+
+mass cyberfall:light_part
+    name  = "Light Strip Part"
+    group = "Building Parts"
+    walls = cyberfall:line_amber
+    roof  = cyberfall:line_amber
+    under = cyberfall:line_amber
+    inner = cyberfall:line_amber
+
+mass cyberfall:pink_part
+    name  = "Pink Light Part"
+    group = "Building Parts"
+    walls = cyberfall:neon_pink
+    roof  = cyberfall:neon_pink
+    under = cyberfall:neon_pink
+    inner = cyberfall:neon_pink
+
+mass cyberfall:green_part
+    name  = "Green Part"
+    group = "Building Parts"
+    walls = cyberfall:hull_teal
+    roof  = cyberfall:hull_teal
+    under = cyberfall:hull_teal
+    inner = cyberfall:hull_teal
+
+mass cyberfall:purple_part
+    name  = "Purple Light Part"
+    group = "Building Parts"
+    walls = cyberfall:street_violet_light
+    roof  = cyberfall:street_violet_light
+    under = cyberfall:street_violet_light
+    inner = cyberfall:street_violet_light
+
+mass cyberfall:solar_part
+    name  = "Solar Panel"
+    group = "Building Parts"
+    walls = cyberfall:dark_trim
+    roof  = cyberfall:solar_glass
+    under = cyberfall:dark_trim
+    inner = cyberfall:dark_trim
+
+mass cyberfall:sand_part
+    name  = "Adobe Part"
+    group = "Building Parts"
+    walls = cyberfall:adobe_sand
+    roof  = cyberfall:adobe_sand
+    under = cyberfall:adobe_sand
+    inner = cyberfall:adobe_sand
+
+mass cyberfall:scrap_part
+    name  = "Scrap Part"
+    group = "Building Parts"
+    walls = cyberfall:sheet_worn_tin
+    roof  = cyberfall:sheet_red_profile
+    under = cyberfall:sheet_red_profile
+    inner = cyberfall:sheet_worn_tin
+
+finish cyberfall:canopy_light
+    tiling  = 1
+    red     = 1
+    green   = 0.72
+    blue    = 0.4
+    glow    = 420
+    surface = base:metal
+    paint   = true
+
+finish cyberfall:street_violet_light
+    tiling  = 1
+    red     = 0.55
+    green   = 0.16
+    blue    = 1
+    glow    = 1500
+    surface = base:metal
+    paint   = true
+
+finish cyberfall:tile_pool
+    tiling  = 1
+    red     = 0.75
+    green   = 0.72
+    blue    = 0.62
+    surface = base:stone
+    paint   = true
+
+finish cyberfall:pool_shine
+    tiling    = 1
+    red       = 0.03
+    green     = 0.2
+    blue      = 0.2
+    roughness = 0.06
+    surface   = base:stone
+    paint     = true
+
+finish cyberfall:solar_glass
+    texture   = "glass_floor"
+    tiling    = 2
+    red       = 0.1
+    green     = 0.1
+    blue      = 0.2
+    roughness = 0.15
+    metalness = 0.4
+    surface   = base:metal
+    paint     = true
+
+prototype cyberfall:warning_glow
+    copy_of = cyberfall:ceiling_glow
+    name    = "Warning Light"
+
+    lamp tube
+        offset_y      = 0
+        red           = 1
+        green         = 0.08
+        blue          = 0.05
+        candela       = 160
+        reach         = 14
+        length        = 0
+        casts         = false
+        halo          = true
+        source_radius = 0.2
+
+mass cyberfall:upper_floor
+    name  = "Upper Town Floor"
+    group = "Building Parts"
+    walls = cyberfall:guideway_rib
+    roof  = cyberfall:street_slabs
+    under = cyberfall:dark_panel
+    inner = cyberfall:raw_concrete
+
+finish cyberfall:old_goods
+    texture = "sheet_plywood"
+    tiling  = 1.3
+    red     = 0.75
+    green   = 0.42
+    blue    = 0.2
+    surface = base:wood
+
+finish cyberfall:old_goods_dark
+    red     = 0.16
+    green   = 0.2
+    blue    = 0.13
+    surface = base:wood
+
+finish cyberfall:old_shop_wall
+    texture = "wall_painted"
+    tiling  = 2.6
+    red     = 0.8
+    green   = 0.52
+    blue    = 0.28
+    glow    = 0.4
+    surface = base:stone
+
+front cyberfall:old_shops
+    name   = "Old Oasis Shops"
+    height = 3.9
+    depth  = 2
+    crowded_shop
+        shop        = 6.4
+        shut        = 0.22
+        walls       = cyberfall:wall_terracotta
+        band_low    = cyberfall:wall_teal
+        band_line   = cyberfall:wall_yellow
+        floor       = cyberfall:street_slabs
+        frame       = cyberfall:dark_trim
+        glass       = base:shop_glass
+        shutter     = cyberfall:sheet_shutter
+        board       = cyberfall:dark_panel
+        letters     = cyberfall:sign_amber
+        goods       = cyberfall:old_goods
+        other_goods = cyberfall:wall_teal
+        room        = cyberfall:shop_room_warm
+        tube        = cyberfall:shop_tube_warm
+        under_light = cyberfall:sign_amber
+        lamp        = cyberfall:crowded_shop_lamp
+    shop_name "CANTINA"
+        font    = cyberfall:sign_round
+        letters = cyberfall:sign_pink
+        size    = 0.55
+        rim     = cyberfall:sign_pink
+        ware    = cyberfall:ware_lounge
+    shop_name "PAWN"
+        font    = cyberfall:sign_tall
+        letters = cyberfall:ink_dark
+        size    = 0.7
+        board   = cyberfall:board_yellow
+        ware    = cyberfall:ware_electronics
+    shop_name "TORTAS"
+        font    = cyberfall:sign_round
+        letters = cyberfall:sign_amber
+        size    = 0.55
+        ware    = cyberfall:ware_taqueria
+    shop_name "BARBER"
+        font    = cyberfall:sign_plain
+        letters = cyberfall:ink_dark
+        size    = 0.5
+        board   = cyberfall:wall_cream
+        ware    = cyberfall:ware_office
+    shop_name "RADIO"
+        font    = cyberfall:sign_wide
+        letters = cyberfall:sign_green
+        size    = 0.45
+        ware    = cyberfall:ware_sounds
+    shop_name "LIQUOR"
+        font    = cyberfall:sign_tall
+        letters = cyberfall:sign_red
+        size    = 0.6
+        rim     = cyberfall:sign_red
+        ware    = cyberfall:ware_liquor
+    shop_name "KEYS CUT"
+        font    = cyberfall:sign_plain
+        letters = cyberfall:ink_dark
+        size    = 0.5
+        board   = cyberfall:wall_teal
+        ware    = cyberfall:ware_parts
+    shop_name "24 HOURS"
+        font    = cyberfall:sign_segments
+        letters = cyberfall:sign_amber
+        size    = 0.5
+        ware    = cyberfall:ware_mercado
+    shop_name "TIRES"
+        font    = cyberfall:sign_tall
+        letters = cyberfall:ink_dark
+        size    = 0.72
+        board   = cyberfall:wall_cream
+        ware    = cyberfall:ware_tyres
+    shop_name "LOANS"
+        font    = cyberfall:sign_wide
+        letters = cyberfall:sign_violet
+        size    = 0.42
+        ware    = cyberfall:ware_office
+
+
+mass cyberfall:core_quarter
+    name  = "Glassward Core"
+    group = "Districts"
+    district
+        narrow     = 14
+        wide       = 26
+        deep       = 30
+        least_deep = 8
+        gaps       = 0
+        peak       = 0.2
+        rows       = 4
+        alley      = 2.4
+        roof_share = 0.62
+        fills_gaps = true
+        floor      = cyberfall:slab_ground
+    lot low_terracotta
+        kind        = cyberfall:barrio_terracotta
+        weight      = 2.2
+        lowest      = 11
+        highest     = 25
+        works       = cyberfall:metal_block
+    lot low_terracotta_shop
+        kind        = cyberfall:barrio_terracotta
+        weight      = 1.4
+        lowest      = 14
+        highest     = 25
+        front       = cyberfall:street_shops
+        works       = cyberfall:metal_block
+    lot low_yellow
+        kind        = cyberfall:barrio_yellow
+        weight      = 1.6
+        lowest      = 11
+        highest     = 22
+        works       = cyberfall:metal_block
+    lot low_crimson_shop
+        kind        = cyberfall:barrio_crimson
+        weight      = 1.8
+        lowest      = 14
+        highest     = 28
+        front       = cyberfall:street_shops
+        works       = cyberfall:metal_block
+    lot low_sand_shop
+        kind        = cyberfall:barrio_sand
+        weight      = 1.6
+        lowest      = 11
+        highest     = 25
+        front       = cyberfall:street_shops
+        works       = cyberfall:metal_block
+    lot low_rust
+        kind        = cyberfall:barrio_rust
+        weight      = 1.2
+        lowest      = 14
+        highest     = 28
+        works       = cyberfall:metal_block
+    lot mid_clay
+        kind        = cyberfall:clay_plate
+        weight      = 1.4
+        lowest      = 28
+        highest     = 46
+        front       = cyberfall:street_shops
+        works       = cyberfall:metal_block
+    lot mid_red
+        kind        = cyberfall:red_plate
+        weight      = 1.2
+        lowest      = 32
+        highest     = 56
+        front       = cyberfall:street_shops
+        works       = cyberfall:metal_block
+    lot mid_teal
+        kind        = cyberfall:teal_plate
+        weight      = 0.7
+        lowest      = 28
+        highest     = 52
+        front       = cyberfall:street_shops
+        works       = cyberfall:metal_block
+    lot mid_yellow
+        kind        = cyberfall:yellow_plate
+        weight      = 1.0
+        lowest      = 35
+        highest     = 60
+        front       = cyberfall:street_shops
+        works       = cyberfall:metal_block
+    lot mid_desert
+        kind        = cyberfall:desert_plate
+        weight      = 1.2
+        lowest      = 28
+        highest     = 49
+        front       = cyberfall:street_shops
+        works       = cyberfall:metal_block
+    lot tall_dark
+        kind        = cyberfall:dark_tower
+        weight      = 1.2
+        lowest      = 70
+        highest     = 130
+        podium      = 18
+        podium_kind = cyberfall:black_plate
+        inset       = 2.5
+        front       = cyberfall:street_shops
+        works       = cyberfall:metal_block
+    lot tall_black
+        kind        = cyberfall:black_plate
+        weight      = 1.4
+        lowest      = 60
+        highest     = 115
+        front       = cyberfall:street_shops
+        works       = cyberfall:metal_block
+    lot tall_gold
+        kind        = cyberfall:gold_tower
+        weight      = 0.6
+        lowest      = 63
+        highest     = 110
+        podium      = 14
+        podium_kind = cyberfall:clay_plate
+        inset       = 2.5
+        works       = cyberfall:metal_block
+    gallery lower
+        kind         = cyberfall:gallery_lower
+        along        = cyberfall:oasis_boulevard
+        up           = 7
+        front        = cyberfall:gallery_shops
+        stairs       = cyberfall:gallery_stairs
+        stairs_every = 45
+    gallery upper
+        kind         = cyberfall:gallery_upper
+        along        = cyberfall:oasis_boulevard
+        up           = 10.5
+        front        = cyberfall:gallery_shops
+        stairs       = cyberfall:gallery_stairs_upper
+        stairs_every = 45
+    rooftop hut
+        kind      = cyberfall:roof_hut
+        weight    = 1.6
+        corners   = 4
+        wide      = 2.4
+        most_wide = 3.6
+        deep      = 2.6
+        most_deep = 4.6
+        tall      = 2.4
+        most_tall = 3.2
+    rooftop duct
+        kind      = cyberfall:roof_duct
+        weight    = 2.2
+        corners   = 4
+        wide      = 1.1
+        most_wide = 1.5
+        deep      = 4.2
+        most_deep = 5
+        tall      = 0.8
+        most_tall = 1.3
+    rooftop cooler
+        kind      = cyberfall:roof_cooler
+        weight    = 2.4
+        corners   = 4
+        wide      = 1.6
+        most_wide = 3.2
+        deep      = 1.6
+        most_deep = 2.6
+        tall      = 1.2
+        most_tall = 2.0
+    rooftop tank
+        kind      = cyberfall:roof_tank
+        weight    = 1.3
+        corners   = 12
+        wide      = 2.4
+        most_wide = 3.8
+        deep      = 2.4
+        most_deep = 3.8
+        tall      = 2.6
+        most_tall = 4.4
+    rooftop red_tank
+        kind      = cyberfall:roof_red_tank
+        weight    = 0.6
+        corners   = 12
+        wide      = 2.6
+        most_wide = 3.6
+        deep      = 2.6
+        most_deep = 3.6
+        tall      = 3.2
+        most_tall = 4.8
+    rooftop skylight
+        kind      = cyberfall:roof_skylight
+        weight    = 0.9
+        corners   = 4
+        wide      = 2
+        most_wide = 3.4
+        deep      = 3
+        most_deep = 4.8
+        tall      = 0.7
+        most_tall = 1.1
+    rooftop mast
+        kind      = cyberfall:roof_mast
+        weight    = 0.35
+        corners   = 4
+        wide      = 1.2
+        most_wide = 1.2
+        deep      = 1.2
+        most_deep = 1.2
+        tall      = 9
+        most_tall = 17
+    billboard titan_wall
+        kind    = cyberfall:framed_board_yellow
+        shows   = cyberfall:board_titan
+        share   = 0.1
+        upright = false
+        across  = 16
+        upwards = 9
+        lowest  = 16
+        highest = 70
+        away    = 1.35
+    billboard slice_wall
+        kind    = cyberfall:framed_board_red
+        shows   = cyberfall:board_slice
+        share   = 0.1
+        upright = false
+        across  = 14
+        upwards = 8
+        lowest  = 14
+        highest = 60
+        away    = 1.35
+    billboard helix_wall
+        kind    = cyberfall:framed_board_teal
+        shows   = cyberfall:board_helix
+        share   = 0.07
+        upright = false
+        across  = 12
+        upwards = 7
+        lowest  = 12
+        highest = 50
+        away    = 1.35
+    billboard mirador_wall
+        kind    = cyberfall:framed_board_black
+        shows   = cyberfall:board_mirador
+        share   = 0.08
+        upright = false
+        across  = 13
+        upwards = 7.5
+        lowest  = 14
+        highest = 70
+        away    = 1.35
+    billboard saguaro_board
+        kind    = cyberfall:framed_board_yellow
+        shows   = cyberfall:board_saguaro
+        share   = 0.1
+        upright = false
+        across  = 8
+        upwards = 4.6
+        lowest  = 7
+        highest = 16
+        away    = 1.35
+    billboard asteroid_board
+        kind    = cyberfall:framed_board_black
+        shows   = cyberfall:board_asteroid_blues
+        share   = 0.09
+        upright = false
+        across  = 8
+        upwards = 4.6
+        lowest  = 7
+        highest = 16
+        away    = 1.35
+    billboard spur_board
+        kind    = cyberfall:framed_board_red
+        shows   = cyberfall:board_neon_spur
+        share   = 0.09
+        upright = false
+        across  = 8
+        upwards = 4.6
+        lowest  = 7
+        highest = 16
+        away    = 1.35
+    billboard titan_poster
+        kind    = cyberfall:tall_poster
+        shows   = cyberfall:poster_titan
+        share   = 0.12
+        upright = true
+        across  = 6
+        upwards = 18
+        lowest  = 14
+        highest = 70
+        away    = 1.15
+    billboard helix_poster
+        kind    = cyberfall:tall_poster
+        shows   = cyberfall:poster_helix
+        share   = 0.1
+        upright = true
+        across  = 5
+        upwards = 15
+        lowest  = 8
+        highest = 50
+        away    = 1.15
+    billboard slice_poster
+        kind    = cyberfall:tall_poster
+        shows   = cyberfall:poster_slice
+        share   = 0.1
+        upright = true
+        across  = 5
+        upwards = 15
+        lowest  = 8
+        highest = 50
+        away    = 1.15
+    billboard saguaro_poster
+        kind    = cyberfall:tall_poster
+        shows   = cyberfall:poster_saguaro
+        share   = 0.1
+        upright = true
+        across  = 4
+        upwards = 12
+        lowest  = 6
+        highest = 30
+        away    = 1.15
+    overhead rooms
+        kind      = cyberfall:hung_rooms
+        every     = 60
+        lowest    = 8
+        highest   = 20
+        widest    = 18
+    overhead offices
+        kind      = cyberfall:hung_offices
+        every     = 90
+        lowest    = 18
+        highest   = 34
+        widest    = 40
+    overhead cables
+        kind      = cyberfall:lamp_string
+        every     = 18
+        lowest    = 6
+        highest   = 9
+        widest    = 22
+    overhead plank
+        kind      = cyberfall:plank_walk
+        every     = 26
+        lowest    = 6
+        highest   = 16
+        narrowest = 2
+        widest    = 7
+
+mass cyberfall:roof_hut
+    name  = "Roof Hut"
+    group = "Roofs"
+    walls = cyberfall:dark_panel
+    roof  = cyberfall:dark_trim
+    under = cyberfall:dark_trim
+    inner = cyberfall:dark_trim
+
+mass cyberfall:roof_duct
+    name  = "Roof Duct"
+    group = "Roofs"
+    walls = cyberfall:roof_sheet
+    roof  = cyberfall:roof_sheet
+    under = cyberfall:roof_sheet
+    inner = cyberfall:roof_sheet
+
+mass cyberfall:roof_cooler
+    name  = "Roof Cooler"
+    group = "Roofs"
+    walls = cyberfall:roof_louvres
+    roof  = cyberfall:roof_louvres
+    under = cyberfall:roof_sheet
+    inner = cyberfall:roof_sheet
+
+mass cyberfall:roof_tank
+    name  = "Roof Tank"
+    group = "Roofs"
+    walls = cyberfall:hull_bone
+    roof  = cyberfall:hull_grey
+    under = cyberfall:hull_grey
+    inner = cyberfall:hull_grey
+
+mass cyberfall:roof_red_tank
+    name  = "Roof Tank, Red"
+    group = "Roofs"
+    walls = cyberfall:hull_clay
+    roof  = cyberfall:hull_black
+    under = cyberfall:hull_black
+    inner = cyberfall:hull_black
+
+mass cyberfall:roof_skylight
+    name  = "Skylight"
+    group = "Roofs"
+    walls = cyberfall:roof_glow
+    roof  = cyberfall:roof_glow
+    under = cyberfall:dark_trim
+    inner = cyberfall:dark_trim
+
+mass cyberfall:roof_mast
+    name  = "Roof Mast"
+    group = "Roofs"
+    walls = cyberfall:hull_black
+    roof  = cyberfall:line_red
+    under = cyberfall:hull_black
+    inner = cyberfall:hull_black
+
+finish cyberfall:roof_glow
+    red      = 1
+    green    = 0.72
+    blue     = 0.4
+    glow     = 60
+    surface  = base:metal
+    shader   = "roof_panes"
+
+finish cyberfall:roof_louvres
+    texture   = "intake_grille"
+    tiling    = 1.6
+    red       = 1.5
+    green     = 1.45
+    blue      = 1.4
+    roughness = 0.7
+    surface   = base:metal
+
+finish cyberfall:roof_sheet
+    texture   = "wall_plates"
+    normal    = "wall_plates_normal"
+    tiling    = 2.4
+    red       = 1.35
+    green     = 1.38
+    blue      = 1.36
+    metalness = 0.3
+    roughness = 0.62
+    surface   = base:metal
+
+finish cyberfall:pylon_purple
+    texture   = "wall_concrete"
+    normal    = "wall_concrete_normal"
+    tiling    = 2.6
+    red       = 0.42
+    green     = 0.13
+    blue      = 0.72
+    surface   = base:stone
+
+finish cyberfall:pylon_terracotta
+    texture   = "wall_concrete"
+    normal    = "wall_concrete_normal"
+    tiling    = 2.6
+    red       = 0.95
+    green     = 0.3
+    blue      = 0.13
+    surface   = base:stone
+
+finish cyberfall:pylon_bone
+    texture   = "wall_concrete"
+    normal    = "wall_concrete_normal"
+    tiling    = 2.6
+    red       = 1.25
+    green     = 1.12
+    blue      = 0.92
+    surface   = base:stone
+
+finish cyberfall:freeway_beam
+    texture   = "sheet_plates"
+    tiling    = 3.4
+    red       = 0.62
+    green     = 0.5
+    blue      = 0.38
+    roughness = 0.7
+    metalness = 0.2
+    surface   = base:metal
+
+finish cyberfall:under_panel
+    tiling    = 1
+    red       = 1
+    green     = 0.8
+    blue      = 0.55
+    glow      = 420
+
+prototype cyberfall:underpass_lamp
+    copy_of = cyberfall:ceiling_glow
+    name    = "Underpass Lamp"
+    lamp tube
+        offset_y = 0
+        length   = 1.4
+        candela = 520
+        reach   = 22
+        casts   = false
+        halo    = false
+
+curve cyberfall:oasis_freeway
+    frontage  = false
+    name      = "Oasis Freeway"
+    group     = "Oasis Roads"
+    corner    = 12
+    bend      = 80
+    grade     = 0.06
+    rank      = 4
+    clearance = 4.8
+    tunnel    = 6.2
+    lanes
+        ground       = cyberfall:street_asphalt
+        paint        = cyberfall:street_pink
+        kerb         = cyberfall:raw_concrete
+        concrete     = cyberfall:guideway_concrete
+        crossing     = cyberfall:street_pink
+        crossings    = false
+        wall         = 0
+        lining       = cyberfall:raw_concrete
+        piers        = 26
+        girders      = 6
+        girder_tall  = 1
+        ribs         = 6.5
+        beam         = cyberfall:freeway_beam
+        fascia       = cyberfall:rail_yellow
+        fascia_light = cyberfall:guideway_violet
+        under_light  = cyberfall:under_panel
+        under_lamp   = cyberfall:underpass_lamp
+        under_lamp_every = 13
+    pier purple
+        column  = cyberfall:pylon_purple
+        foot    = cyberfall:rail_yellow
+        band    = cyberfall:rail_yellow
+        warning = base:lane_hazard
+        steel   = cyberfall:freeway_beam
+        light   = cyberfall:line_white
+    pier terracotta
+        column  = cyberfall:pylon_terracotta
+        foot    = cyberfall:pylon_bone
+        band    = cyberfall:pylon_bone
+        warning = base:lane_hazard
+        steel   = cyberfall:freeway_beam
+        light   = cyberfall:line_white
+    pier bone
+        column  = cyberfall:pylon_bone
+        foot    = cyberfall:pylon_purple
+        band    = cyberfall:pylon_purple
+        warning = base:lane_hazard
+        steel   = cyberfall:freeway_beam
+        light   = cyberfall:guideway_amber
+    lane left_barrier "Barrier"
+        width      = 0.25
+        rise       = 0.95
+        lean       = 0.11
+        finish     = cyberfall:guideway_concrete
+        edge       = cyberfall:guideway_concrete
+        row
+            thing    = cyberfall:barrier_light_pink
+            every    = 7
+            side     = 0.075
+            up       = -0.4
+            turn     = -90
+            headroom = 1
+    lane left_shoulder "Shoulder"
+        width      = 1.6
+        oncoming   = true
+        line       = cyberfall:street_purple
+    lane left_outer "Car Lane"
+        width      = 3.7
+        oncoming   = true
+        line       = cyberfall:street_pink
+    lane left_inner "Car Lane"
+        width      = 3.9
+        oncoming   = true
+        stripe
+            finish = cyberfall:street_orange
+            side   = 1.6
+    lane middle_barrier "Barrier"
+        width      = 0.6
+        rise       = 0.95
+        lean       = 0.2
+        finish     = cyberfall:guideway_concrete
+        edge       = cyberfall:guideway_concrete
+        row
+            thing    = cyberfall:freeway_lamp
+            every    = 42
+            up       = -0.95
+            headroom = 12
+        row
+            thing    = cyberfall:barrier_light_amber
+            every    = 7
+            side     = 0.2
+            up       = -0.4
+            turn     = -90
+            headroom = 1
+        row
+            thing    = cyberfall:barrier_light_amber
+            every    = 7
+            side     = -0.2
+            up       = -0.4
+            turn     = 90
+            headroom = 1
+    lane right_inner "Car Lane"
+        width      = 3.9
+        line       = cyberfall:street_pink
+        dash       = 3
+        gap        = 6
+        stripe
+            finish = cyberfall:street_orange
+            side   = -1.6
+    lane right_outer "Car Lane"
+        width      = 3.7
+        line       = cyberfall:street_purple
+    lane right_shoulder "Shoulder"
+        width      = 1.6
+    lane right_barrier "Barrier"
+        width      = 0.25
+        rise       = 0.95
+        lean       = 0.11
+        finish     = cyberfall:guideway_concrete
+        edge       = cyberfall:guideway_concrete
+        row
+            thing    = cyberfall:barrier_light_pink
+            every    = 7
+            side     = -0.075
+            up       = -0.4
+            turn     = 90
+            headroom = 1
+
+part gallery_deck
+    heading "Finishes"
+    slab       : finish
+    floor      : finish
+    edge       : finish
+    steel      : finish
+    rail       : finish
+    panel      : finish
+    glass      : finish
+    roof       : finish
+    heading "Lights"
+    light      : finish
+    strip      : finish
+    lamp       : prototype
+    lamp_every : number = 12 m
+    heading "By Chance"
+    solid      : number = 0.5
+    shelter    : number = 0
+    boards     : number = 0.2
+    blades     : number = 0.2
+    heading "Boards"
+    board_1    : finish
+    board_2    : finish
+    board_3    : finish
+    board_4    : finish
+    board_5    : finish
+    board_6    : finish
+    poster_1   : finish
+    poster_2   : finish
+    poster_3   : finish
+    poster_4   : finish
+    heading "Things"
+    things     : number = 0
+    thing_1    : prototype
+    thing_2    : prototype
+    thing_3    : prototype
+    thing_4    : prototype
+    bench      : prototype
+
+part gallery_flight
+    slab    : finish
+    floor   : finish
+    step    : finish
+    edge    : finish
+    steel   : finish
+    rail    : finish
+    panel   : finish
+    warning : finish
+    strip   : finish
+    columns : boolean = false
+
+finish cyberfall:gallery_glass
+    tiling    = 1
+    red       = 0.55
+    green     = 0.75
+    blue      = 0.72
+    clear     = 0.7
+    roughness = 0.1
+
+finish cyberfall:gallery_floor
+    texture   = "wall_concrete"
+    normal    = "wall_concrete_normal"
+    tiling    = 2
+    red       = 0.62
+    green     = 0.56
+    blue      = 0.52
+    surface   = base:stone
+
+prototype cyberfall:gallery_lamp
+    copy_of = cyberfall:ceiling_glow
+    name    = "Gallery Lamp"
+    lamp tube
+        offset_y = 0
+        length   = 1.4
+        candela = 260
+        reach   = 12
+        casts   = false
+        halo    = false
+
+strand cyberfall:gallery_lower
+    name      = "Lower Gallery"
+    group     = "Galleries"
+    thickness  = 0.02
+    into_walls = false
+    broad     = 3.4
+    gallery_deck
+        slab       = cyberfall:guideway_concrete
+        floor      = cyberfall:gallery_floor
+        edge       = cyberfall:rail_yellow
+        steel      = cyberfall:freeway_beam
+        rail       = cyberfall:dark_trim
+        panel      = cyberfall:pylon_terracotta
+        glass      = cyberfall:gallery_glass
+        roof       = cyberfall:hull_black
+        light      = cyberfall:under_panel
+        strip      = cyberfall:guideway_amber
+        lamp       = cyberfall:gallery_lamp
+        lamp_every = 14
+        solid      = 0.55
+        shelter    = 0
+        boards     = 0.3
+        blades     = 0.42
+        board_1    = cyberfall:board_titan
+        board_2    = cyberfall:board_slice
+        board_3    = cyberfall:board_neon_spur
+        board_4    = cyberfall:board_saguaro
+        board_5    = cyberfall:board_asteroid_blues
+        board_6    = cyberfall:board_helix
+        poster_1   = cyberfall:poster_slice
+        poster_2   = cyberfall:poster_saguaro
+        poster_3   = cyberfall:poster_neon_spur
+        poster_4   = cyberfall:poster_titan
+        things     = 0.55
+        thing_1    = cyberfall:tub_of_petunias
+        thing_2    = cyberfall:potted_san_pedro
+        thing_3    = cyberfall:potted_agave
+        thing_4    = cyberfall:potted_golden_barrel
+        bench      = cyberfall:plaza_bench
+
+strand cyberfall:gallery_upper
+    name      = "Upper Gallery"
+    group     = "Galleries"
+    thickness  = 0.02
+    into_walls = false
+    broad     = 3.4
+    gallery_deck
+        slab       = cyberfall:guideway_concrete
+        floor      = cyberfall:gallery_floor
+        edge       = cyberfall:pylon_purple
+        steel      = cyberfall:freeway_beam
+        rail       = cyberfall:dark_trim
+        panel      = cyberfall:pylon_purple
+        glass      = cyberfall:gallery_glass
+        roof       = cyberfall:hull_black
+        light      = cyberfall:under_panel
+        strip      = cyberfall:guideway_violet
+        lamp       = cyberfall:gallery_lamp
+        lamp_every = 22
+        solid      = 0.4
+        shelter    = 0.5
+        boards     = 0.26
+        blades     = 0.12
+        board_1    = cyberfall:board_titan
+        board_2    = cyberfall:board_slice
+        board_3    = cyberfall:board_neon_spur
+        board_4    = cyberfall:board_saguaro
+        board_5    = cyberfall:board_asteroid_blues
+        board_6    = cyberfall:board_helix
+        poster_1   = cyberfall:poster_slice
+        poster_2   = cyberfall:poster_saguaro
+        poster_3   = cyberfall:poster_neon_spur
+        poster_4   = cyberfall:poster_titan
+        things     = 0.55
+        thing_1    = cyberfall:tub_of_petunias
+        thing_2    = cyberfall:potted_san_pedro
+        thing_3    = cyberfall:potted_agave
+        thing_4    = cyberfall:potted_golden_barrel
+        bench      = cyberfall:plaza_bench
+
+strand cyberfall:gallery_stairs
+    name      = "Gallery Stairs"
+    group     = "Galleries"
+    thickness  = 0.02
+    into_walls = false
+    broad     = 1.7
+    gallery_flight
+        slab    = cyberfall:guideway_concrete
+        floor   = cyberfall:gallery_floor
+        step    = cyberfall:raw_concrete
+        edge    = cyberfall:rail_yellow
+        steel   = cyberfall:freeway_beam
+        rail    = cyberfall:dark_trim
+        panel   = cyberfall:gallery_glass
+        warning = base:lane_hazard
+        strip   = cyberfall:guideway_amber
+        columns = true
+
+strand cyberfall:gallery_stairs_upper
+    name      = "Upper Gallery Stairs"
+    group     = "Galleries"
+    thickness  = 0.02
+    into_walls = false
+    broad     = 1.7
+    gallery_flight
+        slab    = cyberfall:guideway_concrete
+        floor   = cyberfall:gallery_floor
+        step    = cyberfall:raw_concrete
+        edge    = cyberfall:pylon_purple
+        steel   = cyberfall:freeway_beam
+        rail    = cyberfall:dark_trim
+        panel   = cyberfall:gallery_glass
+        warning = base:lane_hazard
+        strip   = cyberfall:guideway_violet
+        columns = false
+
+front cyberfall:gallery_shops
+    name   = "Gallery Shops"
+    height = 3.1
+    depth  = 1.6
+    crowded_shop
+        shop        = 5.6
+        pillar      = 0.4
+        door        = 1.15
+        sill        = 0.45
+        band        = 0.68
+        shut        = 0.16
+        walls       = cyberfall:raw_concrete
+        band_low    = cyberfall:wall_plum
+        band_line   = cyberfall:street_pink
+        floor       = cyberfall:street_slabs
+        frame       = cyberfall:dark_trim
+        glass       = base:shop_glass
+        shutter     = cyberfall:sheet_shutter
+        board       = cyberfall:dark_panel
+        letters     = cyberfall:sign_amber
+        goods       = cyberfall:old_goods
+        other_goods = cyberfall:wall_teal
+        room        = cyberfall:shop_room_warm
+        tube        = cyberfall:shop_tube_warm
+        under_light = cyberfall:sign_amber
+        lamp        = cyberfall:crowded_shop_lamp
+    shop_name "KEYS CUT"
+        font    = cyberfall:sign_plain
+        letters = cyberfall:sign_amber
+        size    = 0.4
+        ware    = cyberfall:ware_parts
+    shop_name "TATTOO"
+        font    = cyberfall:sign_round
+        letters = cyberfall:sign_pink
+        size    = 0.45
+        rim     = cyberfall:sign_pink
+        ware    = cyberfall:ware_office
+    shop_name "REPAIRS"
+        font    = cyberfall:sign_tall
+        letters = cyberfall:ink_dark
+        size    = 0.52
+        board   = cyberfall:board_yellow
+        ware    = cyberfall:ware_electronics
+    shop_name "OPTICS"
+        font    = cyberfall:sign_wide
+        letters = cyberfall:sign_teal
+        size    = 0.36
+        ware    = cyberfall:ware_office
+    shop_name "VIDEO"
+        font    = cyberfall:sign_pixel
+        letters = cyberfall:sign_red
+        size    = 0.42
+        ware    = cyberfall:ware_video
+    shop_name "DENTIST"
+        font    = cyberfall:sign_plain
+        letters = cyberfall:ink_teal
+        size    = 0.36
+        board   = cyberfall:board_white
+        ware    = cyberfall:ware_clinic
+    shop_name "SYNTHS"
+        font    = cyberfall:sign_tube
+        letters = cyberfall:sign_green
+        size    = 0.5
+        ware    = cyberfall:ware_sounds
+    shop_name "WIGS"
+        font    = cyberfall:sign_round
+        letters = cyberfall:sign_amber
+        size    = 0.45
+        ware    = cyberfall:ware_clothes
+    shop_name "LAW"
+        font    = cyberfall:sign_tall
+        letters = cyberfall:sign_white
+        size    = 0.52
+        ware    = cyberfall:ware_office
+    shop_name "BATTERIES"
+        font    = cyberfall:sign_square
+        letters = cyberfall:ink_dark
+        size    = 0.38
+        board   = cyberfall:board_red
+        ware    = cyberfall:ware_parts
+    shop_name "BOOKS"
+        font    = cyberfall:sign_plain
+        letters = cyberfall:sign_green
+        size    = 0.4
+        ware    = cyberfall:ware_books
+    shop_name "CHAIRS"
+        font    = cyberfall:sign_segments
+        letters = cyberfall:sign_pink
+        size    = 0.38
+        ware    = cyberfall:ware_chairs
+
+finish cyberfall:gallery_room
+    tiling = 1
+    red    = 1
+    green  = 0.8
+    blue   = 0.55
+    glow   = 26
+
+routine cyberfall:street_life
+    name    = "Street Life"
+    minutes = 60
+
+    task night
+        hour  = 23
+        place = "home"
+
+    task morning
+        hour  = 7
+        place = "work"
+
+    task noon
+        hour      = 11
+        place     = "leisure"
+        animation = "chat"
+
+    task afternoon
+        hour  = 15
+        place = "stroll"
+
+    task evening
+        hour  = 18.5
+        place = "work"
+
+    task late
+        hour  = 20.5
+        place = "leisure"
+
+scene cyberfall:oasis_city
+    name                = "Oasis City"
+    biome               = "desert"
+    scatter             = 1
+    size                = 6144
+    base_height         = 40
+    relief              = 0
+    wavelength          = 900
+    height_range        = 448
+    scatter_ceiling     = 260
+    scatter_slope       = 0.55
+    spawn_x             = 2010
+    spawn_z             = 2067
+    spawn_yaw           = 72
+    hour                = 18.62
+    day_minutes         = 48
+    weather             = cyberfall:dusk_haze

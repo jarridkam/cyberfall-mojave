@@ -1,0 +1,720 @@
+prototype cyberfall:freeway_lamp
+    name      = "Freeway Lamp"
+    group     = "Highway"
+    mesh      = "freeway_lamp"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "box"
+    draw_distance = 4
+    lamp left
+        offset_x      = 3.2
+        offset_y      = 9.5
+        offset_z      = 0.1
+        red           = 1
+        green         = 0.68
+        blue          = 0.34
+        candela       = 1500
+        reach         = 34
+        source_radius = 0.3
+        flame         = false
+        halo          = false
+        replaces_glow = true
+    lamp right
+        offset_x      = -3.2
+        offset_y      = 9.5
+        offset_z      = 0.1
+        red           = 1
+        green         = 0.68
+        blue          = 0.34
+        candela       = 1500
+        reach         = 34
+        source_radius = 0.3
+        flame         = false
+        halo          = false
+        replaces_glow = true
+
+prototype cyberfall:barrier_light_amber
+    name      = "Barrier Light, Amber"
+    group     = "Highway"
+    mesh      = "barrier_light_amber"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+prototype cyberfall:barrier_light_pink
+    name      = "Barrier Light, Pink"
+    group     = "Highway"
+    mesh      = "barrier_light_pink"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+prototype cyberfall:freeway_gate
+    name      = "Freeway Sensor Gate"
+    group     = "Highway"
+    mesh      = "freeway_gate"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"
+    draw_distance = 4
+    lamp east
+        offset_x      = 5
+        offset_y      = 6.4
+        offset_z      = 0
+        red           = 1
+        green         = 0.68
+        blue          = 0.34
+        candela       = 700
+        reach         = 20
+        source_radius = 0.3
+        flame         = false
+        halo          = false
+        replaces_glow = true
+    lamp west
+        offset_x      = -5
+        offset_y      = 6.4
+        offset_z      = 0
+        red           = 1
+        green         = 0.68
+        blue          = 0.34
+        candela       = 700
+        reach         = 20
+        source_radius = 0.3
+        flame         = false
+        halo          = false
+        replaces_glow = true
+
+prototype cyberfall:guide_sign_town
+    name      = "Road Sign, Coyote Wells"
+    group     = "Highway"
+    mesh      = "guide_sign_town"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"
+    draw_distance = 3
+
+prototype cyberfall:guide_sign_oasis
+    name      = "Road Sign, Oasis"
+    group     = "Highway"
+    mesh      = "guide_sign_oasis"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"
+    draw_distance = 3
+
+prototype cyberfall:town_name_sign
+    name      = "Town Sign, Coyote Wells"
+    group     = "Highway"
+    mesh      = "town_name_sign"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"
+    draw_distance = 3
+    gives_way = 4
+
+prototype cyberfall:road_closed_sign
+    name      = "Road Closed Sign"
+    group     = "Highway"
+    mesh      = "road_closed_sign"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"
+    draw_distance = 3
+    gives_way = 4
+
+prototype cyberfall:river_sign
+    name      = "River Sign"
+    group     = "Highway"
+    mesh      = "river_sign"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"
+    draw_distance = 3
+    gives_way = 4
+
+prototype cyberfall:verse_sign_1
+    name      = "Verse Sign 1"
+    group     = "Highway"
+    mesh      = "verse_sign_1"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"
+    draw_distance = 3
+    gives_way = 4
+
+prototype cyberfall:verse_sign_2
+    name      = "Verse Sign 2"
+    group     = "Highway"
+    mesh      = "verse_sign_2"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"
+    draw_distance = 3
+    gives_way = 4
+
+prototype cyberfall:verse_sign_3
+    name      = "Verse Sign 3"
+    group     = "Highway"
+    mesh      = "verse_sign_3"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"
+    draw_distance = 3
+    gives_way = 4
+
+prototype cyberfall:speed_sign_65
+    name      = "Speed Limit 65"
+    group     = "Highway"
+    mesh      = "speed_sign_65"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "cylinder"
+    collision_radius = 0.09
+    draw_distance = 3
+    gives_way = 2
+
+prototype cyberfall:speed_sign_35
+    name      = "Speed Limit 35"
+    group     = "Highway"
+    mesh      = "speed_sign_35"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "cylinder"
+    collision_radius = 0.09
+    draw_distance = 3
+    gives_way = 2
+
+prototype cyberfall:reflector_post
+    name      = "Reflector Post"
+    group     = "Highway"
+    mesh      = "reflector_post"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "cylinder"
+    collision_radius = 0.05
+    draw_distance = 3
+    gives_way = 0.5
+
+prototype cyberfall:road_barricade
+    name      = "Road Barricade"
+    group     = "Highway"
+    mesh      = "road_barricade"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "box"
+    gives_way = 1.5
+
+prototype cyberfall:power_pole
+    name      = "Power Pole"
+    group     = "Highway"
+    mesh      = "power_pole"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "cylinder"
+    collision_radius = 0.17
+    draw_distance = 2
+
+prototype cyberfall:roadside_board_wide
+    name      = "Roadside Billboard, Wide"
+    group     = "Highway"
+    mesh      = "roadside_board_wide"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"
+    draw_distance = 4
+    lamp left
+        offset_x      = -3.7
+        offset_y      = 3.6
+        offset_z      = 1.9
+        red           = 1
+        green         = 0.68
+        blue          = 0.34
+        candela       = 260
+        reach         = 11
+        source_radius = 0.3
+        flame         = false
+        halo          = false
+        replaces_glow = true
+    lamp right
+        offset_x      = 3.7
+        offset_y      = 3.6
+        offset_z      = 1.9
+        red           = 1
+        green         = 0.68
+        blue          = 0.34
+        candela       = 260
+        reach         = 11
+        source_radius = 0.3
+        flame         = false
+        halo          = false
+        replaces_glow = true
+
+prototype cyberfall:roadside_board_square
+    name      = "Roadside Billboard, Square"
+    group     = "Highway"
+    mesh      = "roadside_board_square"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"
+    draw_distance = 4
+    lamp left
+        offset_x      = -2.2
+        offset_y      = 3.6
+        offset_z      = 1.9
+        red           = 1
+        green         = 0.68
+        blue          = 0.34
+        candela       = 260
+        reach         = 11
+        source_radius = 0.3
+        flame         = false
+        halo          = false
+        replaces_glow = true
+    lamp right
+        offset_x      = 2.2
+        offset_y      = 3.6
+        offset_z      = 1.9
+        red           = 1
+        green         = 0.68
+        blue          = 0.34
+        candela       = 260
+        reach         = 11
+        source_radius = 0.3
+        flame         = false
+        halo          = false
+        replaces_glow = true
+
+prototype cyberfall:roadside_board_wide_saguaro
+    name      = "Roadside Billboard, Saguaro"
+    copy_of   = cyberfall:roadside_board_wide
+    coat picture
+        surface = "picture"
+        finish  = cyberfall:highway_saguaro
+
+prototype cyberfall:roadside_board_wide_slice
+    name      = "Roadside Billboard, Slice"
+    copy_of   = cyberfall:roadside_board_wide
+    coat picture
+        surface = "picture"
+        finish  = cyberfall:highway_slice
+
+prototype cyberfall:roadside_board_wide_mirador
+    name      = "Roadside Billboard, Mirador"
+    copy_of   = cyberfall:roadside_board_wide
+    coat picture
+        surface = "picture"
+        finish  = cyberfall:highway_mirador
+
+prototype cyberfall:roadside_board_square_coupe
+    name      = "Roadside Billboard, Wedge Coupe"
+    copy_of   = cyberfall:roadside_board_square
+    coat picture
+        surface = "picture"
+        finish  = cyberfall:highway_coupe
+
+prototype cyberfall:roadside_board_square_diner
+    name      = "Roadside Billboard, Coyote Diner"
+    copy_of   = cyberfall:roadside_board_square
+    coat picture
+        surface = "picture"
+        finish  = cyberfall:highway_diner
+
+extend vehicle
+    reported : boolean = false
+
+location cyberfall:sensor_gate
+
+finish cyberfall:highway_coupe
+    texture   = "billboard_wedge_coupe"
+    tiling    = 0
+    surface   = base:metal
+
+finish cyberfall:highway_diner
+    texture   = "panel_coyote_diner"
+    tiling    = 0
+    surface   = base:metal
+
+finish cyberfall:highway_saguaro
+    texture   = "board_saguaro"
+    tiling    = 0
+    surface   = base:metal
+
+finish cyberfall:highway_slice
+    texture   = "board_slice"
+    tiling    = 0
+    surface   = base:metal
+
+finish cyberfall:highway_mirador
+    texture   = "board_mirador"
+    tiling    = 0
+    surface   = base:metal
+
+finish cyberfall:county_asphalt
+    texture   = "road_asphalt_worn"
+    normal    = "road_asphalt_worn_normal"
+    tiling    = 4
+    red       = 0.62
+    green     = 0.55
+    blue      = 0.5
+    surface   = base:stone
+    paint     = true
+
+finish cyberfall:county_shoulder
+    texture   = "road_asphalt_worn"
+    normal    = "road_asphalt_worn_normal"
+    tiling    = 4
+    red       = 0.74
+    green     = 0.62
+    blue      = 0.52
+    surface   = base:stone
+    paint     = true
+
+finish cyberfall:county_white
+    texture   = "paint_worn"
+    normal    = "road_asphalt_normal"
+    tiling    = 2.1
+    red       = 0.72
+    green     = 0.69
+    blue      = 0.62
+    surface   = base:stone
+    paint     = true
+
+finish cyberfall:county_yellow
+    texture   = "paint_worn"
+    normal    = "road_asphalt_normal"
+    tiling    = 2.1
+    red       = 0.78
+    green     = 0.45
+    blue      = 0.05
+    surface   = base:stone
+    paint     = true
+
+finish cyberfall:county_tar_1
+    texture   = "tar_seal_1"
+    tiling    = 1
+    cutout    = 0.5
+    roughness = 0.55
+    surface   = base:stone
+    paint     = true
+
+finish cyberfall:county_tar_2
+    texture   = "tar_seal_2"
+    tiling    = 1
+    cutout    = 0.5
+    roughness = 0.55
+    surface   = base:stone
+    paint     = true
+
+finish cyberfall:county_patch
+    texture   = "road_asphalt_worn"
+    normal    = "road_asphalt_worn_normal"
+    tiling    = 4
+    red       = 0.4
+    green     = 0.36
+    blue      = 0.34
+    surface   = base:stone
+    paint     = true
+
+finish cyberfall:county_rumble
+    texture   = "rumble"
+    tiling    = 1
+    cutout    = 0.5
+    surface   = base:stone
+    paint     = true
+
+finish cyberfall:pole_wire
+    red       = 0.03
+    green     = 0.028
+    blue      = 0.026
+    surface   = base:metal
+
+strand cyberfall:power_wires
+    name       = "Power Wires"
+    group      = "Cables"
+    thickness  = 0.036
+    lines      = 4
+    apart      = 0.66
+    into_walls = false
+    slack      = 0.022
+    uneven     = 0.1
+    plain_strand
+        surface = cyberfall:pole_wire
+
+strand cyberfall:phone_wires
+    name       = "Phone Wires"
+    group      = "Cables"
+    thickness  = 0.036
+    lines      = 2
+    apart      = 1.46
+    into_walls = false
+    slack      = 0.022
+    uneven     = 0.1
+    plain_strand
+        surface = cyberfall:pole_wire
+
+curve cyberfall:county_highway
+    frontage  = false
+    name      = "County Highway"
+    group     = "Oasis Roads"
+    corner    = 12
+    bend      = 400
+    grade     = 0.05
+    bank      = 4
+    rank      = 3
+    clearance = 4.8
+    lanes
+        ground    = cyberfall:county_asphalt
+        paint     = cyberfall:county_white
+        kerb      = cyberfall:raw_concrete
+        concrete  = cyberfall:guideway_concrete
+        crossings = false
+        wall      = 0.9
+        deck      = 0.9
+        piers     = 24
+    lane left_shoulder "Shoulder"
+        width      = 3
+        finish     = cyberfall:county_shoulder
+        oncoming   = true
+        line       = cyberfall:county_white
+        line_width = 0.15
+        mark
+            finish = cyberfall:county_rumble
+            length = 2.4
+            width  = 0.34
+            every  = 2.4
+            start  = 1.2
+            side   = -1.1
+        row
+            thing    = cyberfall:reflector_post
+            every    = 61
+            side     = 2.1
+            up       = -0.1
+            headroom = 1
+            only_on_ground = true
+    lane left_outer "Car Lane"
+        width      = 3.7
+        finish     = cyberfall:county_asphalt
+        oncoming   = true
+        line       = cyberfall:county_white
+        line_width = 0.15
+        dash       = 3
+        gap        = 9
+        mark
+            finish = cyberfall:county_tar_1
+            length = 3.4
+            width  = 3.5
+            every  = 17.0
+            start  = 7.0
+            side   = 0
+            chance = 0.65
+        mark
+            finish = cyberfall:county_tar_2
+            length = 3.4
+            width  = 3.5
+            every  = 31.0
+            start  = 15.0
+            side   = 0
+            chance = 0.6
+        mark
+            finish = cyberfall:county_patch
+            length = 4.6
+            width  = 2.5
+            every  = 97
+            start  = 30
+            side   = 0.3
+            chance = 0.7
+    lane left_inner "Car Lane"
+        width      = 3.7
+        finish     = cyberfall:county_asphalt
+        oncoming   = true
+        line       = cyberfall:county_yellow
+        line_width = 0.15
+        mark
+            finish = cyberfall:county_tar_1
+            length = 3.4
+            width  = 3.5
+            every  = 19.3
+            start  = 10.7
+            side   = 0
+            chance = 0.65
+        mark
+            finish = cyberfall:county_tar_2
+            length = 3.4
+            width  = 3.5
+            every  = 34.1
+            start  = 20.3
+            side   = 0
+            chance = 0.6
+        mark
+            finish = cyberfall:county_patch
+            length = 5.3
+            width  = 2.5
+            every  = 114
+            start  = 51
+            side   = 0.3
+            chance = 0.7
+    lane median "Paved Median"
+        width      = 1.8
+        finish     = cyberfall:county_asphalt
+        line       = cyberfall:county_yellow
+        line_width = 0.15
+        mark
+            finish = cyberfall:county_rumble
+            length = 2.4
+            width  = 0.34
+            every  = 2.4
+            start  = 1.2
+            side   = 0
+    lane right_inner "Car Lane"
+        width      = 3.7
+        finish     = cyberfall:county_asphalt
+        line       = cyberfall:county_white
+        line_width = 0.15
+        dash       = 3
+        gap        = 9
+        mark
+            finish = cyberfall:county_tar_1
+            length = 3.4
+            width  = 3.5
+            every  = 21.6
+            start  = 14.4
+            side   = 0
+            chance = 0.65
+        mark
+            finish = cyberfall:county_tar_2
+            length = 3.4
+            width  = 3.5
+            every  = 37.2
+            start  = 25.6
+            side   = 0
+            chance = 0.6
+        mark
+            finish = cyberfall:county_patch
+            length = 6.0
+            width  = 2.5
+            every  = 131
+            start  = 72
+            side   = 0.3
+            chance = 0.7
+    lane right_outer "Car Lane"
+        width      = 3.7
+        finish     = cyberfall:county_asphalt
+        line       = cyberfall:county_white
+        line_width = 0.15
+        mark
+            finish = cyberfall:county_tar_1
+            length = 3.4
+            width  = 3.5
+            every  = 23.9
+            start  = 18.1
+            side   = 0
+            chance = 0.65
+        mark
+            finish = cyberfall:county_tar_2
+            length = 3.4
+            width  = 3.5
+            every  = 40.3
+            start  = 30.9
+            side   = 0
+            chance = 0.6
+        mark
+            finish = cyberfall:county_patch
+            length = 6.699999999999999
+            width  = 2.5
+            every  = 148
+            start  = 93
+            side   = 0.3
+            chance = 0.7
+    lane right_shoulder "Shoulder"
+        width      = 3
+        finish     = cyberfall:county_shoulder
+        mark
+            finish = cyberfall:county_rumble
+            length = 2.4
+            width  = 0.34
+            every  = 2.4
+            start  = 1.2
+            side   = -1.1
+        row
+            thing    = cyberfall:reflector_post
+            every    = 61
+            side     = 2.1
+            up       = -0.1
+            headroom = 1
+            only_on_ground = true

@@ -1,0 +1,17 @@
+// A walk sign: the walker while people may go, a blinking hand when time runs out, else the hand. Shares the clock of the stoplights.
+slider turn    = 0 from 0 to 1
+slider period  = 60 from 10 to 120
+slider walking = 24 from 4 to 60
+
+void surface(spot here, inout look shown)
+{
+    float clock  = mod(here.seconds + turn * period, period);
+    float walker = step(0.5, fract(here.at.x));
+    float going  = clock < walking - 8.0 ? 1.0 : 0.0;
+    float hurry  = clock >= walking - 8.0 && clock < walking ? step(0.5, fract(here.seconds)) : 1.0;
+    vec3  paint  = lit_picture(here.at);
+
+    shown.color     = paint * 0.12;
+    shown.glow      = paint * (walker > 0.5 ? mix(0.004, 1.0, going) : mix(hurry, 0.004, going));
+    shown.roughness = 0.5;
+}

@@ -1,0 +1,983 @@
+part undercity
+    heading "Shape"
+    every      : number = 12 m
+    half       : number = 8.3 m
+    kerb       : number = 4.3 m
+    column     : number = 0.95 m
+    painted    : number = 0.25
+    heading "Finishes"
+    stone      : finish
+    soffit     : finish
+    steel      : finish
+    hazard     : finish
+    cabinet    : finish
+    band       : finish
+    duct       : finish
+    grille     : finish
+    pipe       : finish
+    other_pipe : finish
+    cable      : finish
+    rubber     : finish
+    letters    : finish
+    font       : font
+    heading "Light"
+    light      : finish
+    line       : finish
+    glass      : finish
+    lamp       : prototype
+    sky_lamp   : prototype
+
+part hung_sign
+    text    : text   = ""
+    size    : number = 0.4 m
+    hangs   : number = 0.6 m
+    both    : boolean = true
+    font    : font
+    letters : finish
+    metal   : finish
+    light   : finish
+    line    : finish
+
+part lit_barrier
+    stone  : finish
+    steel  : finish
+    light  : finish
+    hazard : finish
+
+part market_stall
+    steel   : finish
+    roof    : finish
+    sheet   : finish
+    counter : finish
+    board   : finish
+    trim    : finish
+    light   : finish
+    lamp    : prototype
+    heading "Name"
+    text    : text = ""
+    letters : finish
+    font    : font
+    heading "Goods"
+    ware    : shop_ware
+
+finish cyberfall:under_stone
+    texture = "precast_concrete"
+    tiling  = 3
+    red     = 0.4
+    green   = 0.41
+    blue    = 0.43
+    surface = base:stone
+
+finish cyberfall:under_soffit
+    texture = "graphite_panels"
+    tiling  = 4
+    red     = 0.8
+    green   = 0.8
+    blue    = 0.84
+    surface = base:metal
+
+finish cyberfall:under_teal
+    texture = "enclosure_amber_light"
+    tiling  = 1.2
+    surface = base:metal
+
+finish cyberfall:under_duct
+    texture = "sheet_worn_tin"
+    tiling  = 2
+    red     = 0.56
+    green   = 0.6
+    blue    = 0.62
+    surface = base:metal
+
+finish cyberfall:under_grille
+    texture = "intake_grille"
+    surface = base:metal
+
+finish cyberfall:under_lamp
+    red   = 1
+    green = 0.86
+    blue  = 0.66
+    glow  = 900
+
+finish cyberfall:under_line
+    red   = 1
+    green = 0.42
+    blue  = 0.08
+    glow  = 260
+
+finish cyberfall:glass_block
+    texture = "smoked_glass"
+    tiling  = 0.8
+    red     = 0.62
+    green   = 0.36
+    blue    = 0.92
+    glow    = 20
+    surface = base:stone
+
+finish cyberfall:stepped_band
+    texture = "wall_stepped_diamond_band"
+    surface = base:stone
+
+prototype cyberfall:under_glow
+    copy_of = cyberfall:ceiling_glow
+    name    = "Under Deck Lamp"
+    lamp tube
+        offset_y = -0.1
+        red      = 1
+        green    = 0.83
+        blue     = 0.6
+        candela  = 260
+        reach    = 17
+        length   = 1.8
+
+prototype cyberfall:block_glow
+    copy_of = cyberfall:ceiling_glow
+    name    = "Glass Block Light"
+    lamp tube
+        offset_y = -0.1
+        red      = 0.62
+        green    = 0.4
+        blue     = 1
+        candela  = 16
+        reach    = 8
+        length   = 0
+        casts    = false
+
+strand cyberfall:under_deck
+    name       = "Under Deck Structure"
+    group      = "Lowtown"
+    thickness  = 0.05
+    into_walls = false
+    broad      = 16
+    tall       = 7
+    undercity
+        stone      = cyberfall:under_stone
+        soffit     = cyberfall:under_soffit
+        steel      = cyberfall:freeway_beam
+        hazard     = base:lane_hazard
+        cabinet    = cyberfall:teal_metal
+        band       = cyberfall:stepped_band
+        duct       = cyberfall:under_duct
+        grille     = cyberfall:under_grille
+        pipe       = cyberfall:teal_metal
+        other_pipe = cyberfall:pipe_copper
+        cable      = cyberfall:drain_red
+        rubber     = cyberfall:cable_rubber
+        letters    = cyberfall:rail_yellow
+        font       = cyberfall:sign_tall
+        light      = cyberfall:under_lamp
+        line       = cyberfall:under_line
+        glass      = cyberfall:glass_block
+        lamp       = cyberfall:under_glow
+        sky_lamp   = cyberfall:block_glow
+
+strand cyberfall:hung_sign
+    name       = "Hanging Sign"
+    group      = "Lowtown"
+    thickness  = 0.05
+    into_walls = false
+    broad      = 0.3
+    tall       = 0.8
+    hung_sign
+        text    = "STAIRS UP"
+        font    = cyberfall:sign_tall
+        letters = cyberfall:sign_white
+        metal   = cyberfall:dark_panel
+        light   = cyberfall:under_lamp
+        line    = cyberfall:guideway_amber
+
+strand cyberfall:lit_barrier
+    name       = "Lit Barrier"
+    group      = "Street Pieces"
+    thickness  = 0.05
+    into_walls = false
+    broad      = 0.7
+    tall       = 1
+    lit_barrier
+        stone  = cyberfall:under_stone
+        steel  = cyberfall:freeway_beam
+        light  = cyberfall:street_violet_light
+        hazard = base:lane_hazard
+
+curve cyberfall:under_street
+    name      = "Under Street"
+    group     = "Lowtown"
+    corner    = 4
+    bend      = 12
+    grade     = 0.13
+    rank      = 1
+    clearance = 0
+    frontage  = false
+    lanes
+        ground       = cyberfall:street_asphalt
+        paint        = cyberfall:street_pink
+        kerb         = cyberfall:kerb_purple
+        concrete     = cyberfall:raw_concrete
+        crossing     = cyberfall:street_orange
+        crossing_bar = cyberfall:dark_panel
+        lining       = cyberfall:raw_concrete
+        crossing_light = cyberfall:crossing_light_1
+        crossing_lamp  = cyberfall:crossing_lamp_1
+        landing      = cyberfall:guide_dots
+        gantry       = cyberfall:gantry_steel
+        gantry_ribs  = cyberfall:gantry_ribs
+        gantry_foot  = base:lane_hazard
+        gantry_up    = 4.1
+        gantry_head  = cyberfall:signal_head_low_1
+        walk_sign    = cyberfall:walk_sign_1
+        walk_button  = cyberfall:walk_button
+    lane left_walk "Pavement"
+        width  = 5
+        rise   = 0.15
+        finish = cyberfall:under_paving
+    lane left "Car Lane"
+        width      = 3.3
+        oncoming   = true
+        line       = cyberfall:street_pink
+        line_width = 0.14
+        dash       = 1.6
+        gap        = 2.4
+    lane right "Car Lane"
+        width  = 3.3
+    lane right_walk "Pavement"
+        width  = 5
+        rise   = 0.15
+        finish = cyberfall:under_paving
+
+curve cyberfall:under_alley
+    name      = "Under Alley"
+    group     = "Lowtown"
+    corner    = 2.6
+    bend      = 12
+    grade     = 0.13
+    rank      = 0
+    clearance = 0
+    frontage  = false
+    lanes
+        ground       = cyberfall:street_asphalt
+        paint        = cyberfall:street_pink
+        kerb         = cyberfall:kerb_purple
+        concrete     = cyberfall:raw_concrete
+        crossing     = cyberfall:street_orange
+        crossing_bar = cyberfall:dark_panel
+        lining       = cyberfall:raw_concrete
+        crossing_light = cyberfall:crossing_light_2
+        crossing_lamp  = cyberfall:crossing_lamp_2
+        landing      = cyberfall:guide_dots
+        gantry       = cyberfall:gantry_steel
+        gantry_ribs  = cyberfall:gantry_ribs
+        gantry_foot  = base:lane_hazard
+        gantry_up    = 4.1
+        gantry_head  = cyberfall:signal_head_low_2
+        walk_sign    = cyberfall:walk_sign_2
+        walk_button  = cyberfall:walk_button
+    lane left_walk "Pavement"
+        width  = 1.6
+        rise   = 0.15
+        finish = cyberfall:under_paving
+    lane left "Car Lane"
+        width      = 2.6
+        oncoming   = true
+        line       = cyberfall:street_pink
+        line_width = 0.14
+        dash       = 1.6
+        gap        = 2.4
+    lane right "Car Lane"
+        width  = 2.6
+    lane right_walk "Pavement"
+        width  = 1.6
+        rise   = 0.15
+        finish = cyberfall:under_paving
+
+finish cyberfall:under_paving
+    texture = "stone_paving"
+    tiling  = 2.4
+    red     = 0.62
+    green   = 0.6
+    blue    = 0.6
+    surface = base:stone
+
+finish cyberfall:shop_tube_warm
+    red   = 1
+    green = 0.8
+    blue  = 0.52
+    glow  = 700
+
+finish cyberfall:shop_tube_cool
+    red   = 0.86
+    green = 1
+    blue  = 0.94
+    glow  = 700
+
+finish cyberfall:shop_tube_pink
+    red   = 1
+    green = 0.24
+    blue  = 0.62
+    glow  = 620
+
+finish cyberfall:shop_room_warm
+    texture = "wall_painted"
+    tiling  = 2.6
+    red     = 0.92
+    green   = 0.66
+    blue    = 0.4
+    glow    = 1.6
+    surface = base:stone
+
+finish cyberfall:shop_room_cool
+    texture = "wall_painted"
+    tiling  = 2.6
+    red     = 0.56
+    green   = 0.74
+    blue    = 0.68
+    glow    = 1.6
+    surface = base:stone
+
+finish cyberfall:shop_room_pink
+    texture = "wall_painted"
+    tiling  = 2.6
+    red     = 0.62
+    green   = 0.28
+    blue    = 0.5
+    glow    = 1.6
+    surface = base:stone
+
+prototype cyberfall:crowded_shop_lamp
+    copy_of = cyberfall:ceiling_glow
+    name    = "Shop Tubes"
+    lamp tube
+        offset_y = -0.15
+        red      = 1
+        green    = 0.8
+        blue     = 0.58
+        candela  = 70
+        reach    = 8.5
+        length   = 2.4
+        casts    = false
+
+finish cyberfall:neon_cassette_record_shop
+    texture = "neon_cassette_record_shop"
+    lit     = "neon_cassette_record_shop"
+    glow    = 420
+    surface = base:metal
+
+finish cyberfall:neon_cocktail_lounge
+    texture = "neon_cocktail_lounge"
+    lit     = "neon_cocktail_lounge"
+    glow    = 420
+    surface = base:metal
+
+finish cyberfall:neon_electronics_repair
+    texture = "neon_electronics_repair"
+    lit     = "neon_electronics_repair"
+    glow    = 420
+    surface = base:metal
+
+finish cyberfall:neon_taqueria
+    texture = "neon_taqueria"
+    lit     = "neon_taqueria"
+    glow    = 420
+    surface = base:metal
+
+finish cyberfall:panel_arcade_joystick
+    texture = "panel_arcade_joystick"
+    lit     = "panel_arcade_joystick"
+    glow    = 420
+    surface = base:metal
+
+finish cyberfall:panel_coyote_diner
+    texture = "panel_coyote_diner"
+    lit     = "panel_coyote_diner"
+    glow    = 420
+    surface = base:metal
+
+finish cyberfall:panel_cyberware_head
+    texture = "panel_cyberware_head"
+    lit     = "panel_cyberware_head"
+    glow    = 420
+    surface = base:metal
+
+finish cyberfall:panel_mercado_citrus
+    texture = "panel_mercado_citrus"
+    lit     = "panel_mercado_citrus"
+    glow    = 420
+    surface = base:metal
+
+finish cyberfall:screen_wayfinding_hub
+    texture = "screen_wayfinding_hub"
+    lit     = "screen_wayfinding_hub"
+    glow    = 420
+    surface = base:metal
+
+finish cyberfall:screen_stairs
+    texture = "screen_stairs"
+    lit     = "screen_stairs"
+    glow    = 420
+    surface = base:metal
+
+finish cyberfall:screen_elevator
+    texture = "screen_elevator"
+    lit     = "screen_elevator"
+    glow    = 420
+    surface = base:metal
+
+finish cyberfall:screen_magtram_amber
+    texture = "screen_magtram_amber"
+    lit     = "screen_magtram_amber"
+    glow    = 420
+    surface = base:metal
+
+finish cyberfall:wall_desert_jackrabbit
+    texture   = "wall_desert_jackrabbit"
+    roughness = 0.9
+    surface   = base:stone
+
+finish cyberfall:wall_magtram_city
+    texture   = "wall_magtram_city"
+    roughness = 0.9
+    surface   = base:stone
+
+finish cyberfall:wall_mesa_steps
+    texture   = "wall_mesa_steps"
+    roughness = 0.9
+    surface   = base:stone
+
+finish cyberfall:wall_plum_copper_geometric
+    texture   = "wall_plum_copper_geometric"
+    roughness = 0.9
+    surface   = base:stone
+
+finish cyberfall:billboard_desert_soda
+    texture   = "billboard_desert_soda"
+    roughness = 0.9
+    surface   = base:stone
+
+finish cyberfall:billboard_stereo_headphones
+    texture   = "billboard_stereo_headphones"
+    roughness = 0.9
+    surface   = base:stone
+
+finish cyberfall:billboard_wedge_coupe
+    texture   = "billboard_wedge_coupe"
+    roughness = 0.9
+    surface   = base:stone
+
+shop_ware cyberfall:ware_video
+    name      = "Video"
+    shelf_1   = cyberfall:eighties_television
+    shelf_2   = cyberfall:nineties_stereo
+    shelf_3   = cyberfall:eighties_television
+    shelf_gap = 0.62
+    wide      = 0.46
+    room      = cyberfall:shop_room_warm
+    tube      = cyberfall:shop_tube_warm
+    picture   = cyberfall:neon_cassette_record_shop
+
+shop_ware cyberfall:ware_arcade
+    name      = "Arcade"
+    shelf_1   = cyberfall:eighties_television
+    shelf_2   = cyberfall:small_computer
+    shelf_3   = cyberfall:desk_monitor
+    shelf_gap = 0.62
+    wide      = 0.5
+    room      = cyberfall:shop_room_pink
+    tube      = cyberfall:shop_tube_pink
+    picture   = cyberfall:panel_arcade_joystick
+    stand     = cyberfall:street_kiosk
+
+shop_ware cyberfall:ware_mercado
+    name      = "Mercado"
+    shelf_1   = cyberfall:blue_crate
+    shelf_2   = cyberfall:red_crate
+    shelf_3   = cyberfall:milk_carton
+    shelf_gap = 0.4
+    wide      = 0.42
+    room      = cyberfall:shop_room_warm
+    tube      = cyberfall:shop_tube_warm
+    picture   = cyberfall:panel_mercado_citrus
+    stand     = cyberfall:nineties_fridge
+    outside   = cyberfall:red_crate
+
+shop_ware cyberfall:ware_electronics
+    name      = "Electronics"
+    shelf_1   = cyberfall:olive_radio
+    shelf_2   = cyberfall:nineties_stereo
+    shelf_3   = cyberfall:computer
+    shelf_gap = 0.62
+    wide      = 0.6
+    room      = cyberfall:shop_room_cool
+    tube      = cyberfall:shop_tube_cool
+    picture   = cyberfall:neon_electronics_repair
+
+shop_ware cyberfall:ware_taqueria
+    name      = "Taqueria"
+    shelf_1   = cyberfall:standing_bottle
+    shelf_2   = cyberfall:taco_box
+    shelf_3   = cyberfall:coffee_cup
+    shelf_gap = 0.4
+    wide      = 0.3
+    room      = cyberfall:shop_room_warm
+    tube      = cyberfall:shop_tube_warm
+    picture   = cyberfall:neon_taqueria
+    stand     = cyberfall:cold_drink_machine
+    outside   = cyberfall:cantina_stool
+
+shop_ware cyberfall:ware_diner
+    name      = "Diner"
+    shelf_1   = cyberfall:coffee_cup
+    shelf_2   = cyberfall:standing_bottle
+    shelf_3   = cyberfall:milk_carton
+    shelf_gap = 0.4
+    wide      = 0.26
+    room      = cyberfall:shop_room_warm
+    tube      = cyberfall:shop_tube_warm
+    picture   = cyberfall:panel_coyote_diner
+
+shop_ware cyberfall:ware_lounge
+    name      = "Lounge"
+    shelf_1   = cyberfall:bottle_shelf
+    shelf_2   = cyberfall:standing_bottle
+    shelf_3   = cyberfall:bottle_shelf
+    shelf_gap = 0.42
+    wide      = 0.66
+    room      = cyberfall:shop_room_pink
+    tube      = cyberfall:shop_tube_pink
+    picture   = cyberfall:neon_cocktail_lounge
+
+shop_ware cyberfall:ware_parts
+    name      = "Parts"
+    shelf_1   = cyberfall:tower_computer
+    shelf_2   = cyberfall:radio
+    shelf_3   = cyberfall:desk_monitor
+    shelf_gap = 0.62
+    wide      = 0.4
+    room      = cyberfall:shop_room_cool
+    tube      = cyberfall:shop_tube_cool
+    picture   = cyberfall:screen_wayfinding_hub
+    stand     = cyberfall:server_rack
+    outside   = cyberfall:blue_crate
+
+shop_ware cyberfall:ware_cyberware
+    name      = "Cyberware"
+    shelf_1   = cyberfall:shelf_brawler_arm
+    shelf_2   = cyberfall:field_handheld
+    shelf_gap = 0.5
+    wide      = 0.62
+    room      = cyberfall:shop_room_pink
+    tube      = cyberfall:shop_tube_pink
+    picture   = cyberfall:panel_cyberware_head
+
+shop_ware cyberfall:ware_liquor
+    name      = "Liquor"
+    shelf_1   = cyberfall:bottle_shelf
+    shelf_2   = cyberfall:standing_bottle
+    shelf_3   = cyberfall:bottle_shelf
+    shelf_gap = 0.42
+    wide      = 0.66
+    room      = cyberfall:shop_room_warm
+    tube      = cyberfall:shop_tube_warm
+    picture   = cyberfall:neon_cocktail_lounge
+    stand     = cyberfall:nineties_fridge
+    outside   = cyberfall:blue_crate
+
+front cyberfall:lowtown_shops
+    name   = "Lowtown Shops"
+    height = 3.9
+    depth  = 2.2
+    crowded_shop
+        walls       = cyberfall:wall_terracotta
+        band_low    = cyberfall:wall_teal
+        band_line   = cyberfall:wall_yellow
+        floor       = cyberfall:street_slabs
+        frame       = cyberfall:dark_trim
+        glass       = base:shop_glass
+        shutter     = cyberfall:sheet_shutter
+        board       = cyberfall:dark_panel
+        letters     = cyberfall:sign_amber
+        goods       = cyberfall:old_goods
+        other_goods = cyberfall:old_goods_dark
+        room        = cyberfall:shop_room_warm
+        tube        = cyberfall:shop_tube_warm
+        under_light = cyberfall:under_line
+        lamp        = cyberfall:crowded_shop_lamp
+    shop_name "RIO VISION"
+        font    = cyberfall:sign_wide
+        letters = cyberfall:sign_pink
+        size    = 0.5
+        rim     = cyberfall:line_amber
+        ware    = cyberfall:ware_video
+    shop_name "TAQUERIA"
+        font    = cyberfall:sign_round
+        letters = cyberfall:sign_amber
+        size    = 0.6
+        rim     = cyberfall:sign_red
+        ware    = cyberfall:ware_taqueria
+    shop_name "CYBERWARE"
+        font    = cyberfall:sign_wide
+        letters = cyberfall:sign_pink
+        size    = 0.46
+        rim     = cyberfall:sign_violet
+        ware    = cyberfall:ware_cyberware
+    shop_name "SANDIA ELECTRONICS"
+        font    = cyberfall:sign_plain
+        letters = cyberfall:sign_green
+        size    = 0.46
+        rim     = cyberfall:sign_amber
+        ware    = cyberfall:ware_electronics
+    shop_name "COCKTAILS"
+        font    = cyberfall:sign_tube
+        letters = cyberfall:sign_violet
+        size    = 0.6
+        rim     = cyberfall:sign_pink
+        ware    = cyberfall:ware_lounge
+    shop_name "PAWN"
+        font    = cyberfall:sign_square
+        letters = cyberfall:ink_dark
+        size    = 0.6
+        board   = cyberfall:board_yellow
+        rim     = cyberfall:wall_crimson
+        ware    = cyberfall:ware_parts
+
+front cyberfall:lowtown_shops_south
+    name   = "Lowtown Shops, South Side"
+    height = 3.9
+    depth  = 2.2
+    crowded_shop
+        walls       = cyberfall:wall_terracotta
+        band_low    = cyberfall:wall_teal
+        band_line   = cyberfall:wall_yellow
+        floor       = cyberfall:street_slabs
+        frame       = cyberfall:dark_trim
+        glass       = base:shop_glass
+        shutter     = cyberfall:sheet_shutter
+        board       = cyberfall:dark_panel
+        letters     = cyberfall:sign_amber
+        goods       = cyberfall:old_goods
+        other_goods = cyberfall:old_goods_dark
+        room        = cyberfall:shop_room_warm
+        tube        = cyberfall:shop_tube_warm
+        under_light = cyberfall:under_line
+        lamp        = cyberfall:crowded_shop_lamp
+    shop_name "MESA ARCADE"
+        font    = cyberfall:sign_pixel
+        letters = cyberfall:sign_violet
+        size    = 0.5
+        rim     = cyberfall:sign_pink
+        ware    = cyberfall:ware_arcade
+    shop_name "LIQUOR"
+        font    = cyberfall:sign_tall
+        letters = cyberfall:sign_red
+        size    = 0.6
+        rim     = cyberfall:sign_amber
+        ware    = cyberfall:ware_liquor
+    shop_name "RIO BRAVO MERCADO"
+        font    = cyberfall:sign_tall
+        letters = cyberfall:ink_dark
+        size    = 0.66
+        board   = cyberfall:board_yellow
+        rim     = cyberfall:wall_crimson
+        ware    = cyberfall:ware_mercado
+    shop_name "PARTS"
+        font    = cyberfall:sign_square
+        letters = cyberfall:ink_dark
+        size    = 0.6
+        board   = cyberfall:wall_cream
+        rim     = cyberfall:wall_crimson
+        ware    = cyberfall:ware_parts
+    shop_name "COYOTE DINER"
+        font    = cyberfall:sign_round
+        letters = cyberfall:sign_red
+        size    = 0.55
+        board   = cyberfall:wall_cream
+        rim     = cyberfall:sign_amber
+        ware    = cyberfall:ware_diner
+    shop_name "EL SOL CAFE"
+        font    = cyberfall:sign_round
+        letters = cyberfall:sign_amber
+        size    = 0.55
+        rim     = cyberfall:sign_red
+        ware    = cyberfall:ware_diner
+    shop_name "LA LUNA VIDEO"
+        font    = cyberfall:sign_wide
+        letters = cyberfall:sign_violet
+        size    = 0.46
+        rim     = cyberfall:sign_pink
+        ware    = cyberfall:ware_video
+
+mass cyberfall:gate_wall
+    name  = "Gate Wall"
+    group = "Lowtown"
+    walls = cyberfall:under_soffit
+    roof  = cyberfall:under_stone
+    under = cyberfall:under_stone
+    inner = cyberfall:under_stone
+
+mass cyberfall:upper_yard
+    name  = "Upper Yard"
+    group = "Lowtown"
+    walls = cyberfall:under_stone
+    roof  = cyberfall:street_slabs
+    under = cyberfall:under_soffit
+    inner = cyberfall:under_stone
+
+mass cyberfall:court_band
+    name  = "Painted Wall Band"
+    group = "Lowtown"
+    walls = cyberfall:wall_teal
+    roof  = cyberfall:wall_teal
+    under = cyberfall:wall_teal
+    inner = cyberfall:wall_teal
+
+mass cyberfall:lower_yard
+    name  = "Lower Yard"
+    group = "Lowtown"
+    walls = cyberfall:under_stone
+    roof  = cyberfall:under_paving
+    under = cyberfall:under_soffit
+    inner = cyberfall:under_stone
+
+strand cyberfall:under_deck_corner
+    name       = "Under Deck Corner"
+    group      = "Lowtown"
+    thickness  = 0.05
+    into_walls = false
+    broad      = 16
+    tall       = 7
+    undercity
+        every      = 8.1
+        column     = 0
+        stone      = cyberfall:under_stone
+        soffit     = cyberfall:under_soffit
+        steel      = cyberfall:freeway_beam
+        hazard     = base:lane_hazard
+        cabinet    = cyberfall:teal_metal
+        band       = cyberfall:stepped_band
+        duct       = cyberfall:under_duct
+        grille     = cyberfall:under_grille
+        pipe       = cyberfall:teal_metal
+        other_pipe = cyberfall:pipe_copper
+        cable      = cyberfall:drain_red
+        rubber     = cyberfall:cable_rubber
+        letters    = cyberfall:rail_yellow
+        font       = cyberfall:sign_tall
+        light      = cyberfall:under_lamp
+        line       = cyberfall:under_line
+        glass      = cyberfall:glass_block
+        lamp       = cyberfall:under_glow
+        sky_lamp   = cyberfall:block_glow
+curve cyberfall:deck_street
+    name      = "Deck Street"
+    group     = "Oasis Roads"
+    corner    = 4.6
+    bend      = 16
+    grade     = 0.1
+    rank      = 1
+    clearance = 0
+    frontage  = false
+    tunnel    = 5.6
+    lanes
+        ground         = cyberfall:street_asphalt
+        paint          = cyberfall:street_pink
+        kerb           = cyberfall:kerb_purple
+        concrete       = cyberfall:raw_concrete
+        crossing       = cyberfall:street_orange
+        crossing_bar   = cyberfall:dark_panel
+        crossing_lamp  = cyberfall:crossing_lamp_1
+        crossing_light = cyberfall:crossing_light_1
+        signal         = cyberfall:mast_1
+        landing        = cyberfall:guide_dots
+        stop_sign      = cyberfall:stop_projector
+        lining         = cyberfall:raw_concrete
+    lane left_walk "Pavement"
+        width      = 3.6
+        rise       = 0.15
+        finish     = cyberfall:street_slabs
+        row
+            thing    = cyberfall:oasis_lamp
+            every    = 32
+            one_in   = 2
+            first    = 1
+            side     = 1.25
+            turn     = -90
+            headroom = 9.5
+    lane left "Car Lane"
+        width      = 3.5
+        oncoming   = true
+        line       = cyberfall:street_pink
+        line_width = 0.18
+        dash       = 1.6
+        gap        = 2.4
+    lane right "Car Lane"
+        width      = 3.5
+        line       = cyberfall:street_purple
+        line_width = 0.2
+    lane right_bays "Parking"
+        width      = 2.4
+    lane right_walk "Pavement"
+        width      = 3.6
+        rise       = 0.15
+        finish     = cyberfall:street_slabs
+        row
+            thing    = cyberfall:oasis_lamp
+            every    = 32
+            one_in   = 2
+            first    = 0
+            side     = -1.25
+            turn     = 90
+            headroom = 9.5
+
+strand cyberfall:hung_stairs
+    name       = "Sign, Stairs"
+    group      = "Lowtown"
+    thickness  = 0.05
+    into_walls = false
+    broad      = 0.3
+    tall       = 0.8
+    hung_sign
+        text    = "STAIRS UP"
+        font    = cyberfall:sign_tall
+        letters = cyberfall:sign_green
+        metal   = cyberfall:dark_panel
+        light   = cyberfall:under_lamp
+        line    = cyberfall:guideway_amber
+
+
+strand cyberfall:hung_yard
+    name       = "Sign, Yard"
+    group      = "Lowtown"
+    thickness  = 0.05
+    into_walls = false
+    broad      = 0.3
+    tall       = 0.8
+    hung_sign
+        text    = "YARD"
+        font    = cyberfall:sign_tall
+        letters = cyberfall:sign_amber
+        metal   = cyberfall:dark_panel
+        light   = cyberfall:under_lamp
+        line    = cyberfall:guideway_amber
+
+
+strand cyberfall:hung_gate
+    name       = "Sign, Gate"
+    group      = "Lowtown"
+    thickness  = 0.05
+    into_walls = false
+    broad      = 0.3
+    tall       = 0.8
+    hung_sign
+        text    = "GATE 4"
+        font    = cyberfall:sign_tall
+        letters = cyberfall:sign_red
+        metal   = cyberfall:dark_panel
+        light   = cyberfall:under_lamp
+        line    = cyberfall:guideway_amber
+
+
+strand cyberfall:hung_clearance
+    name       = "Sign, Clearance"
+    group      = "Lowtown"
+    thickness  = 0.05
+    into_walls = false
+    broad      = 0.3
+    tall       = 0.8
+    hung_sign
+        text    = "CLEARANCE 12 FT"
+        both    = false
+        font    = cyberfall:sign_tall
+        letters = cyberfall:sign_amber
+        metal   = cyberfall:dark_panel
+        light   = cyberfall:under_lamp
+        line    = cyberfall:guideway_amber
+
+prototype cyberfall:shelf_brawler_arm
+    name      = "Brawler Arm on Show"
+    group     = "Lowtown"
+    mesh      = "human_player_southwest_drifter_brawler_loose"
+    layer     = 1
+    scatter   = 0
+    collision = "none"
+
+shop_ware cyberfall:ware_radios
+    name      = "Radios"
+    shelf_1   = cyberfall:olive_radio
+    shelf_2   = cyberfall:orange_radio
+    shelf_3   = cyberfall:field_handheld
+    wide      = 0.34
+
+shop_ware cyberfall:ware_plants
+    name      = "Plants"
+    shelf_1   = cyberfall:potted_aloe
+    shelf_2   = cyberfall:potted_chile
+    shelf_3   = cyberfall:potted_hens_and_chicks
+    wide      = 0.4
+
+shop_ware cyberfall:ware_snacks
+    name      = "Snacks"
+    shelf_1   = cyberfall:soda_can
+    shelf_2   = cyberfall:taco_box
+    shelf_3   = cyberfall:standing_bottle
+    wide      = 0.24
+
+strand cyberfall:stall_radios
+    name       = "Stall, Radios"
+    group      = "Street Pieces"
+    thickness  = 0.05
+    into_walls = false
+    broad      = 2.6
+    tall       = 2.8
+    market_stall
+        steel   = cyberfall:freeway_beam
+        roof    = cyberfall:sheet_red_profile
+        sheet   = cyberfall:under_duct
+        counter = cyberfall:under_teal
+        board   = cyberfall:dark_panel
+        trim    = cyberfall:under_line
+        light   = cyberfall:under_lamp
+        lamp    = cyberfall:crowded_shop_lamp
+        text    = "RADIO & PARTS"
+        letters = cyberfall:sign_green
+        font    = cyberfall:sign_wide
+        ware    = cyberfall:ware_radios
+
+strand cyberfall:stall_plants
+    name       = "Stall, Plants"
+    group      = "Street Pieces"
+    thickness  = 0.05
+    into_walls = false
+    broad      = 2.6
+    tall       = 2.8
+    market_stall
+        steel   = cyberfall:freeway_beam
+        roof    = cyberfall:under_duct
+        sheet   = cyberfall:under_duct
+        counter = cyberfall:wall_terracotta
+        board   = cyberfall:dark_panel
+        trim    = cyberfall:under_line
+        light   = cyberfall:under_lamp
+        lamp    = cyberfall:crowded_shop_lamp
+        text    = "PLANTAS"
+        letters = cyberfall:sign_amber
+        font    = cyberfall:sign_round
+        ware    = cyberfall:ware_plants
+
+strand cyberfall:stall_snacks
+    name       = "Stall, Snacks"
+    group      = "Street Pieces"
+    thickness  = 0.05
+    into_walls = false
+    broad      = 2.6
+    tall       = 2.8
+    market_stall
+        steel   = cyberfall:freeway_beam
+        roof    = cyberfall:sheet_red_profile
+        sheet   = cyberfall:under_duct
+        counter = cyberfall:kerb_purple
+        board   = cyberfall:dark_panel
+        trim    = cyberfall:under_line
+        light   = cyberfall:under_lamp
+        lamp    = cyberfall:crowded_shop_lamp
+        text    = "TACOS"
+        letters = cyberfall:sign_pink
+        font    = cyberfall:sign_tube
+        ware    = cyberfall:ware_snacks

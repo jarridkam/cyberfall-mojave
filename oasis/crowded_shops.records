@@ -1,0 +1,46 @@
+# Shops with real goods on their shelves. This file has to sort before the ones that use it.
+
+type shop_ware
+    name      : text   = ""
+    heading "On the Shelves"
+    shelf_1   : prototype
+    shelf_2   : prototype
+    shelf_3   : prototype
+    shelf_gap : number = 0.6 m
+    wide      : number = 0.5 m
+    rise      : number = 0 m
+    heading "Standing"
+    stand     : prototype
+    outside   : prototype
+    heading "Look"
+    room      : finish
+    tube      : finish
+    picture   : finish
+
+extend shop_name
+    ware : shop_ware
+
+part crowded_shop
+    shop        : number = 6.4 m
+    pillar      : number = 0.5 m
+    door        : number = 1.15 m
+    sill        : number = 0.62 m
+    band        : number = 0.8 m
+    shut        : number = 0.16
+    heading "Finishes"
+    walls       : finish
+    band_low    : finish
+    band_line   : finish
+    floor       : finish
+    frame       : finish
+    glass       : finish
+    shutter     : finish
+    board       : finish
+    letters     : finish
+    goods       : finish
+    other_goods : finish
+    heading "Light"
+    room        : finish
+    tube        : finish
+    under_light : finish
+    lamp        : prototype

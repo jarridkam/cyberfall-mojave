@@ -1,0 +1,242 @@
+finish cyberfall:gantry_steel
+    texture   = "wall_plates"
+    normal    = "wall_plates_normal"
+    tiling    = 1.6
+    red       = 0.4
+    green     = 0.38
+    blue      = 0.4
+    roughness = 0.7
+    surface   = base:metal
+
+finish cyberfall:gantry_ribs
+    texture   = "wall_plates"
+    tiling    = 2.4
+    red       = 0.24
+    green     = 0.23
+    blue      = 0.25
+    roughness = 0.7
+    surface   = base:metal
+
+finish cyberfall:lens_1
+    texture  = "signal_lenses"
+    lit      = "signal_lenses"
+    glow     = 1400
+    tiling   = 0
+    shader   = "signal_lens"
+    settings = "turn 0"
+
+finish cyberfall:walk_1
+    texture  = "signal_walk"
+    lit      = "signal_walk"
+    glow     = 1100
+    tiling   = 0
+    shader   = "signal_walk"
+    settings = "turn 0"
+
+finish cyberfall:lens_2
+    texture  = "signal_lenses"
+    lit      = "signal_lenses"
+    glow     = 1400
+    tiling   = 0
+    shader   = "signal_lens"
+    settings = "turn 0.5"
+
+finish cyberfall:walk_2
+    texture  = "signal_walk"
+    lit      = "signal_walk"
+    glow     = 1100
+    tiling   = 0
+    shader   = "signal_walk"
+    settings = "turn 0.5"
+
+prototype cyberfall:signal_head_1
+    name      = "Stoplight 1"
+    group     = "Street"
+    mesh      = "signal_head"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+    coat first
+        surface = "signal_lens"
+        finish  = cyberfall:lens_1
+
+prototype cyberfall:signal_head_low_1
+    name      = "Lying Stoplight 1"
+    group     = "Street"
+    mesh      = "signal_head_low"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+    coat first
+        surface = "signal_lens"
+        finish  = cyberfall:lens_1
+
+prototype cyberfall:walk_sign_1
+    name      = "Walk Sign 1"
+    group     = "Street"
+    mesh      = "walk_sign"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+    coat first
+        surface = "signal_walk"
+        finish  = cyberfall:walk_1
+
+prototype cyberfall:mast_1
+    name      = "Stoplight on a Mast 1"
+    group     = "Street"
+    mesh      = "oasis_signal"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"
+    draw_distance = 2
+    coat first
+        surface = "signal_lens"
+        finish  = cyberfall:lens_1
+    coat second
+        surface = "signal_walk"
+        finish  = cyberfall:walk_1
+
+prototype cyberfall:signal_head_2
+    name      = "Stoplight 2"
+    group     = "Street"
+    mesh      = "signal_head"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+    coat first
+        surface = "signal_lens"
+        finish  = cyberfall:lens_2
+
+prototype cyberfall:signal_head_low_2
+    name      = "Lying Stoplight 2"
+    group     = "Street"
+    mesh      = "signal_head_low"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+    coat first
+        surface = "signal_lens"
+        finish  = cyberfall:lens_2
+
+prototype cyberfall:walk_sign_2
+    name      = "Walk Sign 2"
+    group     = "Street"
+    mesh      = "walk_sign"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+    coat first
+        surface = "signal_walk"
+        finish  = cyberfall:walk_2
+
+prototype cyberfall:mast_2
+    name      = "Stoplight on a Mast 2"
+    group     = "Street"
+    mesh      = "oasis_signal"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"
+    draw_distance = 2
+    coat first
+        surface = "signal_lens"
+        finish  = cyberfall:lens_2
+    coat second
+        surface = "signal_walk"
+        finish  = cyberfall:walk_2
+
+prototype cyberfall:walk_button
+    name      = "Walk Button"
+    group     = "Street"
+    mesh      = "signal_button"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+prototype cyberfall:oasis_lamp
+    name      = "Oasis Street Lamp"
+    group     = "Street"
+    mesh      = "oasis_lamp"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision        = "cylinder"
+    collision_radius = 0.38
+    draw_distance    = 3
+    lamp
+        offset_y      = 7.45
+        offset_z      = 1.6
+        red           = 1
+        green         = 0.7
+        blue          = 0.38
+        candela       = 900
+        reach         = 30
+        source_radius = 0.3
+        flame         = false
+        halo          = false
+        replaces_glow = true
+
+prototype cyberfall:oasis_lamp_low
+    name      = "Oasis Path Lamp"
+    group     = "Street"
+    mesh      = "oasis_lamp_low"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision        = "cylinder"
+    collision_radius = 0.38
+    draw_distance    = 3
+    lamp
+        offset_y      = 4.85
+        offset_z      = 1.6
+        red           = 1
+        green         = 0.7
+        blue          = 0.38
+        candela       = 420
+        reach         = 19
+        source_radius = 0.3
+        flame         = false
+        halo          = false
+        replaces_glow = true

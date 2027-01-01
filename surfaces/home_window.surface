@@ -1,0 +1,61 @@
+// A window of a home, laid on a wall once: curtains, blinds or neither, and behind them a lit room that differs from window to window.
+slider light = 1 from 0 to 4
+slider empty = 0.4 from 0 to 1
+slider deep  = 3.6 from 1 to 8
+slider below = 0.7 from 0 to 1.5
+
+void surface(spot here, inout look shown)
+{
+    vec3  place  = here.toward_eye * here.distance;
+    vec3  right  = normalize(cross(vec3(0.0, 1.0, 0.0), here.normal) + vec3(1e-5, 0.0, 0.0));
+    float run_x  = dot(dFdx(place), right);
+    float run_y  = dot(dFdy(place), right);
+    float at_x   = dFdx(here.at.x);
+    float at_y   = dFdy(here.at.x);
+    float wide   = clamp(length(vec2(run_x, run_y)) / max(length(vec2(at_x, at_y)), 1e-7), 0.4, 12.0);
+    float tall   = clamp(length(vec2(dFdx(place.y), dFdy(place.y))) / max(length(vec2(dFdx(here.at.y), dFdy(here.at.y))), 1e-7), 0.4, 8.0);
+    right       *= run_x * at_x + run_y * at_y > 0.0 ? -1.0 : 1.0;
+    vec2  own    = floor(here.at) + floor(here.normal.xz * 3.0 + 0.5) * 9.0;
+    vec2  share  = fract(here.at);
+    vec2  from   = vec2(share.x * wide, (1.0 - share.y) * tall);
+    vec3  into   = vec3(-dot(here.toward_eye, right), -here.toward_eye.y, max(dot(here.toward_eye, here.normal), 0.05));
+    float taste  = random(own + 8.3);
+    float cloth  = random(own + 17.9);
+    float lamp   = random(own + 29.4);
+    float on     = step(empty, random(own + 3.1));
+    float close  = smoothstep(70.0, 20.0, here.distance);
+
+    vec3  tint   = lamp < 0.55 ? vec3(1.0, 0.52, 0.17) : lamp < 0.76 ? vec3(1.0, 0.66, 0.34) : lamp < 0.87 ? vec3(1.0, 0.34, 0.16) : lamp < 0.95 ? vec3(0.95, 0.42, 0.62) : vec3(0.5, 0.95, 0.6);
+    vec3  weave  = cloth < 0.3 ? vec3(0.95, 0.72, 0.42) : cloth < 0.5 ? vec3(0.85, 0.32, 0.14) : cloth < 0.68 ? vec3(0.75, 0.24, 0.28) : cloth < 0.85 ? vec3(0.62, 0.55, 0.24) : vec3(0.5, 0.26, 0.5);
+
+    vec3  safe   = vec3(abs(into.x) < 1e-4 ? 1e-4 : into.x, abs(into.y) < 1e-4 ? 1e-4 : into.y, into.z);
+    vec2  low    = vec2(-0.7, -below);
+    vec2  high   = vec2(wide + 0.7, tall + 0.35);
+    vec2  walls  = (mix(low, high, step(vec2(0.0), safe.xy)) - from) / safe.xy;
+    float back   = deep * (0.7 + 0.6 * taste) / safe.z;
+    float far    = min(min(walls.x, walls.y), back);
+    vec3  met    = vec3(from, 0.0) + safe * far;
+    vec3  bulb   = vec3(wide * (0.25 + 0.5 * taste), tall * 0.95, 1.5);
+    float near   = length((met - bulb) * vec3(1.0, 0.9, 1.0));
+    float lit    = 0.9 / (0.5 + near * near * 0.55);
+    float side   = step(walls.x, min(walls.y, back));
+    float wood   = step(met.y, 0.5 + 0.9 * random(own + floor(met.x / 0.8))) * step(0.3, random(own * 3.3 + floor(met.x / 0.8))) * step(back, min(walls.x, walls.y));
+    vec3  paint  = mix(vec3(0.75, 0.6, 0.42), vec3(0.6, 0.42, 0.34), random(own + 21.0)) * (1.0 - 0.35 * side) * mix(1.0, 0.28, wood);
+    vec3  inside = tint * paint * lit * 0.62;
+
+    vec2  hung   = from + safe.xy / safe.z * 0.14;
+    float left   = wide * mix(0.1, 0.52, random(own + 41.0));
+    float gone   = wide * mix(0.1, 0.52, random(own + 43.0));
+    float drawn  = taste < 0.62 ? max(1.0 - smoothstep(left - 0.03, left, hung.x), smoothstep(wide - gone, wide - gone + 0.03, hung.x)) : 0.0;
+    float fall   = taste >= 0.62 && taste < 0.88 ? smoothstep(tall * (0.15 + 0.6 * random(own + 47.0)), tall * (0.15 + 0.6 * random(own + 47.0)) + 0.02, hung.y) : 0.0;
+    float fold   = mix(0.72, 0.5 + 0.5 * sin(hung.x * 31.0 + 1.7 * sin(hung.x * 7.0 + own.x)), close);
+    float slat   = mix(0.7, 0.45 + 0.55 * smoothstep(0.1, 0.45, abs(fract(hung.y / 0.07) - 0.5)), close);
+    float glare  = 0.35 + 0.65 * exp(-length((hung - bulb.xy) * vec2(0.8, 0.9)) * 0.75);
+    inside       = mix(inside, tint * weave * (0.35 + 0.65 * fold) * glare * 0.95, drawn);
+    inside       = mix(inside, tint * vec3(0.9, 0.8, 0.62) * slat * glare * 0.7, fall);
+
+    shown.color     = vec3(0.012, 0.013, 0.016) + (weave * drawn * (0.4 + 0.6 * fold) + vec3(0.6, 0.55, 0.48) * fall * slat) * 0.07;
+    shown.glow      = inside * on * light;
+    shown.roughness = 0.08;
+    shown.metalness = 0.0;
+}

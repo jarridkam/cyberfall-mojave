@@ -14,7 +14,7 @@ inside cyberfall:new_town/titan
         cyberfall:house_leaf_red stair_door_1_back at -0.075 -3.065 yaw 90
         cyberfall:titan_workshop workshop_1 at -6 -6
         cyberfall:titan_workshop workshop_2 at 1.2 -3.2
-    storey floor_2 level 4.652 height 2.69 floor cyberfall:room_concrete walls cyberfall:hull_grey ceiling cyberfall:room_dark_ceiling
+    storey floor_2 level 4.652 height 2.69 floor cyberfall:room_concrete walls cyberfall:room_concrete ceiling cyberfall:room_dark_ceiling
         room stairwell_2 0 -9.27  2.4 -9.27  2.4 -2.55  0 -2.55
         stairs stairs_2 at 1.2 -4.85 yaw 0
         base:ceiling_light at 1.2 -3.2 above 2.69
@@ -78,7 +78,7 @@ inside cyberfall:new_town/titan
         cyberfall:store_rack at -6.2 5.4 yaw 90
         cyberfall:blue_crate at -3.2 7.6 yaw 12
         cyberfall:red_crate at -8.8 7.9 yaw -7
-    storey floor_3 level 7.652 height 2.69 floor cyberfall:room_concrete walls cyberfall:hull_grey ceiling cyberfall:room_dark_ceiling
+    storey floor_3 level 7.652 height 2.69 floor cyberfall:room_concrete walls cyberfall:room_concrete ceiling cyberfall:room_dark_ceiling
         room stairwell_3 0 -9.27  2.4 -9.27  2.4 -2.55  0 -2.55
         stairs stairs_3 at 1.2 -4.85 yaw 0
         base:ceiling_light at 1.2 -3.2 above 2.69
@@ -138,13 +138,13 @@ inside cyberfall:new_town/titan
         cyberfall:blue_crate at -3.4 -8.6 yaw 5
         cyberfall:red_crate at -4.6 -8.5 yaw -12
         cyberfall:blue_crate at -7.9 -8.4 yaw 30
-    storey between_4 level 10.652 height 2.69 floor cyberfall:room_concrete walls cyberfall:hull_grey ceiling cyberfall:room_dark_ceiling repeat 2 every 3
+    storey between_4 level 10.652 height 2.69 floor cyberfall:room_concrete walls cyberfall:room_concrete ceiling cyberfall:room_dark_ceiling repeat 2 every 3
         room stairwell_4 0 -9.27  2.4 -9.27  2.4 -2.55  0 -2.55
         stairs stairs_4 at 1.2 -4.85 yaw 0
         base:ceiling_light at 1.2 -3.2 above 2.69
         room chute_4 -1.45 -9.27  -0.15 -9.27  -0.15 -7.97  -1.45 -7.97 walls cyberfall:hull_black floor cyberfall:hull_black ceiling cyberfall:hull_black
         hatch chute_hole_4 at -0.8 -8.62 width 1.2 depth 1.2
-    storey between_6 level 16.652 height 2.69 floor cyberfall:room_concrete walls cyberfall:hull_grey ceiling cyberfall:room_dark_ceiling
+    storey between_6 level 16.652 height 2.69 floor cyberfall:room_concrete walls cyberfall:room_concrete ceiling cyberfall:room_dark_ceiling
         room stairwell_6 0 -9.27  2.4 -9.27  2.4 -2.55  0 -2.55
         stairs stairs_6 at 1.2 -4.85 yaw 0
         base:ceiling_light at 1.2 -3.2 above 2.69
@@ -153,13 +153,13 @@ inside cyberfall:new_town/titan
         room ledge_6 -2.9 -9.27  -1.6 -9.27  -1.6 -7.97  -2.9 -7.97
         opening ledge_way_6 at -1.525 -8.62 width 1.1 height 1.5
         base:ceiling_light at -2.25 -8.62 above 2.69
-    storey between_7 level 19.652 height 2.69 floor cyberfall:room_concrete walls cyberfall:hull_grey ceiling cyberfall:room_dark_ceiling repeat 2 every 3
+    storey between_7 level 19.652 height 2.69 floor cyberfall:room_concrete walls cyberfall:room_concrete ceiling cyberfall:room_dark_ceiling repeat 2 every 3
         room stairwell_7 0 -9.27  2.4 -9.27  2.4 -2.55  0 -2.55
         stairs stairs_7 at 1.2 -4.85 yaw 0
         base:ceiling_light at 1.2 -3.2 above 2.69
         room chute_7 -1.45 -9.27  -0.15 -9.27  -0.15 -7.97  -1.45 -7.97 walls cyberfall:hull_black floor cyberfall:hull_black ceiling cyberfall:hull_black
         hatch chute_hole_7 at -0.8 -8.62 width 1.2 depth 1.2
-    storey between_9 level 25.652 height 2.69 floor cyberfall:room_concrete walls cyberfall:hull_grey ceiling cyberfall:room_dark_ceiling
+    storey between_9 level 25.652 height 2.69 floor cyberfall:room_concrete walls cyberfall:room_concrete ceiling cyberfall:room_dark_ceiling
         room stairwell_9 0 -9.27  2.4 -9.27  2.4 -2.55  0 -2.55
         stairs stairs_9 at 1.2 -4.85 yaw 0
         base:ceiling_light at 1.2 -3.2 above 2.69
@@ -168,13 +168,13 @@ inside cyberfall:new_town/titan
         room ledge_9 -2.9 -9.27  -1.6 -9.27  -1.6 -7.97  -2.9 -7.97
         opening ledge_way_9 at -1.525 -8.62 width 1.1 height 1.5
         base:ceiling_light at -2.25 -8.62 above 2.69
-    storey between_10 level 28.652 height 2.69 floor cyberfall:room_concrete walls cyberfall:hull_grey ceiling cyberfall:room_dark_ceiling repeat 2 every 3
+    storey between_10 level 28.652 height 2.69 floor cyberfall:room_concrete walls cyberfall:room_concrete ceiling cyberfall:room_dark_ceiling repeat 2 every 3
         room stairwell_10 0 -9.27  2.4 -9.27  2.4 -2.55  0 -2.55
         stairs stairs_10 at 1.2 -4.85 yaw 0
         base:ceiling_light at 1.2 -3.2 above 2.69
         room chute_10 -1.45 -9.27  -0.15 -9.27  -0.15 -7.97  -1.45 -7.97 walls cyberfall:hull_black floor cyberfall:hull_black ceiling cyberfall:hull_black
         hatch chute_hole_10 at -0.8 -8.62 width 1.2 depth 1.2
-    storey floor_12 level 34.652 height 2.69 floor cyberfall:room_concrete walls cyberfall:hull_grey ceiling cyberfall:room_dark_ceiling
+    storey floor_12 level 34.652 height 2.69 floor cyberfall:room_concrete walls cyberfall:room_concrete ceiling cyberfall:room_dark_ceiling
         room stairwell_12 0 -9.27  2.4 -9.27  2.4 -2.55  0 -2.55
         stairs stairs_12 at 1.2 -4.85 yaw 0
         base:ceiling_light at 1.2 -3.2 above 2.69
@@ -255,7 +255,7 @@ inside cyberfall:new_town/titan
         cyberfall:velvet_sofa at -8.4 8.8 yaw 180
         cyberfall:titan_window window at -8.05 -9.44 yaw 180 above 0.72
         marker offices_post at 6.5 -0.6 yaw 180
-    storey floor_13 level 37.652 height 2.69 floor cyberfall:room_concrete walls cyberfall:hull_grey ceiling cyberfall:room_dark_ceiling
+    storey floor_13 level 37.652 height 2.69 floor cyberfall:room_concrete walls cyberfall:room_concrete ceiling cyberfall:room_dark_ceiling
         room stairwell_13 0 -9.27  2.4 -9.27  2.4 -2.55  0 -2.55
         base:ceiling_light at 1.2 -3.2 above 2.69
         room shaft_13 2.55 -9.27  4.59 -9.27  4.59 -7.23  2.55 -7.23

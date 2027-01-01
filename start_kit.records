@@ -1,0 +1,18 @@
+record cyberfall:own_sidearm loot
+    list = base:player/container/pockets
+    item = cyberfall:my_sidearm
+
+record cyberfall:own_rounds loot
+    list  = base:player/container/pockets
+    item  = cyberfall:pistol_ammo
+    count = 32
+
+record cyberfall:own_bandages loot
+    list  = base:player/container/pockets
+    item  = base:bandage
+    count = 3
+
+patch base:player
+    belt
+        slot1 = cyberfall:my_sidearm
+        slot2 = base:bandage

@@ -1,0 +1,695 @@
+type quick_starts
+    name        : text
+    scene       : scene
+    vehicle_x   : number = 0
+    vehicle_z   : number = 0
+    vehicle_yaw : number = 0
+    hour        : number = 9
+
+type quick_start
+    quick_starts : quick_starts
+    name         : text
+    order        : integer = 0
+    about        : text
+    level        : integer = 8
+    points       : integer = 5
+    picks        : integer = 1
+    money        : integer = 200
+    vehicle      : prototype
+    fuel         : number  = 0.8
+
+type start_value
+    quick_start : quick_start
+    order       : integer = 0
+    skill       : skill
+    attribute   : attribute
+    points      : integer = 50
+
+type start_perk
+    quick_start : quick_start
+    order       : integer = 0
+    perk        : perk
+
+type start_item
+    quick_start : quick_start
+    order       : integer = 0
+    item        : prototype
+    count       : integer = 1
+    key         : integer = -1
+    built_in    : boolean = false
+
+sound cyberfall:title_tune
+    clips         = "music_night_drive_loop"
+    bus           = sound:music
+    volume        = 52
+    volume_spread = 0
+    pitch_spread  = 0
+    limit         = 1
+
+quick_starts cyberfall:quick_starts "Quick Start"
+    scene       = cyberfall:oasis_city
+    vehicle_x   = 1898
+    vehicle_z   = 2280.3
+    vehicle_yaw = 180
+
+    quick_start gunfighter "Gunfighter"
+        about   = "Shoots straight and keeps the guns working. Strong in the open, bad with locks and computers."
+        level   = 8
+        points  = 5
+        picks   = 1
+        money   = 250
+        vehicle = cyberfall:desert_cabrio
+
+        start_value guns
+            skill     = cyberfall:guns
+            points    = 60
+
+        start_value repair
+            skill     = cyberfall:repair
+            points    = 50
+
+        start_value athletics
+            skill     = cyberfall:athletics
+            points    = 45
+
+        start_value streetwise
+            skill     = cyberfall:streetwise
+            points    = 30
+
+        start_value unarmed
+            skill     = cyberfall:unarmed
+            points    = 20
+
+        start_value medical
+            skill     = cyberfall:medical
+            points    = 20
+
+        start_value agility
+            attribute = cyberfall:agility
+            points    = 65
+
+        start_value endurance
+            attribute = cyberfall:endurance
+            points    = 60
+
+        start_value strength
+            attribute = cyberfall:strength
+            points    = 55
+
+        start_value luck
+            attribute = cyberfall:luck
+            points    = 55
+
+        start_perk last_call
+            perk = cyberfall:last_call
+
+        start_perk gunsmith
+            perk = cyberfall:gunsmith
+
+        start_perk roofer
+            perk = cyberfall:roofer
+
+        start_perk night_shift
+            perk = cyberfall:night_shift
+
+        start_item saguaro_magnum
+            item     = cyberfall:saguaro_magnum
+            key      = 1
+
+        start_item border_carbine
+            item     = cyberfall:border_carbine
+            key      = 2
+
+        start_item pit_viper
+            item     = cyberfall:pit_viper
+            key      = 3
+
+        start_item bandage
+            item     = base:bandage
+            count    = 6
+            key      = 4
+
+        start_item pistol_ammo
+            item     = cyberfall:pistol_ammo
+            count    = 90
+
+        start_item rifle_ammo
+            item     = cyberfall:rifle_ammo
+            count    = 90
+
+        start_item spare_parts
+            item     = base:spare_parts
+            count    = 4
+
+    quick_start burglar "Burglar"
+        about   = "Gets in and out unseen. Picks locks, cracks passwords, sees in the dark. Loses an open fight."
+        level   = 8
+        points  = 5
+        picks   = 1
+        money   = 300
+        vehicle = cyberfall:city_car
+
+        start_value stealth
+            skill     = cyberfall:stealth
+            points    = 60
+
+        start_value security
+            skill     = cyberfall:security
+            points    = 60
+
+        start_value hacking
+            skill     = cyberfall:hacking
+            points    = 55
+
+        start_value athletics
+            skill     = cyberfall:athletics
+            points    = 45
+
+        start_value guns
+            skill     = cyberfall:guns
+            points    = 35
+
+        start_value melee
+            skill     = cyberfall:melee
+            points    = 30
+
+        start_value agility
+            attribute = cyberfall:agility
+            points    = 65
+
+        start_value intelligence
+            attribute = cyberfall:intelligence
+            points    = 60
+
+        start_value willpower
+            attribute = cyberfall:willpower
+            points    = 55
+
+        start_value luck
+            attribute = cyberfall:luck
+            points    = 55
+
+        start_perk cheap_shot
+            perk = cyberfall:cheap_shot
+
+        start_perk feather_touch
+            perk = cyberfall:feather_touch
+
+        start_perk third_guess
+            perk = cyberfall:third_guess
+
+        start_perk storm_walker
+            perk = cyberfall:storm_walker
+
+        start_item quiet_nine
+            item     = cyberfall:quiet_nine
+            key      = 1
+
+        start_item cartridge_knife
+            item     = cyberfall:cartridge_knife
+            key      = 2
+
+        start_item bandage
+            item     = base:bandage
+            count    = 4
+            key      = 3
+
+        start_item lockpick
+            item     = base:lockpick
+            count    = 12
+
+        start_item pistol_ammo
+            item     = cyberfall:pistol_ammo
+            count    = 50
+
+        start_item night_eyes_basic
+            item     = cyberfall:night_eyes_basic
+            built_in = true
+
+    quick_start blade "Blade"
+        about   = "Fast, hard to stop and only dangerous up close. Jumps to balconies and hits like a truck."
+        level   = 8
+        points  = 5
+        picks   = 1
+        money   = 200
+        vehicle = cyberfall:buggy
+
+        start_value melee
+            skill     = cyberfall:melee
+            points    = 65
+
+        start_value athletics
+            skill     = cyberfall:athletics
+            points    = 55
+
+        start_value unarmed
+            skill     = cyberfall:unarmed
+            points    = 45
+
+        start_value stealth
+            skill     = cyberfall:stealth
+            points    = 35
+
+        start_value medical
+            skill     = cyberfall:medical
+            points    = 25
+
+        start_value strength
+            attribute = cyberfall:strength
+            points    = 65
+
+        start_value speed
+            attribute = cyberfall:speed
+            points    = 62
+
+        start_value endurance
+            attribute = cyberfall:endurance
+            points    = 62
+
+        start_perk prize_fighter
+            perk = cyberfall:prize_fighter
+
+        start_perk roofer
+            perk = cyberfall:roofer
+
+        start_perk last_call
+            perk = cyberfall:last_call
+
+        start_perk cheap_shot
+            perk = cyberfall:cheap_shot
+
+        start_item lit_katana
+            item     = cyberfall:lit_katana
+            key      = 1
+
+        start_item street_chopper
+            item     = cyberfall:street_chopper
+            key      = 2
+
+        start_item bandage
+            item     = base:bandage
+            count    = 8
+            key      = 3
+
+        start_item jump_legs_basic
+            item     = cyberfall:jump_legs_basic
+            built_in = true
+
+    quick_start talker "Talker"
+        about   = "Talks, trades and pays the way out. Good prices, small fines, a full wallet and a short gun."
+        level   = 8
+        points  = 5
+        picks   = 1
+        money   = 1200
+        vehicle = cyberfall:sundown_lowrider
+
+        start_value streetwise
+            skill     = cyberfall:streetwise
+            points    = 65
+
+        start_value barter
+            skill     = cyberfall:barter
+            points    = 55
+
+        start_value guns
+            skill     = cyberfall:guns
+            points    = 40
+
+        start_value hacking
+            skill     = cyberfall:hacking
+            points    = 30
+
+        start_value security
+            skill     = cyberfall:security
+            points    = 30
+
+        start_value personality
+            attribute = cyberfall:personality
+            points    = 66
+
+        start_value luck
+            attribute = cyberfall:luck
+            points    = 60
+
+        start_value intelligence
+            attribute = cyberfall:intelligence
+            points    = 60
+
+        start_perk known_face
+            perk = cyberfall:known_face
+
+        start_perk honest_eyes
+            perk = cyberfall:honest_eyes
+
+        start_perk regular
+            perk = cyberfall:regular
+
+        start_perk paid_attention
+            perk = cyberfall:paid_attention
+
+        start_item mesa_snub
+            item     = cyberfall:mesa_snub
+            key      = 1
+
+        start_item coral_smg
+            item     = cyberfall:coral_smg
+            key      = 2
+
+        start_item bandage
+            item     = base:bandage
+            count    = 4
+            key      = 3
+
+        start_item pistol_ammo
+            item     = cyberfall:pistol_ammo
+            count    = 120
+
+    quick_start mechanic "Mechanic"
+        about   = "Repairs cars, machines, weapons and people. Carries a shotgun and a toolbox of spare parts."
+        level   = 8
+        points  = 5
+        picks   = 1
+        money   = 300
+        vehicle = cyberfall:rancho_pickup
+
+        start_value repair
+            skill     = cyberfall:repair
+            points    = 70
+
+        start_value medical
+            skill     = cyberfall:medical
+            points    = 45
+
+        start_value hacking
+            skill     = cyberfall:hacking
+            points    = 45
+
+        start_value energy_guns
+            skill     = cyberfall:energy_guns
+            points    = 45
+
+        start_value guns
+            skill     = cyberfall:guns
+            points    = 35
+
+        start_value athletics
+            skill     = cyberfall:athletics
+            points    = 40
+
+        start_value intelligence
+            attribute = cyberfall:intelligence
+            points    = 65
+
+        start_value strength
+            attribute = cyberfall:strength
+            points    = 56
+
+        start_value endurance
+            attribute = cyberfall:endurance
+            points    = 60
+
+        start_perk gunsmith
+            perk = cyberfall:gunsmith
+
+        start_perk night_nurse
+            perk = cyberfall:night_nurse
+
+        start_perk third_guess
+            perk = cyberfall:third_guess
+
+        start_perk paid_attention
+            perk = cyberfall:paid_attention
+
+        start_item gila_shotgun
+            item     = cyberfall:gila_shotgun
+            key      = 1
+
+        start_item dust_devil
+            item     = cyberfall:dust_devil
+            key      = 2
+
+        start_item fire_axe
+            item     = cyberfall:fire_axe
+            key      = 3
+
+        start_item bandage
+            item     = base:bandage
+            count    = 6
+            key      = 4
+
+        start_item shell_ammo
+            item     = cyberfall:shell_ammo
+            count    = 45
+
+        start_item cell_ammo
+            item     = cyberfall:cell_ammo
+            count    = 40
+
+        start_item spare_parts
+            item     = base:spare_parts
+            count    = 15
+
+    quick_start everything "Everything"
+        about   = "For trying things out: every weapon, every part, high skills and too much money."
+        level   = 20
+        points  = 20
+        picks   = 2
+        money   = 10000
+        vehicle = cyberfall:work_pickup
+
+        start_value guns
+            skill     = cyberfall:guns
+            points    = 75
+
+        start_value energy_guns
+            skill     = cyberfall:energy_guns
+            points    = 75
+
+        start_value melee
+            skill     = cyberfall:melee
+            points    = 75
+
+        start_value unarmed
+            skill     = cyberfall:unarmed
+            points    = 75
+
+        start_value stealth
+            skill     = cyberfall:stealth
+            points    = 75
+
+        start_value security
+            skill     = cyberfall:security
+            points    = 75
+
+        start_value streetwise
+            skill     = cyberfall:streetwise
+            points    = 75
+
+        start_value hacking
+            skill     = cyberfall:hacking
+            points    = 75
+
+        start_value medical
+            skill     = cyberfall:medical
+            points    = 75
+
+        start_value repair
+            skill     = cyberfall:repair
+            points    = 75
+
+        start_value athletics
+            skill     = cyberfall:athletics
+            points    = 75
+
+        start_value barter
+            skill     = cyberfall:barter
+            points    = 75
+
+        start_value strength
+            attribute = cyberfall:strength
+            points    = 65
+
+        start_value intelligence
+            attribute = cyberfall:intelligence
+            points    = 65
+
+        start_value willpower
+            attribute = cyberfall:willpower
+            points    = 65
+
+        start_value agility
+            attribute = cyberfall:agility
+            points    = 65
+
+        start_value endurance
+            attribute = cyberfall:endurance
+            points    = 65
+
+        start_value personality
+            attribute = cyberfall:personality
+            points    = 65
+
+        start_value speed
+            attribute = cyberfall:speed
+            points    = 65
+
+        start_value luck
+            attribute = cyberfall:luck
+            points    = 65
+
+        start_perk last_call
+            perk = cyberfall:last_call
+
+        start_perk gunsmith
+            perk = cyberfall:gunsmith
+
+        start_perk roofer
+            perk = cyberfall:roofer
+
+        start_perk night_shift
+            perk = cyberfall:night_shift
+
+        start_perk cheap_shot
+            perk = cyberfall:cheap_shot
+
+        start_perk feather_touch
+            perk = cyberfall:feather_touch
+
+        start_perk third_guess
+            perk = cyberfall:third_guess
+
+        start_perk storm_walker
+            perk = cyberfall:storm_walker
+
+        start_perk prize_fighter
+            perk = cyberfall:prize_fighter
+
+        start_perk known_face
+            perk = cyberfall:known_face
+
+        start_perk honest_eyes
+            perk = cyberfall:honest_eyes
+
+        start_perk regular
+            perk = cyberfall:regular
+
+        start_perk paid_attention
+            perk = cyberfall:paid_attention
+
+        start_perk night_nurse
+            perk = cyberfall:night_nurse
+
+        start_item saguaro_magnum
+            item     = cyberfall:saguaro_magnum
+            key      = 1
+
+        start_item border_carbine
+            item     = cyberfall:border_carbine
+            key      = 2
+
+        start_item gila_shotgun
+            item     = cyberfall:gila_shotgun
+            key      = 3
+
+        start_item coral_smg
+            item     = cyberfall:coral_smg
+            key      = 4
+
+        start_item static_rifle
+            item     = cyberfall:static_rifle
+            key      = 5
+
+        start_item lit_katana
+            item     = cyberfall:lit_katana
+            key      = 6
+
+        start_item coral_sword
+            item     = cyberfall:coral_sword
+            key      = 7
+
+        start_item bandage
+            item     = base:bandage
+            count    = 20
+            key      = 8
+
+        start_item quiet_nine
+            item     = cyberfall:quiet_nine
+
+        start_item turquoise_nine
+            item     = cyberfall:turquoise_nine
+
+        start_item slab_pistol
+            item     = cyberfall:slab_pistol
+
+        start_item mesa_snub
+            item     = cyberfall:mesa_snub
+
+        start_item jackrabbit_smg
+            item     = cyberfall:jackrabbit_smg
+
+        start_item salt_flat_rifle
+            item     = cyberfall:salt_flat_rifle
+
+        start_item dust_devil
+            item     = cyberfall:dust_devil
+
+        start_item sunstroke
+            item     = cyberfall:sunstroke
+
+        start_item agave_machete
+            item     = cyberfall:agave_machete
+
+        start_item street_chopper
+            item     = cyberfall:street_chopper
+
+        start_item saint_sword
+            item     = cyberfall:saint_sword
+
+        start_item red_cord_katana
+            item     = cyberfall:red_cord_katana
+
+        start_item cartridge_knife
+            item     = cyberfall:cartridge_knife
+
+        start_item fire_axe
+            item     = cyberfall:fire_axe
+
+        start_item pistol_ammo
+            item     = cyberfall:pistol_ammo
+            count    = 300
+
+        start_item rifle_ammo
+            item     = cyberfall:rifle_ammo
+            count    = 300
+
+        start_item shell_ammo
+            item     = cyberfall:shell_ammo
+            count    = 150
+
+        start_item cell_ammo
+            item     = cyberfall:cell_ammo
+            count    = 150
+
+        start_item lockpick
+            item     = base:lockpick
+            count    = 30
+
+        start_item spare_parts
+            item     = base:spare_parts
+            count    = 30
+
+        start_item power_cells
+            item     = cyberfall:power_cells
+            built_in = true
+
+        start_item night_eyes
+            item     = cyberfall:night_eyes
+            built_in = true
+
+        start_item jump_legs
+            item     = cyberfall:jump_legs
+            built_in = true
+
+        start_item spine_column
+            item     = cyberfall:spine_column
+            built_in = true

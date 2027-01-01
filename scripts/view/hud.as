@@ -152,7 +152,7 @@ void DrawPrompt()
     {
         Ui::Rectangle(Ui::width * 0.5 - 1, Ui::height * 0.5 - 1, 3, 3, 0xffffffc0);
     }
-    if (!last_target.exists)
+    if (!last_target.exists || (last_target.name == "" && Offer::count == 0))
     {
         return;
     }

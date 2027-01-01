@@ -9,7 +9,7 @@ quest cyberfall:praetorian_rent "The New Rent of [tenant]"
     stays           = 48
     hours           = 72
     late            = "add_standing cyberfall:praetorians -8; fail_quest"
-    journal_start   = "Mirador has raised the rent of [tenant], who will not sign. Mirador has asked Praetorian West to see to it."
+    journal_start   = "Mirador has raised the rent of [tenant] at [tenant.home], who will not sign. Mirador has asked Praetorian West to see to it."
     journal_success = "[tenant] has signed."
     journal_failure = "[tenant] has not signed, and Mirador knows whom to blame."
 
@@ -20,11 +20,11 @@ quest cyberfall:praetorian_rent "The New Rent of [tenant]"
         among    = "cyberfall:new_town/tenant_1 cyberfall:new_town/tenant_2 cyberfall:new_town/tenant_3 cyberfall:new_town/lodger_1 cyberfall:new_town/lodger_2"
         likelier = "honest 0.3; bitter 0.4; money -0.5"
 
-    objective sign "Get [tenant] to sign the new rent"
+    objective sign "Get [tenant] ([tenant.home]) to sign the new rent"
         target = "tenant"
         done   = "open report"
 
-    objective report "Tell [giver]"
+    objective report "Tell [giver] on the second floor of Mirador"
         waits  = true
         target = "giver"
 

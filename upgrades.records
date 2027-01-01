@@ -219,7 +219,7 @@ record cyberfall:own_arm loot
 
 record cyberfall:spine_column prototype
     name      = "Titan Designer Spine Column"
-    mesh      = "gun_case"
+    mesh      = "spine_column"
     surface   = base:metal
     layer     = 1
     scatter   = 0

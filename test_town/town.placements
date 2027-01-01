@@ -283,7 +283,7 @@ cyberfall:kiosk_1                       at  1228.51  1176.60 yaw  90.0 above 0.2
 
 cyberfall:taxi_3                        at   846.38   841.90 yaw 269.8 above 0.118
 cyberfall:city_car_3                    at   890.09   841.90 yaw 269.5 above 0.118
-cyberfall:pickup_1                      at  1046.63   841.90 yaw 268.1 above 1.923
+cyberfall:pickup_1                      at  1059.68   841.90 yaw 268.1 above 1.923
 cyberfall:lowrider_3                    at  1053.41   841.90 yaw 271.0 above 0.829
 cyberfall:taxi_3                        at  1107.37   841.90 yaw 271.8 above 0.15
 cyberfall:pickup_3                      at  1159.44   841.90 yaw 270.0 above 0.118
@@ -299,7 +299,7 @@ cyberfall:buggy_3                       at   864.76   931.90 yaw 269.4 above 0.1
 cyberfall:city_car_3                    at  1078.14   931.90 yaw 271.0 above 0.118
 cyberfall:van_3                         at  1165.02   931.90 yaw 271.7 above 0.118
 cyberfall:city_car_1                    at  1170.63   931.90 yaw 271.0 above 0.118
-cyberfall:hauler_1                      at  1218.17   931.90 yaw 271.5 above 0.118
+cyberfall:hauler_1                      at  1214.62   931.90 yaw 271.5 above 0.118
 cyberfall:taxi_3                        at   853.90   936.10 yaw  89.5 above 0.118
 cyberfall:taxi_3                        at   879.14   936.10 yaw  89.2 above 0.118
 cyberfall:van_1                         at   885.19   936.10 yaw  90.4 above 0.118
@@ -313,15 +313,15 @@ cyberfall:van_3                         at   846.84  1015.65 yaw 271.8 above 0.1
 cyberfall:taxi_3                        at   858.33  1015.65 yaw 269.9 above 0.118
 cyberfall:pickup_1                      at   865.87  1015.65 yaw 268.1 above 0.118
 cyberfall:taxi_3                        at   880.00  1015.65 yaw 268.5 above 0.118
-cyberfall:hauler_3                      at   895.36  1015.65 yaw 270.7 above 0.118
+cyberfall:hauler_3                      at   894.86  1015.65 yaw 270.7 above 0.118
 cyberfall:buggy_3                       at   944.02  1015.65 yaw 268.3 above 0.118
 cyberfall:pickup_3                      at   950.85  1015.65 yaw 269.2 above 0.118
 cyberfall:van_1                         at   969.70  1015.65 yaw 268.9 above 0.118
 cyberfall:van_3                         at   976.24  1015.65 yaw 270.9 above 0.118
 cyberfall:city_car_3                    at   981.47  1015.65 yaw 268.2 above 0.118
 cyberfall:pickup_3                      at   992.85  1015.65 yaw 268.8 above 0.118
-cyberfall:hauler_3                      at  1001.71  1015.65 yaw 268.9 above 0.118
-cyberfall:lowrider_1                    at  1046.39  1015.65 yaw 271.6 above 0.118
+cyberfall:hauler_3                      at  962.46  1015.65 yaw 268.9 above 0.118
+cyberfall:lowrider_1                    at  1066.69  1015.65 yaw 271.6 above 0.118
 cyberfall:wedge_1                       at  1053.56  1015.65 yaw 268.6 above 0.118
 cyberfall:lowrider_1                    at  1060.09  1015.65 yaw 268.9 above 0.118
 cyberfall:city_car_3                    at  1083.30  1015.65 yaw 269.6 above 0.118
@@ -342,7 +342,7 @@ cyberfall:van_1                         at   872.47  1032.35 yaw  91.5 above 0.1
 cyberfall:buggy_3                       at   878.87  1032.35 yaw  90.1 above 0.118
 cyberfall:lowrider_3                    at   885.86  1032.35 yaw  90.9 above 0.118
 cyberfall:buggy_3                       at   892.89  1032.35 yaw  89.9 above 0.118
-cyberfall:wedge_1                       at   898.26  1032.35 yaw  88.9 above 0.118
+cyberfall:wedge_1                       at   941.71  1032.35 yaw  88.9 above 0.118
 cyberfall:lowrider_3                    at   935.68  1032.35 yaw  90.2 above 0.118
 cyberfall:taxi_1                        at   952.48  1032.35 yaw  88.7 above 0.118
 cyberfall:pickup_1                      at   965.55  1032.35 yaw  91.0 above 0.118
@@ -391,9 +391,9 @@ cyberfall:taxi_1                        at  1169.80  1116.10 yaw  91.4 above 0.1
 cyberfall:buggy_1                       at  1208.55  1116.10 yaw  88.9 above 0.118
 cyberfall:buggy_3                       at   831.99  1201.90 yaw 270.8 above 0.118
 cyberfall:pickup_1                      at   878.29  1201.90 yaw 270.8 above 0.118
-cyberfall:buggy_1                       at   898.67  1201.90 yaw 270.6 above 0.118
+cyberfall:buggy_1                       at   896.82  1201.90 yaw 270.6 above 0.118
 cyberfall:hauler_1                      at   936.46  1201.90 yaw 269.9 above 0.118
-cyberfall:hauler_3                      at  1047.40  1201.90 yaw 271.3 above 0.118
+cyberfall:hauler_3                      at  1048.75  1201.90 yaw 271.3 above 0.118
 cyberfall:taxi_1                        at   841.92  1206.10 yaw  91.5 above 0.118
 cyberfall:lowrider_3                    at   940.43  1206.10 yaw  89.0 above 0.118
 cyberfall:buggy_1                       at   947.15  1206.10 yaw  88.3 above 0.118
@@ -426,25 +426,25 @@ cyberfall:city_car_1                    at  1015.65  1059.09 yaw   0.3 above 0.1
 cyberfall:lowrider_3                    at  1015.65  1065.49 yaw   1.1 above 0.118
 cyberfall:buggy_3                       at  1015.65  1079.74 yaw   0.2 above 0.118
 cyberfall:taxi_3                        at  1015.65  1091.93 yaw   1.7 above 0.118
-cyberfall:buggy_3                       at  1015.65  1098.85 yaw   1.1 above 0.118
-cyberfall:taxi_3                        at  1015.65  1131.28 yaw   1.5 above 0.118
+cyberfall:buggy_3                       at  1015.65  1086.65 yaw   1.1 above 0.118
+cyberfall:taxi_3                        at  1015.65  1131.68 yaw   1.5 above 0.118
 cyberfall:taxi_1                        at  1015.65  1138.01 yaw 358.7 above 0.118
 cyberfall:pickup_1                      at  1015.65  1145.18 yaw 358.3 above 0.118
 cyberfall:city_car_3                    at  1015.65  1163.51 yaw 358.1 above 0.118
 cyberfall:pickup_3                      at  1015.65  1170.38 yaw   1.4 above 0.118
 cyberfall:buggy_3                       at  1015.65  1183.15 yaw   0.7 above 0.118
-cyberfall:city_car_1                    at  1015.65  1188.47 yaw 359.7 above 0.118
+cyberfall:city_car_1                    at  1015.65  1178.72 yaw 359.7 above 0.118
 cyberfall:van_3                         at  1032.35   889.34 yaw 179.9 above 0.119
 cyberfall:van_3                         at  1032.35   908.67 yaw 180.1 above 0.118
 cyberfall:lowrider_3                    at  1032.35   915.47 yaw 181.2 above 0.109
 cyberfall:taxi_3                        at  1032.35   954.79 yaw 180.1 above 0.118
 cyberfall:pickup_1                      at  1032.35   980.00 yaw 180.4 above 0.118
 cyberfall:pickup_1                      at  1032.35   993.17 yaw 179.1 above 0.118
-cyberfall:lowrider_3                    at  1032.35  1046.86 yaw 181.9 above 0.118
+cyberfall:lowrider_3                    at  1032.35  1066.96 yaw 181.9 above 0.118
 cyberfall:van_1                         at  1032.35  1054.44 yaw 180.5 above 0.118
 cyberfall:taxi_3                        at  1032.35  1060.82 yaw 180.0 above 0.118
 cyberfall:taxi_1                        at  1032.35  1076.92 yaw 180.6 above 0.118
-cyberfall:wedge_1                       at  1032.35  1098.34 yaw 178.8 above 0.118
+cyberfall:wedge_1                       at  1032.35  1096.44 yaw 178.8 above 0.118
 cyberfall:van_1                         at  1032.35  1161.35 yaw 179.9 above 0.118
 cyberfall:van_1                         at  1018.80   722.57 yaw 359.9 above -0.001
 cyberfall:van_1                         at  1018.80   778.42 yaw   1.3 above -0.001
@@ -463,7 +463,7 @@ cyberfall:city_car_1                    at  1029.20   807.59 yaw 179.7 above -0.
 cyberfall:wedge_1                       at  1029.20   862.15 yaw 181.8 above 0.805
 cyberfall:van_3                         at  1029.20   868.52 yaw 178.5 above 0.454
 cyberfall:buggy_1                       at  1029.20   972.98 yaw 179.9 above 0.118
-cyberfall:hauler_1                      at  1029.20   997.15 yaw 180.9 above 0.118
+cyberfall:hauler_1                      at  1029.20   996.95 yaw 180.9 above 0.118
 cyberfall:taxi_3                        at  1131.90   953.37 yaw   0.3 above 0.118
 cyberfall:lowrider_3                    at  1131.90   960.65 yaw 358.9 above 0.118
 cyberfall:city_car_3                    at  1131.90   995.60 yaw   0.8 above 0.118
@@ -476,7 +476,7 @@ cyberfall:buggy_3                       at  1231.90   955.21 yaw 359.2 above 0.1
 cyberfall:buggy_3                       at  1231.90   981.65 yaw 359.3 above 0.11
 cyberfall:lowrider_3                    at  1231.90  1086.88 yaw   1.0 above 0.148
 cyberfall:buggy_1                       at  1231.90  1140.52 yaw   1.8 above 0.118
-cyberfall:pickup_1                      at  1236.10  1045.75 yaw 178.1 above 0.141
+cyberfall:pickup_1                      at  1236.10  1047.40 yaw 178.1 above 0.141
 cyberfall:city_car_3                    at  1236.10  1139.47 yaw 181.7 above 0.118
 cyberfall:lowrider_3                    at  1236.10  1174.61 yaw 181.6 above 0.118
 
@@ -705,16 +705,16 @@ inside cyberfall:block_1
         cyberfall:pendant_lamp_1 at -4.45 -1.99 above 3.08
         cyberfall:steel_stairs_1 at -5.10 -1.30
         hatch at -5.07 -5.00 width 1.3 depth 3.38
-        cyberfall:shop_door shop_door_1 at 2.710 7.940 yaw 0
-        cyberfall:shop_door shop_door_1_other at 5.290 7.940 yaw 180
+        cyberfall:shop_door shop_door_1 at 2.695 8.102 yaw 0 scale 1.0195
+        cyberfall:shop_door shop_door_1_other at 5.305 8.102 yaw 180 scale 1.0195
     storey floor_1 level 4.65 height 2.55 floor cyberfall:room_floor_boards walls cyberfall:room_stucco ceiling cyberfall:room_stucco
         room landing_1_0 -5.750 -7.750 -3.150 -7.750 -3.150 7.750 -5.750 7.750 walls cyberfall:room_stucco
         room flat_1_1 -3.000 0.075 5.750 0.075 5.750 7.750 -3.000 7.750 walls cyberfall:room_plaster
         opening at -3.075 1.2 width 1.3 height 2.02
-        cyberfall:street_door flat_door_1_1 at -3.075 1.840 yaw 90
+        cyberfall:street_door flat_door_1_1 at -3.075 1.855 yaw 90 scale 1.035
         room flat_1_2 -3.000 -7.750 5.750 -7.750 5.750 -0.075 -3.000 -0.075 walls cyberfall:room_plaster
         opening at -3.075 -1.2 width 1.3 height 2.02
-        cyberfall:street_door flat_door_1_2 at -3.075 -0.560 yaw 90
+        cyberfall:street_door flat_door_1_2 at -3.075 -0.545 yaw 90 scale 1.035
         cyberfall:pendant_lamp_1 at -3.75 -4.0 above 1.53
         cyberfall:pendant_lamp_1 at -3.75 1.0 above 1.53
         cyberfall:pendant_lamp_1 at -3.75 5.0 above 1.53
@@ -746,10 +746,10 @@ inside cyberfall:block_1
         room landing_2_0 -5.750 -7.750 -3.150 -7.750 -3.150 7.750 -5.750 7.750 walls cyberfall:room_stucco
         room flat_2_1 -3.000 0.075 5.750 0.075 5.750 7.750 -3.000 7.750 walls cyberfall:room_plaster
         opening at -3.075 1.2 width 1.3 height 2.02
-        cyberfall:street_door flat_door_2_1 at -3.075 1.840 yaw 90
+        cyberfall:street_door flat_door_2_1 at -3.075 1.855 yaw 90 scale 1.035
         room flat_2_2 -3.000 -7.750 5.750 -7.750 5.750 -0.075 -3.000 -0.075 walls cyberfall:room_red_walls
         opening at -3.075 -1.2 width 1.3 height 2.02
-        cyberfall:street_door flat_door_2_2 at -3.075 -0.560 yaw 90
+        cyberfall:street_door flat_door_2_2 at -3.075 -0.545 yaw 90 scale 1.035
         cyberfall:pendant_lamp_1 at -3.75 -4.0 above 1.53
         cyberfall:pendant_lamp_1 at -3.75 1.0 above 1.53
         cyberfall:pendant_lamp_1 at -3.75 5.0 above 1.53
@@ -787,16 +787,16 @@ inside cyberfall:block_4
         room workshop_4 2.075 -5.750 9.750 -5.750 9.750 -2.075 2.075 -2.075 floor cyberfall:room_tread_plate walls cyberfall:room_brick ceiling cyberfall:room_concrete
         opening at -8.850 -2.000
         opening at 8.850 -2.000
-        cyberfall:street_door door_1 at 8.640 -5.940 yaw 180
-        cyberfall:street_door door_2 at 0.640 -5.940 yaw 180
-        cyberfall:street_door door_3 at -3.360 -5.940 yaw 180
-        cyberfall:street_door door_4 at -7.360 -5.940 yaw 180
-        cyberfall:street_door door_5 at -4.640 5.940 yaw 0
-        cyberfall:street_door door_6 at -0.640 5.940 yaw 0
-        cyberfall:street_door door_7 at 3.360 5.940 yaw 0
-        cyberfall:street_door door_8 at 7.360 5.940 yaw 0
-        cyberfall:street_door door_9 at 9.940 4.640 yaw 90
-        cyberfall:street_door door_10 at 9.940 0.640 yaw 90
+        cyberfall:street_door door_1 at 8.655 -6.082 yaw 180 scale 1.035
+        cyberfall:street_door door_2 at 0.655 -6.082 yaw 180 scale 1.035
+        cyberfall:street_door door_3 at -3.345 -6.082 yaw 180 scale 1.035
+        cyberfall:street_door door_4 at -7.345 -6.082 yaw 180 scale 1.035
+        cyberfall:street_door door_5 at -4.655 6.082 yaw 0 scale 1.035
+        cyberfall:street_door door_6 at -0.655 6.082 yaw 0 scale 1.035
+        cyberfall:street_door door_7 at 3.345 6.082 yaw 0 scale 1.035
+        cyberfall:street_door door_8 at 7.345 6.082 yaw 0 scale 1.035
+        cyberfall:street_door door_9 at 10.082 4.655 yaw 90 scale 1.035
+        cyberfall:street_door door_10 at 10.082 0.655 yaw 90 scale 1.035
         cyberfall:bar_counter_1 at -6.09 -0.18 yaw 0
         cyberfall:bar_stool_1 drink_1 at -7.39 0.57 yaw 180
         cyberfall:bar_stool_1 drink_2 at -6.54 0.57 yaw 180
@@ -858,8 +858,8 @@ inside cyberfall:block_4
         cyberfall:rack_2 at 9.51 -3.73 yaw 270
         cyberfall:terminal_1 at 2.24 -4.35 yaw 90
         cyberfall:wall_shelf_2 at 2.30 -3.11 yaw 90
-        cyberfall:shop_door shop_door_1 at -9.940 -1.290 yaw 270
-        cyberfall:shop_door shop_door_1_other at -9.940 1.290 yaw 90
+        cyberfall:shop_door shop_door_1 at -10.102 -1.305 yaw 270 scale 1.0195
+        cyberfall:shop_door shop_door_1_other at -10.102 1.305 yaw 90 scale 1.0195
 
 inside cyberfall:block_5
     storey ground level 0.14 height 3.6 floor cyberfall:room_floor_tiles walls cyberfall:room_stucco ceiling cyberfall:room_stucco
@@ -872,7 +872,7 @@ inside cyberfall:block_5
         room flat_4 0.075 -7.750 11.750 -7.750 11.750 -0.075 0.075 -0.075 floor cyberfall:room_floor_boards walls cyberfall:room_plaster ceiling cyberfall:room_stucco
         opening at -10.850 0.000
         opening at 10.850 0.000
-        cyberfall:street_door door_1 at -2.640 7.940 yaw 0
+        cyberfall:street_door door_1 at -2.655 8.082 yaw 0 scale 1.035
         cyberfall:bar_counter_1 at -8.09 1.82 yaw 0
         cyberfall:bar_stool_1 at -9.39 2.58 yaw 76
         cyberfall:bar_stool_1 at -8.54 2.58 yaw 70
@@ -941,30 +941,30 @@ inside cyberfall:block_5
         cyberfall:pendant_lamp_1 at 2.99 -1.99 above 2.58
         cyberfall:pendant_lamp_1 at 8.83 -5.83 above 2.58
         cyberfall:pendant_lamp_1 at 8.83 -1.99 above 2.58
-        cyberfall:shop_door shop_door_1 at -8.710 -7.940 yaw 180
-        cyberfall:shop_door shop_door_1_other at -11.290 -7.940 yaw 0
-        cyberfall:shop_door shop_door_2 at -11.940 -7.290 yaw 270
-        cyberfall:shop_door shop_door_2_other at -11.940 -4.710 yaw 90
-        cyberfall:shop_door shop_door_3 at -11.940 0.710 yaw 270
-        cyberfall:shop_door shop_door_3_other at -11.940 3.290 yaw 90
-        cyberfall:shop_door shop_door_4 at -11.940 4.710 yaw 270
-        cyberfall:shop_door shop_door_4_other at -11.940 7.290 yaw 90
-        cyberfall:shop_door shop_door_5 at -0.710 -7.940 yaw 180
-        cyberfall:shop_door shop_door_5_other at -3.290 -7.940 yaw 0
-        cyberfall:shop_door shop_door_6 at -7.290 7.940 yaw 0
-        cyberfall:shop_door shop_door_6_other at -4.710 7.940 yaw 180
-        cyberfall:shop_door shop_door_7 at -11.290 7.940 yaw 0
-        cyberfall:shop_door shop_door_7_other at -8.710 7.940 yaw 180
-        cyberfall:shop_door shop_door_8 at 3.290 -7.940 yaw 180
-        cyberfall:shop_door shop_door_8_other at 0.710 -7.940 yaw 0
-        cyberfall:shop_door shop_door_9 at 11.940 -4.710 yaw 90
-        cyberfall:shop_door shop_door_9_other at 11.940 -7.290 yaw 270
-        cyberfall:shop_door shop_door_10 at 11.940 3.290 yaw 90
-        cyberfall:shop_door shop_door_10_other at 11.940 0.710 yaw 270
-        cyberfall:shop_door shop_door_11 at 11.940 7.290 yaw 90
-        cyberfall:shop_door shop_door_11_other at 11.940 4.710 yaw 270
-        cyberfall:shop_door shop_door_12 at 7.290 -7.940 yaw 180
-        cyberfall:shop_door shop_door_12_other at 4.710 -7.940 yaw 0
+        cyberfall:shop_door shop_door_1 at -8.695 -8.102 yaw 180 scale 1.0195
+        cyberfall:shop_door shop_door_1_other at -11.305 -8.102 yaw 0 scale 1.0195
+        cyberfall:shop_door shop_door_2 at -12.102 -7.305 yaw 270 scale 1.0195
+        cyberfall:shop_door shop_door_2_other at -12.102 -4.695 yaw 90 scale 1.0195
+        cyberfall:shop_door shop_door_3 at -12.102 0.695 yaw 270 scale 1.0195
+        cyberfall:shop_door shop_door_3_other at -12.102 3.305 yaw 90 scale 1.0195
+        cyberfall:shop_door shop_door_4 at -12.102 4.695 yaw 270 scale 1.0195
+        cyberfall:shop_door shop_door_4_other at -12.102 7.305 yaw 90 scale 1.0195
+        cyberfall:shop_door shop_door_5 at -0.695 -8.102 yaw 180 scale 1.0195
+        cyberfall:shop_door shop_door_5_other at -3.305 -8.102 yaw 0 scale 1.0195
+        cyberfall:shop_door shop_door_6 at -7.305 8.102 yaw 0 scale 1.0195
+        cyberfall:shop_door shop_door_6_other at -4.695 8.102 yaw 180 scale 1.0195
+        cyberfall:shop_door shop_door_7 at -11.305 8.102 yaw 0 scale 1.0195
+        cyberfall:shop_door shop_door_7_other at -8.695 8.102 yaw 180 scale 1.0195
+        cyberfall:shop_door shop_door_8 at 3.305 -8.102 yaw 180 scale 1.0195
+        cyberfall:shop_door shop_door_8_other at 0.695 -8.102 yaw 0 scale 1.0195
+        cyberfall:shop_door shop_door_9 at 12.102 -4.695 yaw 90 scale 1.0195
+        cyberfall:shop_door shop_door_9_other at 12.102 -7.305 yaw 270 scale 1.0195
+        cyberfall:shop_door shop_door_10 at 12.102 3.305 yaw 90 scale 1.0195
+        cyberfall:shop_door shop_door_10_other at 12.102 0.695 yaw 270 scale 1.0195
+        cyberfall:shop_door shop_door_11 at 12.102 7.305 yaw 90 scale 1.0195
+        cyberfall:shop_door shop_door_11_other at 12.102 4.695 yaw 270 scale 1.0195
+        cyberfall:shop_door shop_door_12 at 7.305 -8.102 yaw 180 scale 1.0195
+        cyberfall:shop_door shop_door_12_other at 4.695 -8.102 yaw 0 scale 1.0195
 
 inside cyberfall:block_7
     storey ground level 0.14 height 3.6 floor cyberfall:room_floor_tiles walls cyberfall:room_stucco ceiling cyberfall:room_stucco
@@ -978,15 +978,15 @@ inside cyberfall:block_7
         opening at 6.850 2.000
         opening at -6.850 -2.000
         opening at 6.850 -2.000
-        cyberfall:street_door door_1 at 6.640 -9.940 yaw 180
-        cyberfall:street_door door_2 at -1.360 -9.940 yaw 180
-        cyberfall:street_door door_3 at -6.640 9.940 yaw 0
-        cyberfall:street_door door_4 at 1.360 9.940 yaw 0
-        cyberfall:street_door door_5 at 7.940 8.640 yaw 90
-        cyberfall:street_door door_6 at 7.940 0.640 yaw 90
-        cyberfall:street_door door_7 at -7.940 -8.640 yaw 270
-        cyberfall:street_door door_8 at -7.940 -0.640 yaw 270
-        cyberfall:street_door door_9 at -7.940 7.360 yaw 270
+        cyberfall:street_door door_1 at 6.655 -10.082 yaw 180 scale 1.035
+        cyberfall:street_door door_2 at -1.345 -10.082 yaw 180 scale 1.035
+        cyberfall:street_door door_3 at -6.655 10.082 yaw 0 scale 1.035
+        cyberfall:street_door door_4 at 1.345 10.082 yaw 0 scale 1.035
+        cyberfall:street_door door_5 at 8.082 8.655 yaw 90 scale 1.035
+        cyberfall:street_door door_6 at 8.082 0.655 yaw 90 scale 1.035
+        cyberfall:street_door door_7 at -8.082 -8.655 yaw 270 scale 1.035
+        cyberfall:street_door door_8 at -8.082 -0.655 yaw 270 scale 1.035
+        cyberfall:street_door door_9 at -8.082 7.345 yaw 270 scale 1.035
         cyberfall:bar_counter_1 at -4.09 3.83 yaw 0
         cyberfall:bar_stool_1 at -5.39 4.58 yaw 22
         cyberfall:bar_stool_1 at -4.54 4.58 yaw 50
@@ -1064,10 +1064,10 @@ inside cyberfall:block_7
         cyberfall:pendant_lamp_1 at 1.99 -3.99 above 2.58
         cyberfall:pendant_lamp_1 at 5.83 -7.83 above 2.58
         cyberfall:pendant_lamp_1 at 5.83 -3.99 above 2.58
-        cyberfall:shop_door shop_door_1 at -7.940 2.710 yaw 270
-        cyberfall:shop_door shop_door_1_other at -7.940 5.290 yaw 90
-        cyberfall:shop_door shop_door_2 at 7.940 -2.710 yaw 90
-        cyberfall:shop_door shop_door_2_other at 7.940 -5.290 yaw 270
+        cyberfall:shop_door shop_door_1 at -8.102 2.695 yaw 270 scale 1.0195
+        cyberfall:shop_door shop_door_1_other at -8.102 5.305 yaw 90 scale 1.0195
+        cyberfall:shop_door shop_door_2 at 8.102 -2.695 yaw 90 scale 1.0195
+        cyberfall:shop_door shop_door_2_other at 8.102 -5.305 yaw 270 scale 1.0195
 
 inside cyberfall:block_8
     storey ground level 0.14 height 3.6 floor cyberfall:room_floor_tiles walls cyberfall:room_stucco ceiling cyberfall:room_stucco
@@ -1084,14 +1084,14 @@ inside cyberfall:block_8
         room workshop_4 0.075 -7.750 11.750 -7.750 11.750 -0.075 0.075 -0.075 floor cyberfall:room_tread_plate walls cyberfall:room_brick ceiling cyberfall:room_concrete
         opening at -10.850 0.000
         opening at 10.850 0.000
-        cyberfall:street_door door_1 at 10.640 -7.940 yaw 180
-        cyberfall:street_door door_2 at -1.360 -7.940 yaw 180
-        cyberfall:street_door door_3 at -9.360 -7.940 yaw 180
-        cyberfall:street_door door_4 at 11.940 6.640 yaw 90
-        cyberfall:street_door door_5 at 11.940 -1.360 yaw 90
-        cyberfall:street_door door_6 at -11.940 -6.640 yaw 270
-        cyberfall:street_door door_7 at -11.940 1.360 yaw 270
-        cyberfall:street_door door_8 at -11.940 5.360 yaw 270
+        cyberfall:street_door door_1 at 10.655 -8.082 yaw 180 scale 1.035
+        cyberfall:street_door door_2 at -1.345 -8.082 yaw 180 scale 1.035
+        cyberfall:street_door door_3 at -9.345 -8.082 yaw 180 scale 1.035
+        cyberfall:street_door door_4 at 12.082 6.655 yaw 90 scale 1.035
+        cyberfall:street_door door_5 at 12.082 -1.345 yaw 90 scale 1.035
+        cyberfall:street_door door_6 at -12.082 -6.655 yaw 270 scale 1.035
+        cyberfall:street_door door_7 at -12.082 1.345 yaw 270 scale 1.035
+        cyberfall:street_door door_8 at -12.082 5.345 yaw 270 scale 1.035
         cyberfall:bar_counter_1 at -8.09 1.82 yaw 0
         cyberfall:bar_stool_1 drink_1 at -9.39 2.58 yaw 180
         cyberfall:bar_stool_1 drink_2 at -8.54 2.58 yaw 180
@@ -1202,10 +1202,10 @@ inside cyberfall:block_8
         cyberfall:ceiling_tube_1 at 5.91 -1.99 above 3.50
         cyberfall:ceiling_tube_1 at 9.80 -5.83 above 3.50
         cyberfall:ceiling_tube_1 at 9.80 -1.99 above 3.50
-        cyberfall:shop_door shop_door_1 at -3.290 7.940 yaw 0
-        cyberfall:shop_door shop_door_1_other at -0.710 7.940 yaw 180
-        cyberfall:shop_door shop_door_2 at 3.290 -7.940 yaw 180
-        cyberfall:shop_door shop_door_2_other at 0.710 -7.940 yaw 0
+        cyberfall:shop_door shop_door_1 at -3.305 8.025 yaw 0 scale 1.0195
+        cyberfall:shop_door shop_door_1_other at -0.695 8.025 yaw 180 scale 1.0195
+        cyberfall:shop_door shop_door_2 at 3.305 -8.102 yaw 180 scale 1.0195
+        cyberfall:shop_door shop_door_2_other at 0.695 -8.102 yaw 0 scale 1.0195
 
 inside cyberfall:block_10
     storey ground level 0.14 height 3.6 floor cyberfall:room_floor_tiles walls cyberfall:room_stucco ceiling cyberfall:room_stucco
@@ -1214,7 +1214,7 @@ inside cyberfall:block_10
         room flat_3 -5.750 -9.750 5.750 -9.750 5.750 -2.075 -5.750 -2.075 floor cyberfall:room_floor_boards walls cyberfall:room_plaster ceiling cyberfall:room_stucco
         opening at -4.850 2.000
         opening at -4.850 -2.000
-        cyberfall:street_door door_1 at -5.940 3.360 yaw 270
+        cyberfall:street_door door_1 at -6.082 3.345 yaw 270 scale 1.035
         cyberfall:bar_counter_1 at -2.09 3.83 yaw 0
         cyberfall:bar_stool_1 at -3.39 4.58 yaw 19
         cyberfall:bar_stool_1 at -2.54 4.58 yaw 73
@@ -1252,12 +1252,12 @@ inside cyberfall:block_10
         cyberfall:pendant_lamp_1 at -2.88 -3.99 above 2.58
         cyberfall:pendant_lamp_1 at 2.88 -7.83 above 2.58
         cyberfall:pendant_lamp_1 at 2.88 -3.99 above 2.58
-        cyberfall:shop_door shop_door_1 at 5.940 1.290 yaw 90
-        cyberfall:shop_door shop_door_1_other at 5.940 -1.290 yaw 270
-        cyberfall:shop_door shop_door_2 at 5.940 5.290 yaw 90
-        cyberfall:shop_door shop_door_2_other at 5.940 2.710 yaw 270
-        cyberfall:shop_door shop_door_3 at 5.940 9.290 yaw 90
-        cyberfall:shop_door shop_door_3_other at 5.940 6.710 yaw 270
+        cyberfall:shop_door shop_door_1 at 6.025 1.305 yaw 90 scale 1.0195
+        cyberfall:shop_door shop_door_1_other at 6.025 -1.305 yaw 270 scale 1.0195
+        cyberfall:shop_door shop_door_2 at 6.102 5.305 yaw 90 scale 1.0195
+        cyberfall:shop_door shop_door_2_other at 6.102 2.695 yaw 270 scale 1.0195
+        cyberfall:shop_door shop_door_3 at 6.102 9.305 yaw 90 scale 1.0195
+        cyberfall:shop_door shop_door_3_other at 6.102 6.695 yaw 270 scale 1.0195
 
 inside cyberfall:block_12
     storey ground level 0.14 height 3.6 floor cyberfall:room_floor_tiles walls cyberfall:room_stucco ceiling cyberfall:room_stucco
@@ -1267,7 +1267,7 @@ inside cyberfall:block_12
         room flat_4 0.075 -7.750 7.750 -7.750 7.750 -0.075 0.075 -0.075 floor cyberfall:room_floor_boards walls cyberfall:room_brick ceiling cyberfall:room_stucco
         opening at -6.850 0.000
         opening at 6.850 0.000
-        cyberfall:street_door door_1 at 7.940 -1.360 yaw 90
+        cyberfall:street_door door_1 at 8.082 -1.345 yaw 90 scale 1.035
         cyberfall:wall_shelf_1 at -5.10 0.30 yaw 0
         cyberfall:wall_shelf_2 at -3.24 0.30 yaw 0
         cyberfall:wall_shelf_1 at -1.38 0.30 yaw 0
@@ -1318,5 +1318,5 @@ inside cyberfall:block_12
         cyberfall:diner_table_2 at 3.91 -3.91 yaw 0
         cyberfall:bar_stool_1 at 3.61 -3.29 yaw 0
         cyberfall:bar_stool_1 at 4.26 -4.53 yaw 0
-        cyberfall:shop_door shop_door_1 at 7.940 3.290 yaw 90
-        cyberfall:shop_door shop_door_1_other at 7.940 0.710 yaw 270
+        cyberfall:shop_door shop_door_1 at 8.102 3.305 yaw 90 scale 1.0195
+        cyberfall:shop_door shop_door_1_other at 8.102 0.695 yaw 270 scale 1.0195

@@ -34,7 +34,7 @@ quest cyberfall:praetorian_recover "What the Comets Took"
     role officer
         among = "cyberfall:new_town/officer_1"
 
-    objective get "Get the [loss] of [owner] back from the Comets"
+    objective get "Get the [loss] of [owner] out of the Comets' goods locker in the Static Cactus"
         target = "locker"
         done   = "open bring"
 

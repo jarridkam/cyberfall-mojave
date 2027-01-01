@@ -1,0 +1,130 @@
+part food
+
+patch cyberfall:apple
+    food
+
+patch cyberfall:avocado
+    food
+
+patch cyberfall:beer
+    food
+
+patch cyberfall:bread
+    food
+
+patch cyberfall:cereal
+    food
+
+patch cyberfall:cheese
+    food
+
+patch cyberfall:chile_green
+    food
+
+patch cyberfall:chile_red
+    food
+
+patch cyberfall:coffee_cup
+    food
+
+patch cyberfall:corn
+    food
+
+patch cyberfall:crackers
+    food
+
+patch cyberfall:egg
+    food
+
+patch cyberfall:gin
+    food
+
+patch cyberfall:hot_sauce
+    food
+
+patch cyberfall:jam
+    food
+
+patch cyberfall:ketchup
+    food
+
+patch cyberfall:lemon
+    food
+
+patch cyberfall:melon
+    food
+
+patch cyberfall:onion
+    food
+
+patch cyberfall:orange
+    food
+
+patch cyberfall:potato_1
+    food
+
+patch cyberfall:potato_2
+    food
+
+patch cyberfall:potato_3
+    food
+
+patch cyberfall:rum
+    food
+
+patch cyberfall:soda_can
+    food
+
+patch cyberfall:soda_cola
+    food
+
+patch cyberfall:soda_lime
+    food
+
+patch cyberfall:soda_orange
+    food
+
+patch cyberfall:squash
+    food
+
+patch cyberfall:standing_bottle
+    food
+
+patch cyberfall:steak
+    food
+
+patch cyberfall:taco_box
+    food
+
+patch cyberfall:tequila
+    food
+
+patch cyberfall:tin_beans
+    food
+
+patch cyberfall:tin_chile
+    food
+
+patch cyberfall:tin_corn
+    food
+
+patch cyberfall:tin_meat
+    food
+
+patch cyberfall:tin_peaches
+    food
+
+patch cyberfall:tomato
+    food
+
+patch cyberfall:tortillas
+    food
+
+patch cyberfall:water_bottle
+    food
+
+patch cyberfall:whiskey
+    food
+
+patch cyberfall:wine
+    food

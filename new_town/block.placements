@@ -21,7 +21,7 @@ cyberfall:town_lot motel_lot around 1076.3 1076.1 1126.25 1076.1 1126.25 1106.25
 
 cyberfall:yellow_cantina cantina at 1047.60 1045.25 yaw 180 above 0.27
 cyberfall:terracotta_house a_spec at 1064.70 1045.25 yaw 180 above 0.27
-cyberfall:brick_lofts lofts at 1086.65 1047.55 yaw 180 above 0.258
+cyberfall:brick_lofts_2 lofts at 1086.65 1047.55 yaw 180 above 0.258
 cyberfall:adobe_inn inn at 1116.40 1047.55 yaw 180 above 0.258
 cyberfall:ochre_flats ochre at 1049.40 1098.75 yaw 0 above 0.275
 cyberfall:terracotta_house headtrip at 1068.60 1099.00 yaw 0 above 0.275
@@ -41,7 +41,7 @@ cyberfall:yellow_hydrant at 1068.6 1034.3 yaw 0 above 0.27
 cyberfall:plaza_bench at 1075.2 1035.0 yaw 0 above 0.27
 cyberfall:bronze_bin at 1076.9 1034.7 yaw 0 above 0.27
 cyberfall:street_kiosk at 1099.7 1037.3 yaw 180 above 0.27
-cyberfall:tram_stop at 1104.0 1035.2 yaw 180 above 0.27
+cyberfall:tram_stop tram_stop_oasis at 1104.0 1035.2 yaw 180 above 0.27
 cyberfall:bronze_bin at 1106.2 1034.7 yaw 0 above 0.27
 cyberfall:yellow_hydrant at 1129.6 1050.0 yaw 90 above 0.27
 cyberfall:green_bin at 1129.7 1062.0 yaw 270 above 0.27
@@ -63,18 +63,20 @@ cyberfall:plaza_lamp at 1102.6 1061.0 yaw 0 above 0.27
 
 cyberfall:green_bin at 1041.2 1053.6 yaw 0 above 0.278
 cyberfall:green_bin at 1041.9 1053.6 yaw 0 above 0.278
-cyberfall:blue_crate at 1050.2 1053.5 yaw 12 above 0.237
-cyberfall:red_crate at 1050.9 1053.4 yaw -8 above 0.23
+cyberfall:bare_blue_crate at 1050.2 1053.5 yaw 12 above 0.237
+cyberfall:bare_red_crate at 1050.9 1053.4 yaw -8 above 0.23
+cyberfall:goods_red_crate_junk goods_1 at 1050.9 1053.4 yaw -8 above 0.23
 cyberfall:ranch_road_lamp at 1057.2 1062.0 yaw 0 above 0.27
 cyberfall:green_bin at 1064.0 1053.6 yaw 0 above 0.217
 cyberfall:water_van saguaro_water_car_1 at 1068.6 1060.6 yaw 88 above 0.271 vehicle.faction cyberfall:saguaro_water lock.locked true lock.level 60 alarm.armed true alarm.level 60 vehicle.fuel 60
 cyberfall:low_bench at 1043.6 1053.3 yaw 0 above 0.278
 cyberfall:green_bin at 1083.4 1058.3 yaw 0 above 0.251
 cyberfall:green_bin at 1084.1 1058.3 yaw 0 above 0.251
-cyberfall:blue_crate at 1090.4 1058.4 yaw 20 above 0.251
+cyberfall:bare_blue_crate at 1090.4 1058.4 yaw 20 above 0.251
 cyberfall:ranch_road_lamp at 1093.6 1063.6 yaw 0 above 0.278
 cyberfall:work_pickup innkeeper_car at 1096.8 1061.4 yaw 176 above 0.271 vehicle.owner cyberfall:new_town/innkeeper lock.locked true lock.level 15 lock.key cyberfall:key_innkeeper
-cyberfall:red_crate at 1113.0 1058.3 yaw 6 above 0.251
+cyberfall:bare_red_crate at 1113.0 1058.3 yaw 6 above 0.251
+cyberfall:goods_red_crate_fruit goods_2 at 1113.0 1058.3 yaw 6 above 0.251
 cyberfall:ranch_road_lamp at 1120.6 1062.0 yaw 0 above 0.278
 cyberfall:mesa_wagon grocer_car at 1115.4 1063.4 yaw 92 above 0.278 vehicle.owner cyberfall:new_town/grocer lock.locked true lock.level 30 lock.key cyberfall:key_grocer
 cyberfall:road_works at 1111.5 1073.3 yaw 90 above 0.119
@@ -89,7 +91,8 @@ cyberfall:ranch_road_lamp at 1072.4 1079.6 yaw 0 above 0.282
 cyberfall:green_bin at 1044.0 1090.4 yaw 0 above 0.282
 cyberfall:green_bin at 1044.7 1090.4 yaw 0 above 0.275
 cyberfall:low_bench at 1053.6 1090.2 yaw 180 above 0.221
-cyberfall:blue_crate at 1072.7 1090.6 yaw 14 above 0.221
+cyberfall:bare_blue_crate at 1072.7 1090.6 yaw 14 above 0.221
+cyberfall:goods_blue_crate_junk goods_3 at 1072.7 1090.6 yaw 14 above 0.221
 cyberfall:desert_post_box at 1079.0 1109.4 yaw 180 above 0.27
 cyberfall:mesa_news_box at 1080.0 1109.4 yaw 180 above 0.27
 cyberfall:plaza_bench at 1062.0 1109.2 yaw 180 above 0.27
@@ -118,9 +121,9 @@ cyberfall:chrome_wedge residents_car_3 at 1068.0 1032.35 yaw 91 above 0.118 vehi
 cyberfall:mint_lowrider regular_car at 1085.0 1032.4 yaw 89 above 0.118 vehicle.owner cyberfall:new_town/regular lock.locked true lock.level 40 lock.key cyberfall:key_regular
 cyberfall:patrol_car police_car_1 at 1096.0 1032.3 yaw 90 above 0.118 vehicle.faction cyberfall:police lock.locked true lock.level 70 alarm.armed true alarm.level 70 vehicle.fuel 55 lock.key cyberfall:key_police
 cyberfall:coyote_coupe keeper_car at 1032.35 1052.0 yaw 0 above 0.118 vehicle.owner cyberfall:new_town/keeper lock.locked true lock.level 25 lock.key cyberfall:key_keeper
-cyberfall:pickup gun_seller_car at 1032.4 1060.5 yaw 1 above 0.118 vehicle.owner cyberfall:new_town/gun_seller lock.locked true lock.level 20 lock.key cyberfall:key_gun_seller
-cyberfall:desert_cabrio cactus_player_car at 1032.3 1088.0 yaw 359 above 0.118 vehicle.owner cyberfall:new_town/cactus_player lock.locked true lock.level 15 lock.key cyberfall:key_cactus_player
-cyberfall:van tinkerer_car at 1032.35 1097.0 yaw 0 above 0.118 vehicle.owner cyberfall:new_town/tinkerer lock.locked true lock.level 15 lock.key cyberfall:key_tinkerer
+cyberfall:pickup gun_seller_car at 1058.5 1032.35 yaw 90 above 0.118 vehicle.owner cyberfall:new_town/gun_seller lock.locked true lock.level 20 lock.key cyberfall:key_gun_seller
+cyberfall:desert_cabrio cactus_player_car at 1032.3 1089.3 yaw 359 above 0.118 vehicle.owner cyberfall:new_town/cactus_player lock.locked true lock.level 15 lock.key cyberfall:key_cactus_player
+cyberfall:van tinkerer_car at 1032.35 1096.5 yaw 0 above 0.118 vehicle.owner cyberfall:new_town/tinkerer lock.locked true lock.level 15 lock.key cyberfall:key_tinkerer
 cyberfall:wedge dreamer_car at 1131.7 1090.0 yaw 180 above 0.118 vehicle.owner cyberfall:new_town/dreamer lock.locked true lock.level 45 lock.key cyberfall:key_dreamer
 cyberfall:lowrider residents_car_4 at 1070.0 1111.7 yaw 270 above 0.118 vehicle.faction cyberfall:residents lock.locked true lock.level 10
 
@@ -134,7 +137,7 @@ marker yard at 1086.0 1080.0 yaw 180
 
 cyberfall:town_barkeep keeper at 1052.0 1036.6 yaw 180 above 0.27 day.routine cyberfall:barkeeper day.home cyberfall:new_town/cantina/bed_1 day.work cyberfall:new_town/cantina/behind_bar day.leisure cyberfall:new_town/cantina/drink_1 trade.store cyberfall:new_town/cantina/shelf_1 container.contents cyberfall:pockets_keeper
 cyberfall:gun_dealer gun_seller at 1064.7 1036.6 yaw 180 above 0.27 day.routine cyberfall:worker day.home cyberfall:new_town/cantina/bed_2 day.work cyberfall:new_town/a_spec/counter day.leisure cyberfall:new_town/cantina/drink_2 trade.stock cyberfall:gun_goods trade.store cyberfall:new_town/a_spec/safe trade.money 400 container.contents cyberfall:pockets_gun_seller
-cyberfall:shopkeeper_woman grocer at 1078.0 1036.6 yaw 180 above 0.27 day.routine cyberfall:worker day.home cyberfall:new_town/cantina/bed_3 day.work cyberfall:new_town/lofts/counter day.leisure cyberfall:new_town/cantina/drink_3 trade.stock cyberfall:general_goods trade.store cyberfall:new_town/lofts/shelf_1 trade.money 250 container.contents cyberfall:pockets_grocer
+cyberfall:shopkeeper_woman grocer at 1078.0 1036.6 yaw 180 above 0.27 day.routine cyberfall:worker day.home cyberfall:new_town/cantina/bed_3 day.work cyberfall:new_town/lofts/counter day.leisure cyberfall:new_town/cantina/drink_3 trade.stock cyberfall:general_goods trade.store cyberfall:new_town/lofts/safe trade.money 250 container.contents cyberfall:pockets_grocer
 cyberfall:walker_woman regular at 1057.0 1036.6 yaw 180 above 0.27 day.routine cyberfall:wanderer day.home cyberfall:new_town/cantina/bed_4 day.work cyberfall:new_town/corner_1 day.leisure cyberfall:new_town/cantina/drink_4 day.stroll cyberfall:new_town/square container.contents cyberfall:pockets_regular
 cyberfall:town_innkeeper innkeeper at 1114.0 1036.6 yaw 180 above 0.27 day.routine cyberfall:worker day.home cyberfall:new_town/inn/bed_1 day.work cyberfall:new_town/inn/counter day.leisure cyberfall:new_town/inn/bed_1 container.contents cyberfall:pockets_innkeeper
 cyberfall:town_tinkerer tinkerer at 1058.0 1108.2 yaw 0 above 0.27 day.routine cyberfall:worker day.home cyberfall:new_town/inn/bed_2 day.work cyberfall:new_town/ochre/counter day.leisure cyberfall:new_town/cantina/drink_5 container.contents cyberfall:pockets_tinkerer

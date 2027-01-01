@@ -12,9 +12,47 @@ faction cyberfall:police "Oasis PD"
         toward  = cyberfall:residents
         feeling = 60
 
+finish cyberfall:police_shirt
+    texture = "human_cloth_driver_shirt"
+    tiling  = 0
+
+finish cyberfall:police_arm
+    texture   = "human_cloth_teal_yellow_arm"
+    tiling    = 0
+    roughness = 0.55
+
+finish cyberfall:police_dark
+    red   = 0.032
+    green = 0.028
+    blue  = 0.03
+
+prototype cyberfall:officer_person
+    copy_of = human_looks:sanitation_worker
+    name    = "Officer"
+
+    coat shirt
+        surface = "human_cloth_sanitation_shirt"
+        finish  = cyberfall:police_shirt
+
+    coat arm
+        surface = "human_cloth_red_wheel_arm"
+        finish  = cyberfall:police_arm
+
+    coat cap
+        surface = "human_cloth_diamond_cap"
+        finish  = cyberfall:police_dark
+
+    coat shoes
+        surface = "human_cloth_teal_stripe_sneaker"
+        finish  = cyberfall:police_dark
+
+    coat trousers
+        surface = "human_cloth_khaki_cargos"
+        finish  = cyberfall:police_dark
+
 character cyberfall:officer
     name       = "Officer"
-    look       = human_looks:guard
+    look       = cyberfall:officer_person
     animations = human_sets:man
 
     day
@@ -41,7 +79,7 @@ character cyberfall:officer
 
 character cyberfall:sergeant
     name       = "Sergeant"
-    look       = human_looks:town_sergeant
+    look       = human_looks:bus_driver
     animations = human_sets:man
 
     day

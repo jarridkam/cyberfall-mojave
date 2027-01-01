@@ -1,0 +1,13 @@
+# Made by the workbench from bare_store_rack. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:bare_store_rack prototype
+    name      = "Bare Store Rack"
+    mesh      = "bare_store_rack"
+    surface   = base:wood
+    layer     = 1
+    scatter   = 0
+    draw_distance = 2
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "box"

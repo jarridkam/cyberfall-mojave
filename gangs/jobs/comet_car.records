@@ -9,20 +9,24 @@ quest cyberfall:comet_car "A [car] for the Yard"
     stays           = 48
     hours           = 48
     late            = "add_standing cyberfall:comets -5; fail_quest"
-    journal_start   = "The Comets have somebody who wants a [car]. One stands [car.metres] metres [car.direction] of [giver]."
+    journal_start   = "The Comets have somebody who wants a [car]. One stands [car.metres] metres [car.direction] of the Static Cactus."
     journal_success = "The [car] is behind the Static Cactus and has a new owner."
     journal_failure = "The Comets sold somebody else's [car]."
 
     role giver
         among = "cyberfall:new_town/comet_fighter cyberfall:new_town/comet_driver"
 
+    role yard
+        kind  = "place"
+        among = "cyberfall:new_cactus"
+
     role car
         kind    = "thing"
         among   = "cyberfall:new_town/wanted_car_1 cyberfall:new_town/wanted_car_2 cyberfall:new_town/wanted_car_3 cyberfall:new_town/wanted_car_4 cyberfall:new_town/wanted_car_5"
-        from    = "giver"
+        from    = "yard"
         nearest = 40
 
-    objective get "Get the [car]"
+    objective get "Get the [car], [car.metres] metres [car.direction] of the Static Cactus"
         target = "car"
         done   = "open bring"
 
@@ -49,7 +53,7 @@ quest cyberfall:comet_car "A [car] for the Yard"
         role      = giver
         text      = "[Somebody buying? | What do you need? | You are drawing a car.]"
         condition = "quest cyberfall:comet_car is unstarted"
-        line "[Somebody wants a [car] and pays by the weekend. | I have a buyer for a [car]. What I do not have is a [car].] There is one [car.metres] metres [car.direction] of here, and the owner does not deserve it. Behind the Cactus, on its wheels. [pay] credits."
+        line "[Somebody wants a [car] and pays by the weekend. | I have a buyer for a [car]. What I do not have is a [car].] There is one [car.metres] metres [car.direction] of the Cactus, and the owner does not deserve it. Behind the Cactus, on its wheels. [pay] credits."
             choice "It will be there."
                 trigger = accepted
                 line "Look round before you get in. If nobody sees you, nobody stole it."

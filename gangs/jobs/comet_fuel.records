@@ -9,19 +9,23 @@ quest cyberfall:comet_fuel "Four Gallons"
     stays           = 36
     hours           = 36
     late            = "add_standing cyberfall:comets -3; fail_quest"
-    journal_start   = "The Comets want 4 gallons of gasoline that did not come from their own pump. The [car] [car.metres] metres [car.direction] of [giver] is always full, and it has an alarm."
+    journal_start   = "The Comets want 4 gallons of gasoline that did not come from their own pump. The [car] [car.metres] metres [car.direction] of the Static Cactus is always full, and it has an alarm."
     journal_success = "[giver] poured the gasoline into the drum behind the Cactus."
     journal_failure = "The Comets got their gasoline from somebody else."
 
     role giver
         among = "cyberfall:new_town/comet_driver cyberfall:new_town/comet_fighter"
 
+    role yard
+        kind  = "place"
+        among = "cyberfall:new_cactus"
+
     role car
         kind  = "thing"
         among = "cyberfall:new_town/saguaro_water_car_1 cyberfall:new_town/saguaro_water_car_2 cyberfall:new_town/saguaro_water_car_3 cyberfall:new_town/solar_flare_car_1 cyberfall:new_town/solar_flare_car_2 cyberfall:new_town/titan_tech_car_1 cyberfall:new_town/titan_tech_car_2 cyberfall:new_town/mirador_car_1"
-        from  = "giver"
+        from  = "yard"
 
-    objective get "Get 4 gallons of gasoline to [giver]"
+    objective get "Get 4 gallons of gasoline to [giver] at the Static Cactus"
         target = "car giver"
 
     trigger accepted
@@ -37,7 +41,7 @@ quest cyberfall:comet_fuel "Four Gallons"
         role      = giver
         text      = "[The drum sounds empty. | You need something? | Anything for me?]"
         condition = "quest cyberfall:comet_fuel is unstarted"
-        line "[We are dry. | The drum is empty again.] There is a [car] [car.metres] metres [car.direction] of here and the company keeps it full. Four gallons, [pay] credits. Take a can."
+        line "[We are dry. | The drum is empty again.] There is a [car] [car.metres] metres [car.direction] of the Cactus and the company keeps it full. Four gallons, [pay] credits. Take a can."
             choice "I will get it."
                 trigger = accepted
                 line "It has an alarm. Good hands keep it quiet. Bad hands run."

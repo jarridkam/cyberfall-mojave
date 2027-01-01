@@ -1,3 +1,27 @@
+finish cyberfall:hall_wallpaper
+    texture   = "office_wallpaper"
+    tiling    = 2
+    red       = 0.8
+    green     = 0.76
+    blue      = 0.68
+    roughness = 0.8
+    surface   = base:stone
+
+finish cyberfall:hall_ceiling
+    texture   = "office_ceiling"
+    tiling    = 2.4
+    roughness = 0.9
+    surface   = base:stone
+
+finish cyberfall:hall_terrazzo
+    texture   = "office_terrazzo"
+    tiling    = 1.8
+    red       = 0.72
+    green     = 0.7
+    blue      = 0.68
+    roughness = 0.3
+    surface   = base:stone
+
 record cyberfall:entrance prototype
     copy_of = base:entrance
     name    = "Street Entrance"
@@ -8,9 +32,9 @@ record cyberfall:entrance prototype
         skyway_leaf = cyberfall:skyway_door
         back_leaf  = cyberfall:back_door
         lift       = cyberfall:lift
-        floor      = cyberfall:room_concrete
-        walls      = cyberfall:hull_grey
-        ceiling    = cyberfall:hull_black
+        floor      = cyberfall:hall_terrazzo
+        walls      = cyberfall:hall_wallpaper
+        ceiling    = cyberfall:hall_ceiling
 
 record cyberfall:shop_entrance prototype
     copy_of = base:shop_entrance
@@ -124,3 +148,12 @@ patch cyberfall:motel_television
 
 patch cyberfall:eighties_television
     stand_in = "television"
+
+patch cyberfall:wells_picnic
+    seat
+        height  = 0.45
+        ahead   = -0.74
+        places  = 2
+        spacing = 0.8
+        front   = -0.5
+        table   = true

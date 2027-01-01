@@ -29,7 +29,7 @@ quest cyberfall:comet_police_file "What the Police Know"
         target = "desk"
         done   = "open report"
 
-    objective report "Tell [giver] what is in it"
+    objective report "Tell [giver] what is in it, in the back room of the Static Cactus"
         waits  = true
         target = "giver"
 

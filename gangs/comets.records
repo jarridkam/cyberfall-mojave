@@ -62,7 +62,7 @@ routine cyberfall:comet_counter
     minutes = 10
 
     task shift
-        hour  = 11
+        hour  = 8.5
         place = "work"
 
     task sleep
@@ -71,7 +71,7 @@ routine cyberfall:comet_counter
 
 character cyberfall:comet_captain
     name       = "Comets' Boss"
-    look       = human_looks:raider
+    look       = human_looks:gang_shoulder_engine
     animations = human_sets:man
 
     day
@@ -104,7 +104,7 @@ character cyberfall:comet_captain
 
 character cyberfall:comet_buyer
     name       = "Comets' Buyer"
-    look       = human_looks:smuggler
+    look       = human_looks:stepped_vest_fighter
     animations = human_sets:woman
 
     day
@@ -139,7 +139,7 @@ character cyberfall:comet_buyer
 
 character cyberfall:comet_fighter
     name       = "Comet"
-    look       = human_looks:welder
+    look       = human_looks:red_jaw_rocker
     animations = human_sets:man
 
     day
@@ -170,7 +170,7 @@ character cyberfall:comet_fighter
 
 character cyberfall:comet_driver
     name       = "Comet"
-    look       = human_looks:scavenger
+    look       = human_looks:gang_shell_jaw
     animations = human_sets:woman
 
     day

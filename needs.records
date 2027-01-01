@@ -1,0 +1,36 @@
+need cyberfall:need_gun "a gun"
+    order = 1
+    sells = "weapon.ammunition"
+
+need cyberfall:need_food "something to eat or drink"
+    order = 2
+    sells = "food"
+
+need cyberfall:need_bed "a bed for the night"
+    order = 3
+    has   = "rented_bed"
+
+need cyberfall:need_doctor "a doctor"
+    order = 4
+    has   = "surgeon"
+
+need cyberfall:need_clothes "clothes"
+    order = 5
+    sells = "garment"
+
+need cyberfall:need_repairs "my gun fixed"
+    order = 6
+    has   = "trade.mends"
+
+need cyberfall:need_gas "gas for my car"
+    order  = 7
+    has    = "fuel_pump"
+    by_car = true
+
+need cyberfall:need_canister "a gas can"
+    order = 8
+    sells = "canister"
+
+need cyberfall:need_buyer "rid of what I found"
+    order = 9
+    buys  = "all"

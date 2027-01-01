@@ -28,7 +28,7 @@ quest cyberfall:praetorian_letters "Letters to [client]"
         target = "none"
         done   = "open answer"
 
-    objective answer "Tell [giver] what you found"
+    objective answer "Tell [giver] on the second floor of Mirador what you found"
         waits  = true
         target = "giver"
 

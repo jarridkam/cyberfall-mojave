@@ -8,7 +8,7 @@ quest cyberfall:comet_cargo "Something for [buyer]"
     stays           = 36
     hours           = 24
     late            = "add_standing cyberfall:comets -6; fail_quest"
-    journal_start   = "The Comets sold something to [buyer]. Bring it over and come back with 80 credits."
+    journal_start   = "The Comets sold something to [buyer] at [buyer.work]. Bring it over and come back to the Static Cactus with 80 credits."
     journal_success = "The Comets have their money."
     journal_failure = "The Comets did not see that money."
 
@@ -24,7 +24,7 @@ quest cyberfall:comet_cargo "Something for [buyer]"
         target = "buyer"
         done   = "open pay_in"
 
-    objective pay_in "Bring 80 credits to [giver]"
+    objective pay_in "Bring 80 credits to [giver] at the Static Cactus"
         waits  = true
         target = "giver"
 

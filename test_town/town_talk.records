@@ -47,25 +47,25 @@ people cyberfall:townsfolk "Townsfolk"
     polite   = 2
     blunt    = -5
 
-    topic where "Where is [asked]?"
-        importance = 5
+    topic get "Where can I get [asked]?"
+        importance = 9
+        subject    = "get"
+        ask        = "needs"
+        line "[asked_far ? Not around here. Try : Try] [at], [way]."
+        unknown line "[Could not tell you where. | You would have to ask somebody else. | Somebody here will know. I do not.]"
+
+    topic where "Where do I find [asked]?"
+        importance = 8
         subject    = "where"
-        ask        = "places"
-        line "[asked] is [way]."
-        unknown line "[asked]? [Could not tell you. | Never been there. | Ask somebody who gets around more.]"
+        ask        = "people places"
+        line "[asked]? Should be [way]."
+        unknown line "[asked]? [Could not tell you. | Not that I know of. | Ask somebody who gets around more.]"
 
     topic happened "Did anything happen here?"
         importance = 7
         subject    = "happened"
         condition  = "speaker has news and liking >= -20"
         line "[news]"
-
-    topic who "Do you know [asked]?"
-        importance = 4
-        subject    = "who"
-        ask        = "people"
-        line "[asked]? Should be [way]."
-        unknown line "[The name says nothing to me. | Not that I know of. | No, sorry.]"
 
 people cyberfall:town_residents "Residents"
     faction = cyberfall:residents

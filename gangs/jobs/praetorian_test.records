@@ -33,7 +33,7 @@ quest cyberfall:praetorian_test "The Cabinet at [client]"
         target = "cabinet"
         done   = "open report"
 
-    objective report "Tell [giver] how it went"
+    objective report "Tell [giver] on the second floor of Mirador how it went"
         waits  = true
         target = "giver"
 

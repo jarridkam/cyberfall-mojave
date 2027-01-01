@@ -28,11 +28,11 @@ inside cyberfall:new_town/mirador
         cyberfall:praetorian_rooms rooms_5 at -6 -2
         cyberfall:praetorian_ready_room ready at -6 4
         cyberfall:praetorian_armory armory_place at 0 6
-        cyberfall:house_leaf_green director_door at 4.965 2.675 yaw 0
-        cyberfall:house_leaf_red armory_door at 0.865 2.675 yaw 0 lock.level 75 lock.locked true lock.faction cyberfall:praetorians lock.from_rank 4
-        cyberfall:house_leaf_green suite_door at -2.095 -5.065 yaw 90
-        cyberfall:house_leaf_green quarters_door at -2.095 -2.065 yaw 90
-        cyberfall:house_leaf_red ready_door at -2.095 1.735 yaw 90 lock.level 55 lock.locked true lock.faction cyberfall:praetorians lock.from_rank 2
+        cyberfall:house_leaf_green director_door at 4.955 2.675 yaw 0 scale 1.035
+        cyberfall:house_leaf_red armory_door at 0.855 2.675 yaw 0 scale 1.035 lock.level 75 lock.locked true lock.faction cyberfall:praetorians lock.from_rank 4
+        cyberfall:house_leaf_green suite_door at -2.095 -5.055 yaw 90 scale 1.035
+        cyberfall:house_leaf_green quarters_door at -2.095 -2.055 yaw 90 scale 1.035
+        cyberfall:house_leaf_red ready_door at -2.095 1.745 yaw 90 scale 1.035 lock.level 55 lock.locked true lock.faction cyberfall:praetorians lock.from_rank 2
         cyberfall:eighties_bar front_desk at -0.10 -7.60 yaw 90
         marker counter_2 at -1.20 -7.60 yaw 90
         cyberfall:small_computer at -0.15 -7.10 yaw 90 above 1.07
@@ -40,9 +40,9 @@ inside cyberfall:new_town/mirador
         cyberfall:praetorian_plaque desk_plaque at -1.98 -8.00 yaw 90 above 1.26 scale 0.8
         cyberfall:stair_rail_long rail_1 at 4.00 -7.84 yaw 0
         cyberfall:stair_rail_short rail_2 at 2.24 -8.55 yaw 90
-        cyberfall:velvet_sofa visitors at 8.55 -6.00 yaw 270
-        cyberfall:glass_coffee_table at 7.30 -6.00 yaw 90
-        cyberfall:potted_monstera at 8.80 -4.60
+        cyberfall:velvet_sofa visitors at 8.55 -6.62 yaw 270
+        cyberfall:glass_coffee_table at 7.30 -6.62 yaw 90
+        cyberfall:potted_monstera at 8.50 -4.95
         cyberfall:potted_rubber_plant at 2.20 -4.60
         cyberfall:tech_desk at 2.60 -0.45 yaw 0
         cyberfall:tech_chair at 2.60 0.27 yaw 180
@@ -58,7 +58,8 @@ inside cyberfall:new_town/mirador
         cyberfall:desk_monitor at 5.10 -0.50 yaw 0 above 0.74
         cyberfall:desk_monitor at 5.70 -1.10 yaw 180 above 0.74
         cyberfall:orange_radio at 5.85 -0.45 yaw 0 above 0.74
-        cyberfall:gun_counter at 7.60 -2.90 yaw 270
+        cyberfall:goods_counter at 7.60 -2.90 yaw 270
+        cyberfall:goods_counter_rounds goods_1 at 7.60 -2.90 yaw 270
         marker armorer_counter at 8.50 -2.90 yaw 270
         cyberfall:staff_lockers goods at 9.02 -1.60 yaw 270 container.contents cyberfall:empty_safe lock.level 60 lock.locked true
         cyberfall:server_rack at -1.65 2.10 yaw 90
@@ -68,15 +69,22 @@ inside cyberfall:new_town/mirador
         cyberfall:praetorian_plaque director_plaque at 6.135 9.24 yaw 180 above 1.17 scale 0.9
         cyberfall:velvet_sofa director_sofa at 3.70 5.60 yaw 90
         cyberfall:glass_coffee_table at 4.80 5.40 yaw 90
-        cyberfall:ranch_bookshelf at 3.60 8.95 yaw 180
+        cyberfall:bare_bookshelf at 3.60 8.95 yaw 180
+        cyberfall:goods_books_office_1 goods_2 at 3.60 8.95 yaw 180
         cyberfall:potted_snake_plant at 8.80 3.20
-        cyberfall:gun_case at -1.50 8.95 yaw 180
-        cyberfall:gun_case at -0.50 8.95 yaw 180
-        cyberfall:gun_case at 0.50 8.95 yaw 180
+        cyberfall:goods_case at -1.50 8.95 yaw 180
+        cyberfall:goods_case_pistols_1 goods_3 at -1.50 8.95 yaw 180
+        cyberfall:goods_case at -0.50 8.95 yaw 180
+        cyberfall:goods_case_pistols_2 goods_4 at -0.50 8.95 yaw 180
+        cyberfall:goods_case at 0.50 8.95 yaw 180
+        cyberfall:goods_case_rounds goods_5 at 0.50 8.95 yaw 180
         cyberfall:staff_lockers guns at 2.55 7.00 yaw 270 container.contents cyberfall:praetorian_guns container.faction cyberfall:praetorians container.from_rank 4 lock.level 80 lock.locked true lock.faction cyberfall:praetorians lock.from_rank 4
-        cyberfall:store_rack at -1.75 6.20 yaw 90
-        cyberfall:store_rack at -1.75 5.20 yaw 90
-        cyberfall:blue_crate at 2.30 5.20 yaw 8
+        cyberfall:bare_store_rack at -1.75 6.20 yaw 90
+        cyberfall:goods_rack_guns_2 goods_6 at -1.75 6.20 yaw 90
+        cyberfall:bare_store_rack at -1.75 5.20 yaw 90
+        cyberfall:goods_rack_guns_3 goods_7 at -1.75 5.20 yaw 90
+        cyberfall:bare_blue_crate at 2.30 5.20 yaw 8
+        cyberfall:goods_blue_crate_rounds goods_8 at 2.30 5.20 yaw 8
         cyberfall:ranch_bed bed_1 at -8.10 -8.12 yaw 0
         cyberfall:motel_wardrobe closet_1 at -6.40 -8.90 yaw 0 container.contents cyberfall:belongings_praetorian_chief container.owner cyberfall:new_town/praetorian_chief
         cyberfall:ranch_armchair at -4.40 -8.60 yaw 0
@@ -114,8 +122,8 @@ cyberfall:praetorian_desk praetorian_desk at 1001.0 1010.6 yaw 0 above 0.27 day.
 cyberfall:praetorian_armorer praetorian_armorer at 999.0 1010.6 yaw 0 above 0.27 day.routine cyberfall:praetorian_office day.home cyberfall:new_town/mirador/bed_3 day.work cyberfall:new_town/mirador/armorer_counter day.leisure cyberfall:new_town/mirador/visitors container.contents cyberfall:pockets_praetorian_armorer trade.stock cyberfall:praetorian_goods trade.store cyberfall:new_town/mirador/goods trade.money 900
 cyberfall:praetorian_guard_person praetorian_guard at 997.0 1010.6 yaw 0 above 0.27 day.routine cyberfall:praetorian_guard day.home cyberfall:new_town/mirador/bed_4 day.work cyberfall:new_town/mirador/watch_chair day.stroll cyberfall:new_town/mirador/door_watch container.contents cyberfall:pockets_praetorian_guard
 
-cyberfall:six_wheel_saloon praetorian_car at 1015.65 998.5 yaw 180 above 0.118 vehicle.faction cyberfall:praetorians vehicle.from_rank 3 vehicle.fuel 60 lock.locked true lock.level 70 lock.key cyberfall:key_praetorians lock.faction cyberfall:praetorians lock.from_rank 3 alarm.armed true alarm.level 70
-cyberfall:chrome_wedge praetorian_chief_car at 1015.65 1004.9 yaw 180 above 0.118 vehicle.owner cyberfall:new_town/praetorian_chief lock.locked true lock.level 45 lock.key cyberfall:key_praetorian_chief
-cyberfall:teal_hatchback praetorian_desk_car at 1015.65 965.0 yaw 180 above 0.118 vehicle.owner cyberfall:new_town/praetorian_desk lock.locked true lock.level 20 lock.key cyberfall:key_praetorian_desk
-cyberfall:rancho_pickup praetorian_armorer_car at 986.0 1015.65 yaw 270 above 0.118 vehicle.owner cyberfall:new_town/praetorian_armorer lock.locked true lock.level 30 lock.key cyberfall:key_praetorian_armorer
+cyberfall:six_wheel_saloon praetorian_car at 966.5 1015.65 yaw 270 above 0.118 vehicle.faction cyberfall:praetorians vehicle.from_rank 3 vehicle.fuel 60 lock.locked true lock.level 70 lock.key cyberfall:key_praetorians lock.faction cyberfall:praetorians lock.from_rank 3 alarm.armed true alarm.level 70
+cyberfall:chrome_wedge praetorian_chief_car at 1015.65 998.9 yaw 180 above 0.118 vehicle.owner cyberfall:new_town/praetorian_chief lock.locked true lock.level 45 lock.key cyberfall:key_praetorian_chief
+cyberfall:teal_hatchback praetorian_desk_car at 1015.65 959.2 yaw 180 above 0.118 vehicle.owner cyberfall:new_town/praetorian_desk lock.locked true lock.level 20 lock.key cyberfall:key_praetorian_desk
+cyberfall:rancho_pickup praetorian_armorer_car at 986.5 1015.65 yaw 270 above 0.118 vehicle.owner cyberfall:new_town/praetorian_armorer lock.locked true lock.level 30 lock.key cyberfall:key_praetorian_armorer
 cyberfall:desert_muscle praetorian_guard_car at 980.6 1015.65 yaw 270 above 0.118 vehicle.owner cyberfall:new_town/praetorian_guard lock.locked true lock.level 30 lock.key cyberfall:key_praetorian_guard

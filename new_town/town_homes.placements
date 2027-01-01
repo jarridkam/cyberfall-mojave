@@ -8,18 +8,18 @@ marker by_buggy at 1012.6 1086.0 yaw 90
 inside cyberfall:new_town/cantina
     storey floor_1 level 4.652 height 2.69 floor cyberfall:room_floor_boards walls cyberfall:room_stucco ceiling cyberfall:room_stucco
         cyberfall:motel_wardrobe closet_1 at 4.85 5.43 yaw 180 container.contents cyberfall:belongings_keeper container.owner cyberfall:new_town/keeper
-        cyberfall:ranch_bookshelf closet_2 at 5.35 -5.55 yaw 0 container.contents cyberfall:belongings_gun_seller container.owner cyberfall:new_town/gun_seller
+        cyberfall:motel_dresser closet_2 at 5.10 -5.52 yaw 0 container.contents cyberfall:belongings_gun_seller container.owner cyberfall:new_town/gun_seller
     storey floor_2 level 7.652 height 2.69 floor cyberfall:room_floor_boards walls cyberfall:room_stucco ceiling cyberfall:room_stucco
         cyberfall:motel_dresser closet_3 at 0.30 5.45 yaw 180 container.contents cyberfall:belongings_grocer container.owner cyberfall:new_town/grocer
-        cyberfall:ranch_bookshelf closet_4 at 5.35 -5.55 yaw 0 container.contents cyberfall:belongings_regular container.owner cyberfall:new_town/regular
+        cyberfall:motel_dresser closet_4 at 5.10 -5.52 yaw 0 container.contents cyberfall:belongings_regular container.owner cyberfall:new_town/regular
 
 inside cyberfall:new_town/matts_bar
     storey floor_1 level 4.652 height 2.69 floor cyberfall:room_floor_boards walls cyberfall:room_stucco ceiling cyberfall:room_stucco
         cyberfall:motel_wardrobe closet_1 at 4.85 5.43 yaw 180 container.contents cyberfall:belongings_matt container.owner cyberfall:new_town/matt
-        cyberfall:ranch_bookshelf closet_2 at 5.35 -5.55 yaw 0 container.contents cyberfall:belongings_tailor_man container.owner cyberfall:new_town/tailor_man
+        cyberfall:motel_dresser closet_2 at 5.10 -5.52 yaw 0 container.contents cyberfall:belongings_tailor_man container.owner cyberfall:new_town/tailor_man
     storey floor_2 level 7.652 height 2.69 floor cyberfall:room_floor_boards walls cyberfall:room_stucco ceiling cyberfall:room_stucco
         cyberfall:motel_dresser closet_3 at 0.30 5.45 yaw 180 container.contents cyberfall:belongings_spur_keeper container.owner cyberfall:new_town/spur_keeper
-        cyberfall:ranch_bookshelf closet_4 at 5.35 -5.55 yaw 0 container.contents cyberfall:belongings_spur_player container.owner cyberfall:new_town/spur_player
+        cyberfall:motel_dresser closet_4 at 5.10 -5.52 yaw 0 container.contents cyberfall:belongings_spur_player container.owner cyberfall:new_town/spur_player
 
 inside cyberfall:new_town/inn
     storey ground level 0.140 height 4.20 floor cyberfall:room_floor_tiles walls cyberfall:room_stucco ceiling cyberfall:room_stucco
@@ -38,13 +38,13 @@ inside cyberfall:new_town/motel
 
 inside cyberfall:new_town/copper
     storey ground level 0.140 height 4.20 floor cyberfall:room_floor_tiles walls cyberfall:room_plaster ceiling cyberfall:room_stucco
-        cyberfall:ranch_bookshelf closet_1 at 2.33 5.90 yaw 90 container.contents cyberfall:belongings_nurse_1 container.owner cyberfall:new_town/nurse_1
+        cyberfall:motel_dresser closet_1 at 2.38 5.90 yaw 90 container.contents cyberfall:belongings_nurse_1 container.owner cyberfall:new_town/nurse_1
         cyberfall:motel_wardrobe closet_2 at 9.45 1.90 yaw 270 container.contents cyberfall:belongings_mirador_clerk container.owner cyberfall:new_town/mirador_clerk
-        cyberfall:ranch_bookshelf closet_3 at 2.33 -5.90 yaw 90 container.contents cyberfall:belongings_titan_clerk container.owner cyberfall:new_town/titan_clerk
+        cyberfall:motel_dresser closet_3 at 2.38 -5.90 yaw 90 container.contents cyberfall:belongings_titan_clerk container.owner cyberfall:new_town/titan_clerk
         cyberfall:motel_wardrobe closet_4 at 9.45 -1.90 yaw 270 container.contents cyberfall:belongings_titan_doctor container.owner cyberfall:new_town/titan_doctor
-        cyberfall:ranch_bookshelf closet_5 at -2.33 5.90 yaw 270 container.contents cyberfall:belongings_mimir_clerk container.owner cyberfall:new_town/mimir_clerk
+        cyberfall:motel_dresser closet_5 at -2.38 5.90 yaw 270 container.contents cyberfall:belongings_mimir_clerk container.owner cyberfall:new_town/mimir_clerk
         cyberfall:motel_wardrobe closet_6 at -9.45 1.90 yaw 90 container.contents cyberfall:belongings_tenant_1 container.owner cyberfall:new_town/tenant_1
-        cyberfall:ranch_bookshelf closet_7 at -2.33 -5.90 yaw 270 container.contents cyberfall:belongings_tenant_2 container.owner cyberfall:new_town/tenant_2
+        cyberfall:motel_dresser closet_7 at -2.38 -5.90 yaw 270 container.contents cyberfall:belongings_tenant_2 container.owner cyberfall:new_town/tenant_2
         cyberfall:motel_wardrobe closet_8 at -9.45 -1.90 yaw 90 container.contents cyberfall:belongings_tenant_3 container.owner cyberfall:new_town/tenant_3
 
 inside cyberfall:new_town/ochre

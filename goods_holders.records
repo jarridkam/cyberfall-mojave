@@ -1,0 +1,89 @@
+prototype cyberfall:crate_low
+    name      = "Crate"
+    group     = "Goods"
+    mesh      = "crate_low"
+    surface   = base:metal
+    layer     = 1
+    scatter   = 0
+    collision = "mesh"
+    draw_distance = 1
+
+prototype cyberfall:crate_deep
+    name      = "Crate"
+    group     = "Goods"
+    mesh      = "crate_deep"
+    surface   = base:metal
+    layer     = 1
+    scatter   = 0
+    collision = "mesh"
+    draw_distance = 1
+
+prototype cyberfall:crate_old
+    name      = "Old Crate"
+    group     = "Goods"
+    mesh      = "crate_old"
+    surface   = base:metal
+    layer     = 1
+    scatter   = 0
+    collision = "mesh"
+    draw_distance = 1
+
+prototype cyberfall:carton_low
+    name      = "Carton"
+    group     = "Goods"
+    mesh      = "carton_low"
+    surface   = base:metal
+    layer     = 1
+    scatter   = 0
+    collision = "mesh"
+    draw_distance = 1
+
+prototype cyberfall:carton_deep
+    name      = "Carton"
+    group     = "Goods"
+    mesh      = "carton_deep"
+    surface   = base:metal
+    layer     = 1
+    scatter   = 0
+    collision = "mesh"
+    draw_distance = 1
+
+prototype cyberfall:bare_shelf
+    name      = "Shelf"
+    group     = "Goods"
+    mesh      = "bare_shelf"
+    surface   = base:metal
+    layer     = 1
+    scatter   = 0
+    collision = "mesh"
+    draw_distance = 1
+
+prototype cyberfall:bare_shelf_low
+    name      = "Low Shelf"
+    group     = "Goods"
+    mesh      = "bare_shelf_low"
+    surface   = base:metal
+    layer     = 1
+    scatter   = 0
+    collision = "mesh"
+    draw_distance = 1
+
+prototype cyberfall:diner_tray
+    name      = "Tray"
+    group     = "Goods"
+    mesh      = "diner_tray"
+    surface   = base:metal
+    layer     = 1
+    scatter   = 0
+    collision = "mesh"
+    draw_distance = 1
+
+prototype cyberfall:wire_basket
+    name      = "Basket"
+    group     = "Goods"
+    mesh      = "wire_basket"
+    surface   = base:metal
+    layer     = 1
+    scatter   = 0
+    collision = "mesh"
+    draw_distance = 1

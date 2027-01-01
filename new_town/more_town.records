@@ -163,7 +163,7 @@ finish cyberfall:club_floor_green
     settings  = "colours 0.2 size 2.6 speed 0.3"
 
 finish cyberfall:club_walls
-    texture = "room_damaged_plaster"
+    texture = "room_white_stucco"
     tiling  = 2.5
     red     = 0.3
     green   = 0.22
@@ -180,11 +180,11 @@ finish cyberfall:corpo_floor
     roughness = 0.25
 
 finish cyberfall:corpo_walls
-    texture = "room_cast_concrete"
-    tiling  = 3
-    red     = 0.95
-    green   = 0.96
-    blue    = 1.0
+    texture = "office_wallpaper"
+    tiling  = 2
+    red     = 0.66
+    green   = 0.68
+    blue    = 0.72
     surface = base:stone
 
 record cyberfall:club_lamp_pink prototype
@@ -373,7 +373,7 @@ location cyberfall:new_cactus "Static Cactus"
     owner  = cyberfall:new_town/cactus_keeper
 
 location cyberfall:new_market "Slice Foods Market"
-    kind   = cyberfall:shops
+    kind   = cyberfall:food
     at     = cyberfall:new_town/market
     radius = 0
     owner  = cyberfall:new_town/market_woman
@@ -390,7 +390,7 @@ location cyberfall:new_pawn "Pawn Shop"
     owner  = cyberfall:new_town/pawn_man
 
 location cyberfall:new_clinic "Clinic"
-    kind   = cyberfall:shops
+    kind   = cyberfall:clinics
     at     = cyberfall:new_town/clinic
     radius = 0
     owner  = cyberfall:new_town/nurse_1
@@ -425,4 +425,4 @@ location cyberfall:new_power "Solar Flare Substation"
     kind = cyberfall:offices
 
 location cyberfall:new_plaza "Tower Plaza"
-    kind = cyberfall:shops
+    kind = cyberfall:offices

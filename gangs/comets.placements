@@ -6,9 +6,9 @@ inside cyberfall:new_town/static_cactus
     storey ground level 0.140 height 4.20 floor cyberfall:room_concrete walls cyberfall:room_brick ceiling cyberfall:room_dark_ceiling
         cyberfall:comets_room at -4.0 -7.0
         cyberfall:comets_store at 9.8 -6.7
-        cyberfall:house_leaf_red store_door at 5.845 -7.135 yaw 270 lock.level 55 lock.locked true lock.faction cyberfall:comets lock.from_rank 2
-        cyberfall:house_leaf_red store_door_2 at 11.865 -3.595 yaw 0 lock.level 55 lock.locked true lock.faction cyberfall:comets lock.from_rank 2
-        cyberfall:house_leaf_red yard_door at 12.535 -9.971 yaw 180 lock.level 55 lock.locked true lock.faction cyberfall:comets lock.from_rank 2
+        cyberfall:house_leaf_red store_door at 5.845 -7.145 yaw 270 scale 1.035 lock.level 55 lock.locked true lock.faction cyberfall:comets lock.from_rank 2
+        cyberfall:house_leaf_red store_door_2 at 11.855 -3.595 yaw 0 scale 1.035 lock.level 55 lock.locked true lock.faction cyberfall:comets lock.from_rank 2
+        cyberfall:house_leaf_red yard_door at 12.545 -10.086 yaw 180 scale 1.035 lock.level 55 lock.locked true lock.faction cyberfall:comets lock.from_rank 2
         cyberfall:comet_bunk bunk at 8.60 -4.84 yaw 180
         cyberfall:staff_lockers shelf at 10.10 -3.92 yaw 180 container.contents cyberfall:comet_shelf container.faction cyberfall:comets container.from_rank 2
         cyberfall:staff_lockers guns at 10.84 -3.92 yaw 180 container.contents cyberfall:comet_guns container.faction cyberfall:comets container.from_rank 4 lock.level 80 lock.locked true lock.faction cyberfall:comets lock.from_rank 4

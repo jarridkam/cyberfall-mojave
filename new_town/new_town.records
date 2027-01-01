@@ -1,5 +1,5 @@
 scene cyberfall:new_town
-    name                = "Oasis"
+    name                = "New Town"
     scatter             = 1
     size                = 2048
     biome               = "desert"
@@ -249,7 +249,7 @@ location cyberfall:new_flat_4
     owner  = cyberfall:new_town/regular
 
 location cyberfall:new_gun_shop "A-Spec Arms"
-    kind   = cyberfall:shops
+    kind   = cyberfall:gun_shops
     at     = cyberfall:new_town/a_spec
     radius = 0
     owner  = cyberfall:new_town/gun_seller
@@ -260,12 +260,12 @@ location cyberfall:new_lofts "The Lofts"
     radius = 0
 
 location cyberfall:new_grocery "Corner Goods"
-    kind   = cyberfall:shops
+    kind   = cyberfall:food
     within = cyberfall:new_lofts
     owner  = cyberfall:new_town/grocer
 
 location cyberfall:new_inn "Adobe Inn"
-    kind   = cyberfall:bars
+    kind   = cyberfall:lodging
     at     = cyberfall:new_town/inn
     radius = 0
     owner  = cyberfall:new_town/innkeeper
@@ -276,12 +276,12 @@ location cyberfall:new_ochre "Ochre Flats"
     radius = 0
 
 location cyberfall:new_workshop "Deck Repair"
-    kind   = cyberfall:shops
+    kind   = cyberfall:offices
     within = cyberfall:new_ochre
     owner  = cyberfall:new_town/tinkerer
 
 location cyberfall:new_headtrip "Headtrip"
-    kind   = cyberfall:shops
+    kind   = cyberfall:offices
     at     = cyberfall:new_town/headtrip
     radius = 0
     owner  = cyberfall:new_town/dreamer

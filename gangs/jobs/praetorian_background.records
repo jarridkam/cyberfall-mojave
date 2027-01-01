@@ -30,7 +30,7 @@ quest cyberfall:praetorian_background "Is [applicant] Clean?"
         target = "witness"
         done   = "open answer"
 
-    objective answer "Tell [giver] whether [applicant] is clean"
+    objective answer "Tell [giver], on the second floor of Mirador, whether [applicant] is clean"
         waits  = true
         target = "giver"
 

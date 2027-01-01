@@ -170,12 +170,8 @@ record cyberfall:spine_prototype prototype
         rests = 30
 
 record cyberfall:prototype_case prototype
-    copy_of = cyberfall:gun_case
+    copy_of = cyberfall:case_leaf
     name    = "Prototype Case"
-
-    container
-        contents = cyberfall:titan_prototype
-        faction  = cyberfall:titan_tech
 
     lock
         locked  = true
@@ -187,12 +183,6 @@ record cyberfall:prototype_case prototype
         seconds = 120
         reach   = 60
         rearms  = 24
-
-loot_list cyberfall:titan_prototype
-    name = "Prototype Case"
-
-    loot spine
-        item = cyberfall:spine_prototype
 
 loot_list cyberfall:titan_guard_locker
     name = "Guard Locker"
@@ -562,14 +552,23 @@ routine cyberfall:titan_rounds_night
         place = "home"
 
 
+finish cyberfall:duct_sheet
+    texture   = "duct_sheet"
+    normal    = "duct_sheet_normal"
+    tiling    = 1.2
+    roughness = 0.6
+    surface   = base:metal
+
 finish cyberfall:titan_ceiling
     texture   = "office_ceiling"
+    normal    = "office_ceiling_normal"
     tiling    = 2.4
     roughness = 0.9
     surface   = base:stone
 
 finish cyberfall:titan_terrazzo
     texture   = "office_terrazzo"
+    normal    = "office_terrazzo_normal"
     tiling    = 1.8
     red       = 0.8
     green     = 0.78
@@ -579,9 +578,33 @@ finish cyberfall:titan_terrazzo
 
 finish cyberfall:titan_wall
     texture   = "office_wallpaper"
+    normal    = "office_wallpaper_normal"
     tiling    = 2
     red       = 0.8
     green     = 0.74
     blue      = 0.64
     roughness = 0.8
     surface   = base:stone
+
+room_look cyberfall:hive_graphite
+    name    = "Hive, Graphite"
+    group   = "Hive"
+    about   = "Dark steel hexagons with amber light, for control rooms and vaults"
+    floor   = cyberfall:inside_dark_floor
+    walls   = cyberfall:inside_ink
+    ceiling = cyberfall:inside_ink
+
+    interior
+        style  = "hive"
+        panel  = cyberfall:inside_steel
+        second = cyberfall:inside_graphite
+        trim   = cyberfall:inside_graphite
+        accent = cyberfall:inside_ember
+        gloss  = cyberfall:inside_gloss_floor
+        inlay  = cyberfall:inside_turquoise
+        line   = cyberfall:inside_amber_light
+        light  = cyberfall:inside_amber_light
+        cool   = cyberfall:inside_amber_light
+        glow   = cyberfall:inside_white_light
+        lamp   = cyberfall:amber_glow
+        corner = cyberfall:amber_seed

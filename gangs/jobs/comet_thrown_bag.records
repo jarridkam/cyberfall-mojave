@@ -34,7 +34,7 @@ quest cyberfall:comet_thrown_bag "The Bag Near [landmark]"
         target = "none"
         done   = "open bring"
 
-    objective bring "Bring the [bag] to [giver], or keep it"
+    objective bring "Bring the [bag] to [giver] at the Static Cactus, or keep it"
         waits  = true
         target = "giver"
 

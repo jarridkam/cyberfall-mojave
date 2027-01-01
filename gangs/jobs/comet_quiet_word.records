@@ -8,7 +8,7 @@ quest cyberfall:comet_quiet_word "What [witness] Saw"
     stays           = 36
     hours           = 36
     late            = "add_standing cyberfall:comets -6; fail_quest"
-    journal_start   = "[witness] saw the Comets unload something. They want to be sure that nobody hears of it."
+    journal_start   = "[witness] at [witness.work] saw the Comets unload something. They want to be sure that nobody hears of it."
     journal_success = "[witness] saw nothing."
     journal_failure = "The Comets are not pleased about what [witness] saw."
 
@@ -27,7 +27,7 @@ quest cyberfall:comet_quiet_word "What [witness] Saw"
         target = "witness"
         done   = "open tell"
 
-    objective tell "Tell [giver] that it is done"
+    objective tell "Tell [giver] at the Static Cactus that it is done"
         waits  = true
         target = "giver"
 

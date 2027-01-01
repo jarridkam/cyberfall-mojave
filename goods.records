@@ -1,0 +1,1774 @@
+part pack
+    gives : prototype
+    count : integer = 1
+
+made_sound made:eaten
+    takes   = 3
+    seconds = 0.5
+
+    made_part crunch
+        kind      = "grains"
+        level     = 1
+        rate      = 140
+        low       = 500
+        high      = 2600
+        quality   = 1.8
+        shortest  = 0.002
+        longest   = 0.012
+        steepness = 1.2
+        force     = "step"
+
+sound cyberfall:eaten
+    clips  = "eaten"
+    bus    = sound:effects
+    volume = 54
+
+prototype cyberfall:orange
+    name          = "Orange"
+    group         = "Goods"
+    mesh          = "good_orange"
+    surface       = base:flesh
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 2
+        weight = 0.2
+    remedy
+        heals = 4
+        sound = cyberfall:eaten
+
+prototype cyberfall:lemon
+    name          = "Lemon"
+    group         = "Goods"
+    mesh          = "good_lemon"
+    surface       = base:flesh
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 1
+        weight = 0.1
+    remedy
+        heals = 1
+        sound = cyberfall:eaten
+
+prototype cyberfall:apple
+    name          = "Apple"
+    group         = "Goods"
+    mesh          = "good_apple"
+    surface       = base:flesh
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 2
+        weight = 0.2
+    remedy
+        heals = 4
+        sound = cyberfall:eaten
+
+prototype cyberfall:tomato
+    name          = "Tomato"
+    group         = "Goods"
+    mesh          = "good_tomato"
+    surface       = base:flesh
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 2
+        weight = 0.15
+    remedy
+        heals = 3
+        sound = cyberfall:eaten
+
+prototype cyberfall:potato_1
+    name          = "Potato"
+    group         = "Goods"
+    mesh          = "good_potato_1"
+    surface       = base:flesh
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 1
+        weight = 0.2
+    remedy
+        heals = 1
+        sound = cyberfall:eaten
+
+prototype cyberfall:potato_2
+    name          = "Potato"
+    group         = "Goods"
+    mesh          = "good_potato_2"
+    surface       = base:flesh
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 1
+        weight = 0.15
+    remedy
+        heals = 1
+        sound = cyberfall:eaten
+
+prototype cyberfall:potato_3
+    name          = "Potato"
+    group         = "Goods"
+    mesh          = "good_potato_3"
+    surface       = base:flesh
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 1
+        weight = 0.25
+    remedy
+        heals = 1
+        sound = cyberfall:eaten
+
+prototype cyberfall:onion
+    name          = "Onion"
+    group         = "Goods"
+    mesh          = "good_onion"
+    surface       = base:flesh
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 1
+        weight = 0.2
+    remedy
+        heals = 1
+        sound = cyberfall:eaten
+
+prototype cyberfall:avocado
+    name          = "Avocado"
+    group         = "Goods"
+    mesh          = "good_avocado"
+    surface       = base:flesh
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 3
+        weight = 0.2
+    remedy
+        heals = 5
+        sound = cyberfall:eaten
+
+prototype cyberfall:chile_red
+    name          = "Red Chile"
+    group         = "Goods"
+    mesh          = "good_chile_red"
+    surface       = base:flesh
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 1
+        weight = 0.03
+    remedy
+        heals = 1
+        sound = cyberfall:eaten
+
+prototype cyberfall:chile_green
+    name          = "Green Chile"
+    group         = "Goods"
+    mesh          = "good_chile_green"
+    surface       = base:flesh
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 1
+        weight = 0.03
+    remedy
+        heals = 1
+        sound = cyberfall:eaten
+
+prototype cyberfall:corn
+    name          = "Ear of Corn"
+    group         = "Goods"
+    mesh          = "good_corn"
+    surface       = base:flesh
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 2
+        weight = 0.3
+    remedy
+        heals = 3
+        sound = cyberfall:eaten
+
+prototype cyberfall:melon
+    name          = "Watermelon"
+    group         = "Goods"
+    mesh          = "good_melon"
+    surface       = base:flesh
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 6
+        weight = 4
+    remedy
+        heals = 12
+        sound = cyberfall:eaten
+
+prototype cyberfall:squash
+    name          = "Squash"
+    group         = "Goods"
+    mesh          = "good_squash"
+    surface       = base:flesh
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 3
+        weight = 1.2
+    remedy
+        heals = 4
+        sound = cyberfall:eaten
+
+prototype cyberfall:egg
+    name          = "Egg"
+    group         = "Goods"
+    mesh          = "good_egg"
+    surface       = base:flesh
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 1
+        weight = 0.06
+    remedy
+        heals = 2
+        sound = cyberfall:eaten
+
+prototype cyberfall:bread
+    name          = "Loaf of Bread"
+    group         = "Goods"
+    mesh          = "good_bread"
+    surface       = base:flesh
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 4
+        weight = 0.5
+    remedy
+        heals = 10
+        sound = cyberfall:eaten
+
+prototype cyberfall:tortillas
+    name          = "Tortillas"
+    group         = "Goods"
+    mesh          = "good_tortillas"
+    surface       = base:flesh
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 3
+        weight = 0.3
+    remedy
+        heals = 8
+        sound = cyberfall:eaten
+
+prototype cyberfall:cheese
+    name          = "Wedge of Cheese"
+    group         = "Goods"
+    mesh          = "good_cheese"
+    surface       = base:flesh
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 6
+        weight = 0.4
+    remedy
+        heals = 10
+        sound = cyberfall:eaten
+
+prototype cyberfall:steak
+    name          = "Steak"
+    group         = "Goods"
+    mesh          = "good_steak"
+    surface       = base:flesh
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 9
+        weight = 0.4
+    remedy
+        heals = 6
+        sound = cyberfall:eaten
+
+prototype cyberfall:tin_beans
+    name          = "Pinto Beans"
+    group         = "Goods"
+    mesh          = "good_tin_beans"
+    surface       = base:metal
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 5
+        weight = 0.45
+    remedy
+        heals = 12
+        sound = cyberfall:eaten
+
+prototype cyberfall:tin_chile
+    name          = "Green Chile, Tinned"
+    group         = "Goods"
+    mesh          = "good_tin_chile"
+    surface       = base:metal
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 5
+        weight = 0.45
+    remedy
+        heals = 8
+        sound = cyberfall:eaten
+
+prototype cyberfall:tin_peaches
+    name          = "Peaches in Syrup"
+    group         = "Goods"
+    mesh          = "good_tin_peaches"
+    surface       = base:metal
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 6
+        weight = 0.45
+    remedy
+        heals = 12
+        sound = cyberfall:eaten
+
+prototype cyberfall:tin_corn
+    name          = "Sweet Corn, Tinned"
+    group         = "Goods"
+    mesh          = "good_tin_corn"
+    surface       = base:metal
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 5
+        weight = 0.45
+    remedy
+        heals = 10
+        sound = cyberfall:eaten
+
+prototype cyberfall:tin_meat
+    name          = "Slice Synth"
+    group         = "Goods"
+    mesh          = "good_tin_meat"
+    surface       = base:metal
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 7
+        weight = 0.45
+    remedy
+        heals = 15
+        sound = cyberfall:eaten
+
+prototype cyberfall:tin_coffee
+    name          = "Tin of Coffee"
+    group         = "Goods"
+    mesh          = "good_tin_coffee"
+    surface       = base:metal
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 12
+        weight = 0.9
+
+prototype cyberfall:soda_orange
+    name          = "Slice Orange"
+    group         = "Goods"
+    mesh          = "good_soda_orange"
+    surface       = base:metal
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 4
+        weight = 0.35
+    remedy
+        heals = 5
+        sound = sound:drunk
+
+prototype cyberfall:soda_cola
+    name          = "Slice Cola"
+    group         = "Goods"
+    mesh          = "good_soda_cola"
+    surface       = base:metal
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 4
+        weight = 0.35
+    remedy
+        heals = 5
+        sound = sound:drunk
+
+prototype cyberfall:soda_lime
+    name          = "Slice Lime"
+    group         = "Goods"
+    mesh          = "good_soda_lime"
+    surface       = base:metal
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 4
+        weight = 0.35
+    remedy
+        heals = 5
+        sound = sound:drunk
+
+prototype cyberfall:water_bottle
+    name          = "Saguaro Water"
+    group         = "Goods"
+    mesh          = "good_water"
+    surface       = base:stone
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 6
+        weight = 0.7
+    remedy
+        heals = 10
+        sound = sound:drunk
+
+prototype cyberfall:beer
+    name          = "Bottle of Lager"
+    group         = "Goods"
+    mesh          = "good_beer"
+    surface       = base:stone
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 6
+        weight = 0.6
+    remedy
+        heals = 3
+        sound = sound:drunk
+
+prototype cyberfall:whiskey
+    name          = "Whiskey"
+    group         = "Goods"
+    mesh          = "good_whiskey"
+    surface       = base:stone
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 28
+        weight = 1.1
+    remedy
+        heals = 6
+        sound = sound:drunk
+
+prototype cyberfall:wine
+    name          = "Red Wine"
+    group         = "Goods"
+    mesh          = "good_wine"
+    surface       = base:stone
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 18
+        weight = 1.2
+    remedy
+        heals = 5
+        sound = sound:drunk
+
+prototype cyberfall:hot_sauce
+    name          = "Hot Sauce"
+    group         = "Goods"
+    mesh          = "good_hot_sauce"
+    surface       = base:flesh
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 5
+        weight = 0.25
+    remedy
+        heals = 1
+        sound = cyberfall:eaten
+
+prototype cyberfall:jam
+    name          = "Prickly Pear Jam"
+    group         = "Goods"
+    mesh          = "good_jam"
+    surface       = base:flesh
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 7
+        weight = 0.4
+    remedy
+        heals = 8
+        sound = cyberfall:eaten
+
+prototype cyberfall:ketchup
+    name          = "Ketchup"
+    group         = "Goods"
+    mesh          = "good_ketchup"
+    surface       = base:flesh
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 4
+        weight = 0.5
+    remedy
+        heals = 1
+        sound = cyberfall:eaten
+
+prototype cyberfall:cereal
+    name          = "Corn Flakes"
+    group         = "Goods"
+    mesh          = "good_cereal"
+    surface       = base:flesh
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 6
+        weight = 0.4
+    remedy
+        heals = 8
+        sound = cyberfall:eaten
+
+prototype cyberfall:crackers
+    name          = "Crackers"
+    group         = "Goods"
+    mesh          = "good_crackers"
+    surface       = base:flesh
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 4
+        weight = 0.25
+    remedy
+        heals = 8
+        sound = cyberfall:eaten
+
+prototype cyberfall:spark_plug
+    name          = "Spark Plug"
+    group         = "Goods"
+    mesh          = "good_spark_plug"
+    surface       = base:wood
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 9
+        weight = 0.1
+
+prototype cyberfall:mug_cream
+    name          = "Mug"
+    group         = "Goods"
+    mesh          = "good_mug_cream"
+    surface       = base:stone
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 3
+        weight = 0.35
+
+prototype cyberfall:mug_teal
+    name          = "Mug"
+    group         = "Goods"
+    mesh          = "good_mug_teal"
+    surface       = base:stone
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 3
+        weight = 0.35
+
+prototype cyberfall:mug_red
+    name          = "Mug"
+    group         = "Goods"
+    mesh          = "good_mug_red"
+    surface       = base:stone
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 3
+        weight = 0.35
+
+prototype cyberfall:plate
+    name          = "Plate"
+    group         = "Goods"
+    mesh          = "good_plate"
+    surface       = base:stone
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 3
+        weight = 0.5
+
+prototype cyberfall:bowl
+    name          = "Bowl"
+    group         = "Goods"
+    mesh          = "good_bowl"
+    surface       = base:stone
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 3
+        weight = 0.4
+
+prototype cyberfall:fork
+    name          = "Fork"
+    group         = "Goods"
+    mesh          = "good_fork"
+    surface       = base:metal
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 1
+        weight = 0.05
+
+prototype cyberfall:knife
+    name          = "Table Knife"
+    group         = "Goods"
+    mesh          = "good_knife"
+    surface       = base:metal
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 1
+        weight = 0.05
+
+prototype cyberfall:spoon
+    name          = "Spoon"
+    group         = "Goods"
+    mesh          = "good_spoon"
+    surface       = base:metal
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 1
+        weight = 0.05
+
+prototype cyberfall:pan
+    name          = "Frying Pan"
+    group         = "Goods"
+    mesh          = "good_pan"
+    surface       = base:metal
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 14
+        weight = 1.6
+
+prototype cyberfall:kettle
+    name          = "Kettle"
+    group         = "Goods"
+    mesh          = "good_kettle"
+    surface       = base:metal
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 16
+        weight = 1.1
+
+prototype cyberfall:shaker
+    name          = "Salt Shaker"
+    group         = "Goods"
+    mesh          = "good_shaker"
+    surface       = base:stone
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 2
+        weight = 0.1
+
+prototype cyberfall:napkins
+    name          = "Napkin Holder"
+    group         = "Goods"
+    mesh          = "good_napkins"
+    surface       = base:metal
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 3
+        weight = 0.4
+
+prototype cyberfall:bucket
+    name          = "Bucket"
+    group         = "Goods"
+    mesh          = "good_bucket"
+    surface       = base:metal
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 8
+        weight = 1.3
+
+prototype cyberfall:motor_oil
+    name          = "Motor Oil"
+    group         = "Goods"
+    mesh          = "good_motor_oil"
+    surface       = base:metal
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 14
+        weight = 1
+
+prototype cyberfall:coolant
+    name          = "Coolant"
+    group         = "Goods"
+    mesh          = "good_coolant"
+    surface       = base:metal
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 12
+        weight = 1.1
+
+prototype cyberfall:car_battery
+    name          = "Car Battery"
+    group         = "Goods"
+    mesh          = "good_car_battery"
+    surface       = base:metal
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 75
+        weight = 14
+
+prototype cyberfall:cell
+    name          = "3 V Cell"
+    group         = "Goods"
+    mesh          = "good_cell"
+    surface       = base:metal
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 4
+        weight = 0.14
+
+prototype cyberfall:oil_filter
+    name          = "Oil Filter"
+    group         = "Goods"
+    mesh          = "good_oil_filter"
+    surface       = base:metal
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 11
+        weight = 0.4
+
+prototype cyberfall:hammer
+    name          = "Hammer"
+    group         = "Goods"
+    mesh          = "good_hammer"
+    surface       = base:metal
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 15
+        weight = 0.9
+
+prototype cyberfall:wrench
+    name          = "Wrench"
+    group         = "Goods"
+    mesh          = "good_wrench"
+    surface       = base:metal
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 13
+        weight = 0.5
+
+prototype cyberfall:screwdriver
+    name          = "Screwdriver"
+    group         = "Goods"
+    mesh          = "good_screwdriver"
+    surface       = base:metal
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 8
+        weight = 0.2
+
+prototype cyberfall:tape
+    name          = "Roll of Tape"
+    group         = "Goods"
+    mesh          = "good_tape"
+    surface       = base:metal
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 6
+        weight = 0.3
+
+prototype cyberfall:torch
+    name          = "Flashlight"
+    group         = "Goods"
+    mesh          = "good_torch"
+    surface       = base:metal
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 18
+        weight = 0.5
+
+prototype cyberfall:rope
+    name          = "Coil of Rope"
+    group         = "Goods"
+    mesh          = "good_rope"
+    surface       = base:wood
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 12
+        weight = 2
+
+prototype cyberfall:book_1
+    name          = "The Long Road West"
+    group         = "Goods"
+    mesh          = "good_book_1"
+    surface       = base:wood
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 10
+        weight = 0.5
+
+prototype cyberfall:book_2
+    name          = "Engines and How to Mend Them"
+    group         = "Goods"
+    mesh          = "good_book_2"
+    surface       = base:wood
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 16
+        weight = 0.8
+
+prototype cyberfall:book_3
+    name          = "Desert Cooking"
+    group         = "Goods"
+    mesh          = "good_book_3"
+    surface       = base:wood
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 9
+        weight = 0.6
+
+prototype cyberfall:book_4
+    name          = "Night Driver"
+    group         = "Goods"
+    mesh          = "good_book_4"
+    surface       = base:wood
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 8
+        weight = 0.4
+
+prototype cyberfall:cassette
+    name          = "Desert Radio Cassette"
+    group         = "Goods"
+    mesh          = "good_cassette"
+    surface       = base:wood
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 9
+        weight = 0.08
+
+prototype cyberfall:soap
+    name          = "Bar of Soap"
+    group         = "Goods"
+    mesh          = "good_soap"
+    surface       = base:wood
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 3
+        weight = 0.12
+
+prototype cyberfall:towel
+    name          = "Towel"
+    group         = "Goods"
+    mesh          = "good_towel"
+    surface       = base:wood
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 6
+        weight = 0.5
+
+prototype cyberfall:matches
+    name          = "Matches"
+    group         = "Goods"
+    mesh          = "good_matches"
+    surface       = base:wood
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 2
+        weight = 0.02
+
+prototype cyberfall:cartridge_box
+    name          = "Box of 10 mm Cartridges"
+    group         = "Goods"
+    mesh          = "good_cartridge_box"
+    surface       = base:wood
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 30
+        weight = 0.8
+    pack
+        gives = cyberfall:pistol_ammo
+        count = 24
+
+prototype cyberfall:binder_black
+    name          = "Ledger"
+    group         = "Goods"
+    mesh          = "good_binder_black"
+    surface       = base:wood
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 3
+        weight = 1.1
+
+prototype cyberfall:binder_red
+    name          = "Binder of Receipts"
+    group         = "Goods"
+    mesh          = "good_binder_red"
+    surface       = base:wood
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 3
+        weight = 1.0
+
+prototype cyberfall:binder_green
+    name          = "Binder of Stock Lists"
+    group         = "Goods"
+    mesh          = "good_binder_green"
+    surface       = base:wood
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 3
+        weight = 1.0
+
+prototype cyberfall:archive_box
+    name          = "Box of Records"
+    group         = "Goods"
+    mesh          = "good_archive_box"
+    surface       = base:wood
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 4
+        weight = 3.5
+
+prototype cyberfall:circuit_green
+    name          = "Circuit Board"
+    group         = "Goods"
+    mesh          = "good_circuit_green"
+    surface       = base:metal
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 22
+        weight = 0.2
+
+prototype cyberfall:circuit_amber
+    name          = "Amplifier Board"
+    group         = "Goods"
+    mesh          = "good_circuit_amber"
+    surface       = base:metal
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 28
+        weight = 0.2
+
+prototype cyberfall:radio_tube
+    name          = "Radio Tube"
+    group         = "Goods"
+    mesh          = "good_radio_tube"
+    surface       = base:stone
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 14
+        weight = 0.05
+
+prototype cyberfall:cable_coil
+    name          = "Coil of Cable"
+    group         = "Goods"
+    mesh          = "good_cable_coil"
+    surface       = base:wood
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 16
+        weight = 1.2
+
+prototype cyberfall:cloth_denim
+    name          = "Folded Denim"
+    group         = "Goods"
+    mesh          = "good_cloth_denim"
+    surface       = base:flesh
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 14
+        weight = 0.6
+
+prototype cyberfall:cloth_plaid
+    name          = "Folded Plaid Cloth"
+    group         = "Goods"
+    mesh          = "good_cloth_plaid"
+    surface       = base:flesh
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 12
+        weight = 0.5
+
+prototype cyberfall:cloth_linen
+    name          = "Folded Linen"
+    group         = "Goods"
+    mesh          = "good_cloth_linen"
+    surface       = base:flesh
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 11
+        weight = 0.5
+
+prototype cyberfall:bolt_serape
+    name          = "Bolt of Serape Cloth"
+    group         = "Goods"
+    mesh          = "good_bolt_serape"
+    surface       = base:flesh
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 45
+        weight = 2.5
+
+prototype cyberfall:bolt_denim
+    name          = "Bolt of Denim"
+    group         = "Goods"
+    mesh          = "good_bolt_denim"
+    surface       = base:flesh
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 38
+        weight = 3
+
+prototype cyberfall:bolt_rust
+    name          = "Bolt of Wool Cloth"
+    group         = "Goods"
+    mesh          = "good_bolt_rust"
+    surface       = base:flesh
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 42
+        weight = 2.8
+
+prototype cyberfall:thread_red
+    name          = "Spool of Red Thread"
+    group         = "Goods"
+    mesh          = "good_thread_red"
+    surface       = base:wood
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 3
+        weight = 0.05
+
+prototype cyberfall:thread_blue
+    name          = "Spool of Blue Thread"
+    group         = "Goods"
+    mesh          = "good_thread_blue"
+    surface       = base:wood
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 3
+        weight = 0.05
+
+prototype cyberfall:dressings
+    name          = "Box of Dressings"
+    group         = "Goods"
+    mesh          = "good_dressings"
+    surface       = base:wood
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 12
+        weight = 0.2
+
+prototype cyberfall:tablets
+    name          = "Pain Tablets"
+    group         = "Goods"
+    mesh          = "good_tablets"
+    surface       = base:flesh
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 15
+        weight = 0.1
+    remedy
+        heals = 20
+        sound = cyberfall:eaten
+
+prototype cyberfall:syrup
+    name          = "Cough Syrup"
+    group         = "Goods"
+    mesh          = "good_syrup"
+    surface       = base:flesh
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 9
+        weight = 0.3
+    remedy
+        heals = 12
+        sound = cyberfall:eaten
+
+prototype cyberfall:tequila
+    name          = "Tequila"
+    group         = "Goods"
+    mesh          = "good_tequila"
+    surface       = base:stone
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 26
+        weight = 1.2
+    remedy
+        heals = 5
+        sound = cyberfall:eaten
+
+prototype cyberfall:gin
+    name          = "Gin"
+    group         = "Goods"
+    mesh          = "good_gin"
+    surface       = base:stone
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 24
+        weight = 1.2
+    remedy
+        heals = 5
+        sound = cyberfall:eaten
+
+prototype cyberfall:rum
+    name          = "Dark Rum"
+    group         = "Goods"
+    mesh          = "good_rum"
+    surface       = base:stone
+    layer         = 1
+    scatter       = 0
+    collision     = "mesh"
+    item
+        value  = 24
+        weight = 1.2
+    remedy
+        heals = 5
+        sound = cyberfall:eaten
+
+prototype cyberfall:goods_case
+    name      = "Display Case"
+    group     = "Furniture"
+    mesh      = "goods_case"
+    layer     = 1
+    scatter   = 0
+    draw_distance = 2
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "box"
+
+    lamp light
+        offset_x      = 0
+        offset_y      = 0.9771
+        offset_z      = 0.2237
+        red           = 0.8
+        green         = 0.94
+        blue          = 1
+        candela       = 5.22
+        reach         = 2.5
+        source_radius = 0.004
+        flicker       = 0
+        casts         = true
+        flame         = false
+        replaces_glow = true
+
+prototype cyberfall:goods_counter
+    name      = "Shop Counter"
+    group     = "Furniture"
+    mesh      = "goods_counter"
+    surface   = base:wood
+    layer     = 1
+    scatter   = 0
+    draw_distance = 2
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "box"
+
+    lamp light
+        offset_x      = 0
+        offset_y      = 0.8825
+        offset_z      = 0.2495
+        red           = 0.8
+        green         = 0.94
+        blue          = 1
+        candela       = 9.67
+        reach         = 2.5
+        source_radius = 0.004
+        flicker       = 0
+        casts         = true
+        flame         = false
+        replaces_glow = true
+
+prototype cyberfall:case_leaf
+    name      = "Glass Door"
+    group     = "Furniture"
+    mesh      = "good_case_leaf"
+    surface   = base:metal
+    layer     = 0
+    shade     = 0
+    scatter   = 0
+    collision = "mesh"
+    door
+        angle     = -105
+        both_ways = false
+        seconds   = 0.6
+        people    = false
+    lock
+        locked = true
+        level  = 40
+
+prototype cyberfall:counter_leaf
+    name      = "Glass Door"
+    group     = "Furniture"
+    mesh      = "good_counter_leaf"
+    surface   = base:metal
+    layer     = 0
+    shade     = 0
+    scatter   = 0
+    collision = "mesh"
+    door
+        angle     = -105
+        both_ways = false
+        seconds   = 0.6
+        people    = false
+    lock
+        locked = true
+        level  = 30
+
+prefab cyberfall:crate_of_oranges "Crate Of Oranges"
+    group = "Goods"
+
+prefab cyberfall:crate_of_lemons "Crate Of Lemons"
+    group = "Goods"
+
+prefab cyberfall:crate_of_apples "Crate Of Apples"
+    group = "Goods"
+
+prefab cyberfall:crate_of_tomatoes "Crate Of Tomatoes"
+    group = "Goods"
+
+prefab cyberfall:crate_of_potatoes "Crate Of Potatoes"
+    group = "Goods"
+
+prefab cyberfall:crate_of_onions "Crate Of Onions"
+    group = "Goods"
+
+prefab cyberfall:crate_of_avocados "Crate Of Avocados"
+    group = "Goods"
+
+prefab cyberfall:crate_of_red_chile "Crate Of Red Chile"
+    group = "Goods"
+
+prefab cyberfall:crate_of_green_chile "Crate Of Green Chile"
+    group = "Goods"
+
+prefab cyberfall:crate_of_corn "Crate Of Corn"
+    group = "Goods"
+
+prefab cyberfall:crate_of_squash "Crate Of Squash"
+    group = "Goods"
+
+prefab cyberfall:crate_of_melons "Crate Of Melons"
+    group = "Goods"
+
+prefab cyberfall:basket_of_eggs "Basket Of Eggs"
+    group = "Goods"
+
+prefab cyberfall:carton_of_soda "Carton Of Soda"
+    group = "Goods"
+
+prefab cyberfall:carton_of_tins "Carton Of Tins"
+    group = "Goods"
+
+prefab cyberfall:carton_of_books "Carton Of Books"
+    group = "Goods"
+
+prefab cyberfall:carton_of_parts "Carton Of Parts"
+    group = "Goods"
+
+prefab cyberfall:crate_of_beer "Crate Of Beer"
+    group = "Goods"
+
+prefab cyberfall:shelf_of_tins "Shelf Of Tins"
+    group = "Goods"
+
+prefab cyberfall:shelf_of_boxes "Shelf Of Boxes"
+    group = "Goods"
+
+prefab cyberfall:shelf_of_drinks "Shelf Of Drinks"
+    group = "Goods"
+
+prefab cyberfall:shelf_of_household "Shelf Of Household"
+    group = "Goods"
+
+prefab cyberfall:shelf_for_cars "Shelf For Cars"
+    group = "Goods"
+
+prefab cyberfall:shelf_of_books "Shelf Of Books"
+    group = "Goods"
+
+prefab cyberfall:shelf_of_bottles "Shelf Of Bottles"
+    group = "Goods"
+
+prefab cyberfall:shelf_of_kitchen_things "Shelf Of Kitchen Things"
+    group = "Goods"
+
+prefab cyberfall:bench_of_tools "Bench Of Tools"
+    group = "Goods"
+
+prefab cyberfall:laid_table "Laid Table"
+    group = "Goods"
+
+prefab cyberfall:tray_of_steaks "Tray Of Steaks"
+    group = "Goods"
+
+prefab cyberfall:basket_of_bread "Basket Of Bread"
+    group = "Goods"
+
+prefab cyberfall:goods_shelf_tins_1 "Goods Shelf Tins 1"
+    group = "Goods"
+
+prefab cyberfall:goods_shelf_tins_2 "Goods Shelf Tins 2"
+    group = "Goods"
+
+prefab cyberfall:goods_shelf_tins_3 "Goods Shelf Tins 3"
+    group = "Goods"
+
+prefab cyberfall:goods_shelf_tins_4 "Goods Shelf Tins 4"
+    group = "Goods"
+
+prefab cyberfall:goods_shelf_boxes_1 "Goods Shelf Boxes 1"
+    group = "Goods"
+
+prefab cyberfall:goods_shelf_boxes_2 "Goods Shelf Boxes 2"
+    group = "Goods"
+
+prefab cyberfall:goods_shelf_boxes_3 "Goods Shelf Boxes 3"
+    group = "Goods"
+
+prefab cyberfall:goods_shelf_boxes_4 "Goods Shelf Boxes 4"
+    group = "Goods"
+
+prefab cyberfall:goods_shelf_drinks_1 "Goods Shelf Drinks 1"
+    group = "Goods"
+
+prefab cyberfall:goods_shelf_drinks_2 "Goods Shelf Drinks 2"
+    group = "Goods"
+
+prefab cyberfall:goods_shelf_drinks_3 "Goods Shelf Drinks 3"
+    group = "Goods"
+
+prefab cyberfall:goods_shelf_drinks_4 "Goods Shelf Drinks 4"
+    group = "Goods"
+
+prefab cyberfall:goods_shelf_jars_1 "Goods Shelf Jars 1"
+    group = "Goods"
+
+prefab cyberfall:goods_shelf_jars_2 "Goods Shelf Jars 2"
+    group = "Goods"
+
+prefab cyberfall:goods_shelf_household_1 "Goods Shelf Household 1"
+    group = "Goods"
+
+prefab cyberfall:goods_shelf_household_2 "Goods Shelf Household 2"
+    group = "Goods"
+
+prefab cyberfall:goods_shelf_kitchen_1 "Goods Shelf Kitchen 1"
+    group = "Goods"
+
+prefab cyberfall:goods_shelf_kitchen_2 "Goods Shelf Kitchen 2"
+    group = "Goods"
+
+prefab cyberfall:goods_shelf_cars_1 "Goods Shelf Cars 1"
+    group = "Goods"
+
+prefab cyberfall:goods_shelf_cars_2 "Goods Shelf Cars 2"
+    group = "Goods"
+
+prefab cyberfall:goods_shelf_tools_1 "Goods Shelf Tools 1"
+    group = "Goods"
+
+prefab cyberfall:goods_shelf_tools_2 "Goods Shelf Tools 2"
+    group = "Goods"
+
+prefab cyberfall:goods_shelf_cloth_1 "Goods Shelf Cloth 1"
+    group = "Goods"
+
+prefab cyberfall:goods_shelf_cloth_2 "Goods Shelf Cloth 2"
+    group = "Goods"
+
+prefab cyberfall:goods_shelf_guns_1 "Goods Shelf Guns 1"
+    group = "Goods"
+
+prefab cyberfall:goods_shelf_guns_2 "Goods Shelf Guns 2"
+    group = "Goods"
+
+prefab cyberfall:goods_rack_stock_1 "Goods Rack Stock 1"
+    group = "Goods"
+
+prefab cyberfall:goods_rack_stock_2 "Goods Rack Stock 2"
+    group = "Goods"
+
+prefab cyberfall:goods_rack_stock_3 "Goods Rack Stock 3"
+    group = "Goods"
+
+prefab cyberfall:goods_rack_records_1 "Goods Rack Records 1"
+    group = "Goods"
+
+prefab cyberfall:goods_rack_records_2 "Goods Rack Records 2"
+    group = "Goods"
+
+prefab cyberfall:goods_rack_records_3 "Goods Rack Records 3"
+    group = "Goods"
+
+prefab cyberfall:goods_rack_parts_1 "Goods Rack Parts 1"
+    group = "Goods"
+
+prefab cyberfall:goods_rack_parts_2 "Goods Rack Parts 2"
+    group = "Goods"
+
+prefab cyberfall:goods_rack_parts_3 "Goods Rack Parts 3"
+    group = "Goods"
+
+prefab cyberfall:goods_rack_tech_1 "Goods Rack Tech 1"
+    group = "Goods"
+
+prefab cyberfall:goods_rack_tech_2 "Goods Rack Tech 2"
+    group = "Goods"
+
+prefab cyberfall:goods_rack_tech_3 "Goods Rack Tech 3"
+    group = "Goods"
+
+prefab cyberfall:goods_rack_medicine_1 "Goods Rack Medicine 1"
+    group = "Goods"
+
+prefab cyberfall:goods_rack_medicine_2 "Goods Rack Medicine 2"
+    group = "Goods"
+
+prefab cyberfall:goods_rack_medicine_3 "Goods Rack Medicine 3"
+    group = "Goods"
+
+prefab cyberfall:goods_rack_cloth_1 "Goods Rack Cloth 1"
+    group = "Goods"
+
+prefab cyberfall:goods_rack_cloth_2 "Goods Rack Cloth 2"
+    group = "Goods"
+
+prefab cyberfall:goods_rack_cloth_3 "Goods Rack Cloth 3"
+    group = "Goods"
+
+prefab cyberfall:goods_rack_guns_1 "Goods Rack Guns 1"
+    group = "Goods"
+
+prefab cyberfall:goods_rack_guns_2 "Goods Rack Guns 2"
+    group = "Goods"
+
+prefab cyberfall:goods_rack_guns_3 "Goods Rack Guns 3"
+    group = "Goods"
+
+prefab cyberfall:goods_rack_linen_1 "Goods Rack Linen 1"
+    group = "Goods"
+
+prefab cyberfall:goods_rack_linen_2 "Goods Rack Linen 2"
+    group = "Goods"
+
+prefab cyberfall:goods_rack_linen_3 "Goods Rack Linen 3"
+    group = "Goods"
+
+prefab cyberfall:goods_rack_kitchen_1 "Goods Rack Kitchen 1"
+    group = "Goods"
+
+prefab cyberfall:goods_rack_kitchen_2 "Goods Rack Kitchen 2"
+    group = "Goods"
+
+prefab cyberfall:goods_rack_kitchen_3 "Goods Rack Kitchen 3"
+    group = "Goods"
+
+prefab cyberfall:goods_rack_bar_1 "Goods Rack Bar 1"
+    group = "Goods"
+
+prefab cyberfall:goods_rack_bar_2 "Goods Rack Bar 2"
+    group = "Goods"
+
+prefab cyberfall:goods_rack_bar_3 "Goods Rack Bar 3"
+    group = "Goods"
+
+prefab cyberfall:goods_rack_odds_1 "Goods Rack Odds 1"
+    group = "Goods"
+
+prefab cyberfall:goods_rack_odds_2 "Goods Rack Odds 2"
+    group = "Goods"
+
+prefab cyberfall:goods_rack_odds_3 "Goods Rack Odds 3"
+    group = "Goods"
+
+prefab cyberfall:goods_books_home_1 "Goods Books Home 1"
+    group = "Goods"
+
+prefab cyberfall:goods_books_home_2 "Goods Books Home 2"
+    group = "Goods"
+
+prefab cyberfall:goods_books_home_3 "Goods Books Home 3"
+    group = "Goods"
+
+prefab cyberfall:goods_books_home_4 "Goods Books Home 4"
+    group = "Goods"
+
+prefab cyberfall:goods_books_office_1 "Goods Books Office 1"
+    group = "Goods"
+
+prefab cyberfall:goods_books_office_2 "Goods Books Office 2"
+    group = "Goods"
+
+prefab cyberfall:goods_books_office_3 "Goods Books Office 3"
+    group = "Goods"
+
+prefab cyberfall:goods_bar_1 "Goods Bar 1"
+    group = "Goods"
+
+prefab cyberfall:goods_bar_2 "Goods Bar 2"
+    group = "Goods"
+
+prefab cyberfall:goods_bar_3 "Goods Bar 3"
+    group = "Goods"
+
+prefab cyberfall:goods_bar_4 "Goods Bar 4"
+    group = "Goods"
+
+prefab cyberfall:goods_bar_5 "Goods Bar 5"
+    group = "Goods"
+
+prefab cyberfall:goods_blue_crate_beer "Goods Blue Crate Beer"
+    group = "Goods"
+
+prefab cyberfall:goods_blue_crate_tins "Goods Blue Crate Tins"
+    group = "Goods"
+
+prefab cyberfall:goods_blue_crate_soda "Goods Blue Crate Soda"
+    group = "Goods"
+
+prefab cyberfall:goods_blue_crate_parts "Goods Blue Crate Parts"
+    group = "Goods"
+
+prefab cyberfall:goods_blue_crate_fruit "Goods Blue Crate Fruit"
+    group = "Goods"
+
+prefab cyberfall:goods_blue_crate_potatoes "Goods Blue Crate Potatoes"
+    group = "Goods"
+
+prefab cyberfall:goods_blue_crate_tech "Goods Blue Crate Tech"
+    group = "Goods"
+
+prefab cyberfall:goods_blue_crate_junk "Goods Blue Crate Junk"
+    group = "Goods"
+
+prefab cyberfall:goods_blue_crate_rounds "Goods Blue Crate Rounds"
+    group = "Goods"
+
+prefab cyberfall:goods_blue_crate_medicine "Goods Blue Crate Medicine"
+    group = "Goods"
+
+prefab cyberfall:goods_blue_crate_thread "Goods Blue Crate Thread"
+    group = "Goods"
+
+prefab cyberfall:goods_blue_crate_kitchen "Goods Blue Crate Kitchen"
+    group = "Goods"
+
+prefab cyberfall:goods_red_crate_beer "Goods Red Crate Beer"
+    group = "Goods"
+
+prefab cyberfall:goods_red_crate_tins "Goods Red Crate Tins"
+    group = "Goods"
+
+prefab cyberfall:goods_red_crate_soda "Goods Red Crate Soda"
+    group = "Goods"
+
+prefab cyberfall:goods_red_crate_parts "Goods Red Crate Parts"
+    group = "Goods"
+
+prefab cyberfall:goods_red_crate_fruit "Goods Red Crate Fruit"
+    group = "Goods"
+
+prefab cyberfall:goods_red_crate_potatoes "Goods Red Crate Potatoes"
+    group = "Goods"
+
+prefab cyberfall:goods_red_crate_tech "Goods Red Crate Tech"
+    group = "Goods"
+
+prefab cyberfall:goods_red_crate_junk "Goods Red Crate Junk"
+    group = "Goods"
+
+prefab cyberfall:goods_red_crate_rounds "Goods Red Crate Rounds"
+    group = "Goods"
+
+prefab cyberfall:goods_red_crate_medicine "Goods Red Crate Medicine"
+    group = "Goods"
+
+prefab cyberfall:goods_red_crate_thread "Goods Red Crate Thread"
+    group = "Goods"
+
+prefab cyberfall:goods_red_crate_kitchen "Goods Red Crate Kitchen"
+    group = "Goods"
+
+prefab cyberfall:goods_case_pistols_1 "Goods Case Pistols 1"
+    group = "Goods"
+
+prefab cyberfall:goods_case_pistols_2 "Goods Case Pistols 2"
+    group = "Goods"
+
+prefab cyberfall:goods_case_rounds "Goods Case Rounds"
+    group = "Goods"
+
+prefab cyberfall:goods_case_blades "Goods Case Blades"
+    group = "Goods"
+
+prefab cyberfall:goods_case_tech "Goods Case Tech"
+    group = "Goods"
+
+prefab cyberfall:goods_case_odds "Goods Case Odds"
+    group = "Goods"
+
+prefab cyberfall:goods_case_clothes "Goods Case Clothes"
+    group = "Goods"
+
+prefab cyberfall:goods_case_cloth "Goods Case Cloth"
+    group = "Goods"
+
+prefab cyberfall:goods_case_evidence "Goods Case Evidence"
+    group = "Goods"
+
+prefab cyberfall:goods_counter_1 "Goods Counter 1"
+    group = "Goods"
+
+prefab cyberfall:goods_counter_2 "Goods Counter 2"
+    group = "Goods"
+
+prefab cyberfall:goods_counter_3 "Goods Counter 3"
+    group = "Goods"
+
+prefab cyberfall:goods_counter_rounds "Goods Counter Rounds"
+    group = "Goods"
+
+prefab cyberfall:goods_counter_tech "Goods Counter Tech"
+    group = "Goods"

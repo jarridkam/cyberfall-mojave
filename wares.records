@@ -1,0 +1,333 @@
+patch cyberfall:market_goods
+
+    loot shelf_tin_beans
+        item       = cyberfall:tin_beans
+        count      = 4
+        count_most = 10
+
+    loot shelf_tin_corn
+        item       = cyberfall:tin_corn
+        count      = 3
+        count_most = 8
+
+    loot shelf_tin_peaches
+        item       = cyberfall:tin_peaches
+        count      = 3
+        count_most = 8
+
+    loot shelf_cereal
+        item       = cyberfall:cereal
+        count      = 2
+        count_most = 5
+
+    loot shelf_crackers
+        item       = cyberfall:crackers
+        count      = 2
+        count_most = 6
+
+    loot shelf_bread
+        item       = cyberfall:bread
+        count      = 2
+        count_most = 5
+
+    loot shelf_water_bottle
+        item       = cyberfall:water_bottle
+        count      = 4
+        count_most = 10
+
+    loot shelf_soda_orange
+        item       = cyberfall:soda_orange
+        count      = 3
+        count_most = 8
+
+    loot shelf_soda_cola
+        item       = cyberfall:soda_cola
+        count      = 3
+        count_most = 8
+
+    loot shelf_hot_sauce
+        item       = cyberfall:hot_sauce
+        count      = 2
+        count_most = 5
+
+    loot shelf_jam
+        item       = cyberfall:jam
+        count      = 2
+        count_most = 5
+
+    loot shelf_soap
+        item       = cyberfall:soap
+        count      = 3
+        count_most = 8
+
+    loot shelf_matches
+        item       = cyberfall:matches
+        count      = 3
+        count_most = 8
+
+    loot shelf_orange
+        item       = cyberfall:orange
+        count      = 4
+        count_most = 10
+
+    loot shelf_lemon
+        item       = cyberfall:lemon
+        count      = 3
+        count_most = 8
+
+    loot shelf_potato_1
+        item       = cyberfall:potato_1
+        count      = 4
+        count_most = 10
+
+patch cyberfall:general_goods
+
+    loot shelf_tin_chile
+        item       = cyberfall:tin_chile
+        count      = 3
+        count_most = 8
+
+    loot shelf_tin_beans
+        item       = cyberfall:tin_beans
+        count      = 3
+        count_most = 8
+
+    loot shelf_cereal
+        item       = cyberfall:cereal
+        count      = 2
+        count_most = 4
+
+    loot shelf_bread
+        item       = cyberfall:bread
+        count      = 1
+        count_most = 4
+
+    loot shelf_water_bottle
+        item       = cyberfall:water_bottle
+        count      = 3
+        count_most = 8
+
+    loot shelf_soda_lime
+        item       = cyberfall:soda_lime
+        count      = 3
+        count_most = 8
+
+    loot shelf_matches
+        item       = cyberfall:matches
+        count      = 3
+        count_most = 8
+
+    loot shelf_cell
+        item       = cyberfall:cell
+        count      = 3
+        count_most = 8
+
+    loot shelf_tape
+        item       = cyberfall:tape
+        count      = 2
+        count_most = 4
+
+    loot shelf_torch
+        item       = cyberfall:torch
+        count      = 1
+        count_most = 2
+
+    loot shelf_rope
+        item       = cyberfall:rope
+        count      = 1
+        count_most = 2
+
+    loot shelf_motor_oil
+        item       = cyberfall:motor_oil
+        count      = 1
+        count_most = 3
+
+    loot shelf_soap
+        item       = cyberfall:soap
+        count      = 2
+        count_most = 6
+
+patch cyberfall:station_goods
+
+    loot shelf_motor_oil
+        item       = cyberfall:motor_oil
+        count      = 3
+        count_most = 6
+
+    loot shelf_coolant
+        item       = cyberfall:coolant
+        count      = 2
+        count_most = 4
+
+    loot shelf_oil_filter
+        item       = cyberfall:oil_filter
+        count      = 2
+        count_most = 5
+
+    loot shelf_spark_plug
+        item       = cyberfall:spark_plug
+        count      = 4
+        count_most = 8
+
+    loot shelf_cell
+        item       = cyberfall:cell
+        count      = 4
+        count_most = 8
+
+    loot shelf_water_bottle
+        item       = cyberfall:water_bottle
+        count      = 4
+        count_most = 8
+
+    loot shelf_soda_cola
+        item       = cyberfall:soda_cola
+        count      = 4
+        count_most = 8
+
+    loot shelf_crackers
+        item       = cyberfall:crackers
+        count      = 2
+        count_most = 5
+
+patch cyberfall:clinic_goods
+
+    loot shelf_tablets
+        item       = cyberfall:tablets
+        count      = 4
+        count_most = 9
+
+    loot shelf_syrup
+        item       = cyberfall:syrup
+        count      = 2
+        count_most = 5
+
+    loot shelf_dressings
+        item       = cyberfall:dressings
+        count      = 2
+        count_most = 5
+
+    loot shelf_soap
+        item       = cyberfall:soap
+        count      = 2
+        count_most = 5
+
+patch cyberfall:clothes_goods
+
+    loot shelf_bolt_denim
+        item       = cyberfall:bolt_denim
+        count      = 1
+        count_most = 2
+
+    loot shelf_bolt_serape
+        item       = cyberfall:bolt_serape
+        count      = 1
+        count_most = 2
+
+    loot shelf_cloth_plaid
+        item       = cyberfall:cloth_plaid
+        count      = 1
+        count_most = 3
+
+    loot shelf_cloth_linen
+        item       = cyberfall:cloth_linen
+        count      = 1
+        count_most = 3
+
+    loot shelf_thread_red
+        item       = cyberfall:thread_red
+        count      = 3
+        count_most = 6
+
+    loot shelf_thread_blue
+        item       = cyberfall:thread_blue
+        count      = 3
+        count_most = 6
+
+patch cyberfall:gun_goods
+
+    loot shelf_cartridge_box
+        item       = cyberfall:cartridge_box
+        count      = 4
+        count_most = 9
+
+patch cyberfall:praetorian_goods
+
+    loot shelf_cartridge_box
+        item       = cyberfall:cartridge_box
+        count      = 3
+        count_most = 6
+
+patch cyberfall:odd_goods
+
+    loot shelf_cassette
+        item       = cyberfall:cassette
+        count      = 2
+        count_most = 6
+
+    loot shelf_radio_tube
+        item       = cyberfall:radio_tube
+        count      = 2
+        count_most = 6
+
+    loot shelf_circuit_green
+        item       = cyberfall:circuit_green
+        count      = 1
+        count_most = 2
+
+    loot shelf_kettle
+        item       = cyberfall:kettle
+        count      = 1
+        count_most = 1
+        chance     = 0.5
+
+    loot shelf_cable_coil
+        item       = cyberfall:cable_coil
+        count      = 1
+        count_most = 2
+
+    loot shelf_book_1
+        item       = cyberfall:book_1
+        count      = 1
+        count_most = 2
+
+    loot shelf_book_4
+        item       = cyberfall:book_4
+        count      = 1
+        count_most = 2
+
+    loot shelf_torch
+        item       = cyberfall:torch
+        count      = 1
+        count_most = 2
+
+patch cyberfall:bar_goods
+
+    loot shelf_beer
+        item       = cyberfall:beer
+        count      = 6
+        count_most = 14
+
+    loot shelf_whiskey
+        item       = cyberfall:whiskey
+        count      = 2
+        count_most = 4
+
+    loot shelf_tequila
+        item       = cyberfall:tequila
+        count      = 2
+        count_most = 4
+
+    loot shelf_gin
+        item       = cyberfall:gin
+        count      = 1
+        count_most = 3
+
+    loot shelf_rum
+        item       = cyberfall:rum
+        count      = 1
+        count_most = 3
+
+    loot shelf_wine
+        item       = cyberfall:wine
+        count      = 1
+        count_most = 3

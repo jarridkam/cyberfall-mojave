@@ -25,7 +25,7 @@ faction cyberfall:titan_tech "Titan Tech"
     hidden = true
 
 location cyberfall:new_station "Filling Station"
-    kind  = cyberfall:shops
+    kind  = cyberfall:gas_stations
     owner = cyberfall:new_town/pump_keeper
 
 finish cyberfall:station_price
@@ -102,7 +102,7 @@ loot_list cyberfall:station_goods
 
 character cyberfall:town_pump_keeper
     name       = "Pump Keeper"
-    look       = human_looks:mechanic
+    look       = human_looks:plaid_old_timer
     animations = human_sets:man
 
     day

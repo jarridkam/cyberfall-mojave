@@ -246,11 +246,11 @@ finish cyberfall:room_stucco
     surface = base:stone
 
 finish cyberfall:room_plaster
-    texture = "room_damaged_plaster"
+    texture = "room_white_stucco"
     tiling  = 2.5
-    red     = 0.95
-    green   = 0.95
-    blue    = 0.95
+    red     = 0.98
+    green   = 0.88
+    blue    = 0.74
     surface = base:stone
 
 finish cyberfall:room_brick
@@ -278,27 +278,31 @@ finish cyberfall:room_floor_boards
     surface = base:wood
 
 finish cyberfall:room_red_walls
-    texture = "room_red_plaster"
-    tiling  = 2.5
-    red     = 0.95
-    green   = 0.95
-    blue    = 0.95
-    surface = base:stone
+    texture   = "office_wallpaper"
+    normal    = "office_wallpaper_normal"
+    tiling    = 2
+    red       = 0.78
+    green     = 0.58
+    blue      = 0.48
+    roughness = 0.8
+    surface   = base:stone
 
 finish cyberfall:room_blue_walls
-    texture = "room_blue_plaster"
-    tiling  = 2.5
-    red     = 0.95
-    green   = 0.95
-    blue    = 0.95
-    surface = base:stone
+    texture   = "office_wallpaper"
+    normal    = "office_wallpaper_normal"
+    tiling    = 2
+    red       = 0.67
+    green     = 0.77
+    blue      = 0.74
+    roughness = 0.8
+    surface   = base:stone
 
 finish cyberfall:room_dark_ceiling
-    texture = "room_damaged_plaster"
+    texture = "room_white_stucco"
     tiling  = 2.5
-    red     = 0.35
-    green   = 0.3
-    blue    = 0.28
+    red     = 0.3
+    green   = 0.26
+    blue    = 0.24
     surface = base:stone
 
 finish cyberfall:room_tread_plate
@@ -345,29 +349,19 @@ extend day
 
 routine cyberfall:worker
     name    = "Worker"
-    minutes = 20
+    minutes = 10
 
     task sleep
-        hour  = 23
+        hour  = 23.5
         place = "home"
 
     task morning
-        hour      = 8
-        place     = "work"
-        animation = "work"
-
-    task lunch
-        hour      = 12.5
-        place     = "leisure"
-        animation = "chat"
-
-    task afternoon
-        hour      = 14
+        hour      = 6.25
         place     = "work"
         animation = "work"
 
     task evening
-        hour      = 18.5
+        hour      = 21
         place     = "leisure"
         animation = "chat"
 
@@ -376,7 +370,7 @@ routine cyberfall:barkeeper
     minutes = 10
 
     task shift
-        hour      = 11
+        hour      = 8.5
         place     = "work"
         animation = "work"
 
@@ -412,7 +406,7 @@ routine cyberfall:wanderer
 
 character cyberfall:walker_man
     name       = "Passer-by"
-    look       = human_looks:collector
+    look       = human_looks:pink_panel_blond
     animations = human_sets:man
 
     day

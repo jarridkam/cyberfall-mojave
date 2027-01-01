@@ -90,7 +90,7 @@ routine cyberfall:praetorian_guard
 
 character cyberfall:praetorian_chief
     name       = "Praetorian Director"
-    look       = human_looks:collector
+    look       = human_looks:corpo_pinstripe
     animations = human_sets:man
 
     day
@@ -115,7 +115,7 @@ character cyberfall:praetorian_chief
 
 character cyberfall:praetorian_desk
     name       = "Praetorian Front Desk"
-    look       = human_looks:netrunner
+    look       = human_looks:dispatcher
     animations = human_sets:woman
 
     day
@@ -152,7 +152,7 @@ character cyberfall:praetorian_desk
 
 character cyberfall:praetorian_armorer
     name       = "Praetorian Armorer"
-    look       = human_looks:town_engineer
+    look       = human_looks:electrician
     animations = human_sets:man
 
     day
@@ -187,7 +187,7 @@ character cyberfall:praetorian_armorer
 
 character cyberfall:praetorian_guard_person
     name       = "Praetorian Guard"
-    look       = human_looks:guard
+    look       = human_looks:corpo_gold_jaw
     animations = human_sets:man
 
     day

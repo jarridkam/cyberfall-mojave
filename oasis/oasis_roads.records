@@ -386,3 +386,4 @@ prototype cyberfall:stop_projector
         source_radius = 0.15
         flame         = false
         halo          = false
+        replaces_glow = true

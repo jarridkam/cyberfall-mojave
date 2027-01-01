@@ -7,12 +7,12 @@ flatten blocks_3 through 946 1046 1102 1046 radius 31 fade 4 height 40
 flatten blocks_4 through 946 1082 1102 1082 radius 31 fade 4 height 40
 flatten station_yard at 1207 1050 radius 24 fade 8 height 40
 
-cyberfall:avenue across_3 through 484 1024 814 1024 1234 1024 1564 1024
-cyberfall:avenue down_3 through 1024 514 1024 844 1024 1204 1024 1534
-cyberfall:street across_2 through 814 934 1234 934
-cyberfall:street across_4 through 814 1114 1234 1114
-cyberfall:street down_2 through 914 844 914 1204
-cyberfall:street down_4 through 1134 844 1134 1204
+cyberfall:town_avenue_east across_3 through 484 1024 814 1024 1234 1024 1564 1024
+cyberfall:town_avenue_north down_3 through 1024 514 1024 844 1024 1204 1024 1534
+cyberfall:town_street_east across_2 through 814 934 1234 934
+cyberfall:town_street_east across_4 through 814 1114 1234 1114
+cyberfall:town_street_north down_2 through 914 844 914 1204
+cyberfall:town_street_north down_4 through 1134 844 1134 1204
 cyberfall:alley back_alley through 1024 1072.1 1134 1072.1
 
 cyberfall:town_paving north_paving around 1037.95 1037.95 1126.25 1037.95 1126.25 1068.1 1037.95 1068.1 from -0.4 to 0.213
@@ -30,7 +30,6 @@ cyberfall:blue_motel motel at 1090.10 1098.60 yaw 0 above 0.275
 cyberfall:asteroid_blues_sign cantina_sign at 1045.60 1038.95 yaw 180 above 3.05
 cyberfall:a_spec_sign gun_sign at 1064.70 1038.95 yaw 180 above 2.95
 
-cyberfall:mast_signal at 1037.9 1035.3 yaw 0 above 0.27
 cyberfall:traffic_cabinet at 1037.35 1041.6 yaw 270 above 0.27
 cyberfall:correo_box at 1040.6 1034.5 yaw 180 above 0.27
 cyberfall:mesa_news_box at 1041.5 1034.5 yaw 180 above 0.27
@@ -44,8 +43,6 @@ cyberfall:bronze_bin at 1076.9 1034.7 yaw 0 above 0.27
 cyberfall:street_kiosk at 1099.7 1037.3 yaw 180 above 0.27
 cyberfall:tram_stop at 1104.0 1035.2 yaw 180 above 0.27
 cyberfall:bronze_bin at 1106.2 1034.7 yaw 0 above 0.27
-cyberfall:street_sign at 1124.4 1034.5 yaw 0 above 0.27
-cyberfall:corner_signal at 1128.3 1035.3 yaw 90 above 0.27
 cyberfall:yellow_hydrant at 1129.6 1050.0 yaw 90 above 0.27
 cyberfall:green_bin at 1129.7 1062.0 yaw 270 above 0.27
 cyberfall:twin_meter at 1046 1034.05 yaw 0 above 0.27
@@ -98,7 +95,6 @@ cyberfall:mesa_news_box at 1080.0 1109.4 yaw 180 above 0.27
 cyberfall:plaza_bench at 1062.0 1109.2 yaw 180 above 0.27
 cyberfall:bronze_bin at 1063.6 1109.5 yaw 0 above 0.27
 cyberfall:yellow_hydrant at 1104.8 1109.4 yaw 0 above 0.27
-cyberfall:corner_signal at 1037.4 1109.2 yaw 180 above 0.27
 cyberfall:hooded_phone at 1103.0 1107.0 yaw 0 above 0.27
 cyberfall:neon_bollard at 1106.4 1106.7 yaw 0 above 0.27
 cyberfall:neon_bollard at 1111.0 1106.7 yaw 0 above 0.27

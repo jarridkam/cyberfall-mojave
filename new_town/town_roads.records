@@ -1,0 +1,51 @@
+# Roads of New Town: the kinds of roads.records with stoplights. East and west go together, north and south together.
+
+curve cyberfall:town_avenue_east
+    copy_of = cyberfall:avenue
+    name    = "Town Avenue, East and West"
+    lanes
+        crossing_light = cyberfall:crossing_light_1
+        crossing_lamp  = cyberfall:crossing_lamp_1
+        crossing_bar   = cyberfall:dark_panel
+        landing        = cyberfall:guide_dots
+        gantry         = cyberfall:gantry_steel
+        gantry_ribs    = cyberfall:gantry_ribs
+        gantry_foot    = base:lane_hazard
+        gantry_head    = cyberfall:signal_head_1
+        walk_sign      = cyberfall:walk_sign_1
+        walk_button    = cyberfall:walk_button
+
+curve cyberfall:town_avenue_north
+    copy_of = cyberfall:avenue
+    name    = "Town Avenue, North and South"
+    lanes
+        crossing_light = cyberfall:crossing_light_2
+        crossing_lamp  = cyberfall:crossing_lamp_2
+        crossing_bar   = cyberfall:dark_panel
+        landing        = cyberfall:guide_dots
+        gantry         = cyberfall:gantry_steel
+        gantry_ribs    = cyberfall:gantry_ribs
+        gantry_foot    = base:lane_hazard
+        gantry_head    = cyberfall:signal_head_2
+        walk_sign      = cyberfall:walk_sign_2
+        walk_button    = cyberfall:walk_button
+
+curve cyberfall:town_street_east
+    copy_of = cyberfall:street
+    name    = "Town Street, East and West"
+    lanes
+        crossing_light = cyberfall:crossing_light_1
+        crossing_lamp  = cyberfall:crossing_lamp_1
+        crossing_bar   = cyberfall:dark_panel
+        landing        = cyberfall:guide_dots
+        signal         = cyberfall:mast_1
+
+curve cyberfall:town_street_north
+    copy_of = cyberfall:street
+    name    = "Town Street, North and South"
+    lanes
+        crossing_light = cyberfall:crossing_light_2
+        crossing_lamp  = cyberfall:crossing_lamp_2
+        crossing_bar   = cyberfall:dark_panel
+        landing        = cyberfall:guide_dots
+        signal         = cyberfall:mast_2

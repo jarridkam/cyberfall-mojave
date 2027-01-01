@@ -59,13 +59,6 @@ cyberfall:titan_crown titans_crown at 935.10 1009.25 yaw 0 above 42.0
 cyberfall:mimir_crown mimirs_crown at 935.10 942.55 yaw 180 above 38.5
 cyberfall:headtrip_sign headtrips_sign at 1068.60 1105.30 yaw 0 above 2.95
 
-cyberfall:mast_signal at 1035.3 1010.1 yaw 90 above 0.27
-cyberfall:mast_signal at 1010.1 1012.7 yaw 180 above 0.27
-cyberfall:mast_signal at 1012.7 1037.9 yaw 270 above 0.27
-cyberfall:corner_signal at 919.7 1012.7 yaw 270 above 0.27
-cyberfall:corner_signal at 1010.6 938.8 yaw 0 above 0.27
-cyberfall:corner_signal at 920.2 1107.8 yaw 180 above 0.27
-cyberfall:corner_signal at 1127.8 940.2 yaw 90 above 0.27
 
 cyberfall:traffic_cabinet at 1010.65 1062.4 yaw 90 above 0.27
 cyberfall:twin_meter at 1013.95 1048.0 yaw 90 above 0.27
@@ -82,7 +75,6 @@ cyberfall:plaza_bench at 963.0 1035.0 yaw 0 above 0.27
 cyberfall:bronze_bin at 964.6 1034.7 yaw 0 above 0.27
 cyberfall:tram_stop at 944.0 1035.2 yaw 180 above 0.27
 cyberfall:bronze_bin at 946.4 1034.7 yaw 0 above 0.27
-cyberfall:street_sign at 922.4 1034.5 yaw 0 above 0.27
 cyberfall:correo_box at 935.0 1034.5 yaw 180 above 0.27
 cyberfall:yellow_hydrant at 918.4 1050.0 yaw 270 above 0.27
 cyberfall:green_bin at 918.3 1062.0 yaw 90 above 0.27
@@ -186,8 +178,6 @@ cyberfall:plaza_bench at 1091.0 1013.0 yaw 180 above 0.27
 cyberfall:tram_stop at 1101.6 1012.8 yaw 0 above 0.27
 cyberfall:bronze_bin at 1104.0 1013.3 yaw 0 above 0.27
 cyberfall:yellow_hydrant at 1112.6 1013.7 yaw 0 above 0.27
-cyberfall:street_sign at 1125.0 1013.5 yaw 0 above 0.27
-cyberfall:corner_signal at 1127.8 1012.0 yaw 0 above 0.27
 cyberfall:yellow_hydrant at 1129.6 998.0 yaw 90 above 0.27
 cyberfall:green_bin at 1129.7 986.0 yaw 270 above 0.27
 
@@ -273,8 +263,6 @@ cyberfall:mesa_news_box at 1121.2 938.6 yaw 0 above 0.27
 cyberfall:yellow_hydrant at 1100.0 938.6 yaw 0 above 0.27
 cyberfall:hooded_phone at 1096.0 938.9 yaw 0 above 0.27
 cyberfall:yellow_hydrant at 1052.0 938.6 yaw 0 above 0.27
-cyberfall:street_sign at 1040.0 938.6 yaw 0 above 0.27
-cyberfall:corner_signal at 1037.4 938.8 yaw 270 above 0.27
 cyberfall:plaza_bench at 1076.0 938.8 yaw 0 above 0.27
 cyberfall:bronze_bin at 1077.6 938.5 yaw 0 above 0.27
 
@@ -329,7 +317,6 @@ cyberfall:hooded_phone at 984.0 1013.4 yaw 180 above 0.27
 cyberfall:hooded_phone at 985.0 1013.4 yaw 180 above 0.27
 cyberfall:tram_stop at 966.0 1012.8 yaw 0 above 0.27
 cyberfall:bronze_bin at 968.4 1013.3 yaw 0 above 0.27
-cyberfall:street_sign at 952.0 1013.5 yaw 0 above 0.27
 cyberfall:mesa_news_box at 950.6 1013.5 yaw 0 above 0.27
 cyberfall:plaza_bench at 940.0 1013.0 yaw 180 above 0.27
 cyberfall:yellow_hydrant at 930.0 1013.7 yaw 0 above 0.27
@@ -381,10 +368,8 @@ cyberfall:green_bin at 944.8 961.6 yaw 0 above 0.251
 cyberfall:ranch_road_lamp at 936.0 968.6 yaw 0 above 0.278
 cyberfall:plaza_bench at 941.6 938.8 yaw 0 above 0.27
 cyberfall:bronze_bin at 943.2 938.5 yaw 0 above 0.27
-cyberfall:street_sign at 924.0 938.6 yaw 0 above 0.27
 cyberfall:yellow_hydrant at 958.0 938.6 yaw 0 above 0.27
 cyberfall:hooded_phone at 986.0 938.9 yaw 0 above 0.27
-cyberfall:corner_signal at 920.2 940.2 yaw 270 above 0.27
 cyberfall:desert_post_box at 991.0 938.6 yaw 0 above 0.27
 
 cyberfall:taxi cab_drivers_car_3 at 1003.0 1032.35 yaw 90 above 0.118 vehicle.faction cyberfall:cab_drivers lock.locked true lock.level 40

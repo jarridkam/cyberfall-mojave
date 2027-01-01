@@ -138,10 +138,10 @@ curve cyberfall:alley
     tunnel = 4.6
     lanes
         ground    = cyberfall:asphalt
-        paint     = cyberfall:white_paint
-        kerb      = cyberfall:kerb_stone
+        paint     = cyberfall:street_pink
+        kerb      = cyberfall:kerb_purple
         concrete  = cyberfall:concrete
-        crossing  = cyberfall:white_paint
+        crossing  = cyberfall:street_orange
         crossings = false
         lining    = cyberfall:paving
     lane left_walk "Pavement"
@@ -168,17 +168,17 @@ curve cyberfall:street
     tunnel    = 5.6
     lanes
         ground   = cyberfall:asphalt
-        paint    = cyberfall:white_paint
-        kerb     = cyberfall:kerb_stone
+        paint    = cyberfall:street_pink
+        kerb     = cyberfall:kerb_purple
         concrete = cyberfall:concrete
-        crossing = cyberfall:white_paint
+        crossing = cyberfall:street_orange
         lining   = cyberfall:paving
     lane left_walk "Pavement"
         width  = 3.75
         rise   = 0.15
         finish = cyberfall:paving
         row
-            thing    = cyberfall:street_lamp
+            thing    = cyberfall:oasis_lamp
             every    = 26
             one_in   = 2
             first    = 1
@@ -188,7 +188,7 @@ curve cyberfall:street
     lane left "Car Lane"
         width    = 4
         oncoming = true
-        line     = cyberfall:yellow_paint
+        line     = cyberfall:street_orange
         twice    = true
     lane right "Car Lane"
         width = 4
@@ -197,7 +197,7 @@ curve cyberfall:street
         rise   = 0.15
         finish = cyberfall:paving
         row
-            thing    = cyberfall:street_lamp
+            thing    = cyberfall:oasis_lamp
             every    = 26
             one_in   = 2
             side     = -1.325
@@ -214,17 +214,17 @@ curve cyberfall:avenue
     tunnel    = 5.6
     lanes
         ground   = cyberfall:asphalt
-        paint    = cyberfall:white_paint
-        kerb     = cyberfall:kerb_stone
+        paint    = cyberfall:street_pink
+        kerb     = cyberfall:kerb_purple
         concrete = cyberfall:concrete
-        crossing = cyberfall:white_paint
+        crossing = cyberfall:street_orange
         lining   = cyberfall:paving
     lane left_walk "Pavement"
         width  = 4.25
         rise   = 0.15
         finish = cyberfall:paving
         row
-            thing    = cyberfall:street_lamp
+            thing    = cyberfall:oasis_lamp
             every    = 26
             side     = 1.575
             turn     = -90
@@ -232,26 +232,26 @@ curve cyberfall:avenue
     lane left_bays "Parking"
         width    = 2.7
         oncoming = true
-        line     = cyberfall:white_paint
+        line     = cyberfall:street_pink
     lane left_outer "Car Lane"
         width    = 3.5
         oncoming = true
-        line     = cyberfall:white_paint
+        line     = cyberfall:street_pink
         dash     = 3
         gap      = 6
     lane left_inner "Car Lane"
         width    = 3.5
         oncoming = true
-        line     = cyberfall:yellow_paint
+        line     = cyberfall:street_orange
         twice    = true
     lane right_inner "Car Lane"
         width = 3.5
-        line  = cyberfall:white_paint
+        line  = cyberfall:street_pink
         dash  = 3
         gap   = 6
     lane right_outer "Car Lane"
         width = 3.5
-        line  = cyberfall:white_paint
+        line  = cyberfall:street_pink
     lane right_bays "Parking"
         width = 2.7
     lane right_walk "Pavement"
@@ -259,7 +259,7 @@ curve cyberfall:avenue
         rise   = 0.15
         finish = cyberfall:paving
         row
-            thing    = cyberfall:street_lamp
+            thing    = cyberfall:oasis_lamp
             every    = 26
             side     = -1.575
             turn     = 90
@@ -275,17 +275,17 @@ curve cyberfall:boulevard
     tunnel    = 6
     lanes
         ground   = cyberfall:asphalt
-        paint    = cyberfall:white_paint
-        kerb     = cyberfall:kerb_stone
+        paint    = cyberfall:street_pink
+        kerb     = cyberfall:kerb_purple
         concrete = cyberfall:concrete
-        crossing = cyberfall:white_paint
+        crossing = cyberfall:street_orange
         lining   = cyberfall:paving
     lane left_walk "Pavement"
         width  = 4.75
         rise   = 0.15
         finish = cyberfall:paving
         row
-            thing    = cyberfall:street_lamp
+            thing    = cyberfall:oasis_lamp
             every    = 26
             side     = 1.825
             turn     = -90
@@ -293,20 +293,20 @@ curve cyberfall:boulevard
     lane left_outer "Car Lane"
         width    = 4
         oncoming = true
-        line     = cyberfall:white_paint
+        line     = cyberfall:street_pink
         dash     = 3
         gap      = 6
     lane left_middle "Car Lane"
         width    = 3.5
         oncoming = true
-        line     = cyberfall:white_paint
+        line     = cyberfall:street_pink
         dash     = 3
         gap      = 6
     lane left_inner "Car Lane"
         width    = 3.8
         oncoming = true
         stripe
-            finish = cyberfall:yellow_paint
+            finish = cyberfall:street_orange
             side   = 1.6
     lane island "Planted Island"
         width  = 4.4
@@ -314,15 +314,15 @@ curve cyberfall:boulevard
         finish = cyberfall:verge
     lane right_inner "Car Lane"
         width = 3.8
-        line  = cyberfall:white_paint
+        line  = cyberfall:street_pink
         dash  = 3
         gap   = 6
         stripe
-            finish = cyberfall:yellow_paint
+            finish = cyberfall:street_orange
             side   = -1.6
     lane right_middle "Car Lane"
         width = 3.5
-        line  = cyberfall:white_paint
+        line  = cyberfall:street_pink
         dash  = 3
         gap   = 6
     lane right_outer "Car Lane"
@@ -332,13 +332,14 @@ curve cyberfall:boulevard
         rise   = 0.15
         finish = cyberfall:paving
         row
-            thing    = cyberfall:street_lamp
+            thing    = cyberfall:oasis_lamp
             every    = 26
             side     = -1.825
             turn     = 90
             headroom = 9.5
 
 curve cyberfall:freeway
+    frontage  = false
     name      = "Freeway"
     corner    = 12
     bend      = 80
@@ -348,10 +349,10 @@ curve cyberfall:freeway
     tunnel    = 6.2
     lanes
         ground    = cyberfall:asphalt
-        paint     = cyberfall:white_paint
-        kerb      = cyberfall:kerb_stone
+        paint     = cyberfall:street_pink
+        kerb      = cyberfall:kerb_purple
         concrete  = cyberfall:concrete
-        crossing  = cyberfall:white_paint
+        crossing  = cyberfall:street_orange
         crossings = false
         wall      = 0
         lining    = cyberfall:paving
@@ -362,7 +363,7 @@ curve cyberfall:freeway
         finish = cyberfall:concrete
         edge   = cyberfall:concrete
         row
-            thing    = cyberfall:street_lamp
+            thing    = cyberfall:oasis_lamp
             every    = 34
             one_in   = 2
             first    = 1
@@ -372,18 +373,18 @@ curve cyberfall:freeway
     lane left_shoulder "Shoulder"
         width    = 2
         oncoming = true
-        line     = cyberfall:white_paint
+        line     = cyberfall:street_pink
     lane left_outer "Car Lane"
         width    = 3.7
         oncoming = true
-        line     = cyberfall:white_paint
+        line     = cyberfall:street_pink
         dash     = 3
         gap      = 6
     lane left_inner "Car Lane"
         width    = 4.2
         oncoming = true
         stripe
-            finish = cyberfall:yellow_paint
+            finish = cyberfall:street_orange
             side   = 1.6
     lane middle_barrier "Barrier"
         width  = 0.6
@@ -393,15 +394,15 @@ curve cyberfall:freeway
         edge   = cyberfall:concrete
     lane right_inner "Car Lane"
         width = 4.2
-        line  = cyberfall:white_paint
+        line  = cyberfall:street_pink
         dash  = 3
         gap   = 6
         stripe
-            finish = cyberfall:yellow_paint
+            finish = cyberfall:street_orange
             side   = -1.6
     lane right_outer "Car Lane"
         width = 3.7
-        line  = cyberfall:white_paint
+        line  = cyberfall:street_pink
     lane right_shoulder "Shoulder"
         width = 2
     lane right_barrier "Barrier"
@@ -411,7 +412,7 @@ curve cyberfall:freeway
         finish = cyberfall:concrete
         edge   = cyberfall:concrete
         row
-            thing    = cyberfall:street_lamp
+            thing    = cyberfall:oasis_lamp
             every    = 34
             one_in   = 2
             side     = 0.255
@@ -419,6 +420,7 @@ curve cyberfall:freeway
             headroom = 9.5
 
 curve cyberfall:ramp
+    frontage  = false
     name      = "Ramp"
     corner    = 14
     bend      = 30
@@ -428,10 +430,10 @@ curve cyberfall:ramp
     tunnel    = 5.6
     lanes
         ground    = cyberfall:asphalt
-        paint     = cyberfall:white_paint
-        kerb      = cyberfall:kerb_stone
+        paint     = cyberfall:street_pink
+        kerb      = cyberfall:kerb_purple
         concrete  = cyberfall:concrete
-        crossing  = cyberfall:white_paint
+        crossing  = cyberfall:street_orange
         crossings = false
         wall      = 0
         lining    = cyberfall:paving
@@ -443,10 +445,10 @@ curve cyberfall:ramp
         edge   = cyberfall:concrete
     lane left_shoulder "Shoulder"
         width = 1
-        line  = cyberfall:yellow_paint
+        line  = cyberfall:street_orange
     lane lane "Car Lane"
         width = 4
-        line  = cyberfall:white_paint
+        line  = cyberfall:street_pink
     lane right_shoulder "Shoulder"
         width = 1
     lane right_barrier "Barrier"

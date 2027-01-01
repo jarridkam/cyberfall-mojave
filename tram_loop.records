@@ -1,0 +1,174 @@
+curve cyberfall:mesa_way
+    copy_of   = cyberfall:tram
+    name      = "Mesa Metro Guideway"
+    clearance = 4.5
+    beside    = -0.6
+    guideway
+        side_arms = false
+        kerbside  = 3.2
+
+curve cyberfall:mesa_platform
+    copy_of   = cyberfall:tram_platform_stop
+    name      = "Mesa Metro Platform"
+    clearance = 0
+    tram_platform
+        gate_from = 15.2
+        gate_to   = 17.8
+        landing   = 2.7
+
+curve cyberfall:mesa_steps
+    copy_of = cyberfall:stairs
+    name    = "Mesa Metro Steps"
+    stairs
+        width = 2
+
+finish cyberfall:metro_pane
+    red       = 0.5
+    green     = 0.55
+    blue      = 0.56
+    roughness = 0.9
+    clear     = 0.84
+
+prototype cyberfall:metro_leaf
+    name      = "Tram Door"
+    mesh      = "metro_leaf"
+    surface   = base:metal
+    scatter   = 0
+    collision = "box"
+    coat pane
+        surface = "leaf_pane"
+        finish  = cyberfall:metro_pane
+
+prototype cyberfall:metro_board
+    name      = "Departure Board"
+    mesh      = "metro_board"
+    surface   = base:metal
+    scatter   = 0
+    collision = "box"
+
+lamp cyberfall:metro_ceiling
+    red           = 1
+    green         = 0.9
+    blue          = 0.78
+    candela       = 75
+    reach         = 8
+    halo          = false
+    flame         = false
+    flicker       = 0
+    source_radius = 0.2
+
+patch cyberfall:mesa_metro
+    coat panes
+        surface = "mesa_metro_clear"
+        finish  = cyberfall:metro_pane
+    lamp front_ceiling
+        like     = cyberfall:metro_ceiling
+        offset_y = 2.9
+        offset_z = 2.6
+    lamp middle_ceiling
+        like     = cyberfall:metro_ceiling
+        offset_y = 2.9
+    lamp back_ceiling
+        like     = cyberfall:metro_ceiling
+        offset_y = 2.9
+        offset_z = -2.6
+
+sound cyberfall:metro_hum
+    clips         = "motor_diesel_six_idle_loop"
+    bus           = sound:effects
+    volume        = 52
+    volume_spread = 0
+    pitch_spread  = 0
+    near          = 2
+    reach         = 45
+    limit         = 4
+
+sound_of_thing cyberfall:mesa_metro_sound
+    prototype = cyberfall:mesa_metro
+    sound     = cyberfall:metro_hum
+    y         = 0.3
+
+record cyberfall:mesa_metro_line transit
+    name         = "Mesa Metro"
+    route        = "cyberfall:oasis_city/metro_loop"
+    car          = cyberfall:mesa_metro
+    trains       = 3
+    every        = 30
+    speed        = 12
+    gain         = 1.2
+    wait         = 12
+    lift         = 0.09
+    half_width   = 1.3
+    half_length  = 5.7
+    leaf         = cyberfall:metro_leaf
+    leaf_width   = 0.8
+    door_seconds = 1.4
+    transit_stop lowtown "Lowtown"
+        at = "cyberfall:oasis_city/metro_lowtown"
+
+    transit_stop south_street "South Street"
+        at = "cyberfall:oasis_city/metro_south_street"
+
+    transit_stop lowtown_east "Lowtown East"
+        at = "cyberfall:oasis_city/metro_lowtown_east"
+
+picture_size cyberfall:tram_pictures
+    pictures = "mesa_metro/colour"
+    size     = 2048
+
+finish cyberfall:metro_board_face_0
+    red      = 1
+    green    = 0.6
+    blue     = 0.16
+    tiling   = 0
+    glow     = 420
+    shader   = "tram_board"
+    settings = "stop 0"
+    words    = "LOWTOWN"
+
+prototype cyberfall:metro_board_0
+    copy_of = cyberfall:metro_board
+    coat screen
+        surface = "board_face"
+        finish  = cyberfall:metro_board_face_0
+
+location cyberfall:metro_lowtown "Lowtown Station"
+    kind = cyberfall:stations
+
+finish cyberfall:metro_board_face_1
+    red      = 1
+    green    = 0.6
+    blue     = 0.16
+    tiling   = 0
+    glow     = 420
+    shader   = "tram_board"
+    settings = "stop 1"
+    words    = "SOUTH STREET"
+
+prototype cyberfall:metro_board_1
+    copy_of = cyberfall:metro_board
+    coat screen
+        surface = "board_face"
+        finish  = cyberfall:metro_board_face_1
+
+location cyberfall:metro_south_street "South Street Station"
+    kind = cyberfall:stations
+
+finish cyberfall:metro_board_face_2
+    red      = 1
+    green    = 0.6
+    blue     = 0.16
+    tiling   = 0
+    glow     = 420
+    shader   = "tram_board"
+    settings = "stop 2"
+    words    = "LOWTOWN EAST"
+
+prototype cyberfall:metro_board_2
+    copy_of = cyberfall:metro_board
+    coat screen
+        surface = "board_face"
+        finish  = cyberfall:metro_board_face_2
+
+location cyberfall:metro_lowtown_east "Lowtown East Station"
+    kind = cyberfall:stations

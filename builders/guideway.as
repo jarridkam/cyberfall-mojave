@@ -347,6 +347,46 @@ void SetFrame(Part::Guideway way, Content::Pylon pylon, Curve path, float at)
     SweepBox(path, pylon.line, at - apart - half - 0.02, at + apart + half + 0.02, -1.25, 1.25, top + 0.05, top + 0.09);
 }
 
+float RoadEdge(Curve path, float at, float way)
+{
+    for (float side = 0; side < 20; side += 0.25)
+    {
+        if (!path.PassesOver(at, side * way, 0.1))
+        {
+            return path.PassesOver(at, (side + 1.5) * way, 1.2) ? -1 : side;
+        }
+    }
+    return -1;
+}
+
+bool SetPortal(Part::Guideway way, Content::Pylon pylon, Curve path, float at)
+{
+    float left  = RoadEdge(path, at, -1) - way.kerbside;
+    float right = RoadEdge(path, at, 1) - way.kerbside;
+    if (left < way.foot || right < way.foot || at < 1 || at > path.length - 1 || path.AboveGround(at) < way.deep + 4)
+    {
+        return false;
+    }
+    float   leg  = pylon.thick * 0.46;
+    float   deep = leg * 1.25;
+    float   top  = -way.deep;
+    Profile beam = path.Profile(pylon.concrete);
+    beam.capped = true;
+    beam.Add(-left - leg - 0.2, top - 0.55);
+    beam.Add(-left - leg - 0.2, top);
+    beam.Add(right + leg + 0.2, top);
+    beam.Add(right + leg + 0.2, top - 0.55);
+    beam.Add(right - leg - 0.6, top - 1.15);
+    beam.Add(-left + leg + 0.6, top - 1.15);
+    beam.Add(-left - leg - 0.2, top - 0.55);
+    beam.Sweep(at - deep, at + deep);
+    SweepBox(path, pylon.band, at - deep - 0.02, at + deep + 0.02, -left + leg + 0.9, right - leg - 0.9, top - 0.72, top - 0.4);
+    SweepBox(path, pylon.line, at - deep - 0.035, at + deep + 0.035, -left + leg + 1.1, right - leg - 1.1, top - 0.58, top - 0.54);
+    SweepColumn(pylon, path, at, -left, leg, GroundAt(path, at, -left), top - 0.5);
+    SweepColumn(pylon, path, at, right, leg, GroundAt(path, at, right), top - 0.5);
+    return true;
+}
+
 bool SetSpan(Part::Guideway way, Content::Pylon pylon, Curve path, float at)
 {
     for (float side = way.foot + way.rim + pylon.thick; side < way.foot + 20; side += 2)
@@ -402,7 +442,7 @@ bool SetPylon(Part::Guideway way, Content::Pylon pylon, Curve path, float at)
             break;
         }
     }
-    return SetSpan(way, pylon, path, at);
+    return way.kerbside > 0 ? SetPortal(way, pylon, path, at) : SetSpan(way, pylon, path, at);
 }
 
 int SpotOf(Part::Guideway way, int index)

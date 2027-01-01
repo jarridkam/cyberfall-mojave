@@ -32,6 +32,7 @@ part guideway
     other     : pylon
     span      : number  = 26 m
     side_arms : boolean = true
+    kerbside  : number  = 0 m
     heading "Single Pylons"
     spot_1    : integer = 0
     shape_1   : pylon
@@ -90,6 +91,15 @@ finish cyberfall:guideway_concrete
     green   = 0.87
     blue    = 0.8
     surface = base:stone
+
+finish cyberfall:platform_cover
+    texture   = "sheet_plates"
+    tiling    = 3.4
+    red       = 0.3
+    green     = 0.3
+    blue      = 0.33
+    roughness = 1
+    surface   = base:metal
 
 finish cyberfall:guideway_deck
     texture = "road_asphalt"
@@ -270,7 +280,7 @@ curve cyberfall:tram_platform_stop
         guide     = cyberfall:guide_dots
         steel     = cyberfall:hull_black
         band      = cyberfall:guideway_purple
-        cover     = cyberfall:hull_black
+        cover     = cyberfall:platform_cover
         line      = cyberfall:guideway_green
         light     = cyberfall:line_white
         lamp      = cyberfall:crowded_shop_lamp

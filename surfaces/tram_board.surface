@@ -1,0 +1,57 @@
+// A lit board at a stop that says when the next car leaves, by the clock of the game. The words are the name of the stop, 18 letters at most. The slider says which stop it is, counted from 0 in the order the cars come by.
+slider stop = 0 from 0 to 31
+
+const int row_letters = 18;
+const int board_dots  = 108;
+const int board_rows  = 27;
+
+int digit_of(float number, float place, bool blank)
+{
+    return blank && number < place ? 0 : 16 + int(mod(floor(number / place), 10.0));
+}
+
+int letter_at(int row, int column)
+{
+    const int next_tram[10]  = int[10](46, 37, 56, 52, 0, 52, 50, 33, 45, 0);
+    const int mesa_metro[10] = int[10](45, 37, 51, 33, 0, 45, 37, 52, 50, 47);
+    const int leaves_now[6]  = int[6](0, 0, 46, 47, 55, 0);
+    float     until          = minutes_until_departure(int(stop + 0.5));
+    if (row == 0)
+    {
+        int first = (row_letters - int(letter_count())) / 2;
+        return column >= first && column < first + int(letter_count()) ? letter_code(column - first) : 0;
+    }
+    if (row == 1)
+    {
+        float leaves = mod(game_hour() * 60.0 + until + 0.05, 1440.0);
+        float hours  = mod(floor(leaves / 60.0) + 11.0, 12.0) + 1.0;
+        int   place  = column - 10;
+        if (column < 10) { return next_tram[column]; }
+        return place == 0 ? digit_of(hours, 10.0, true) : place == 1 ? digit_of(hours, 1.0, false) : place == 2 ? 26 : place == 3 ? digit_of(mod(leaves, 60.0), 10.0, false) : place == 4 ? digit_of(mod(leaves, 60.0), 1.0, false) : place == 6 ? (leaves < 720.0 ? 33 : 48) : place == 7 ? 45 : 0;
+    }
+    if (column < 10) { return mesa_metro[column]; }
+    if (column < 12) { return 0; }
+    if (until < 1.0) { return leaves_now[column - 12]; }
+    return column == 12 ? digit_of(floor(until), 10.0, true) : column == 13 ? digit_of(floor(until), 1.0, false) : column == 15 ? 45 : column == 16 ? 41 : column == 17 ? 46 : 0;
+}
+
+float board_dot(ivec2 place)
+{
+    int down = board_rows - 1 - place.y;
+    int row  = down / 10;
+    if (place.x < 0 || place.x >= board_dots || place.y < 0 || down < 0 || row > 2 || down - row * 10 > 6) { return 0.0; }
+    return letter_dot(letter_at(row, place.x / 6) + 32, ivec2(place.x % 6, 6 - down + row * 10));
+}
+
+void surface(spot here, inout look shown)
+{
+    screen_place place = screen_at(here, 0.0, 0.0, 1.0, 1.0);
+    vec2         dots  = (place.share - 0.5) * vec2(float(board_dots) * 1.06, float(board_rows) * 1.2) + vec2(float(board_dots), float(board_rows)) * 0.5;
+    float        fine  = place.fine / place.size.y * float(board_rows);
+    float        disc  = mix(1.0 - smoothstep(0.34, 0.48, length(fract(dots) - 0.5)), 0.55, smoothstep(0.3, 0.9, fine));
+    float        ink   = board_dot(ivec2(floor(dots))) * disc;
+    vec3         warm  = dots.y > 18.0 ? vec3(1.0, 0.32, 0.72) : finish_color();
+    shown.color        = vec3(0.012, 0.011, 0.014) + 0.02 * disc + warm * 0.3 * ink;
+    shown.glow         = warm * (ink + 0.012 * disc);
+    shown.roughness    = 0.8;
+}

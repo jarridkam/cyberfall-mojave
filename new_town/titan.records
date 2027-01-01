@@ -1,0 +1,536 @@
+patch cyberfall:titan_tech
+    about    = "They build into people what people can pay for."
+    hidden   = false
+    attack   = 15
+    killing  = 50
+    theft    = 0.05
+    trespass = 5
+
+faction cyberfall:lodge "Lodge Security"
+    about    = "Guards by the hour. They look after Titan Tech, among others."
+    law      = cyberfall:police
+    attack   = 15
+    killing  = 50
+    theft    = 0.05
+    trespass = 5
+
+    relation titan
+        toward  = cyberfall:titan_tech
+        feeling = 90
+
+    relation residents
+        toward  = cyberfall:residents
+        feeling = 10
+
+location cyberfall:titan_workshop "Titan Workshop"
+    kind           = cyberfall:offices
+    within         = cyberfall:new_titan
+    faction        = cyberfall:titan_tech
+    hidden         = true
+    off_limits     = true
+    warned_seconds = 10
+
+location cyberfall:titan_security "Titan Security"
+    kind           = cyberfall:offices
+    within         = cyberfall:new_titan
+    faction        = cyberfall:titan_tech
+    hidden         = true
+    off_limits     = true
+    warned_seconds = 5
+
+location cyberfall:titan_returns "Titan Returns"
+    kind           = cyberfall:offices
+    within         = cyberfall:new_titan
+    faction        = cyberfall:titan_tech
+    hidden         = true
+    off_limits     = true
+    warned_seconds = 8
+
+location cyberfall:titan_offices "Titan Offices"
+    kind           = cyberfall:offices
+    within         = cyberfall:new_titan
+    faction        = cyberfall:titan_tech
+    hidden         = true
+    off_limits     = true
+    warned_seconds = 6
+
+location cyberfall:titan_executive "Executive Office"
+    kind           = cyberfall:offices
+    within         = cyberfall:titan_offices
+    faction        = cyberfall:titan_tech
+    hidden         = true
+    off_limits     = true
+    warned_seconds = 3
+
+location cyberfall:titan_laboratory "Titan Laboratory"
+    kind           = cyberfall:offices
+    within         = cyberfall:new_titan
+    faction        = cyberfall:titan_tech
+    hidden         = true
+    off_limits     = true
+    warned_seconds = 4
+
+location cyberfall:titan_vault "Titan Vault"
+    kind           = cyberfall:offices
+    within         = cyberfall:titan_laboratory
+    faction        = cyberfall:titan_tech
+    hidden         = true
+    off_limits     = true
+    warned_seconds = 0
+
+prototype cyberfall:card_titan_staff
+    copy_of = base:strongbox_key
+    name    = "Titan Staff Card"
+
+prototype cyberfall:key_lodge
+    copy_of = base:strongbox_key
+    name    = "Lodge Van Key"
+
+prototype cyberfall:card_titan_executive
+    copy_of = base:strongbox_key
+    name    = "Titan Executive Card"
+
+record cyberfall:titan_window prototype
+    name      = "Window"
+    mesh      = "titan_window"
+    surface   = base:metal
+    group     = "Doors"
+    layer     = 0
+    scatter   = 0
+    shade     = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "box"
+
+    door
+        people  = false
+        seconds = 1.2
+
+    sound_of_event opening
+        event = base:opened
+        sound = sound:door_opens
+
+    sound_of_event closing
+        event = base:closed
+        sound = sound:door_opens
+
+record cyberfall:window_cradle prototype
+    name      = "Window Cleaner's Cradle"
+    mesh      = "window_cradle"
+    surface   = base:metal
+    group     = "Street Things"
+    layer     = 0
+    scatter   = 0
+    shade     = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "mesh"
+
+record cyberfall:spine_prototype prototype
+    copy_of = cyberfall:spine_column
+    name    = "Titan Prototype Spine Column"
+
+    item
+        value = 5200
+
+    implant
+        about = "Number one of one. Switch it on and the world crawls for ten seconds. Afterwards it is you who crawls, but not for long."
+        power = 3
+        runs  = 10
+        tires = 3
+        rests = 30
+
+record cyberfall:prototype_case prototype
+    copy_of = cyberfall:gun_case
+    name    = "Prototype Case"
+
+    container
+        contents = cyberfall:titan_prototype
+        faction  = cyberfall:titan_tech
+
+    lock
+        locked  = true
+        level   = 60
+        faction = cyberfall:titan_tech
+
+    alarm
+        level   = 200
+        seconds = 120
+        reach   = 60
+        rearms  = 24
+
+loot_list cyberfall:titan_prototype
+    name = "Prototype Case"
+
+    loot spine
+        item = cyberfall:spine_prototype
+
+loot_list cyberfall:titan_guard_locker
+    name = "Guard Locker"
+
+    loot rounds
+        item       = cyberfall:pistol_ammo
+        count      = 20
+        count_most = 50
+
+    loot bandage
+        item       = base:bandage
+        count      = 2
+        count_most = 4
+
+    loot card
+        item = cyberfall:card_titan_staff
+
+loot_list cyberfall:titan_guard_things
+    name = "Belongings"
+
+    loot letters
+        item = cyberfall:old_letters
+
+    loot coffee
+        item  = cyberfall:coffee_cup
+        count = 2
+
+    loot money
+        item       = base:coin
+        count      = 15
+        count_most = 60
+
+loot_list cyberfall:titan_returned
+    name = "Returned Parts"
+
+    loot eyes
+        item   = cyberfall:night_eyes_basic
+        chance = 0.35
+
+    loot legs
+        item   = cyberfall:jump_legs_basic
+        chance = 0.3
+
+    loot arm
+        item   = cyberfall:brawler_arm_basic
+        chance = 0.35
+
+    loot cells
+        item   = cyberfall:power_cells_basic
+        chance = 0.4
+
+    loot parts
+        item       = base:spare_parts
+        count      = 2
+        count_most = 6
+
+loot_list cyberfall:titan_parts
+    name = "Spare Parts"
+
+    loot parts
+        item       = base:spare_parts
+        count      = 6
+        count_most = 12
+
+loot_list cyberfall:titan_executive_safe
+    name = "Executive Safe"
+
+    loot card
+        item = cyberfall:card_titan_executive
+
+    loot money
+        item       = base:coin
+        count      = 350
+        count_most = 600
+
+loot_list cyberfall:titan_laboratory_locker
+    name = "Laboratory Locker"
+
+    loot cells
+        item = cyberfall:power_cells
+
+    loot bandage
+        item       = base:bandage
+        count      = 2
+        count_most = 5
+
+    loot pills
+        item  = cyberfall:pills
+        count = 3
+
+file_list cyberfall:titan_security_files
+    name = "Building Security"
+
+    file case
+        title = "Case, 13th floor"
+        from  = "Lodge Security"
+        text  = "The case upstairs rings if anybody so much as breathes on it. From this desk it can be opened without a sound. Nobody is to do that alone, and nobody is to tell the client that we can."
+
+    file lift
+        title = "When it rings"
+        from  = "Lodge Security"
+        text  = "The lift stops by itself. Everybody takes the stairs, all eleven floors. Yes, everybody. No, there is no other way."
+
+    file chute
+        title = "Chute again"
+        from  = "Lodge Security"
+        text  = "Somebody from the laboratory climbed down the parts chute to Returns for a bet. There are two ledges in there to rest on. Please stop."
+
+file_list cyberfall:titan_office_files
+    name = "Offices"
+
+    file window
+        title = "Window, records room"
+        from  = "Front desk"
+        text  = "The cleaners left their cradle half way up the back again. The window above it does not shut properly. It is the twelfth floor, so nobody is in a hurry."
+
+    file card
+        title = "Cards"
+        from  = "Front desk"
+        text  = "Another staff card was lost in Returns. That is four this year."
+
+file_list cyberfall:titan_executive_files
+    name = "Executive Office"
+
+    file returns
+        title = "Returns, this quarter"
+        from  = "Accounts"
+        text  = "Sixty in a hundred come back. We clean them, we change the label, and they go out again at half the price. Nobody has asked what came back with them."
+
+    file prototype
+        title = "Number one"
+        from  = "Laboratory"
+        text  = "It works. We do not entirely know why. It stays in the case until we do."
+
+file_list cyberfall:titan_laboratory_files
+    name = "Laboratory"
+
+    file vault
+        title = "Vault"
+        from  = "Laboratory"
+        text  = "The vault opens from this desk or with the executive card. The card is in the office below, in the cabinet behind the desk."
+
+character cyberfall:lodge_guard
+    name       = "Lodge Guard"
+    look       = human_looks:track_jacket_guard
+    animations = human_sets:woman
+
+    day
+
+    talk
+        job   = "guard for Lodge Security"
+        names = cyberfall:women
+
+    health
+        most   = 80
+        armour = 3
+
+    hands
+        bare = base:fists
+
+    temper
+        nerve   = 0
+        faction = cyberfall:lodge
+
+    container
+        loot_list pockets
+            loot gun
+                item = cyberfall:my_sidearm
+
+            loot rounds
+                item  = cyberfall:pistol_ammo
+                count = 24
+
+            loot card
+                item = cyberfall:card_titan_staff
+
+            loot car
+                item = cyberfall:key_lodge
+
+character cyberfall:lodge_guard_man
+    name       = "Lodge Guard"
+    look       = human_looks:bomber_shades
+    animations = human_sets:man
+
+    day
+
+    talk
+        job   = "guard for Lodge Security"
+        names = cyberfall:men
+
+    health
+        most   = 80
+        armour = 3
+
+    hands
+        bare = base:fists
+
+    temper
+        nerve   = 0
+        faction = cyberfall:lodge
+
+    container
+        loot_list pockets
+            loot gun
+                item = cyberfall:my_sidearm
+
+            loot rounds
+                item  = cyberfall:pistol_ammo
+                count = 24
+
+            loot card
+                item = cyberfall:card_titan_staff
+
+            loot car
+                item = cyberfall:key_lodge
+
+routine cyberfall:titan_watch_day
+    name    = "Titan Watch, Day"
+    minutes = 15
+
+    task watch
+        hour  = 7
+        place = "work"
+
+    task supper
+        hour  = 19
+        place = "leisure"
+
+    task sleep
+        hour  = 22
+        place = "home"
+
+routine cyberfall:titan_watch_night
+    name    = "Titan Watch, Night"
+    minutes = 15
+
+    task watch
+        hour  = 19
+        place = "work"
+
+    task supper
+        hour  = 7
+        place = "leisure"
+
+    task sleep
+        hour  = 10
+        place = "home"
+
+routine cyberfall:titan_rounds_day
+    name    = "Titan Rounds, Day"
+    minutes = 5
+
+    task round_1
+        hour  = 7
+        place = "work"
+
+    task round_2
+        hour  = 8
+        place = "stroll"
+
+    task round_3
+        hour  = 9
+        place = "work"
+
+    task round_4
+        hour  = 10
+        place = "stroll"
+
+    task round_5
+        hour  = 11
+        place = "work"
+
+    task round_6
+        hour  = 12
+        place = "stroll"
+
+    task round_7
+        hour  = 13
+        place = "work"
+
+    task round_8
+        hour  = 14
+        place = "stroll"
+
+    task round_9
+        hour  = 15
+        place = "work"
+
+    task round_10
+        hour  = 16
+        place = "stroll"
+
+    task round_11
+        hour  = 17
+        place = "work"
+
+    task round_12
+        hour  = 18
+        place = "stroll"
+
+    task supper
+        hour  = 19
+        place = "leisure"
+
+    task sleep
+        hour  = 22
+        place = "home"
+
+routine cyberfall:titan_rounds_night
+    name    = "Titan Rounds, Night"
+    minutes = 5
+
+    task round_1
+        hour  = 19
+        place = "work"
+
+    task round_2
+        hour  = 20
+        place = "stroll"
+
+    task round_3
+        hour  = 21
+        place = "work"
+
+    task round_4
+        hour  = 22
+        place = "stroll"
+
+    task round_5
+        hour  = 23
+        place = "work"
+
+    task round_6
+        hour  = 0
+        place = "stroll"
+
+    task round_7
+        hour  = 1
+        place = "work"
+
+    task round_8
+        hour  = 2
+        place = "stroll"
+
+    task round_9
+        hour  = 3
+        place = "work"
+
+    task round_10
+        hour  = 4
+        place = "stroll"
+
+    task round_11
+        hour  = 5
+        place = "work"
+
+    task round_12
+        hour  = 6
+        place = "stroll"
+
+    task supper
+        hour  = 7
+        place = "leisure"
+
+    task sleep
+        hour  = 10
+        place = "home"
+

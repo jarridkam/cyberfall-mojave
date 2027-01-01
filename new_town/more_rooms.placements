@@ -632,11 +632,10 @@ inside cyberfall:black_mirror_tower
         room lobby 0 -2.4 11.749 -2.4 11.749 9.749 0 9.749
         room refit -11.749 1 -0.15 1 -0.15 9.749 -11.749 9.749 floor cyberfall:room_floor_tiles walls cyberfall:room_stucco ceiling cyberfall:room_stucco
         room workshop -11.749 -9.749 -0.15 -9.749 -0.15 0.85 -11.749 0.85 floor cyberfall:room_concrete walls cyberfall:room_concrete ceiling cyberfall:room_concrete
-        room lifts 0 -9.749 11.749 -9.749 11.749 -2.55 0 -2.55
+        room lifts 4.74 -9.749 11.749 -9.749 11.749 -2.55 2.55 -2.55 2.55 -7.08 4.74 -7.08
         opening at -0.075 7.8 width 1.6 height 2.4
         opening at 4 -2.475 width 2.6 height 2.9
         opening at -9.6 0.925 width 1.2 height 2.2
-        opening at -0.075 -5.6 width 1.2 height 2.2
         cyberfall:eighties_bar desk_1 at 2.80 3.20 yaw 90
         cyberfall:eighties_bar desk_2 at 2.80 5.60 yaw 90
         marker counter at 1.70 4.40 yaw 90
@@ -721,8 +720,6 @@ inside cyberfall:black_mirror_tower
         cyberfall:velvet_sofa at 5.60 -9.22 yaw 0
         cyberfall:velvet_sofa at 8.00 -9.22 yaw 0
         cyberfall:eighties_lamp at 6.80 -9.40
-        cyberfall:traffic_cabinet at 1.20 -9.42 yaw 0
-        cyberfall:bar_poster at 3.4 -9.74 yaw 0 above 1.55
         cyberfall:bar_poster at 11.74 -8.0 yaw 270 above 1.55
         cyberfall:office_lamp at 3.6 -6.0 above 4.07
         cyberfall:office_lamp at 8.4 -6.0 above 4.07

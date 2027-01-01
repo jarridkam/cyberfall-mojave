@@ -60,24 +60,50 @@ finish cyberfall:road_patch
     surface = base:stone
 
 picture_size cyberfall:municipal_pictures
-    pictures = "pavers_* waterworks_cover* grid_access* grate_* civic_mosaic mark_* damage_* asphalt_*"
+    pictures = "pavers_* waterworks_cover* grid_access* grate_* civic_mosaic mark_* damage_* asphalt_* cast_iron* gutter* kerb_paint* crack_* tar_* amber_chevrons"
     size = 1024
 
-finish cyberfall:road_branching
-    texture = "damage_branching"
+finish cyberfall:road_crack_1
+    texture = "crack_1"
     cutout = 0.5
-    red = 0.42
-    green = 0.41
-    blue = 0.43
+    red = 1
+    green = 1
+    blue = 1
     surface = base:stone
 
-finish cyberfall:road_crack
-    texture = "damage_crack"
+finish cyberfall:road_crack_2
+    texture = "crack_2"
     cutout = 0.5
-    red = 0.42
-    green = 0.41
-    blue = 0.43
+    red = 1
+    green = 1
+    blue = 1
     surface = base:stone
+
+finish cyberfall:road_tar_1
+    texture = "tar_1"
+    cutout = 0.5
+    red = 1
+    green = 1
+    blue = 1
+    surface = base:stone
+
+finish cyberfall:road_tar_2
+    texture = "tar_2"
+    cutout = 0.5
+    red = 1
+    green = 1
+    blue = 1
+    surface = base:stone
+
+finish cyberfall:gutter
+    texture = "gutter"
+    normal = "gutter_normal"
+    tiling = 1.3
+    red = 0.8
+    green = 0.8
+    blue = 0.82
+    surface = base:stone
+    paint = true
 
 finish cyberfall:walk_torn
     texture = "damage_torn"
@@ -127,10 +153,33 @@ finish cyberfall:mark_keep_clear
     blue = 0.9
     surface = base:stone
 
-finish cyberfall:kerb_load
-    texture = "paint_worn"
+patch cyberfall:kerb_purple
+    texture = "kerb_paint"
+    cutout = 0.5
     normal = "road_concrete_normal"
-    tiling = 2.1
+    tiling = 1.4
+    red = 0.3
+    green = 0.1
+    blue = 0.44
+    surface = base:stone
+    paint = true
+
+patch cyberfall:kerb_red
+    texture = "kerb_paint"
+    cutout = 0.5
+    normal = "road_concrete_normal"
+    tiling = 1.4
+    red = 0.55
+    green = 0.075
+    blue = 0.035
+    surface = base:stone
+    paint = true
+
+finish cyberfall:kerb_load
+    texture = "kerb_paint"
+    cutout = 0.5
+    normal = "road_concrete_normal"
+    tiling = 1.4
     red = 0.82
     green = 0.13
     blue = 0.38
@@ -138,9 +187,10 @@ finish cyberfall:kerb_load
     paint = true
 
 finish cyberfall:kerb_pickup
-    texture = "paint_worn"
+    texture = "kerb_paint"
+    cutout = 0.5
     normal = "road_concrete_normal"
-    tiling = 2.1
+    tiling = 1.4
     red = 0.86
     green = 0.5
     blue = 0.06
@@ -178,6 +228,8 @@ patch cyberfall:oasis_boulevard/lanes
     ramp = 1.5
     no_stopping = cyberfall:kerb_red
     no_stopping_reach = 6
+    gutter = cyberfall:gutter
+    gutter_width = 0.42
 
 row cyberfall:oasis_boulevard/left_walk/drain
     lane = cyberfall:oasis_boulevard/left_walk
@@ -237,21 +289,21 @@ row cyberfall:oasis_boulevard/left_outer/lid
 mark cyberfall:oasis_boulevard/left_outer/crack
     lane = cyberfall:oasis_boulevard/left_outer
     order = 20
-    finish = cyberfall:road_crack
-    length = 2.3
-    width = 2.8
-    every = 23
+    finish = cyberfall:road_crack_1
+    length = 2.5
+    width = 2.7
+    every = 29
     start = 5
     wander = 0.3
     chance = 0.5
 
-mark cyberfall:oasis_boulevard/left_outer/branching
+mark cyberfall:oasis_boulevard/left_outer/tar
     lane = cyberfall:oasis_boulevard/left_outer
     order = 21
-    finish = cyberfall:road_branching
-    length = 2.0
-    width = 2.7
-    every = 31
+    finish = cyberfall:road_tar_2
+    length = 1.55
+    width = 2.6
+    every = 37
     start = 13
     wander = 0.4
     chance = 0.5
@@ -270,21 +322,21 @@ mark cyberfall:oasis_boulevard/left_outer/patch
 mark cyberfall:oasis_boulevard/left_middle/crack
     lane = cyberfall:oasis_boulevard/left_middle
     order = 20
-    finish = cyberfall:road_crack
-    length = 2.3
-    width = 2.8
-    every = 23
+    finish = cyberfall:road_crack_2
+    length = 2.5
+    width = 2.7
+    every = 29
     start = 8
     wander = 0.3
     chance = 0.5
 
-mark cyberfall:oasis_boulevard/left_middle/branching
+mark cyberfall:oasis_boulevard/left_middle/tar
     lane = cyberfall:oasis_boulevard/left_middle
     order = 21
-    finish = cyberfall:road_branching
-    length = 2.0
-    width = 2.7
-    every = 31
+    finish = cyberfall:road_tar_1
+    length = 1.55
+    width = 2.6
+    every = 37
     start = 18
     wander = 0.4
     chance = 0.5
@@ -314,21 +366,21 @@ row cyberfall:oasis_boulevard/right_middle/lid
 mark cyberfall:oasis_boulevard/right_middle/crack
     lane = cyberfall:oasis_boulevard/right_middle
     order = 20
-    finish = cyberfall:road_crack
-    length = 2.3
-    width = 2.8
-    every = 23
+    finish = cyberfall:road_crack_1
+    length = 2.5
+    width = 2.7
+    every = 29
     start = 11
     wander = 0.3
     chance = 0.5
 
-mark cyberfall:oasis_boulevard/right_middle/branching
+mark cyberfall:oasis_boulevard/right_middle/tar
     lane = cyberfall:oasis_boulevard/right_middle
     order = 21
-    finish = cyberfall:road_branching
-    length = 2.0
-    width = 2.7
-    every = 31
+    finish = cyberfall:road_tar_2
+    length = 1.55
+    width = 2.6
+    every = 37
     start = 23
     wander = 0.4
     chance = 0.5
@@ -347,21 +399,21 @@ mark cyberfall:oasis_boulevard/right_middle/patch
 mark cyberfall:oasis_boulevard/right_outer/crack
     lane = cyberfall:oasis_boulevard/right_outer
     order = 20
-    finish = cyberfall:road_crack
-    length = 2.3
-    width = 2.8
-    every = 23
+    finish = cyberfall:road_crack_2
+    length = 2.5
+    width = 2.7
+    every = 29
     start = 14
     wander = 0.3
     chance = 0.5
 
-mark cyberfall:oasis_boulevard/right_outer/branching
+mark cyberfall:oasis_boulevard/right_outer/tar
     lane = cyberfall:oasis_boulevard/right_outer
     order = 21
-    finish = cyberfall:road_branching
-    length = 2.0
-    width = 2.7
-    every = 31
+    finish = cyberfall:road_tar_1
+    length = 1.55
+    width = 2.6
+    every = 37
     start = 28
     wander = 0.4
     chance = 0.5
@@ -462,6 +514,8 @@ patch cyberfall:oasis_avenue/lanes
     ramp = 1.5
     no_stopping = cyberfall:kerb_red
     no_stopping_reach = 6
+    gutter = cyberfall:gutter
+    gutter_width = 0.42
 
 row cyberfall:oasis_avenue/left_walk/drain
     lane = cyberfall:oasis_avenue/left_walk
@@ -521,21 +575,21 @@ row cyberfall:oasis_avenue/left_outer/lid
 mark cyberfall:oasis_avenue/left_outer/crack
     lane = cyberfall:oasis_avenue/left_outer
     order = 20
-    finish = cyberfall:road_crack
-    length = 2.3
-    width = 2.8
-    every = 23
+    finish = cyberfall:road_crack_1
+    length = 2.5
+    width = 2.7
+    every = 29
     start = 5
     wander = 0.3
     chance = 0.5
 
-mark cyberfall:oasis_avenue/left_outer/branching
+mark cyberfall:oasis_avenue/left_outer/tar
     lane = cyberfall:oasis_avenue/left_outer
     order = 21
-    finish = cyberfall:road_branching
-    length = 2.0
-    width = 2.7
-    every = 31
+    finish = cyberfall:road_tar_2
+    length = 1.55
+    width = 2.6
+    every = 37
     start = 13
     wander = 0.4
     chance = 0.5
@@ -554,21 +608,21 @@ mark cyberfall:oasis_avenue/left_outer/patch
 mark cyberfall:oasis_avenue/left_inner/crack
     lane = cyberfall:oasis_avenue/left_inner
     order = 20
-    finish = cyberfall:road_crack
-    length = 2.3
-    width = 2.8
-    every = 23
+    finish = cyberfall:road_crack_2
+    length = 2.5
+    width = 2.7
+    every = 29
     start = 8
     wander = 0.3
     chance = 0.5
 
-mark cyberfall:oasis_avenue/left_inner/branching
+mark cyberfall:oasis_avenue/left_inner/tar
     lane = cyberfall:oasis_avenue/left_inner
     order = 21
-    finish = cyberfall:road_branching
-    length = 2.0
-    width = 2.7
-    every = 31
+    finish = cyberfall:road_tar_1
+    length = 1.55
+    width = 2.6
+    every = 37
     start = 18
     wander = 0.4
     chance = 0.5
@@ -598,21 +652,21 @@ row cyberfall:oasis_avenue/right_inner/lid
 mark cyberfall:oasis_avenue/right_inner/crack
     lane = cyberfall:oasis_avenue/right_inner
     order = 20
-    finish = cyberfall:road_crack
-    length = 2.3
-    width = 2.8
-    every = 23
+    finish = cyberfall:road_crack_1
+    length = 2.5
+    width = 2.7
+    every = 29
     start = 11
     wander = 0.3
     chance = 0.5
 
-mark cyberfall:oasis_avenue/right_inner/branching
+mark cyberfall:oasis_avenue/right_inner/tar
     lane = cyberfall:oasis_avenue/right_inner
     order = 21
-    finish = cyberfall:road_branching
-    length = 2.0
-    width = 2.7
-    every = 31
+    finish = cyberfall:road_tar_2
+    length = 1.55
+    width = 2.6
+    every = 37
     start = 23
     wander = 0.4
     chance = 0.5
@@ -631,21 +685,21 @@ mark cyberfall:oasis_avenue/right_inner/patch
 mark cyberfall:oasis_avenue/right_outer/crack
     lane = cyberfall:oasis_avenue/right_outer
     order = 20
-    finish = cyberfall:road_crack
-    length = 2.3
-    width = 2.8
-    every = 23
+    finish = cyberfall:road_crack_2
+    length = 2.5
+    width = 2.7
+    every = 29
     start = 14
     wander = 0.3
     chance = 0.5
 
-mark cyberfall:oasis_avenue/right_outer/branching
+mark cyberfall:oasis_avenue/right_outer/tar
     lane = cyberfall:oasis_avenue/right_outer
     order = 21
-    finish = cyberfall:road_branching
-    length = 2.0
-    width = 2.7
-    every = 31
+    finish = cyberfall:road_tar_1
+    length = 1.55
+    width = 2.6
+    every = 37
     start = 28
     wander = 0.4
     chance = 0.5
@@ -802,6 +856,8 @@ patch cyberfall:oasis_collector/lanes
     ramp = 1.4
     no_stopping = cyberfall:kerb_red
     no_stopping_reach = 6
+    gutter = cyberfall:gutter
+    gutter_width = 0.42
 
 row cyberfall:oasis_collector/left_walk/drain
     lane = cyberfall:oasis_collector/left_walk
@@ -861,21 +917,21 @@ row cyberfall:oasis_collector/left/lid
 mark cyberfall:oasis_collector/left/crack
     lane = cyberfall:oasis_collector/left
     order = 20
-    finish = cyberfall:road_crack
-    length = 2.3
-    width = 2.8
-    every = 23
+    finish = cyberfall:road_crack_1
+    length = 2.5
+    width = 2.7
+    every = 29
     start = 5
     wander = 0.3
     chance = 0.5
 
-mark cyberfall:oasis_collector/left/branching
+mark cyberfall:oasis_collector/left/tar
     lane = cyberfall:oasis_collector/left
     order = 21
-    finish = cyberfall:road_branching
-    length = 2.0
-    width = 2.7
-    every = 31
+    finish = cyberfall:road_tar_2
+    length = 1.55
+    width = 2.6
+    every = 37
     start = 13
     wander = 0.4
     chance = 0.5
@@ -894,21 +950,21 @@ mark cyberfall:oasis_collector/left/patch
 mark cyberfall:oasis_collector/right/crack
     lane = cyberfall:oasis_collector/right
     order = 20
-    finish = cyberfall:road_crack
-    length = 2.3
-    width = 2.8
-    every = 23
+    finish = cyberfall:road_crack_2
+    length = 2.5
+    width = 2.7
+    every = 29
     start = 8
     wander = 0.3
     chance = 0.5
 
-mark cyberfall:oasis_collector/right/branching
+mark cyberfall:oasis_collector/right/tar
     lane = cyberfall:oasis_collector/right
     order = 21
-    finish = cyberfall:road_branching
-    length = 2.0
-    width = 2.7
-    every = 31
+    finish = cyberfall:road_tar_1
+    length = 1.55
+    width = 2.6
+    every = 37
     start = 18
     wander = 0.4
     chance = 0.5
@@ -1037,6 +1093,8 @@ patch cyberfall:oasis_lane/lanes
     ramp = 1.2
     no_stopping = cyberfall:kerb_red
     no_stopping_reach = 6
+    gutter = cyberfall:gutter
+    gutter_width = 0.42
 
 row cyberfall:oasis_lane/left_walk/drain
     lane = cyberfall:oasis_lane/left_walk
@@ -1096,21 +1154,21 @@ row cyberfall:oasis_lane/left/lid
 mark cyberfall:oasis_lane/left/crack
     lane = cyberfall:oasis_lane/left
     order = 20
-    finish = cyberfall:road_crack
-    length = 2.3
-    width = 2.8
-    every = 23
+    finish = cyberfall:road_crack_1
+    length = 2.5
+    width = 2.7
+    every = 29
     start = 5
     wander = 0.3
     chance = 0.5
 
-mark cyberfall:oasis_lane/left/branching
+mark cyberfall:oasis_lane/left/tar
     lane = cyberfall:oasis_lane/left
     order = 21
-    finish = cyberfall:road_branching
-    length = 2.0
-    width = 2.7
-    every = 31
+    finish = cyberfall:road_tar_2
+    length = 1.55
+    width = 2.6
+    every = 37
     start = 13
     wander = 0.4
     chance = 0.5
@@ -1129,21 +1187,21 @@ mark cyberfall:oasis_lane/left/patch
 mark cyberfall:oasis_lane/right/crack
     lane = cyberfall:oasis_lane/right
     order = 20
-    finish = cyberfall:road_crack
-    length = 2.3
-    width = 2.8
-    every = 23
+    finish = cyberfall:road_crack_2
+    length = 2.5
+    width = 2.7
+    every = 29
     start = 8
     wander = 0.3
     chance = 0.5
 
-mark cyberfall:oasis_lane/right/branching
+mark cyberfall:oasis_lane/right/tar
     lane = cyberfall:oasis_lane/right
     order = 21
-    finish = cyberfall:road_branching
-    length = 2.0
-    width = 2.7
-    every = 31
+    finish = cyberfall:road_tar_1
+    length = 1.55
+    width = 2.6
+    every = 37
     start = 18
     wander = 0.4
     chance = 0.5

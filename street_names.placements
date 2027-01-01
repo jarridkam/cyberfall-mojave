@@ -1,0 +1,35 @@
+scene cyberfall:oasis_city
+    patch canyon_avenue lanes.street cyberfall:canyon_avenue
+    patch mirage_boulevard lanes.street cyberfall:mirage_boulevard
+    patch mirage_freeway lanes.street cyberfall:mirage_freeway
+    patch ring_road lanes.street cyberfall:ring_road
+    patch freeway_end lanes.street cyberfall:station_loop
+    patch station_way lanes.street cyberfall:station_way
+    patch far_north_lane lanes.street cyberfall:far_north_lane
+    patch north_street lanes.street cyberfall:north_street
+    patch south_street lanes.street cyberfall:south_street
+    patch west_lane lanes.street cyberfall:west_lane
+    patch west_lane_south lanes.street cyberfall:west_lane
+    patch low_lane_west lanes.street cyberfall:west_lane
+    patch east_lane lanes.street cyberfall:east_lane
+    patch east_lane_south lanes.street cyberfall:east_lane
+    patch low_lane_east lanes.street cyberfall:east_lane
+    patch low_deck_street lanes.street cyberfall:deck_street
+    patch deck_west lanes.street cyberfall:west_deck
+    patch deck_east lanes.street cyberfall:east_deck
+    patch deck_south lanes.street cyberfall:south_deck
+    patch under_street lanes.street cyberfall:lower_deck_street
+    patch under_west lanes.street cyberfall:lower_west_deck
+    patch under_east lanes.street cyberfall:lower_east_deck
+    patch under_south lanes.street cyberfall:lower_south_deck
+    patch under_middle lanes.street cyberfall:lower_middle_street
+    patch under_main lanes.street cyberfall:lower_main_street
+    patch under_alley lanes.street cyberfall:under_alley_street
+    patch county_highway lanes.street cyberfall:county_highway_street
+    patch county_highway_east lanes.street cyberfall:county_highway_street
+    patch main_street lanes.street cyberfall:wells_main_street
+    patch side_street lanes.street cyberfall:wells_side_street
+    patch ramp_off_east lanes.street cyberfall:mirage_freeway
+    patch ramp_on_east lanes.street cyberfall:mirage_freeway
+    cyberfall:guide_post guide_canyon along 2031 2066 0.27 2031 2065 0.27 to cyberfall:lowtown to cyberfall:south_street to cyberfall:ring_road
+    cyberfall:guide_post guide_deck along 2024.5 2238 11.17 2024.5 2239 11.17 to cyberfall:glassward to cyberfall:lowtown_market to cyberfall:station_loop

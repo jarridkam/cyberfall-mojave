@@ -1,0 +1,187 @@
+finish cyberfall:sign_plate_green
+    texture   = "kerb_paint"
+    normal    = "cast_iron_normal"
+    tiling    = 0.9
+    red       = 0.055
+    green     = 0.2
+    blue      = 0.13
+    roughness = 0.6
+    surface   = base:metal
+
+finish cyberfall:sign_cream
+    texture   = "kerb_paint"
+    tiling    = 0.9
+    red       = 1.02
+    green     = 0.94
+    blue      = 0.74
+    surface   = base:metal
+
+finish cyberfall:sign_cream_lit
+    texture   = "kerb_paint"
+    tiling    = 0.9
+    red       = 1.02
+    green     = 0.94
+    blue      = 0.74
+    glow      = 45
+    surface   = base:metal
+
+finish cyberfall:sign_pink_band
+    texture   = "kerb_paint"
+    tiling    = 0.9
+    red       = 0.72
+    green     = 0.1
+    blue      = 0.34
+    surface   = base:metal
+
+finish cyberfall:sign_iron
+    texture   = "cast_iron"
+    normal    = "cast_iron_normal"
+    tiling    = 0.7
+    surface   = base:metal
+
+finish cyberfall:sign_chevrons
+    texture   = "amber_chevrons"
+    lit       = "amber_chevrons"
+    glow      = 160
+    cutout    = 0.4
+    tiling    = 0
+    surface   = base:metal
+
+finish cyberfall:sign_county_green
+    texture   = "kerb_paint"
+    tiling    = 0.9
+    red       = 0.02
+    green     = 0.21
+    blue      = 0.09
+    surface   = base:metal
+
+finish cyberfall:sign_county_white
+    texture   = "kerb_paint"
+    tiling    = 0.9
+    red       = 1
+    green     = 1
+    blue      = 0.96
+    surface   = base:metal
+
+strand cyberfall:corner_sign
+    name       = "Oasis Street Sign"
+    group      = "Signs"
+    thickness  = 0.08
+    gap        = 0
+    bend       = 0
+    stands     = true
+    name_sign
+        metal   = cyberfall:sign_iron
+        bands   = cyberfall:sign_pink_band
+        plate   = cyberfall:sign_plate_green
+        rim     = cyberfall:sign_cream
+        letters = cyberfall:sign_cream
+        font    = cyberfall:sign_square
+
+strand cyberfall:gantry_name
+    name       = "Oasis Street Name over a Road"
+    group      = "Signs"
+    thickness  = 0.08
+    gap        = 0
+    bend       = 0
+    stands     = true
+    crossing_sign
+        metal   = cyberfall:sign_iron
+        plate   = cyberfall:sign_plate_green
+        rim     = cyberfall:sign_cream
+        letters = cyberfall:sign_cream_lit
+        font    = cyberfall:sign_square
+
+strand cyberfall:guide_post
+    name       = "Oasis Guide Post"
+    group      = "Signs"
+    thickness  = 0.08
+    gap        = 0
+    bend       = 0
+    stands     = true
+    goals      = 4
+    guide_sign
+        metal         = cyberfall:sign_iron
+        bands         = cyberfall:sign_pink_band
+        plate         = cyberfall:sign_plate_green
+        rim           = cyberfall:sign_cream
+        letters       = cyberfall:sign_cream_lit
+        arrow_picture = cyberfall:sign_chevrons
+        font          = cyberfall:sign_square
+
+strand cyberfall:county_corner_sign
+    name       = "County Street Sign"
+    group      = "Signs"
+    thickness  = 0.08
+    gap        = 0
+    bend       = 0
+    stands     = true
+    name_sign
+        metal   = cyberfall:pipe_galvanised
+        plate   = cyberfall:sign_county_green
+        rim     = cyberfall:sign_county_white
+        letters = cyberfall:sign_county_white
+        font    = base:interface
+
+strand cyberfall:county_guide_post
+    name       = "County Guide Post"
+    group      = "Signs"
+    thickness  = 0.08
+    gap        = 0
+    bend       = 0
+    stands     = true
+    goals      = 4
+    guide_sign
+        metal   = cyberfall:pipe_galvanised
+        plate   = cyberfall:sign_county_green
+        rim     = cyberfall:sign_county_white
+        letters = cyberfall:sign_county_white
+        font    = base:interface
+
+patch cyberfall:oasis_boulevard/lanes
+    corner_sign = cyberfall:corner_sign
+    gantry_sign = cyberfall:gantry_name
+
+patch cyberfall:oasis_avenue/lanes
+    corner_sign = cyberfall:corner_sign
+    gantry_sign = cyberfall:gantry_name
+
+patch cyberfall:oasis_collector/lanes
+    corner_sign = cyberfall:corner_sign
+    gantry_sign = cyberfall:gantry_name
+
+patch cyberfall:oasis_lane/lanes
+    corner_sign = cyberfall:corner_sign
+    gantry_sign = cyberfall:gantry_name
+
+patch cyberfall:oasis_alley/lanes
+    corner_sign = cyberfall:corner_sign
+    gantry_sign = cyberfall:gantry_name
+
+patch cyberfall:oasis_street/lanes
+    corner_sign = cyberfall:corner_sign
+    gantry_sign = cyberfall:gantry_name
+
+patch cyberfall:under_street/lanes
+    corner_sign = cyberfall:corner_sign
+    gantry_sign = cyberfall:gantry_name
+
+patch cyberfall:under_main/lanes
+    corner_sign = cyberfall:corner_sign
+    gantry_sign = cyberfall:gantry_name
+
+patch cyberfall:under_alley/lanes
+    corner_sign = cyberfall:corner_sign
+    gantry_sign = cyberfall:gantry_name
+
+patch cyberfall:county_main_street/lanes
+    corner_sign = cyberfall:county_corner_sign
+
+patch cyberfall:county_side_street/lanes
+    corner_sign = cyberfall:county_corner_sign
+
+patch cyberfall:county_highway/lanes
+    corner_sign = cyberfall:county_corner_sign
+
+patch cyberfall:freeway_ramp
+    one_way = true

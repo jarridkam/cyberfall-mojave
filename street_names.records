@@ -1,0 +1,74 @@
+street cyberfall:canyon_avenue
+    name = "Canyon Avenue"
+
+street cyberfall:mirage_boulevard
+    name = "Mirage Boulevard"
+
+street cyberfall:mirage_freeway
+    name = "Mirage Freeway"
+
+street cyberfall:ring_road
+    name = "Ring Road"
+
+street cyberfall:station_loop
+    name = "Station Loop"
+
+street cyberfall:station_way
+    name = "Station Way"
+
+street cyberfall:far_north_lane
+    name = "Far North Lane"
+
+street cyberfall:north_street
+    name = "North Street"
+
+street cyberfall:south_street
+    name = "South Street"
+
+street cyberfall:west_lane
+    name = "West Lane"
+
+street cyberfall:east_lane
+    name = "East Lane"
+
+street cyberfall:deck_street
+    name = "Deck Street"
+
+street cyberfall:west_deck
+    name = "West Deck Street"
+
+street cyberfall:east_deck
+    name = "East Deck Street"
+
+street cyberfall:south_deck
+    name = "South Deck Street"
+
+street cyberfall:lower_deck_street
+    name = "Lower Deck Street"
+
+street cyberfall:lower_west_deck
+    name = "Lower West Street"
+
+street cyberfall:lower_east_deck
+    name = "Lower East Street"
+
+street cyberfall:lower_south_deck
+    name = "Lower South Street"
+
+street cyberfall:lower_middle_street
+    name = "Lower Middle Street"
+
+street cyberfall:lower_main_street
+    name = "Lower Main Street"
+
+street cyberfall:under_alley_street
+    name = "Under Alley"
+
+street cyberfall:county_highway_street
+    name = "County Highway"
+
+street cyberfall:wells_main_street
+    name = "Main Street"
+
+street cyberfall:wells_side_street
+    name = "Side Street"

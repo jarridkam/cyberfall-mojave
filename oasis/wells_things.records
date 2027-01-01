@@ -1,0 +1,362 @@
+prototype cyberfall:wells_water_tower
+    name      = "Water Tower"
+    group     = "Coyote Wells"
+    mesh      = "wells_water_tower"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    collision = "mesh"
+    draw_distance = 4
+
+prototype cyberfall:wells_motel_sign
+    name      = "Motel Sign"
+    group     = "Coyote Wells"
+    mesh      = "wells_motel_sign"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    collision = "mesh"
+    draw_distance = 3
+
+prototype cyberfall:wells_diner_sign
+    name      = "Diner Sign"
+    group     = "Coyote Wells"
+    mesh      = "wells_diner_sign"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    collision = "mesh"
+    draw_distance = 3
+
+prototype cyberfall:wells_fuel_sign
+    name      = "Fuel Sign"
+    group     = "Coyote Wells"
+    mesh      = "wells_fuel_sign"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    collision = "mesh"
+    draw_distance = 3
+
+prototype cyberfall:wells_canopy
+    name      = "Fuel Canopy"
+    group     = "Coyote Wells"
+    mesh      = "wells_canopy"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    collision = "mesh"
+    draw_distance = 3
+    shade     = 0.15
+    lamp light_0
+        offset_x      = -8.2
+        offset_y      = 4.5
+        offset_z      = 0
+        red           = 1
+        green         = 0.8
+        blue          = 0.55
+        candela       = 330
+        reach         = 15
+        source_radius = 0.1
+        casts         = true
+        flame         = false
+        replaces_glow = true
+        halo          = false
+    lamp light_1
+        offset_x      = -3.1
+        offset_y      = 4.5
+        offset_z      = 0
+        red           = 1
+        green         = 0.8
+        blue          = 0.55
+        candela       = 330
+        reach         = 15
+        source_radius = 0.1
+        casts         = true
+        flame         = false
+        replaces_glow = true
+        halo          = false
+    lamp light_2
+        offset_x      = 3.1
+        offset_y      = 4.5
+        offset_z      = 0
+        red           = 1
+        green         = 0.8
+        blue          = 0.55
+        candela       = 330
+        reach         = 15
+        source_radius = 0.1
+        casts         = true
+        flame         = false
+        replaces_glow = true
+        halo          = false
+    lamp light_3
+        offset_x      = 8.2
+        offset_y      = 4.5
+        offset_z      = 0
+        red           = 1
+        green         = 0.8
+        blue          = 0.55
+        candela       = 330
+        reach         = 15
+        source_radius = 0.1
+        casts         = true
+        flame         = false
+        replaces_glow = true
+        halo          = false
+
+prototype cyberfall:wells_solar_rack
+    name      = "Solar Panels"
+    group     = "Coyote Wells"
+    mesh      = "wells_solar_rack"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    collision = "box"
+    draw_distance = 2
+
+prototype cyberfall:wells_cooler
+    name      = "Swamp Cooler"
+    group     = "Coyote Wells"
+    mesh      = "wells_cooler"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    collision = "box"
+    draw_distance = 2
+
+prototype cyberfall:wells_dish
+    name      = "Dish"
+    group     = "Coyote Wells"
+    mesh      = "wells_dish"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    collision = "cylinder"
+    draw_distance = 2
+
+prototype cyberfall:wells_tire_stack
+    name      = "Stack of Tires"
+    group     = "Coyote Wells"
+    mesh      = "wells_tire_stack"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    collision = "box"
+    draw_distance = 2
+
+prototype cyberfall:wells_tire_rack
+    name      = "Tire Rack"
+    group     = "Coyote Wells"
+    mesh      = "wells_tire_rack"
+    surface   = base:metal
+    layer     = 1
+    scatter   = 0
+    collision = "box"
+    draw_distance = 1
+
+prototype cyberfall:wells_propane
+    name      = "Propane Tank"
+    group     = "Coyote Wells"
+    mesh      = "wells_propane"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    collision = "box"
+    draw_distance = 2
+
+prototype cyberfall:wells_car_lift
+    name      = "Car Lift"
+    group     = "Coyote Wells"
+    mesh      = "wells_car_lift"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    collision = "mesh"
+    draw_distance = 2
+
+prototype cyberfall:wells_kerb_ramp
+    name      = "Driveway Ramp"
+    group     = "Coyote Wells"
+    mesh      = "wells_kerb_ramp"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    collision = "mesh"
+    draw_distance = 2
+
+prototype cyberfall:wells_picnic
+    name      = "Picnic Table"
+    group     = "Coyote Wells"
+    mesh      = "wells_picnic"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    collision = "mesh"
+    draw_distance = 2
+
+prototype cyberfall:wells_fence
+    name      = "Wire Fence"
+    group     = "Coyote Wells"
+    mesh      = "wells_fence"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    collision = "box"
+    draw_distance = 2
+
+prototype cyberfall:wells_a_board
+    name      = "Menu Board"
+    group     = "Coyote Wells"
+    mesh      = "wells_a_board"
+    surface   = base:metal
+    layer     = 1
+    scatter   = 0
+    collision = "box"
+    draw_distance = 1
+
+prototype cyberfall:wells_stand
+    name      = "Market Stand"
+    group     = "Coyote Wells"
+    mesh      = "wells_stand"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    collision = "mesh"
+    draw_distance = 2
+
+prototype cyberfall:wells_umbrella
+    name      = "Umbrella"
+    group     = "Coyote Wells"
+    mesh      = "wells_umbrella"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    collision = "none"
+    draw_distance = 2
+
+prototype cyberfall:wells_dumpster
+    name      = "Dumpster"
+    group     = "Coyote Wells"
+    mesh      = "wells_dumpster"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    collision = "box"
+    draw_distance = 2
+
+prototype cyberfall:wells_air_post
+    name      = "Air for Tires"
+    group     = "Coyote Wells"
+    mesh      = "wells_air_post"
+    surface   = base:metal
+    layer     = 1
+    scatter   = 0
+    collision = "box"
+    draw_distance = 1
+
+prototype cyberfall:wells_oil_rack
+    name      = "Oil Rack"
+    group     = "Coyote Wells"
+    mesh      = "wells_oil_rack"
+    surface   = base:metal
+    layer     = 1
+    scatter   = 0
+    collision = "box"
+    draw_distance = 1
+
+prototype cyberfall:wells_tow_sign
+    name      = "Tow Sign"
+    group     = "Coyote Wells"
+    mesh      = "wells_tow_sign"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    collision = "none"
+    draw_distance = 3
+
+prototype cyberfall:wells_coffee
+    name      = "Coffee Machine"
+    group     = "Coyote Wells"
+    mesh      = "wells_coffee"
+    surface   = base:metal
+    layer     = 1
+    scatter   = 0
+    collision = "box"
+    draw_distance = 1
+
+prototype cyberfall:wells_workbench
+    name      = "Workbench"
+    group     = "Coyote Wells"
+    mesh      = "wells_workbench"
+    surface   = base:metal
+    layer     = 1
+    scatter   = 0
+    collision = "box"
+    draw_distance = 1
+    container
+        contents = cyberfall:wells_workbench_goods
+
+prototype cyberfall:wells_grill
+    name      = "Grill"
+    group     = "Coyote Wells"
+    mesh      = "wells_grill"
+    surface   = base:metal
+    layer     = 1
+    scatter   = 0
+    collision = "box"
+    draw_distance = 1
+    lamp light
+        offset_x      = 0
+        offset_y      = 1.7
+        offset_z      = 0.05
+        red           = 1
+        green         = 0.8
+        blue          = 0.55
+        candela       = 60
+        reach         = 5
+        source_radius = 0.1
+        casts         = true
+        flame         = false
+        halo          = false
+
+prototype cyberfall:wells_ice_box
+    name      = "Ice Box"
+    group     = "Coyote Wells"
+    mesh      = "wells_ice_box"
+    surface   = base:metal
+    layer     = 1
+    scatter   = 0
+    collision = "box"
+    draw_distance = 1
+    container
+        contents = cyberfall:wells_ice
+
+prototype cyberfall:wells_water_post
+    name      = "Water Machine"
+    group     = "Coyote Wells"
+    mesh      = "wells_water_post"
+    surface   = base:metal
+    layer     = 1
+    scatter   = 0
+    collision = "box"
+    draw_distance = 1
+    container
+        contents = cyberfall:wells_water_goods
+    trade
+        stock = cyberfall:wells_water_goods
+        buys  = "none"
+        asks  = 1
+    lamp light
+        offset_x      = 0
+        offset_y      = 1.8
+        offset_z      = 0.45
+        red           = 1
+        green         = 0.8
+        blue          = 0.55
+        candela       = 40
+        reach         = 4
+        source_radius = 0.1
+        casts         = true
+        flame         = false
+        halo          = false

@@ -1,0 +1,17 @@
+prefab cyberfall:bench_of_tools
+cyberfall:wells_workbench at 0 0
+cyberfall:tape at -0.3159 0.0877 above 0.9395 yaw 54.4
+cyberfall:tape at 0.0521 0.2116 above 0.9396 yaw 64.9
+cyberfall:oil_filter at -0.2862 -0.2032 above 0.9396 yaw -60.7
+cyberfall:oil_filter at -0.9273 0.1475 above 0.9396 yaw 24.7
+cyberfall:motor_oil at -0.5572 0.0467 above 0.9396 yaw 14.5
+cyberfall:motor_oil at -0.1907 0.1680 above 0.9396 yaw 41.6
+cyberfall:mug_red at -0.6799 -0.0023 above 0.9396 yaw -77.6
+cyberfall:screwdriver at -0.1624 -0.0948 above 0.9406 yaw 115.9 pitch -32.8 roll -1.5
+cyberfall:spark_plug at -0.8226 0.1177 above 0.9526 yaw 141.6 pitch 90.0
+cyberfall:wrench at -0.5377 -0.1262 above 0.9383 yaw 156.8 roll 0.1
+cyberfall:wrench at 0.1162 0.0547 above 0.9476 yaw -123.3 pitch -176.8 roll -33.5
+cyberfall:screwdriver at -0.0927 0.0705 above 0.9410 yaw 90.9 pitch -31.6 roll -0.4
+cyberfall:hammer at -0.4388 -0.1452 above 0.9733 yaw -97.4 pitch -80.6 roll 12.0
+cyberfall:spark_plug at 0.1132 0.1259 above 0.9482 yaw -54.1 pitch 41.5
+cyberfall:screwdriver at -0.2642 -0.0008 above 0.9356 yaw -46.3 pitch -0.1 roll -3.0

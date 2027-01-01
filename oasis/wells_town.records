@@ -1,0 +1,2951 @@
+finish cyberfall:sign_wells_arroyo
+    texture   = "wells_arroyo"
+    lit       = "wells_arroyo"
+    glow      = 260
+    tiling    = 0
+    surface   = base:metal
+
+finish cyberfall:sign_wells_diner_band
+    texture   = "wells_diner_band"
+    lit       = "wells_diner_band"
+    glow      = 260
+    tiling    = 0
+    surface   = base:metal
+
+finish cyberfall:sign_wells_goods
+    texture   = "wells_goods"
+    tiling    = 0
+    surface   = base:metal
+
+finish cyberfall:sign_wells_ice
+    texture   = "wells_ice"
+    tiling    = 0
+    surface   = base:metal
+
+finish cyberfall:sign_wells_lease
+    texture   = "wells_lease"
+    tiling    = 0
+    surface   = base:metal
+
+finish cyberfall:sign_wells_menu
+    texture   = "wells_menu"
+    tiling    = 0
+    surface   = base:metal
+
+finish cyberfall:sign_wells_repairs
+    texture   = "wells_repairs"
+    tiling    = 0
+    surface   = base:metal
+
+finish cyberfall:sign_wells_trade
+    texture   = "wells_trade"
+    tiling    = 0
+    surface   = base:metal
+
+finish cyberfall:sign_wells_water
+    texture   = "wells_water"
+    lit       = "wells_water"
+    glow      = 90
+    tiling    = 0
+    surface   = base:metal
+
+finish cyberfall:sign_wells_tow
+    texture   = "wells_tow"
+    tiling    = 0
+    surface   = base:metal
+
+finish cyberfall:sign_wells_scoreneft
+    texture   = "wells_scoreneft"
+    cutout    = 0.5
+    tiling    = 0
+    surface   = base:metal
+
+finish cyberfall:wells_tile_teal
+    texture   = "room_floor_tiles"
+    tiling    = 1.2
+    red       = 0.16
+    green     = 0.62
+    blue      = 0.6
+    surface   = base:stone
+
+finish cyberfall:wells_tin_awning
+    texture   = "rust_plates"
+    tiling    = 2.4
+    red       = 0.8
+    green     = 0.74
+    blue      = 0.66
+    surface   = base:metal
+
+finish cyberfall:wells_awning_red
+    texture   = "canvas_red_cream"
+    tiling    = 1.6
+    red       = 1
+    green     = 1
+    blue      = 1
+    surface   = base:earth
+
+finish cyberfall:wells_awning_teal
+    texture   = "canvas_teal_cream"
+    tiling    = 1.6
+    red       = 1
+    green     = 1
+    blue      = 1
+    surface   = base:earth
+
+finish cyberfall:wells_lot
+    texture   = "road_asphalt_worn"
+    normal    = "road_asphalt_worn_normal"
+    tiling    = 4.2
+    red       = 0.62
+    green     = 0.58
+    blue      = 0.54
+    surface   = base:stone
+
+finish cyberfall:wells_white_metal
+    texture   = "worn_white"
+    normal    = "worn_paint_normal"
+    tiling    = 1.5
+    red       = 0.9
+    green     = 0.88
+    blue      = 0.82
+    surface   = base:metal
+
+finish cyberfall:wells_beam
+    texture   = "planks"
+    normal    = "planks_normal"
+    tiling    = 1.6
+    red       = 0.55
+    green     = 0.4
+    blue      = 0.3
+    surface   = base:wood
+
+mass cyberfall:wells_asphalt_lot
+    name  = "Asphalt Lot"
+    group = "Coyote Wells"
+    walls = cyberfall:raw_concrete
+    roof  = cyberfall:wells_lot
+    under = cyberfall:raw_concrete
+    inner = cyberfall:raw_concrete
+
+mass cyberfall:wells_slab_lot
+    name  = "Paved Lot"
+    group = "Coyote Wells"
+    walls = cyberfall:raw_concrete
+    roof  = cyberfall:wells_slabs
+    under = cyberfall:raw_concrete
+    inner = cyberfall:raw_concrete
+
+mass cyberfall:wells_porch
+    name  = "Porch"
+    group = "Coyote Wells"
+    walls = cyberfall:raw_concrete
+    roof  = cyberfall:wells_slabs
+    under = cyberfall:raw_concrete
+    inner = cyberfall:raw_concrete
+
+finish cyberfall:wells_window
+    texture   = "wells_window"
+    lit       = "wells_window_lit"
+    glow      = 55
+    tiling    = 3
+    roughness = 0.1
+    surface   = base:stone
+
+finish cyberfall:wells_plaster_cream
+    texture   = "room_white_stucco"
+    tiling    = 2.5
+    red       = 1.0
+    green     = 0.86
+    blue      = 0.66
+    roughness = 0.8
+    surface   = base:stone
+
+finish cyberfall:wells_plaster_sand
+    texture   = "room_white_stucco"
+    tiling    = 2.5
+    red       = 0.95
+    green     = 0.66
+    blue      = 0.42
+    roughness = 0.8
+    surface   = base:stone
+
+finish cyberfall:wells_plaster_mint
+    texture   = "room_blue_plaster"
+    tiling    = 2.5
+    red       = 1.0
+    green     = 1.0
+    blue      = 0.92
+    roughness = 0.8
+    surface   = base:stone
+
+finish cyberfall:wells_plaster_clay
+    texture   = "room_red_plaster"
+    tiling    = 2.5
+    red       = 1.0
+    green     = 0.9
+    blue      = 0.85
+    roughness = 0.8
+    surface   = base:stone
+
+finish cyberfall:wells_plaster_sunset
+    texture   = "room_white_stucco"
+    tiling    = 2.5
+    red       = 0.95
+    green     = 0.36
+    blue      = 0.1
+    roughness = 0.8
+    surface   = base:stone
+
+finish cyberfall:wells_plaster_navy
+    texture   = "room_blue_plaster"
+    tiling    = 2.5
+    red       = 0.3
+    green     = 0.36
+    blue      = 0.62
+    roughness = 0.8
+    surface   = base:stone
+
+finish cyberfall:wells_plaster_plum
+    texture   = "room_red_plaster"
+    tiling    = 2.5
+    red       = 0.5
+    green     = 0.32
+    blue      = 0.6
+    roughness = 0.8
+    surface   = base:stone
+
+finish cyberfall:wells_plaster_coffee
+    texture   = "room_white_stucco"
+    tiling    = 2.5
+    red       = 0.3
+    green     = 0.18
+    blue      = 0.11
+    roughness = 0.8
+    surface   = base:stone
+
+room_look cyberfall:wells_look_mint
+    name    = "Wells, Mint"
+    group   = "Coyote Wells"
+    about   = "A plain room with bands of colour, for the houses of a small town"
+    floor   = cyberfall:room_floor_boards
+    walls   = cyberfall:wells_plaster_cream
+    ceiling = cyberfall:wells_plaster_cream
+
+    interior
+        style  = "stripes"
+        panel = cyberfall:wells_plaster_cream
+        second = cyberfall:wells_plaster_mint
+        trim = cyberfall:wells_plaster_coffee
+        accent = cyberfall:wells_plaster_sand
+        gloss = cyberfall:room_floor_boards
+        inlay = cyberfall:inside_brass
+        line = cyberfall:wells_plaster_clay
+        light = cyberfall:inside_warm_light
+        cool = cyberfall:inside_warm_light
+        glow = cyberfall:inside_white_light
+        lamp = cyberfall:ceiling_glow
+        corner = cyberfall:edge_glow
+
+room_look cyberfall:wells_look_rose
+    name    = "Wells, Rose"
+    group   = "Coyote Wells"
+    about   = "A plain room with bands of colour, for the houses of a small town"
+    floor   = cyberfall:room_floor_boards
+    walls   = cyberfall:wells_plaster_sand
+    ceiling = cyberfall:wells_plaster_cream
+
+    interior
+        style  = "stripes"
+        panel = cyberfall:wells_plaster_sand
+        second = cyberfall:wells_plaster_clay
+        trim = cyberfall:wells_plaster_coffee
+        accent = cyberfall:wells_plaster_plum
+        gloss = cyberfall:room_floor_boards
+        inlay = cyberfall:inside_brass
+        line = cyberfall:wells_plaster_cream
+        light = cyberfall:inside_warm_light
+        cool = cyberfall:inside_warm_light
+        glow = cyberfall:inside_white_light
+        lamp = cyberfall:ceiling_glow
+        corner = cyberfall:edge_glow
+
+room_look cyberfall:wells_look_night
+    name    = "Wells, Night"
+    group   = "Coyote Wells"
+    about   = "A plain room with bands of colour, for the houses of a small town"
+    floor   = cyberfall:room_floor_boards
+    walls   = cyberfall:wells_plaster_cream
+    ceiling = cyberfall:wells_plaster_cream
+
+    interior
+        style  = "stripes"
+        panel = cyberfall:wells_plaster_cream
+        second = cyberfall:wells_plaster_navy
+        trim = cyberfall:wells_plaster_coffee
+        accent = cyberfall:wells_plaster_mint
+        gloss = cyberfall:room_floor_boards
+        inlay = cyberfall:inside_brass
+        line = cyberfall:wells_plaster_sunset
+        light = cyberfall:inside_warm_light
+        cool = cyberfall:inside_warm_light
+        glow = cyberfall:inside_white_light
+        lamp = cyberfall:ceiling_glow
+        corner = cyberfall:edge_glow
+
+room_look cyberfall:wells_look_diner
+    name    = "Wells, Diner"
+    group   = "Coyote Wells"
+    about   = "A plain room with bands of colour, for the houses of a small town"
+    floor   = cyberfall:room_floor_tiles
+    walls   = cyberfall:wells_plaster_cream
+    ceiling = cyberfall:wells_plaster_cream
+
+    interior
+        style  = "stripes"
+        panel = cyberfall:wells_plaster_cream
+        second = cyberfall:wells_plaster_sunset
+        trim = cyberfall:wells_plaster_coffee
+        accent = cyberfall:wells_plaster_clay
+        gloss = cyberfall:room_floor_tiles
+        inlay = cyberfall:inside_brass
+        line = cyberfall:wells_plaster_mint
+        light = cyberfall:inside_warm_light
+        cool = cyberfall:inside_warm_light
+        glow = cyberfall:inside_white_light
+        lamp = cyberfall:ceiling_glow
+        corner = cyberfall:edge_glow
+
+prototype cyberfall:wells_sign_light
+    copy_of = cyberfall:ceiling_glow
+    name    = "Sign Light"
+
+    lamp tube
+        offset_y = 0
+        candela  = 150
+        reach    = 8
+        length   = 3.2
+
+mass cyberfall:wells_station
+    name  = "Station"
+    group = "Coyote Wells"
+    walls = cyberfall:wall_cream
+    roof  = cyberfall:raw_concrete
+    under = cyberfall:wall_cream
+    inner = cyberfall:wall_cream
+    roadside
+        ground = 0.150
+        walls_beside = cyberfall:wall_cream
+        trim = cyberfall:dark_trim
+        wood = cyberfall:wells_beam
+        pipe = cyberfall:sheet_rust
+        step = cyberfall:raw_concrete
+        glass = cyberfall:wells_window
+        light = cyberfall:line_amber
+        foot = cyberfall:wells_tile_teal
+        foot_height = 0.8
+        beams = false
+    wall_piece piece_0
+        order = 0
+        wall = 20.0
+        kind = "flat"
+        at = 0
+        up = 3.55
+        width = 20.0
+        height = 0.75
+        depth = 0.28
+        finish = cyberfall:wall_teal
+        other = cyberfall:line_amber
+    wall_piece piece_1
+        order = 1
+        wall = 9.9609
+        kind = "flat"
+        at = 0
+        up = 3.55
+        width = 9.961
+        height = 0.75
+        depth = 0.28
+        finish = cyberfall:wall_teal
+        other = cyberfall:line_amber
+    wall_piece piece_2
+        order = 2
+        wall = 19.983
+        kind = "flat"
+        at = 0
+        up = 3.55
+        width = 19.983
+        height = 0.75
+        depth = 0.28
+        finish = cyberfall:wall_teal
+        other = cyberfall:line_amber
+    wall_piece piece_3
+        order = 3
+        wall = 10.0
+        kind = "flat"
+        at = 0
+        up = 3.55
+        width = 10.0
+        height = 0.75
+        depth = 0.28
+        finish = cyberfall:wall_teal
+        other = cyberfall:line_amber
+    wall_piece piece_4
+        order = 4
+        wall = 20.0
+        kind = "shop"
+        at = 0.7
+        up = 0.55
+        width = 4.6
+        height = 2.3
+    wall_piece piece_5
+        order = 5
+        wall = 20.0
+        kind = "shop"
+        at = 8.3
+        up = 0.55
+        width = 3.9
+        height = 2.3
+    wall_piece piece_6
+        order = 6
+        wall = 20.0
+        kind = "board"
+        at = 1.4
+        up = 3.62
+        width = 3.2
+        height = 0.6
+        depth = 0.34
+        finish = cyberfall:sign_wells_water
+    wall_piece piece_7
+        order = 7
+        wall = 20.0
+        kind = "window"
+        at = 14.9
+        up = 0.9
+        width = 1.8
+        height = 1.5
+    wall_piece piece_8
+        order = 8
+        wall = 20.0
+        kind = "door"
+        at = 17.6
+        up = 0.02
+        width = 1.16
+        height = 2.13
+        thing = cyberfall:plain_lamp
+    wall_piece piece_9
+        order = 9
+        wall = 10.0
+        kind = "window"
+        at = 5.6
+        up = 1
+        width = 1.8
+        height = 1.4
+    wall_piece piece_10
+        order = 10
+        wall = 9.9609
+        kind = "window"
+        at = 4.8
+        up = 1
+        width = 1.6
+        height = 1.4
+    wall_piece piece_11
+        order = 11
+        wall = 19.983
+        kind = "door"
+        at = 16.403
+        up = 0.02
+        width = 1.16
+        height = 2.13
+        thing = cyberfall:plain_lamp
+    wall_piece piece_12
+        order = 12
+        wall = 19.983
+        kind = "meter"
+        at = 12.883
+        up = 1.2
+        width = 0.5
+        height = 0.75
+    wall_piece piece_13
+        order = 13
+        wall = 19.983
+        kind = "vent"
+        at = 8.883
+        up = 2.4
+        width = 0.9
+        height = 0.5
+    wall_piece piece_14
+        order = 14
+        wall = 19.983
+        kind = "window"
+        at = 3.383
+        up = 1.1
+        width = 1.6
+        height = 1.3
+
+mass cyberfall:wells_garage
+    name  = "Garage"
+    group = "Coyote Wells"
+    walls = cyberfall:sheet_worn_tin
+    roof  = cyberfall:sheet_rust
+    under = cyberfall:sheet_worn_tin
+    inner = cyberfall:sheet_worn_tin
+    roadside
+        ground = 0.166
+        walls_beside = cyberfall:sheet_worn_tin
+        trim = cyberfall:dark_trim
+        wood = cyberfall:wells_beam
+        pipe = cyberfall:sheet_rust
+        step = cyberfall:raw_concrete
+        glass = cyberfall:wells_window
+        light = cyberfall:line_amber
+        foot = cyberfall:raw_concrete
+        foot_height = 0.9
+    wall_piece piece_0
+        order = 0
+        wall = 20.0
+        kind = "gate"
+        at = 0.8
+        up = 0.02
+        width = 3.8
+        height = 3.5
+        finish = cyberfall:sheet_shutter
+    wall_piece piece_1
+        order = 1
+        wall = 20.0
+        kind = "gate"
+        at = 5.6
+        up = 0.02
+        width = 3.8
+        height = 3.5
+        finish = cyberfall:sheet_shutter
+    wall_piece piece_2
+        order = 2
+        wall = 20.0
+        kind = "board"
+        at = 11.9
+        up = 3.35
+        width = 6.4
+        height = 1.6
+        depth = 0.12
+        finish = cyberfall:sign_wells_repairs
+        other = cyberfall:line_amber
+    wall_piece piece_3
+        order = 3
+        wall = 20.0
+        kind = "shop"
+        at = 16.9
+        up = 0.9
+        width = 2.3
+        height = 1.5
+    wall_piece piece_4
+        order = 4
+        wall = 20.0
+        kind = "shop"
+        at = 11.9
+        up = 0.9
+        width = 2.3
+        height = 1.5
+    wall_piece piece_5
+        order = 5
+        wall = 20.0
+        kind = "flat"
+        at = 0
+        up = 4.95
+        width = 20.0
+        height = 0.3
+        depth = 0.18
+        finish = cyberfall:wall_terracotta
+    wall_piece piece_6
+        order = 6
+        wall = 12.9609
+        kind = "window"
+        at = 2.4
+        up = 1.1
+        width = 1.6
+        height = 1.3
+    wall_piece piece_7
+        order = 7
+        wall = 12.9609
+        kind = "window"
+        at = 9.4
+        up = 1.1
+        width = 1.6
+        height = 1.3
+    wall_piece piece_8
+        order = 8
+        wall = 13.0
+        kind = "barred"
+        at = 8
+        up = 2.1
+        width = 2.4
+        height = 1
+    wall_piece piece_9
+        order = 9
+        wall = 13.0
+        kind = "barred"
+        at = 3
+        up = 2.1
+        width = 2.4
+        height = 1
+    wall_piece piece_10
+        order = 10
+        wall = 13.0
+        kind = "cooler"
+        at = 6
+        up = 3.2
+        width = 0.95
+        height = 0.8
+        finish = cyberfall:wells_white_metal
+    wall_piece piece_11
+        order = 11
+        wall = 19.983
+        kind = "door"
+        at = 6.203
+        up = 0.02
+        width = 1.16
+        height = 2.13
+        thing = cyberfall:plain_lamp
+    wall_piece piece_12
+        order = 12
+        wall = 19.983
+        kind = "meter"
+        at = 3.483
+        up = 1.2
+        width = 0.5
+        height = 0.75
+    wall_piece piece_13
+        order = 13
+        wall = 19.983
+        kind = "barred"
+        at = 15.083
+        up = 2.1
+        width = 2.4
+        height = 1
+
+mass cyberfall:wells_diner
+    name  = "Diner"
+    group = "Coyote Wells"
+    walls = cyberfall:wall_cream
+    roof  = cyberfall:raw_concrete
+    under = cyberfall:wall_cream
+    inner = cyberfall:wall_cream
+    roadside
+        ground = 0.254
+        walls_beside = cyberfall:wall_cream
+        trim = cyberfall:dark_trim
+        wood = cyberfall:wells_beam
+        pipe = cyberfall:sheet_rust
+        step = cyberfall:raw_concrete
+        glass = cyberfall:wells_window
+        light = cyberfall:line_magenta
+        foot = cyberfall:wells_tile_teal
+        foot_height = 0.85
+    wall_piece piece_0
+        order = 0
+        wall = 17.4
+        kind = "flat"
+        at = 0
+        up = 3.2
+        width = 17.4
+        height = 1.05
+        depth = 0.3
+        finish = cyberfall:wall_plum
+        other = cyberfall:line_magenta
+    wall_piece piece_1
+        order = 1
+        wall = 2.0038
+        kind = "flat"
+        at = 0
+        up = 3.2
+        width = 2.004
+        height = 1.05
+        depth = 0.3
+        finish = cyberfall:wall_plum
+        other = cyberfall:line_magenta
+    wall_piece piece_2
+        order = 2
+        wall = 1.9777
+        kind = "flat"
+        at = 0
+        up = 3.2
+        width = 1.978
+        height = 1.05
+        depth = 0.3
+        finish = cyberfall:wall_plum
+        other = cyberfall:line_magenta
+    wall_piece piece_3
+        order = 3
+        wall = 7.3609
+        kind = "flat"
+        at = 0
+        up = 3.2
+        width = 7.361
+        height = 1.05
+        depth = 0.3
+        finish = cyberfall:wall_plum
+        other = cyberfall:line_magenta
+    wall_piece piece_4
+        order = 4
+        wall = 19.983
+        kind = "flat"
+        at = 0
+        up = 3.2
+        width = 19.983
+        height = 1.05
+        depth = 0.3
+        finish = cyberfall:wall_plum
+        other = cyberfall:line_magenta
+    wall_piece piece_5
+        order = 5
+        wall = 10.0
+        kind = "flat"
+        at = 0
+        up = 3.2
+        width = 10.0
+        height = 1.05
+        depth = 0.3
+        finish = cyberfall:wall_plum
+        other = cyberfall:line_magenta
+    wall_piece piece_6
+        order = 6
+        wall = 17.4
+        kind = "board"
+        at = 11.3
+        up = 2.98
+        width = 5.6
+        height = 1.4
+        depth = 0.42
+        finish = cyberfall:sign_wells_diner_band
+    wall_piece piece_7
+        order = 7
+        wall = 17.4
+        kind = "shop"
+        at = 0.5
+        up = 0.95
+        width = 8.1
+        height = 1.75
+    wall_piece piece_8
+        order = 8
+        wall = 17.4
+        kind = "shop"
+        at = 11.4
+        up = 0.95
+        width = 5.8
+        height = 1.75
+    wall_piece piece_9
+        order = 9
+        wall = 2.0038
+        kind = "shop"
+        at = 0.12
+        up = 0.95
+        width = 1.72
+        height = 1.75
+    wall_piece piece_10
+        order = 10
+        wall = 1.9777
+        kind = "shop"
+        at = 0.12
+        up = 0.95
+        width = 1.72
+        height = 1.75
+    wall_piece piece_11
+        order = 11
+        wall = 7.3609
+        kind = "shop"
+        at = 0.2
+        up = 0.95
+        width = 2.5
+        height = 1.75
+    wall_piece piece_12
+        order = 12
+        wall = 7.3609
+        kind = "window"
+        at = 4.8
+        up = 1.2
+        width = 1.5
+        height = 1.2
+    wall_piece piece_13
+        order = 13
+        wall = 10.0
+        kind = "shop"
+        at = 4.9
+        up = 0.95
+        width = 4.2
+        height = 1.75
+    wall_piece piece_14
+        order = 14
+        wall = 10.0
+        kind = "window"
+        at = 1.4
+        up = 1.1
+        width = 1.4
+        height = 1.3
+    wall_piece piece_15
+        order = 15
+        wall = 10.0
+        kind = "picture"
+        at = 4.9
+        up = 0.01
+        width = 0.01
+        height = 0.01
+        finish = cyberfall:sign_wells_menu
+    wall_piece piece_16
+        order = 16
+        wall = 19.983
+        kind = "door"
+        at = 0.803
+        up = 0.02
+        width = 1.16
+        height = 2.13
+        thing = cyberfall:plain_lamp
+    wall_piece piece_17
+        order = 17
+        wall = 19.983
+        kind = "vent"
+        at = 4.983
+        up = 2.3
+        width = 2
+        height = 0.7
+    wall_piece piece_18
+        order = 18
+        wall = 19.983
+        kind = "meter"
+        at = 13.483
+        up = 1.1
+        width = 0.5
+        height = 0.75
+    wall_piece piece_19
+        order = 19
+        wall = 19.983
+        kind = "window"
+        at = 17.183
+        up = 1.1
+        width = 1.4
+        height = 1.3
+
+mass cyberfall:wells_motel
+    name  = "Motel"
+    group = "Coyote Wells"
+    walls = cyberfall:adobe_sand
+    roof  = cyberfall:raw_concrete
+    under = cyberfall:adobe_sand
+    inner = cyberfall:adobe_sand
+    roadside
+        ground = 0.150
+        walls_beside = cyberfall:adobe_sand
+        trim = cyberfall:dark_trim
+        wood = cyberfall:wells_beam
+        pipe = cyberfall:sheet_rust
+        step = cyberfall:raw_concrete
+        glass = cyberfall:wells_window
+        light = cyberfall:line_magenta
+        foot = cyberfall:adobe_clay
+        foot_height = 0.45
+        beams = true
+    wall_piece piece_0
+        order = 0
+        wall = 27.6
+        kind = "awning"
+        at = 0
+        up = 3.0
+        width = 27.6
+        height = 0.4
+        depth = 2.0
+        finish = cyberfall:wells_tin_awning
+        posts = true
+    wall_piece piece_1
+        order = 1
+        wall = 27.6
+        kind = "door"
+        at = 0.67
+        up = 0.02
+        width = 1.16
+        height = 2.13
+        other = cyberfall:wall_teal
+    wall_piece piece_2
+        order = 2
+        wall = 27.6
+        kind = "window"
+        at = 2.25
+        up = 0.85
+        width = 1.9
+        height = 1.3
+    wall_piece piece_3
+        order = 3
+        wall = 27.6
+        kind = "words"
+        at = 1.12
+        up = 2.3
+        width = 0.3
+        height = 0.28
+        depth = 0.03
+        finish = cyberfall:line_amber
+        words = "1"
+        font = cyberfall:sign_square
+    wall_piece piece_4
+        order = 4
+        wall = 27.6
+        kind = "door"
+        at = 5.17
+        up = 0.02
+        width = 1.16
+        height = 2.13
+        other = cyberfall:wall_teal
+    wall_piece piece_5
+        order = 5
+        wall = 27.6
+        kind = "window"
+        at = 6.75
+        up = 0.85
+        width = 1.9
+        height = 1.3
+    wall_piece piece_6
+        order = 6
+        wall = 27.6
+        kind = "words"
+        at = 5.62
+        up = 2.3
+        width = 0.3
+        height = 0.28
+        depth = 0.03
+        finish = cyberfall:line_amber
+        words = "2"
+        font = cyberfall:sign_square
+    wall_piece piece_7
+        order = 7
+        wall = 27.6
+        kind = "door"
+        at = 9.67
+        up = 0.02
+        width = 1.16
+        height = 2.13
+        other = cyberfall:wall_teal
+    wall_piece piece_8
+        order = 8
+        wall = 27.6
+        kind = "window"
+        at = 11.25
+        up = 0.85
+        width = 1.9
+        height = 1.3
+    wall_piece piece_9
+        order = 9
+        wall = 27.6
+        kind = "words"
+        at = 10.12
+        up = 2.3
+        width = 0.3
+        height = 0.28
+        depth = 0.03
+        finish = cyberfall:line_amber
+        words = "3"
+        font = cyberfall:sign_square
+    wall_piece piece_10
+        order = 10
+        wall = 27.6
+        kind = "door"
+        at = 14.17
+        up = 0.02
+        width = 1.16
+        height = 2.13
+        other = cyberfall:wall_teal
+    wall_piece piece_11
+        order = 11
+        wall = 27.6
+        kind = "window"
+        at = 15.75
+        up = 0.85
+        width = 1.9
+        height = 1.3
+    wall_piece piece_12
+        order = 12
+        wall = 27.6
+        kind = "words"
+        at = 14.62
+        up = 2.3
+        width = 0.3
+        height = 0.28
+        depth = 0.03
+        finish = cyberfall:line_amber
+        words = "4"
+        font = cyberfall:sign_square
+    wall_piece piece_13
+        order = 13
+        wall = 27.6
+        kind = "door"
+        at = 18.67
+        up = 0.02
+        width = 1.16
+        height = 2.13
+        other = cyberfall:wall_teal
+    wall_piece piece_14
+        order = 14
+        wall = 27.6
+        kind = "window"
+        at = 20.25
+        up = 0.85
+        width = 1.9
+        height = 1.3
+    wall_piece piece_15
+        order = 15
+        wall = 27.6
+        kind = "words"
+        at = 19.12
+        up = 2.3
+        width = 0.3
+        height = 0.28
+        depth = 0.03
+        finish = cyberfall:line_amber
+        words = "5"
+        font = cyberfall:sign_square
+    wall_piece piece_16
+        order = 16
+        wall = 27.6
+        kind = "door"
+        at = 23.17
+        up = 0.02
+        width = 1.16
+        height = 2.13
+        other = cyberfall:wall_teal
+    wall_piece piece_17
+        order = 17
+        wall = 27.6
+        kind = "window"
+        at = 24.75
+        up = 0.85
+        width = 1.9
+        height = 1.3
+    wall_piece piece_18
+        order = 18
+        wall = 27.6
+        kind = "words"
+        at = 23.62
+        up = 2.3
+        width = 0.3
+        height = 0.28
+        depth = 0.03
+        finish = cyberfall:line_amber
+        words = "6"
+        font = cyberfall:sign_square
+    wall_piece piece_19
+        order = 19
+        wall = 27.583
+        kind = "cooler"
+        at = 16.833
+        up = 2.2
+        width = 0.95
+        height = 0.8
+        finish = cyberfall:wells_white_metal
+    wall_piece piece_20
+        order = 20
+        wall = 27.583
+        kind = "cooler"
+        at = 7.833
+        up = 2.2
+        width = 0.95
+        height = 0.8
+        finish = cyberfall:wells_white_metal
+    wall_piece piece_21
+        order = 21
+        wall = 27.583
+        kind = "vent"
+        at = 25.283
+        up = 2.1
+        width = 0.7
+        height = 0.45
+    wall_piece piece_22
+        order = 22
+        wall = 27.583
+        kind = "vent"
+        at = 20.783
+        up = 2.1
+        width = 0.7
+        height = 0.45
+    wall_piece piece_23
+        order = 23
+        wall = 27.583
+        kind = "vent"
+        at = 16.283
+        up = 2.1
+        width = 0.7
+        height = 0.45
+    wall_piece piece_24
+        order = 24
+        wall = 27.583
+        kind = "vent"
+        at = 11.783
+        up = 2.1
+        width = 0.7
+        height = 0.45
+    wall_piece piece_25
+        order = 25
+        wall = 27.583
+        kind = "vent"
+        at = 7.283
+        up = 2.1
+        width = 0.7
+        height = 0.45
+    wall_piece piece_26
+        order = 26
+        wall = 27.583
+        kind = "vent"
+        at = 2.783
+        up = 2.1
+        width = 0.7
+        height = 0.45
+    wall_piece piece_27
+        order = 27
+        wall = 9.4
+        kind = "shop"
+        at = 0.4
+        up = 0.7
+        width = 2.9
+        height = 1.7
+    wall_piece piece_28
+        order = 28
+        wall = 9.4
+        kind = "shop"
+        at = 6.1
+        up = 0.7
+        width = 2.9
+        height = 1.7
+    wall_piece piece_29
+        order = 29
+        wall = 15.4918
+        kind = "door"
+        at = 3.82
+        up = 0.02
+        width = 1.16
+        height = 2.13
+        thing = cyberfall:plain_lamp
+    wall_piece piece_30
+        order = 30
+        wall = 15.4918
+        kind = "shop"
+        at = 0.7
+        up = 0.8
+        width = 2.4
+        height = 1.5
+    wall_piece piece_31
+        order = 31
+        wall = 15.57
+        kind = "window"
+        at = 11.17
+        up = 0.9
+        width = 1.8
+        height = 1.4
+    wall_piece piece_32
+        order = 32
+        wall = 15.57
+        kind = "window"
+        at = 3.57
+        up = 0.9
+        width = 1.8
+        height = 1.4
+    wall_piece piece_33
+        order = 33
+        wall = 9.3663
+        kind = "window"
+        at = 3.566
+        up = 1
+        width = 1.6
+        height = 1.3
+    wall_piece piece_34
+        order = 34
+        wall = 9.4
+        kind = "words"
+        at = 2.8
+        up = 3.15
+        width = 3.6
+        height = 0.55
+        depth = 0.03
+        finish = cyberfall:line_magenta
+        words = "OFFICE"
+        font = cyberfall:sign_square
+
+mass cyberfall:wells_pump_house
+    name  = "Pump House"
+    group = "Coyote Wells"
+    walls = cyberfall:adobe_bone
+    roof  = cyberfall:raw_concrete
+    under = cyberfall:adobe_bone
+    inner = cyberfall:adobe_bone
+    roadside
+        ground = 0.219
+        walls_beside = cyberfall:adobe_bone
+        trim = cyberfall:dark_trim
+        wood = cyberfall:wells_beam
+        pipe = cyberfall:sheet_rust
+        step = cyberfall:raw_concrete
+        glass = cyberfall:wells_window
+        light = cyberfall:line_amber
+        foot = cyberfall:wells_tile_teal
+        foot_height = 0.7
+        beams = true
+    wall_piece piece_0
+        order = 0
+        wall = 10.0
+        kind = "shop"
+        at = 5.2
+        up = 0.9
+        width = 4.2
+        height = 1.5
+    wall_piece piece_1
+        order = 1
+        wall = 10.0
+        kind = "board"
+        at = 5.4
+        up = 2.75
+        width = 3.8
+        height = 0.76
+        depth = 0.12
+        finish = cyberfall:sign_wells_water
+        other = cyberfall:line_amber
+    wall_piece piece_2
+        order = 2
+        wall = 8.0
+        kind = "window"
+        at = 5
+        up = 1
+        width = 1.5
+        height = 1.3
+    wall_piece piece_3
+        order = 3
+        wall = 7.9609
+        kind = "window"
+        at = 5.0
+        up = 1
+        width = 1.5
+        height = 1.3
+    wall_piece piece_4
+        order = 4
+        wall = 9.9831
+        kind = "door"
+        at = 7.403
+        up = 0.02
+        width = 1.16
+        height = 2.13
+        thing = cyberfall:plain_lamp
+    wall_piece piece_5
+        order = 5
+        wall = 9.9831
+        kind = "meter"
+        at = 3.983
+        up = 1.1
+        width = 0.5
+        height = 0.75
+
+mass cyberfall:wells_store
+    name  = "Store"
+    group = "Coyote Wells"
+    walls = cyberfall:adobe_rose
+    roof  = cyberfall:raw_concrete
+    under = cyberfall:adobe_rose
+    inner = cyberfall:adobe_rose
+    roadside
+        ground = 0.253
+        walls_beside = cyberfall:adobe_rose
+        trim = cyberfall:dark_trim
+        wood = cyberfall:wells_beam
+        pipe = cyberfall:sheet_rust
+        step = cyberfall:raw_concrete
+        glass = cyberfall:wells_window
+        light = cyberfall:line_amber
+        foot = cyberfall:adobe_brown
+        foot_height = 0.5
+        beams = true
+    wall_piece piece_0
+        order = 0
+        wall = 20.0
+        kind = "awning"
+        at = 0
+        up = 3.1
+        width = 20.0
+        height = 0.4
+        depth = 2.35
+        finish = cyberfall:wells_tin_awning
+        posts = true
+    wall_piece piece_1
+        order = 1
+        wall = 20.0
+        kind = "board"
+        at = 6
+        up = 3.55
+        width = 8
+        height = 1.55
+        depth = 0.12
+        finish = cyberfall:sign_wells_goods
+        other = cyberfall:line_amber
+    wall_piece piece_2
+        order = 2
+        wall = 20.0
+        kind = "shop"
+        at = 1.1
+        up = 0.7
+        width = 7.2
+        height = 1.9
+    wall_piece piece_3
+        order = 3
+        wall = 20.0
+        kind = "shop"
+        at = 11.7
+        up = 0.7
+        width = 7.2
+        height = 1.9
+    wall_piece piece_4
+        order = 4
+        wall = 12.0
+        kind = "window"
+        at = 8
+        up = 1
+        width = 1.8
+        height = 1.4
+    wall_piece piece_5
+        order = 5
+        wall = 12.0
+        kind = "window"
+        at = 1.4
+        up = 1
+        width = 1.6
+        height = 1.3
+    wall_piece piece_6
+        order = 6
+        wall = 12.0
+        kind = "cooler"
+        at = 4.8
+        up = 2.9
+        width = 0.95
+        height = 0.8
+        finish = cyberfall:wells_white_metal
+    wall_piece piece_7
+        order = 7
+        wall = 11.9609
+        kind = "barred"
+        at = 2.6
+        up = 1.6
+        width = 2.4
+        height = 1
+    wall_piece piece_8
+        order = 8
+        wall = 11.9609
+        kind = "vent"
+        at = 9.1
+        up = 2.4
+        width = 0.9
+        height = 0.5
+    wall_piece piece_9
+        order = 9
+        wall = 19.983
+        kind = "door"
+        at = 4.403
+        up = 0.02
+        width = 1.16
+        height = 2.13
+        thing = cyberfall:plain_lamp
+    wall_piece piece_10
+        order = 10
+        wall = 19.983
+        kind = "window"
+        at = 15.683
+        up = 1
+        width = 1.6
+        height = 1.3
+    wall_piece piece_11
+        order = 11
+        wall = 19.983
+        kind = "meter"
+        at = 8.483
+        up = 1.2
+        width = 0.5
+        height = 0.75
+
+mass cyberfall:wells_trader
+    name  = "Trader"
+    group = "Coyote Wells"
+    walls = cyberfall:sheet_red_profile
+    roof  = cyberfall:sheet_rust
+    under = cyberfall:sheet_red_profile
+    inner = cyberfall:sheet_red_profile
+    roadside
+        ground = 0.268
+        walls_beside = cyberfall:sheet_red_profile
+        trim = cyberfall:dark_trim
+        wood = cyberfall:wells_beam
+        pipe = cyberfall:sheet_rust
+        step = cyberfall:raw_concrete
+        glass = cyberfall:wells_window
+        light = cyberfall:line_amber
+        foot = cyberfall:raw_concrete
+        foot_height = 1.0
+    wall_piece piece_0
+        order = 0
+        wall = 12.0
+        kind = "flat"
+        at = 0
+        up = 3.15
+        width = 12.0
+        height = 1.5
+        depth = 0.2
+        finish = cyberfall:wells_beam
+    wall_piece piece_1
+        order = 1
+        wall = 12.0
+        kind = "board"
+        at = 2.4
+        up = 3.3
+        width = 7.2
+        height = 1.2
+        depth = 0.3
+        finish = cyberfall:sign_wells_trade
+        other = cyberfall:line_red
+    wall_piece piece_2
+        order = 2
+        wall = 12.0
+        kind = "barred"
+        at = 4.8
+        up = 0.95
+        width = 6.2
+        height = 1.6
+    wall_piece piece_3
+        order = 3
+        wall = 11.0
+        kind = "barred"
+        at = 6.4
+        up = 1.8
+        width = 1.6
+        height = 0.9
+    wall_piece piece_4
+        order = 4
+        wall = 10.9609
+        kind = "cooler"
+        at = 2.45
+        up = 2.9
+        width = 0.95
+        height = 0.8
+        finish = cyberfall:wells_white_metal
+    wall_piece piece_5
+        order = 5
+        wall = 10.9609
+        kind = "barred"
+        at = 8.0
+        up = 1.5
+        width = 1.6
+        height = 1.1
+    wall_piece piece_6
+        order = 6
+        wall = 11.9831
+        kind = "door"
+        at = 2.203
+        up = 0.02
+        width = 1.16
+        height = 2.13
+        thing = cyberfall:plain_lamp
+    wall_piece piece_7
+        order = 7
+        wall = 11.9831
+        kind = "meter"
+        at = 7.483
+        up = 1.1
+        width = 0.5
+        height = 0.75
+
+mass cyberfall:wells_bar
+    name  = "Bar"
+    group = "Coyote Wells"
+    walls = cyberfall:adobe_brown
+    roof  = cyberfall:raw_concrete
+    under = cyberfall:adobe_brown
+    inner = cyberfall:adobe_brown
+    roadside
+        ground = 0.228
+        walls_beside = cyberfall:adobe_brown
+        trim = cyberfall:dark_trim
+        wood = cyberfall:wells_beam
+        pipe = cyberfall:sheet_rust
+        step = cyberfall:raw_concrete
+        glass = cyberfall:wells_window
+        light = cyberfall:line_magenta
+        foot = cyberfall:adobe_clay
+        foot_height = 0.5
+        beams = true
+    wall_piece piece_0
+        order = 0
+        wall = 18.0
+        kind = "board"
+        at = 10.6
+        up = 2.65
+        width = 4.2
+        height = 2.1
+        depth = 0.16
+        finish = cyberfall:sign_wells_arroyo
+        other = cyberfall:line_cyan
+    wall_piece piece_1
+        order = 1
+        wall = 18.0
+        kind = "window"
+        at = 1.2
+        up = 0.9
+        width = 3.2
+        height = 1.6
+    wall_piece piece_2
+        order = 2
+        wall = 18.0
+        kind = "window"
+        at = 11
+        up = 0.7
+        width = 3.2
+        height = 1.5
+    wall_piece piece_3
+        order = 3
+        wall = 12.4609
+        kind = "picture"
+        at = 1.3
+        up = 0.7
+        width = 9.6
+        height = 3.2
+        depth = 0.03
+        finish = cyberfall:mural_mesa
+    wall_piece piece_4
+        order = 4
+        wall = 12.5
+        kind = "window"
+        at = 8.5
+        up = 1
+        width = 1.8
+        height = 1.4
+    wall_piece piece_5
+        order = 5
+        wall = 12.5
+        kind = "window"
+        at = 1.5
+        up = 1
+        width = 1.6
+        height = 1.3
+    wall_piece piece_6
+        order = 6
+        wall = 17.983
+        kind = "door"
+        at = 14.903
+        up = 0.02
+        width = 1.16
+        height = 2.13
+        thing = cyberfall:plain_lamp
+    wall_piece piece_7
+        order = 7
+        wall = 17.983
+        kind = "meter"
+        at = 6.483
+        up = 1.2
+        width = 0.5
+        height = 0.75
+    wall_piece piece_8
+        order = 8
+        wall = 17.983
+        kind = "vent"
+        at = 10.983
+        up = 2.4
+        width = 1
+        height = 0.5
+    wall_piece piece_9
+        order = 9
+        wall = 17.983
+        kind = "window"
+        at = 2.483
+        up = 1
+        width = 1.5
+        height = 1.3
+
+mass cyberfall:wells_closed_shop
+    name  = "Closed Shop"
+    group = "Coyote Wells"
+    walls = cyberfall:wall_terracotta
+    roof  = cyberfall:raw_concrete
+    under = cyberfall:wall_terracotta
+    inner = cyberfall:wall_terracotta
+    roadside
+        ground = 0.267
+        walls_beside = cyberfall:wall_terracotta
+        trim = cyberfall:dark_trim
+        wood = cyberfall:wells_beam
+        pipe = cyberfall:sheet_rust
+        step = cyberfall:raw_concrete
+        glass = cyberfall:plain_glass
+        light = cyberfall:line_amber
+        foot = cyberfall:raw_concrete
+        foot_height = 0.6
+    wall_piece piece_0
+        order = 0
+        wall = 17.983
+        kind = "flat"
+        at = 10.583
+        up = 0.5
+        width = 6
+        height = 2.2
+        depth = 0.06
+        finish = cyberfall:sheet_plywood
+    wall_piece piece_1
+        order = 1
+        wall = 17.983
+        kind = "flat"
+        at = 0.983
+        up = 0.5
+        width = 6
+        height = 2.2
+        depth = 0.06
+        finish = cyberfall:sheet_plywood
+    wall_piece piece_2
+        order = 2
+        wall = 17.983
+        kind = "flat"
+        at = 7.983
+        up = 0.02
+        width = 1.9
+        height = 2.5
+        depth = 0.08
+        finish = cyberfall:sheet_plywood
+    wall_piece piece_3
+        order = 3
+        wall = 17.983
+        kind = "board"
+        at = 12.383
+        up = 1.1
+        width = 3
+        height = 1.5
+        depth = 0.1
+        finish = cyberfall:sign_wells_lease
+    wall_piece piece_4
+        order = 4
+        wall = 17.983
+        kind = "flat"
+        at = 0
+        up = 3.2
+        width = 17.983
+        height = 1.0
+        depth = 0.22
+        finish = cyberfall:wall_cream
+    wall_piece piece_5
+        order = 5
+        wall = 11.0
+        kind = "barred"
+        at = 7
+        up = 1.7
+        width = 1.6
+        height = 1
+    wall_piece piece_6
+        order = 6
+        wall = 10.9609
+        kind = "vent"
+        at = 5.1
+        up = 2.2
+        width = 0.9
+        height = 0.5
+    wall_piece piece_7
+        order = 7
+        wall = 18.0
+        kind = "meter"
+        at = 5
+        up = 1.1
+        width = 0.5
+        height = 0.75
+    wall_piece piece_8
+        order = 8
+        wall = 18.0
+        kind = "barred"
+        at = 7
+        up = 1.6
+        width = 1.6
+        height = 1.1
+
+strand cyberfall:wells_post
+    name       = "Post"
+    group      = "Coyote Wells"
+    thickness  = 0.17
+    gap        = 0
+    bend       = 0
+    into_walls = false
+    plain_strand
+        surface = cyberfall:wells_beam
+
+location cyberfall:wells_place_station "Fuel and Water"
+    kind   = cyberfall:gas_stations
+    within = cyberfall:coyote_wells
+    owner  = cyberfall:oasis_city/wells_pump_keeper
+
+location cyberfall:wells_place_garage "Repairs"
+    kind   = cyberfall:garages
+    within = cyberfall:coyote_wells
+    owner  = cyberfall:oasis_city/wells_mechanic
+
+location cyberfall:wells_place_diner "Coyote Diner"
+    kind   = cyberfall:food
+    within = cyberfall:coyote_wells
+    owner  = cyberfall:oasis_city/wells_cook
+
+location cyberfall:wells_place_motel "Coyote Motel"
+    kind   = cyberfall:lodging
+    within = cyberfall:coyote_wells
+    owner  = cyberfall:oasis_city/wells_clerk
+
+location cyberfall:wells_place_pump_house "The Pump House"
+    kind   = cyberfall:shops
+    within = cyberfall:coyote_wells
+    owner  = cyberfall:oasis_city/wells_water_keeper
+
+location cyberfall:wells_place_store "General Goods"
+    kind   = cyberfall:shops
+    within = cyberfall:coyote_wells
+    owner  = cyberfall:oasis_city/wells_storekeeper
+
+location cyberfall:wells_place_trader "Buy Sell Trade"
+    kind   = cyberfall:shops
+    within = cyberfall:coyote_wells
+    owner  = cyberfall:oasis_city/wells_dealer
+
+location cyberfall:wells_place_bar "The Arroyo"
+    kind   = cyberfall:bars
+    within = cyberfall:coyote_wells
+    owner  = cyberfall:oasis_city/wells_barkeep
+
+location_kind cyberfall:town "Town"
+    every_visit = true
+    icon        = "map_settlement"
+    community   = true
+
+location cyberfall:coyote_wells "Coyote Wells"
+    kind = cyberfall:town
+    by   = "down the highway,"
+
+prototype cyberfall:wells_pump
+    copy_of = base:fuel_pump
+    name    = "Pump"
+
+    fuel_pump
+        price = 4.756
+
+prototype cyberfall:wells_wreck_1
+    copy_of = cyberfall:rusty_hatchback
+    name    = "Wreck"
+
+    fault
+        broken = true
+        level  = 90
+        parts  = 30
+
+prototype cyberfall:wells_wreck_2
+    copy_of = cyberfall:van
+    name    = "Wreck"
+
+    fault
+        broken = true
+        level  = 90
+        parts  = 30
+
+prototype cyberfall:wells_customer_car
+    copy_of = cyberfall:teal_hatchback
+    name    = "Car in for Repair"
+
+routine cyberfall:wells_long
+    name    = "Long Day"
+    minutes = 10
+
+    task task_0
+        hour  = 6.5
+        place = "work"
+
+    task task_1
+        hour  = 21.5
+        place = "leisure"
+
+    task task_2
+        hour  = 23
+        place = "home"
+
+routine cyberfall:wells_short
+    name    = "Until Half Past Eight"
+    minutes = 10
+
+    task task_0
+        hour  = 7.5
+        place = "work"
+
+    task task_1
+        hour  = 20.5
+        place = "leisure"
+
+    task task_2
+        hour  = 22.5
+        place = "home"
+
+routine cyberfall:wells_shop
+    name    = "Shop Hours"
+    minutes = 10
+
+    task task_0
+        hour  = 8
+        place = "work"
+
+    task task_1
+        hour  = 20.5
+        place = "leisure"
+
+    task task_2
+        hour  = 23
+        place = "home"
+
+routine cyberfall:wells_late
+    name    = "Late Shift"
+    minutes = 10
+
+    task task_0
+        hour  = 1
+        place = "home"
+
+    task task_1
+        hour  = 7.5
+        place = "leisure"
+
+    task task_2
+        hour  = 8.5
+        place = "work"
+
+routine cyberfall:wells_night
+    name    = "Nights"
+    minutes = 10
+
+    task task_0
+        hour  = 3
+        place = "home"
+
+    task task_1
+        hour  = 8
+        place = "leisure"
+
+    task task_2
+        hour  = 9.5
+        place = "work"
+
+prototype cyberfall:key_wells_pump_keeper
+    copy_of = base:strongbox_key
+    name    = "Car Key, Work Pickup"
+
+loot_list cyberfall:pockets_wells_pump_keeper
+    name = "Pockets"
+
+    loot goods_0
+        item       = base:coin
+        count      = 12
+        count_most = 30
+
+    loot goods_1
+        item       = cyberfall:key_wells_pump_keeper
+        count      = 1
+        count_most = 1
+
+loot_list cyberfall:belongings_wells_pump
+    name = "Belongings"
+
+    loot goods_0
+        item       = base:coin
+        count      = 25
+        count_most = 60
+
+    loot goods_1
+        item       = cyberfall:photographs
+        count      = 1
+        count_most = 1
+
+    loot goods_2
+        item       = cyberfall:whiskey
+        count      = 1
+        count_most = 1
+
+character cyberfall:wells_pump_keeper
+    name       = "Pump Keeper"
+    look       = human_looks:buffalo_plaid_man
+    animations = human_sets:man
+
+    day
+
+    talk
+        job   = "pump keeper"
+        names = cyberfall:men
+
+    health
+        most = 70
+
+    hands
+        bare = base:fists
+
+    temper
+        fights  = true
+        nerve   = 0.6
+        faction = cyberfall:wells_people
+
+    container
+        contents = cyberfall:pockets_wells_pump_keeper
+
+    life
+        plan  = cyberfall:town_life
+        age   = 44
+        fixed = "counter"
+        stays = true
+
+    trade
+
+prototype cyberfall:key_wells_mechanic
+    copy_of = base:strongbox_key
+    name    = "Car Key, Coupe"
+
+loot_list cyberfall:pockets_wells_mechanic
+    name = "Pockets"
+
+    loot goods_0
+        item       = base:coin
+        count      = 15
+        count_most = 34
+
+    loot goods_1
+        item       = cyberfall:key_wells_mechanic
+        count      = 1
+        count_most = 1
+
+loot_list cyberfall:belongings_wells_mechanic
+    name = "Belongings"
+
+    loot goods_0
+        item       = base:coin
+        count      = 25
+        count_most = 65
+
+    loot goods_1
+        item       = cyberfall:book_3
+        count      = 1
+        count_most = 1
+
+    loot goods_2
+        item       = cyberfall:torch
+        count      = 1
+        count_most = 1
+
+    loot goods_3
+        item       = cyberfall:cassette
+        count      = 1
+        count_most = 2
+
+character cyberfall:wells_mechanic
+    name       = "Mechanic"
+    look       = human_looks:jumpsuit_mechanic
+    animations = human_sets:woman
+
+    day
+
+    talk
+        job   = "mechanic"
+        names = cyberfall:women
+
+    health
+        most = 75
+
+    hands
+        bare = base:fists
+
+    temper
+        fights  = true
+        nerve   = 0.6
+        faction = cyberfall:wells_people
+
+    container
+        contents = cyberfall:pockets_wells_mechanic
+
+    life
+        plan  = cyberfall:town_life
+        age   = 39
+        fixed = "mechanic"
+        stays = true
+
+    trade
+        mends = true
+
+prototype cyberfall:key_wells_cook
+    copy_of = base:strongbox_key
+    name    = "Car Key, Wagon"
+
+loot_list cyberfall:pockets_wells_cook
+    name = "Pockets"
+
+    loot goods_0
+        item       = base:coin
+        count      = 18
+        count_most = 38
+
+    loot goods_1
+        item       = cyberfall:key_wells_cook
+        count      = 1
+        count_most = 1
+
+loot_list cyberfall:belongings_wells_cook
+    name = "Belongings"
+
+    loot goods_0
+        item       = base:coin
+        count      = 25
+        count_most = 70
+
+    loot goods_1
+        item       = cyberfall:old_letters
+        count      = 1
+        count_most = 1
+
+    loot goods_2
+        item       = cyberfall:hot_sauce
+        count      = 2
+        count_most = 3
+
+character cyberfall:wells_cook
+    name       = "Cook"
+    look       = human_looks:sunset_mullet
+    animations = human_sets:man
+
+    day
+
+    talk
+        job   = "cook"
+        names = cyberfall:men
+
+    health
+        most = 70
+
+    hands
+        bare = base:fists
+
+    temper
+        fights  = true
+        nerve   = 0.6
+        faction = cyberfall:wells_people
+
+    container
+        contents = cyberfall:pockets_wells_cook
+
+    life
+        plan  = cyberfall:town_life
+        age   = 51
+        fixed = "counter"
+        stays = true
+
+prototype cyberfall:key_wells_waitress
+    copy_of = base:strongbox_key
+    name    = "Car Key, Cabrio"
+
+loot_list cyberfall:pockets_wells_waitress
+    name = "Pockets"
+
+    loot goods_0
+        item       = base:coin
+        count      = 21
+        count_most = 42
+
+    loot goods_1
+        item       = cyberfall:key_wells_waitress
+        count      = 1
+        count_most = 1
+
+loot_list cyberfall:belongings_wells_waitress
+    name = "Belongings"
+
+    loot goods_0
+        item       = base:coin
+        count      = 25
+        count_most = 75
+
+    loot goods_1
+        item       = cyberfall:cassette
+        count      = 2
+        count_most = 3
+
+    loot goods_2
+        item       = cyberfall:photographs
+        count      = 1
+        count_most = 1
+
+character cyberfall:wells_waitress
+    name       = "Waitress"
+    look       = human_looks:denim_curls
+    animations = human_sets:woman
+
+    day
+
+    talk
+        job   = "waitress"
+        names = cyberfall:women
+
+    health
+        most = 55
+
+    hands
+        bare = base:fists
+
+    temper
+        fights  = false
+        nerve   = 0.35
+        faction = cyberfall:wells_people
+
+    container
+        contents = cyberfall:pockets_wells_waitress
+
+    life
+        plan  = cyberfall:town_life
+        age   = 28
+        fixed = "counter"
+        stays = true
+
+    trade
+        buys  = "none"
+
+prototype cyberfall:key_wells_clerk
+    copy_of = base:strongbox_key
+    name    = "Car Key, Lowrider"
+
+loot_list cyberfall:pockets_wells_clerk
+    name = "Pockets"
+
+    loot goods_0
+        item       = base:coin
+        count      = 24
+        count_most = 46
+
+    loot goods_1
+        item       = cyberfall:key_wells_clerk
+        count      = 1
+        count_most = 1
+
+loot_list cyberfall:belongings_wells_clerk
+    name = "Belongings"
+
+    loot goods_0
+        item       = base:coin
+        count      = 25
+        count_most = 80
+
+    loot goods_1
+        item       = cyberfall:photographs
+        count      = 2
+        count_most = 2
+
+    loot goods_2
+        item       = cyberfall:old_letters
+        count      = 1
+        count_most = 2
+
+    loot goods_3
+        item       = cyberfall:wine
+        count      = 1
+        count_most = 1
+
+character cyberfall:wells_clerk
+    name       = "Motel Keeper"
+    look       = human_looks:turquoise_elder
+    animations = human_sets:woman
+
+    day
+
+    talk
+        job   = "motel keeper"
+        names = cyberfall:women
+
+    health
+        most = 45
+
+    hands
+        bare = base:fists
+
+    temper
+        fights  = false
+        nerve   = 0.35
+        faction = cyberfall:wells_people
+
+    container
+        contents = cyberfall:pockets_wells_clerk
+
+    life
+        plan  = cyberfall:town_life
+        age   = 66
+        fixed = "rents_beds"
+        stays = true
+
+prototype cyberfall:key_wells_storekeeper
+    copy_of = base:strongbox_key
+    name    = "Car Key, Rancho Pickup"
+
+loot_list cyberfall:pockets_wells_storekeeper
+    name = "Pockets"
+
+    loot goods_0
+        item       = base:coin
+        count      = 27
+        count_most = 50
+
+    loot goods_1
+        item       = cyberfall:key_wells_storekeeper
+        count      = 1
+        count_most = 1
+
+loot_list cyberfall:belongings_wells_store
+    name = "Belongings"
+
+    loot goods_0
+        item       = base:coin
+        count      = 25
+        count_most = 85
+
+    loot goods_1
+        item       = cyberfall:old_letters
+        count      = 2
+        count_most = 3
+
+    loot goods_2
+        item       = cyberfall:pills
+        count      = 1
+        count_most = 1
+
+character cyberfall:wells_storekeeper
+    name       = "Storekeeper"
+    look       = human_looks:mint_shirt_elder
+    animations = human_sets:man
+
+    day
+
+    talk
+        job   = "storekeeper"
+        names = cyberfall:men
+
+    health
+        most = 50
+
+    hands
+        bare = base:fists
+
+    temper
+        fights  = false
+        nerve   = 0.35
+        faction = cyberfall:wells_people
+
+    container
+        contents = cyberfall:pockets_wells_storekeeper
+
+    life
+        plan  = cyberfall:town_life
+        age   = 70
+        fixed = "counter"
+        stays = true
+
+    trade
+
+prototype cyberfall:key_wells_dealer
+    copy_of = base:strongbox_key
+    name    = "Car Key, Muscle Car"
+
+loot_list cyberfall:pockets_wells_dealer
+    name = "Pockets"
+
+    loot goods_0
+        item       = base:coin
+        count      = 30
+        count_most = 54
+
+    loot goods_1
+        item       = cyberfall:key_wells_dealer
+        count      = 1
+        count_most = 1
+
+loot_list cyberfall:belongings_wells_dealer
+    name = "Belongings"
+
+    loot goods_0
+        item       = base:coin
+        count      = 25
+        count_most = 90
+
+    loot goods_1
+        item       = cyberfall:book_1
+        count      = 1
+        count_most = 1
+
+    loot goods_2
+        item       = cyberfall:cartridge_box
+        count      = 1
+        count_most = 2
+
+character cyberfall:wells_dealer
+    name       = "Trader"
+    look       = human_looks:leather_vest_woman
+    animations = human_sets:woman
+
+    day
+
+    talk
+        job   = "trader"
+        names = cyberfall:women
+
+    health
+        most = 70
+
+    hands
+        bare = base:fists
+
+    temper
+        fights  = true
+        nerve   = 0.6
+        faction = cyberfall:wells_people
+
+    container
+        contents = cyberfall:pockets_wells_dealer
+
+    life
+        plan  = cyberfall:town_life
+        age   = 45
+        fixed = "fence"
+        stays = true
+
+    trade
+        fence = true
+
+prototype cyberfall:key_wells_barkeep
+    copy_of = base:strongbox_key
+    name    = "Car Key, Pickup"
+
+loot_list cyberfall:pockets_wells_barkeep
+    name = "Pockets"
+
+    loot goods_0
+        item       = base:coin
+        count      = 33
+        count_most = 58
+
+    loot goods_1
+        item       = cyberfall:key_wells_barkeep
+        count      = 1
+        count_most = 1
+
+loot_list cyberfall:belongings_wells_barkeep
+    name = "Belongings"
+
+    loot goods_0
+        item       = base:coin
+        count      = 25
+        count_most = 95
+
+    loot goods_1
+        item       = cyberfall:whiskey
+        count      = 1
+        count_most = 2
+
+    loot goods_2
+        item       = cyberfall:photographs
+        count      = 1
+        count_most = 1
+
+character cyberfall:wells_barkeep
+    name       = "Barkeep"
+    look       = human_looks:plaid_old_timer
+    animations = human_sets:man
+
+    day
+
+    talk
+        job   = "barkeep"
+        names = cyberfall:men
+
+    health
+        most = 65
+
+    hands
+        bare = base:fists
+
+    temper
+        fights  = true
+        nerve   = 0.6
+        faction = cyberfall:wells_people
+
+    container
+        contents = cyberfall:pockets_wells_barkeep
+
+    life
+        plan  = cyberfall:town_life
+        age   = 58
+        fixed = "barkeep"
+        stays = true
+
+    trade
+        buys  = "none"
+
+prototype cyberfall:key_wells_water_keeper
+    copy_of = base:strongbox_key
+    name    = "Car Key, Water Van"
+
+loot_list cyberfall:pockets_wells_water_keeper
+    name = "Pockets"
+
+    loot goods_0
+        item       = base:coin
+        count      = 36
+        count_most = 62
+
+    loot goods_1
+        item       = cyberfall:key_wells_water_keeper
+        count      = 1
+        count_most = 1
+
+loot_list cyberfall:belongings_wells_water
+    name = "Belongings"
+
+    loot goods_0
+        item       = base:coin
+        count      = 25
+        count_most = 100
+
+    loot goods_1
+        item       = cyberfall:book_4
+        count      = 1
+        count_most = 1
+
+    loot goods_2
+        item       = cyberfall:cell
+        count      = 2
+        count_most = 3
+
+character cyberfall:wells_water_keeper
+    name       = "Water Keeper"
+    look       = human_looks:electrician
+    animations = human_sets:man
+
+    day
+
+    talk
+        job   = "water keeper"
+        names = cyberfall:men
+
+    health
+        most = 60
+
+    hands
+        bare = base:fists
+
+    temper
+        fights  = false
+        nerve   = 0.35
+        faction = cyberfall:wells_people
+
+    container
+        contents = cyberfall:pockets_wells_water_keeper
+
+    life
+        plan  = cyberfall:town_life
+        age   = 36
+        fixed = "water_worker"
+        stays = true
+
+    trade
+        buys  = "none"
+
+loot_list cyberfall:wells_station_goods
+    name = "Station Goods"
+
+    loot goods_0
+        item       = base:fuel_can
+        count      = 2
+        count_most = 3
+
+    loot goods_1
+        item       = cyberfall:motor_oil
+        count      = 3
+        count_most = 5
+
+    loot goods_2
+        item       = cyberfall:coolant
+        count      = 2
+        count_most = 4
+
+    loot goods_3
+        item       = cyberfall:car_battery
+        count      = 1
+        count_most = 2
+
+    loot goods_4
+        item       = cyberfall:water_bottle
+        count      = 4
+        count_most = 6
+
+    loot goods_5
+        item       = cyberfall:soda_cola
+        count      = 4
+        count_most = 6
+
+    loot goods_6
+        item       = cyberfall:crackers
+        count      = 2
+        count_most = 4
+
+    loot goods_7
+        item       = cyberfall:torch
+        count      = 1
+        count_most = 2
+
+loot_list cyberfall:wells_garage_goods
+    name = "Parts"
+
+    loot goods_0
+        item       = base:spare_parts
+        count      = 4
+        count_most = 8
+
+    loot goods_1
+        item       = cyberfall:motor_oil
+        count      = 3
+        count_most = 4
+
+    loot goods_2
+        item       = cyberfall:oil_filter
+        count      = 2
+        count_most = 4
+
+    loot goods_3
+        item       = cyberfall:spark_plug
+        count      = 4
+        count_most = 8
+
+    loot goods_4
+        item       = cyberfall:car_battery
+        count      = 1
+        count_most = 2
+
+    loot goods_5
+        item       = cyberfall:tape
+        count      = 2
+        count_most = 3
+
+    loot goods_6
+        item       = cyberfall:wrench
+        count      = 1
+        count_most = 2
+
+    loot goods_7
+        item       = cyberfall:hammer
+        count      = 1
+        count_most = 1
+
+    loot goods_8
+        item       = base:fuel_can
+        count      = 1
+        count_most = 1
+
+loot_list cyberfall:wells_diner_food
+    name = "Diner Food"
+
+    loot goods_0
+        item       = cyberfall:taco_box
+        count      = 6
+        count_most = 10
+
+    loot goods_1
+        item       = cyberfall:bread
+        count      = 2
+        count_most = 3
+
+    loot goods_2
+        item       = cyberfall:egg
+        count      = 6
+        count_most = 10
+
+    loot goods_3
+        item       = cyberfall:soda_orange
+        count      = 3
+        count_most = 5
+
+    loot goods_4
+        item       = cyberfall:soda_cola
+        count      = 3
+        count_most = 5
+
+    loot goods_5
+        item       = cyberfall:water_bottle
+        count      = 2
+        count_most = 4
+
+loot_list cyberfall:wells_store_goods
+    name = "General Goods"
+
+    loot goods_0
+        item       = cyberfall:tin_beans
+        count      = 4
+        count_most = 6
+
+    loot goods_1
+        item       = cyberfall:tin_chile
+        count      = 3
+        count_most = 5
+
+    loot goods_2
+        item       = cyberfall:tin_peaches
+        count      = 2
+        count_most = 4
+
+    loot goods_3
+        item       = cyberfall:tin_coffee
+        count      = 2
+        count_most = 3
+
+    loot goods_4
+        item       = cyberfall:bread
+        count      = 2
+        count_most = 4
+
+    loot goods_5
+        item       = cyberfall:tortillas
+        count      = 3
+        count_most = 5
+
+    loot goods_6
+        item       = cyberfall:cheese
+        count      = 1
+        count_most = 2
+
+    loot goods_7
+        item       = cyberfall:soap
+        count      = 2
+        count_most = 4
+
+    loot goods_8
+        item       = cyberfall:towel
+        count      = 2
+        count_most = 3
+
+    loot goods_9
+        item       = cyberfall:matches
+        count      = 3
+        count_most = 5
+
+    loot goods_10
+        item       = cyberfall:rope
+        count      = 1
+        count_most = 2
+
+    loot goods_11
+        item       = cyberfall:torch
+        count      = 1
+        count_most = 2
+
+    loot goods_12
+        item       = cyberfall:kettle
+        count      = 1
+        count_most = 1
+
+    loot goods_13
+        item       = base:bandage
+        count      = 3
+        count_most = 5
+
+    loot goods_14
+        item       = cyberfall:water_bottle
+        count      = 4
+        count_most = 6
+
+loot_list cyberfall:wells_trader_goods
+    name = "Bought and Sold"
+
+    loot goods_0
+        item       = base:spare_parts
+        count      = 2
+        count_most = 4
+
+    loot goods_1
+        item       = base:lockpick
+        count      = 4
+        count_most = 8
+
+    loot goods_2
+        item       = cyberfall:cartridge_box
+        count      = 2
+        count_most = 4
+
+    loot goods_3
+        item       = cyberfall:book_1
+        count      = 1
+        count_most = 1
+
+    loot goods_4
+        item       = cyberfall:book_2
+        count      = 1
+        count_most = 1
+
+    loot goods_5
+        item       = cyberfall:book_4
+        count      = 1
+        count_most = 1
+
+    loot goods_6
+        item       = cyberfall:cassette
+        count      = 2
+        count_most = 4
+
+    loot goods_7
+        item       = cyberfall:cell
+        count      = 2
+        count_most = 4
+
+    loot goods_8
+        item       = base:bandage
+        count      = 1
+        count_most = 2
+
+loot_list cyberfall:wells_bar_goods
+    name = "Behind the Bar"
+
+    loot goods_0
+        item       = cyberfall:beer
+        count      = 8
+        count_most = 12
+
+    loot goods_1
+        item       = cyberfall:whiskey
+        count      = 2
+        count_most = 4
+
+    loot goods_2
+        item       = cyberfall:wine
+        count      = 1
+        count_most = 3
+
+    loot goods_3
+        item       = cyberfall:soda_lime
+        count      = 2
+        count_most = 4
+
+    loot goods_4
+        item       = cyberfall:water_bottle
+        count      = 2
+        count_most = 4
+
+loot_list cyberfall:wells_water_stock
+    name = "Water"
+
+    loot goods_0
+        item       = cyberfall:water_bottle
+        count      = 12
+        count_most = 20
+
+    loot goods_1
+        item       = cyberfall:bucket
+        count      = 1
+        count_most = 2
+
+loot_list cyberfall:wells_forgotten
+    name = "Left Behind"
+
+    loot goods_0
+        item       = base:coin
+        count      = 60
+        count_most = 120
+
+    loot goods_1
+        item       = base:spare_parts
+        count      = 2
+        count_most = 4
+
+    loot goods_2
+        item       = cyberfall:cartridge_box
+        count      = 1
+        count_most = 2
+
+    loot goods_3
+        item       = cyberfall:old_letters
+        count      = 1
+        count_most = 1
+
+patch cyberfall:taco_box
+    remedy
+        heals = 8
+        sound = cyberfall:eaten
+
+faction cyberfall:wells_people "Coyote Wells"
+    about = "Everybody who lives along the highway in Coyote Wells."
+
+file_list cyberfall:wells_station_files "Till"
+    file ledger
+        title = "Pumps"
+        text  = "Number one counts slow. Number three counts fast. It evens out."
+        order = 1
+
+    file safe
+        title = "Safe"
+        text  = "The safe opens from here as well. Do not leave this on when you go out to the pumps."
+        order = 2
+
+file_list cyberfall:wells_motel_files "Front Desk"
+    file guests
+        title = "Rooms"
+        text  = "1 is for travellers, twenty a night, key at the desk. 2 to 5 are empty. 6 is let by the month and she pays on time."
+        order = 1
+
+    file water
+        title = "Water"
+        text  = "Showers off from ten to six. If a guest complains, sell them a bottle."
+        order = 2
+
+file_list cyberfall:wells_trader_files "Till"
+    file ledger
+        title = "Bought"
+        text  = "I write down what, and how much. I do not write down from whom."
+        order = 1
+
+    file safe
+        title = "Safe"
+        text  = "Wired to this computer, because I lose keys."
+        order = 2
+
+people cyberfall:wells_folk "Coyote Wells"
+    faction = cyberfall:wells_people
+    within  = cyberfall:townsfolk
+    polite  = 3
+    blunt   = -4
+
+    topic hello
+        kind = greeting
+        line "[visits > 0 ? Back again. : Passing through?] [liking >= 20 ? Good to see you. | What do you need? | The road brings all kinds.]"
+
+    topic hello_late
+        kind       = greeting
+        importance = 1
+        condition  = hour 22 to 5
+        line "[visits > 0 ? Still awake? : Late to be on the road.]"
+
+    topic hello_angry
+        kind       = greeting
+        importance = 3
+        condition  = liking <= -20
+        line "Get back in your car."
+
+    topic hello_news
+        kind       = greeting
+        importance = 4
+        condition  = "speaker has news and news >= 45 and liking > -20"
+        line "[news]"
+
+    topic work "What do you do here?"
+        importance = 3
+        subject    = "work"
+        condition  = speaker has work
+        liking     = 2
+        line "I am the [job]. [There is only one of us. | Somebody has to be. | It is that or the city.]"
+            choice fine "Sounds like honest work."
+                liking = 2
+                then   = topics
+            choice pity "Better you than me."
+                liking = -4
+                then   = topics
+
+    topic town "What is in Coyote Wells?"
+        importance = 2
+        subject    = "town"
+        line "Fuel and water at the station, food at the diner, beds at the motel. The garage mends guns too. [Anything else you drive to the city for. | The bar fills up after six. | The store has the rest.]"
+
+    topic self "How are you holding up?"
+        importance = 4
+        subject    = "self"
+        condition  = "speaker has clue and liking >= -10"
+        single_use = true
+        liking     = 1
+        line "[clue]"
+
+    topic self_again "And how is it going today?"
+        importance = 4
+        subject    = "self"
+        condition  = "speaker has clue and visits >= 1 and liking >= 3"
+        single_use = true
+        liking     = 1
+        line "[clue]"
+
+    topic self_trusted "What is really on your mind?"
+        importance = 4
+        subject    = "self"
+        condition  = "speaker has clue and visits >= 3 and liking >= 20"
+        line "[clue]"
+
+    topic others "Heard anything about anybody?"
+        importance = 3
+        subject    = "others"
+        condition  = "speaker has rumour and liking >= 0"
+        single_use = true
+        line "[Nine people and one road, so yes. | You did not hear it from me. | Well.] [rumour]."
+
+    topic need "You look like you could use something."
+        importance = 5
+        subject    = "need"
+        condition  = "speaker has want and liking >= 0"
+        line "[Is it that plain? | You have good eyes. | Never mind me.] What I want is [want]."
+            choice eat "Here, ten credits. Eat something."
+                condition = "wants hunger and money >= 10"
+                trigger   = fed
+                liking    = 6
+                line "You do not have to do that. [But I will take it. | Thank you.]"
+            choice sit "I have a moment. Let us talk."
+                condition = "wants loneliness"
+                trigger   = sat_down
+                liking    = 6
+                line "[Most people only stop for fuel. | Then sit.] It helps already."
+            choice pay "Twenty credits, if that helps."
+                condition = "wants money_worry and money >= 20"
+                trigger   = helped_out
+                liking    = 5
+                line "It helps until tomorrow."
+            choice treat "I have a bandage. Take it."
+                condition = "wants pain and carrying base:bandage"
+                trigger   = treated
+                liking    = 5
+                line "It keeps it quiet. Thank you."
+            choice nothing "I hope it works out."
+                liking = 1
+                then   = topics
+
+    trigger fed
+        effect = "take base:coin 10; settle hunger of speaker"
+
+    trigger sat_down
+        effect = "settle loneliness of speaker"
+
+    trigger helped_out
+        effect = "take base:coin 20; settle money_worry of speaker"
+
+    trigger treated
+        effect = "take base:bandage 1; settle pain of speaker"
+
+people cyberfall:wells_motel_desk "Motel Desk"
+    about     = "Whoever rents out rooms in Coyote Wells, while standing in the motel."
+    condition = "speaker is cyberfall:oasis_city/wells_clerk"
+    location  = cyberfall:wells_place_motel
+    within    = cyberfall:wells_folk
+    always    = true
+
+    topic room "I need a bed for the night."
+        subject    = "room"
+        importance = 80
+        condition  = "not carrying cyberfall:key_wells_room_1"
+        line "Twenty credits. Number one, the first door on the porch."
+            choice pay "Here are twenty."
+                condition = "money >= 20"
+                trigger   = rented
+                line "Leave the key in the room when you go."
+            choice no "Not tonight."
+                then = topics
+
+    trigger rented
+        effect = "take base:coin 20; give cyberfall:key_wells_room_1 1; send base:lock to cyberfall:oasis_city/motel_door/room_door_1_leaf"
+
+prototype cyberfall:key_wells_room_1
+    copy_of = base:strongbox_key
+    name    = "Room Key, Number 1"
+
+prototype cyberfall:wells_motel_bed
+    copy_of = cyberfall:motel_bed
+    name    = "Motel Bed"
+
+    rented_bed
+        key = cyberfall:key_wells_room_1

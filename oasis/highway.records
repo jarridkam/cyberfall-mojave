@@ -267,6 +267,7 @@ prototype cyberfall:road_barricade
     blue      = 1
     collision = "box"
     gives_way = 1.5
+    ends_road = true
 
 prototype cyberfall:power_pole
     name      = "Power Pole"
@@ -398,7 +399,8 @@ prototype cyberfall:roadside_board_square_diner
 extend vehicle
     reported : boolean = false
 
-location cyberfall:sensor_gate
+location cyberfall:sensor_gate "Sensor Gate 03"
+    kind = base:landmark
 
 finish cyberfall:highway_coupe
     texture   = "billboard_wedge_coupe"
@@ -530,6 +532,7 @@ strand cyberfall:phone_wires
 
 curve cyberfall:county_highway
     frontage  = false
+    must_lead_on = true
     name      = "County Highway"
     group     = "Oasis Roads"
     corner    = 12

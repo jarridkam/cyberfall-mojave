@@ -1,0 +1,32 @@
+part roadside
+    heading "Surfaces"
+    walls_beside : finish
+    trim         : finish
+    wood         : finish
+    pipe         : finish
+    step         : finish
+    glass        : finish
+    light        : finish
+    foot         : finish
+    heading "Shape"
+    ground       : number = 0 m
+    parapet      : number = 0.6 m
+    foot_height  : number = 0.7 m
+    beams        : boolean = false
+
+type wall_piece
+    of     : mass
+    order  : integer = 0
+    wall   : number = 0 m
+    kind   : text
+    at     : number = 0 m
+    up     : number = 0 m
+    width  : number = 1 m
+    height : number = 1 m
+    depth  : number = 0 m
+    finish : finish
+    other  : finish
+    thing  : prototype
+    words  : text
+    font   : font
+    posts  : boolean = false

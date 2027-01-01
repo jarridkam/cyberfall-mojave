@@ -1,5 +1,6 @@
 scene cyberfall:oasis_city
-    cyberfall:county_highway county_highway through 2960 1917 3130 1823.5 bend 600 3370 1778 bend 700 3720 1768 bend 900 3980 1826 bend 700 4250 1836 bend 700 4500 1770 up 2.38 4536 1765.5 up 5.14 4572 1761 up 9.21 4608 1756.5 up 6.07 4644 1752 up 1.41 4740 1740 bend 600 4980 1815 bend 700 5560 1815 5760 1762 bend 600 5890 1690
+    cyberfall:county_highway county_highway through 2960 1917 3130 1823.5 bend 600 3370 1778 bend 700 3720 1768 bend 900 3980 1826 bend 700 4250 1836 bend 700 4500 1770 up 2.38 4536 1765.5 up 5.14 4572 1761 up 9.21 4608 1756.5 up 6.07 4644 1752 up 1.41 4740 1740 bend 600 4980 1815 bend 700 5090 1815
+    cyberfall:county_highway county_highway_east through 5380 1815 5560 1815 5760 1762 bend 600 5890 1690
     raise arroyo_bed through 4563.39 1240 4552.66 1400 4600.56 1560 4565.76 1680 4560.81 1761 4579.52 1850 4576.18 1990 4649.9 2140 4668.34 2280 by -0.8 radius 11 fade 9 clear 1
     cyberfall:freeway_gate sensor_gate_03 at 2950 1922.5 above 0.02 yaw 118.8
     cyberfall:sensor_gate at 2950 1922.5 radius 13

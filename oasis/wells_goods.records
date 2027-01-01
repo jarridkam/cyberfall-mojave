@@ -1,0 +1,20 @@
+loot_list cyberfall:wells_workbench_goods
+    name = "Workbench"
+    loot parts
+        item       = base:spare_parts
+        count      = 1
+        count_most = 3
+
+loot_list cyberfall:wells_ice
+    name = "Ice Box"
+    loot soda
+        item       = cyberfall:soda_can
+        count      = 2
+        count_most = 4
+
+loot_list cyberfall:wells_water_goods
+    name = "Water Machine"
+    loot bottle
+        item       = cyberfall:standing_bottle
+        count      = 6
+        count_most = 10

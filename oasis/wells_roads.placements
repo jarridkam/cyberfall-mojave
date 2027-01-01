@@ -1,0 +1,11 @@
+scene cyberfall:oasis_city
+    cyberfall:county_main_street main_street through 5090 1815 5380 1815
+    cyberfall:county_side_street side_street through 5247 1738 5247 1908
+    cyberfall:wells_asphalt_lot side_street_circle_north around 5257.50 1731.00 5256.99 1734.24 5255.49 1737.17 5253.17 1739.49 5250.24 1740.99 5247.00 1741.50 5243.76 1740.99 5240.83 1739.49 5238.51 1737.17 5237.01 1734.24 5236.50 1731.00 5237.01 1727.76 5238.51 1724.83 5240.83 1722.51 5243.76 1721.01 5247.00 1720.50 5250.24 1721.01 5253.17 1722.51 5255.49 1724.83 5256.99 1727.76 from -0.4 to 0.13
+    cyberfall:road_barricade side_street_end_north_1 at 5244 1721.70 above 0.13 yaw 0
+    cyberfall:road_barricade side_street_end_north_2 at 5247 1721.70 above 0.13 yaw 0
+    cyberfall:road_barricade side_street_end_north_3 at 5250 1721.70 above 0.13 yaw 0
+    cyberfall:wells_asphalt_lot side_street_circle_south around 5257.50 1915.00 5256.99 1918.24 5255.49 1921.17 5253.17 1923.49 5250.24 1924.99 5247.00 1925.50 5243.76 1924.99 5240.83 1923.49 5238.51 1921.17 5237.01 1918.24 5236.50 1915.00 5237.01 1911.76 5238.51 1908.83 5240.83 1906.51 5243.76 1905.01 5247.00 1904.50 5250.24 1905.01 5253.17 1906.51 5255.49 1908.83 5256.99 1911.76 from -0.4 to 0.13
+    cyberfall:road_barricade side_street_end_south_1 at 5244 1924.30 above 0.13 yaw 180
+    cyberfall:road_barricade side_street_end_south_2 at 5247 1924.30 above 0.13 yaw 180
+    cyberfall:road_barricade side_street_end_south_3 at 5250 1924.30 above 0.13 yaw 180

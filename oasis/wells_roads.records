@@ -1,0 +1,205 @@
+finish cyberfall:wells_slabs
+    texture   = "street_walk"
+    normal    = "street_walk_normal"
+    tiling    = 3.2
+    red       = 0.98
+    green     = 0.8
+    blue      = 0.62
+    surface   = base:stone
+    paint     = true
+
+finish cyberfall:wells_kerb
+    texture   = "paint_worn"
+    normal    = "road_concrete_normal"
+    tiling    = 2.1
+    red       = 0.5
+    green     = 0.14
+    blue      = 0.08
+    surface   = base:stone
+    paint     = true
+
+finish cyberfall:wells_bay_line
+    texture   = "bay_corner"
+    tiling    = 1
+    cutout    = 0.5
+    red       = 0.72
+    green     = 0.69
+    blue      = 0.62
+    surface   = base:stone
+    paint     = true
+
+curve cyberfall:county_main_street
+    frontage  = false
+    must_lead_on = true
+    name      = "County Main Street"
+    group     = "County Roads"
+    corner    = 5
+    bend      = 30
+    grade     = 0.05
+    bank      = 4
+    rank      = 3
+    clearance = 4.8
+    lanes
+        ground    = cyberfall:county_asphalt
+        paint     = cyberfall:county_white
+        kerb      = cyberfall:wells_kerb
+        concrete  = cyberfall:raw_concrete
+        crossing  = cyberfall:county_white
+    lane left_walk "Pavement"
+        width      = 3.4
+        rise       = 0.15
+        finish     = cyberfall:wells_slabs
+        row
+            thing    = cyberfall:ranch_road_lamp
+            every    = 34
+            one_in   = 2
+            first    = 1
+            side     = 1.25
+            turn     = -90
+            headroom = 5
+    lane left_bays "Parking"
+        width      = 3
+        finish     = cyberfall:county_shoulder
+        oncoming   = true
+        line       = cyberfall:county_white
+        line_width = 0.12
+        mark
+            finish = cyberfall:wells_bay_line
+            length = 0.9
+            width  = 2.6
+            every  = 6.4
+            start  = 9
+            side   = 0
+    lane left_outer "Car Lane"
+        width      = 3.7
+        finish     = cyberfall:county_asphalt
+        oncoming   = true
+        line       = cyberfall:county_white
+        line_width = 0.15
+        dash       = 3
+        gap        = 9
+        mark
+            finish = cyberfall:county_tar_1
+            length = 3.4
+            width  = 3.5
+            every  = 17
+            start  = 4
+            chance = 0.6
+    lane left_inner "Car Lane"
+        width      = 3.7
+        finish     = cyberfall:county_asphalt
+        oncoming   = true
+        line       = cyberfall:county_yellow
+        line_width = 0.15
+        mark
+            finish = cyberfall:county_tar_1
+            length = 3.4
+            width  = 3.5
+            every  = 17
+            start  = 11
+            chance = 0.6
+    lane middle "Turning Lane"
+        width      = 1.8
+        finish     = cyberfall:county_asphalt
+        line       = cyberfall:county_yellow
+        line_width = 0.15
+    lane right_inner "Car Lane"
+        width      = 3.7
+        finish     = cyberfall:county_asphalt
+        line       = cyberfall:county_white
+        line_width = 0.15
+        dash       = 3
+        gap        = 9
+        mark
+            finish = cyberfall:county_tar_1
+            length = 3.4
+            width  = 3.5
+            every  = 17
+            start  = 7
+            chance = 0.6
+    lane right_outer "Car Lane"
+        width      = 3.7
+        finish     = cyberfall:county_asphalt
+        line       = cyberfall:county_white
+        line_width = 0.12
+        mark
+            finish = cyberfall:county_tar_1
+            length = 3.4
+            width  = 3.5
+            every  = 17
+            start  = 1
+            chance = 0.6
+    lane right_bays "Parking"
+        width      = 3
+        finish     = cyberfall:county_shoulder
+        mark
+            finish = cyberfall:wells_bay_line
+            length = 0.9
+            width  = 2.6
+            every  = 6.4
+            start  = 9
+            side   = 0
+    lane right_walk "Pavement"
+        width      = 3.4
+        rise       = 0.15
+        finish     = cyberfall:wells_slabs
+        row
+            thing    = cyberfall:ranch_road_lamp
+            every    = 34
+            one_in   = 2
+            first    = 0
+            side     = -1.25
+            turn     = 90
+            headroom = 5
+
+curve cyberfall:county_side_street
+    frontage  = false
+    must_lead_on = true
+    name      = "County Side Street"
+    group     = "County Roads"
+    corner    = 5
+    bend      = 30
+    grade     = 0.05
+    bank      = 4
+    rank      = 1
+    clearance = 4.8
+    lanes
+        ground    = cyberfall:county_asphalt
+        paint     = cyberfall:county_white
+        kerb      = cyberfall:wells_kerb
+        concrete  = cyberfall:raw_concrete
+        crossing  = cyberfall:county_white
+        stop_sign = cyberfall:stop_projector
+    lane left_walk "Pavement"
+        width      = 2.2
+        rise       = 0.15
+        finish     = cyberfall:wells_slabs
+    lane left "Car Lane"
+        width      = 3.4
+        finish     = cyberfall:county_shoulder
+        oncoming   = true
+        line       = cyberfall:county_yellow
+        line_width = 0.12
+        dash       = 3
+        gap        = 3
+        mark
+            finish = cyberfall:county_tar_1
+            length = 3.4
+            width  = 3.5
+            every  = 17
+            start  = 5
+            chance = 0.6
+    lane right "Car Lane"
+        width      = 3.4
+        finish     = cyberfall:county_shoulder
+        mark
+            finish = cyberfall:county_tar_1
+            length = 3.4
+            width  = 3.5
+            every  = 17
+            start  = 9
+            chance = 0.6
+    lane right_walk "Pavement"
+        width      = 2.2
+        rise       = 0.15
+        finish     = cyberfall:wells_slabs

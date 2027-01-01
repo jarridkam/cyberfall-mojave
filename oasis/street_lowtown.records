@@ -222,7 +222,7 @@ curve cyberfall:under_street
         gantry       = cyberfall:gantry_steel
         gantry_ribs  = cyberfall:gantry_ribs
         gantry_foot  = base:lane_hazard
-        gantry_up    = 4.1
+        gantry_up    = 5
         gantry_head  = cyberfall:signal_head_low_1
         walk_sign    = cyberfall:walk_sign_1
         walk_button  = cyberfall:walk_button
@@ -269,7 +269,7 @@ curve cyberfall:under_alley
         gantry       = cyberfall:gantry_steel
         gantry_ribs  = cyberfall:gantry_ribs
         gantry_foot  = base:lane_hazard
-        gantry_up    = 4.1
+        gantry_up    = 5
         gantry_head  = cyberfall:signal_head_low_2
         walk_sign    = cyberfall:walk_sign_2
         walk_button  = cyberfall:walk_button

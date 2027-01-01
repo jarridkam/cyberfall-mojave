@@ -90,7 +90,7 @@ cyberfall:light_ring_black side_37_ring along 944 985.55 35 wall 180 955.6 985.5
 cyberfall:framed_board_yellow gate_board along 998 1006.3 40 wall 0 972 1006.3 40 tall 13 shows cyberfall:board_titan
 cyberfall:framed_board_red gate_board_east along 1002.3 979 27 wall 90 1002.3 1001 27 tall 10 shows cyberfall:board_slice
 cyberfall:tall_poster gate_poster along 1002.12 999 40 wall 90 1002.12 999 88 tall 8 shows cyberfall:poster_titan
-cyberfall:tall_poster stack_poster along 974 1045.88 9 wall 180 974 1045.88 31 tall 5.5 shows cyberfall:poster_helix
+cyberfall:tall_poster stack_poster along 974 1045.88 18 wall 180 974 1045.88 31 tall 5.5 shows cyberfall:poster_helix
 cyberfall:framed_board_teal stack_board along 982 1052.7 52 wall 180 1001 1052.7 52 tall 9 shows cyberfall:board_helix
 cyberfall:framed_board_red stack_board_east along 1005.3 1055.5 47 wall 90 1005.3 1076.5 47 tall 13 shows cyberfall:board_slice
 cyberfall:tall_poster stack_poster_east along 1003.12 1072 9 wall 90 1003.12 1072 32 tall 7 shows cyberfall:poster_neon_spur
@@ -124,7 +124,7 @@ cyberfall:plaza_wall plaza_east around 992 1175 1004 1175 1004 1195 992 1195 fro
 cyberfall:stairs plaza_steps through 975 1177 up 0.1 992 1177 up 4.1
 cyberfall:stairs walk_steps through 958 1118 up 0.1 978 1118 up 6
 cyberfall:walkway east_walk through 978 1118 up 6 1052 1118 up 6
-cyberfall:tram_platform_stop east_stop through 1084.2 1020.5 up 13.46 1084.2 1036.5 up 13.46 tram_platform.gate_from 12 tram_platform.gate_to 14.6 tram_platform.landing 2.4
+cyberfall:tram_platform_stop east_stop through 1083.7 1020.5 up 13.46 1083.7 1036.5 up 13.46 tram_platform.gate_from 12 tram_platform.gate_to 14.6 tram_platform.landing 2.4
 cyberfall:tram_platform_stop west_stop through 968.8 1026 up 13.46 968.8 1010 up 13.46 tram_platform.gate_from 13.2 tram_platform.gate_to 15.8
 cyberfall:tram_platform_stop north_stop through 1017 993.8 up 13.46 1033 993.8 up 13.46 tram_platform.gate_from 12.6 tram_platform.gate_to 15.2 tram_platform.landing 2.4 tram_platform.from_end true
 cyberfall:stairs tram_steps through 1080.8 1009.5 up 0.1 1080.8 1032.5 up 13.46

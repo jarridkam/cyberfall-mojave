@@ -150,27 +150,11 @@ void SetLight(Part::Guideway way, Curve path, float at, float foot, float side)
 void SweepColumn(Content::Pylon pylon, Curve path, float at, float side, float radius, float bottom, float top)
 {
     float band = bottom + 3.6;
-    for (int index = 0; index < 5; ++index)
+    path.Column(pylon.concrete, at, side, radius, bottom, Math::Minimum(band, top));
+    if (top > band + 0.5)
     {
-        float   near  = -Math::Cos(15 + 30 * index) * radius;
-        float   far   = -Math::Cos(45 + 30 * index) * radius;
-        float   wide  = Math::Sin(15 + 30 * index) * radius;
-        float   end   = Math::Sin(45 + 30 * index) * radius;
-        Profile slice = path.Profile(pylon.concrete);
-        slice.capped = index == 0 || index == 4;
-        slice.Add(side - wide, bottom, side - end, bottom);
-        slice.Add(side - wide, band, side - end, band);
-        slice.finish = pylon.band;
-        slice.Add(side - wide, band + 0.5, side - end, band + 0.5);
-        slice.finish = pylon.concrete;
-        slice.Add(side - wide, top, side - end, top);
-        slice.Add(side + wide, top, side + end, top);
-        slice.Add(side + wide, band + 0.5, side + end, band + 0.5);
-        slice.finish = pylon.band;
-        slice.Add(side + wide, band, side + end, band);
-        slice.finish = pylon.concrete;
-        slice.Add(side + wide, bottom, side + end, bottom);
-        slice.Sweep(at + near, at + far);
+        path.Column(pylon.band.exists ? pylon.band : pylon.concrete, at, side, radius, band, band + 0.5);
+        path.Column(pylon.concrete, at, side, radius, band + 0.5, top);
     }
 }
 

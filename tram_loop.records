@@ -5,7 +5,7 @@ curve cyberfall:mesa_way
     beside    = -0.6
     guideway
         side_arms = false
-        kerbside  = 3.2
+        kerbside  = 2.2
 
 curve cyberfall:mesa_platform
     copy_of   = cyberfall:tram_platform_stop
@@ -15,6 +15,12 @@ curve cyberfall:mesa_platform
         gate_from = 15.2
         gate_to   = 17.8
         landing   = 2.7
+
+curve cyberfall:mesa_platform_wide
+    copy_of   = cyberfall:mesa_platform
+    name      = "Mesa Metro Platform with a Long Landing"
+    tram_platform
+        landing = 5.8
 
 curve cyberfall:mesa_steps
     copy_of = cyberfall:stairs

@@ -1,19 +1,19 @@
 scene cyberfall:oasis_city
-    cyberfall:mesa_way metro_loop through 2014.4 2582.85 up 17.5 bend 30 2010 2412 up 19 bend 40 2011 2346 up 19 bend 40 2011.48 2298 up 19 2011.7 2280 up 19 2012 2252 up 19 bend 40 2014.6 2230 up 19 bend 40 2022 2212 up 8 bend 40 2039.3 2143.1 up 8 bend 28 2110 2140 up 8 bend 40 2233.68 2148.83 up 8 2251.64 2150.12 up 8 2296 2156.3 up 7.6 bend 28 2271.13 2211.8 up 6.28 bend 40 2224.78 2274.27 up 8.05 bend 40 2195.24 2338.88 up 9 bend 30 2192.9 2354.71 up 9 2190.26 2372.52 up 9 2179.02 2448.4 up 10 bend 40 2113.54 2554.52 up 13.5 bend 40 2014.4 2582.85 up 17.5 bend 30
+    cyberfall:mesa_way metro_loop through 2014.4 2582.85 up 17.5 bend 30 2010 2412 up 21 bend 40 2011 2346 up 21 bend 40 2011.48 2298 up 21 2011.7 2280 up 21 2012 2252 up 21 bend 40 2014.6 2230 up 21 bend 40 2022 2212 up 10 bend 40 2039.3 2143.1 up 10 bend 28 2110 2140 up 10 bend 40 2233.68 2148.83 up 10 2251.64 2150.12 up 10 2296 2156.3 up 7.6 bend 28 2271.13 2211.8 up 6.28 bend 40 2224.78 2274.27 up 8.05 bend 40 2195.24 2338.88 up 9 bend 30 2192.9 2354.71 up 9 2190.26 2372.52 up 9 2179.02 2448.4 up 10 bend 40 2113.54 2554.52 up 13.5 bend 40 2014.4 2582.85 up 17.5 bend 30
 
-    cyberfall:mesa_platform metro_lowtown_platform through 2015.28 2298.05 up 19.46 2015.5 2280.05 up 19.46
-    cyberfall:mesa_steps metro_lowtown_steps through 2019.09 2296.89 up 11.15 2019.27 2282.89 up 19.46
-    cyberfall:metro_board_0 metro_lowtown_board at 2015.08 2289.44 above 21.92 yaw 359.3
-    cyberfall:low_bench metro_lowtown_bench at 2016.73 2293.86 above 19.46 yaw 89.3
+    cyberfall:mesa_platform_wide metro_lowtown_platform through 2015.28 2298.05 up 21.46 2015.5 2280.05 up 21.46
+    cyberfall:mesa_steps metro_lowtown_steps through 2022.15 2300.18 up 11.15 2022.36 2282.93 up 21.46
+    cyberfall:metro_board_0 metro_lowtown_board at 2015.08 2289.44 above 23.92 yaw 359.3
+    cyberfall:low_bench metro_lowtown_bench at 2016.73 2293.86 above 21.46 yaw 89.3
     marker metro_lowtown at 2015.21 2287.04 yaw 89.3
-    cyberfall:metro_lowtown metro_lowtown_area at 2015.21 2287.04 radius 11 low 18.46
+    cyberfall:metro_lowtown metro_lowtown_area at 2015.21 2287.04 radius 11 low 20.46
 
-    cyberfall:mesa_platform metro_south_street_platform through 2233.41 2152.62 up 8.46 2251.37 2153.91 up 8.46
-    cyberfall:mesa_steps metro_south_street_steps through 2234.34 2156.5 up 0.15 2248.3 2157.5 up 8.46
-    cyberfall:metro_board_1 metro_south_street_board at 2242.01 2152.94 above 10.92 yaw 265.91
-    cyberfall:low_bench metro_south_street_bench at 2237.5 2154.32 above 8.46 yaw 355.91
+    cyberfall:mesa_platform metro_south_street_platform through 2233.41 2152.62 up 10.46 2251.37 2153.91 up 10.46
+    cyberfall:mesa_steps metro_south_street_steps through 2231.1 2156.27 up 0.15 2248.3 2157.5 up 10.46
+    cyberfall:metro_board_1 metro_south_street_board at 2242.01 2152.94 above 12.92 yaw 265.91
+    cyberfall:low_bench metro_south_street_bench at 2237.5 2154.32 above 10.46 yaw 355.91
     marker metro_south_street at 2244.4 2153.21 yaw 355.91
-    cyberfall:metro_south_street metro_south_street_area at 2244.4 2153.21 radius 11 low 7.46
+    cyberfall:metro_south_street metro_south_street_area at 2244.4 2153.21 radius 11 low 9.46
 
     cyberfall:mesa_platform metro_lowtown_east_platform through 2189.14 2354.15 up 9.46 2186.5 2371.96 up 9.46
     cyberfall:mesa_steps metro_lowtown_east_steps through 2185.46 2353.05 up 0.06 2183.15 2368.63 up 9.46
@@ -23,3 +23,4 @@ scene cyberfall:oasis_city
     cyberfall:metro_lowtown_east metro_lowtown_east_area at 2187.72 2365.06 radius 11 low 8.46
 
     remove deck_parked_41
+    remove deck_parked_42

@@ -897,8 +897,8 @@ mass cyberfall:core_quarter
     overhead cables
         kind      = cyberfall:lamp_string
         every     = 18
-        lowest    = 6
-        highest   = 9
+        lowest    = 7.5
+        highest   = 10.5
         widest    = 22
     overhead plank
         kind      = cyberfall:plank_walk

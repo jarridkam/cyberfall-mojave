@@ -209,7 +209,7 @@ skill cyberfall:repair "Repair"
     initial = 15
 
 skill cyberfall:athletics "Athletics"
-    about   = "How fast you run. Practised by running."
+    about   = "How fast you run and how well you climb. Practised by running and climbing."
     order   = 11
     initial = 20
 
@@ -227,6 +227,7 @@ patch base:lockpicking
 patch base:skills
     sneaking   = cyberfall:stealth
     running    = cyberfall:athletics
+    climbing   = cyberfall:athletics
     bargaining = cyberfall:barter
     healing    = cyberfall:medical
     shooting   = cyberfall:guns
@@ -240,6 +241,8 @@ patch base:player
         most = 84
 
     stamina
+
+    climbing
 
     lockpicking
         skill = cyberfall:security

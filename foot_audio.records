@@ -16,46 +16,46 @@ patch sound:step_stone
     volume        = 56
     volume_spread = 1.2
     pitch_spread  = 0.55
-    room          = 0.7
+    room          = 0.35
 
 patch sound:step_dirt
     volume        = 52
     volume_spread = 1.4
     pitch_spread  = 0.7
-    room          = 0.42
+    room          = 0.21
 
 patch sound:step_gravel
     volume        = 55
     volume_spread = 1.6
     pitch_spread  = 0.65
-    room          = 0.52
+    room          = 0.26
 
 patch sound:step_grass
     volume        = 50
     volume_spread = 1.3
     pitch_spread  = 0.65
-    room          = 0.36
+    room          = 0.18
 
 patch sound:step_metal
     volume        = 58
     volume_spread = 1.2
     pitch_spread  = 0.5
-    room          = 0.78
+    room          = 0.39
 
 patch sound:step_wood
     volume        = 56
     volume_spread = 1.1
     pitch_spread  = 0.48
-    room          = 0.58
+    room          = 0.29
 
 patch sound:step_puddle
     volume        = 49
     volume_spread = 1.4
     pitch_spread  = 0.8
-    room          = 0.35
+    room          = 0.175
 
 patch sound:land
     volume        = 61
     volume_spread = 1
     pitch_spread  = 0.6
-    room          = 0.58
+    room          = 0.29

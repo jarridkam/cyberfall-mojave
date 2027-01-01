@@ -1,0 +1,394 @@
+sound cyberfall:fridge_hum
+    clips         = "fridge_loop"
+    bus           = sound:ambient
+    volume        = 45
+    volume_spread = 1.5
+    pitch_spread  = 0.6
+    near          = 0.7
+    reach         = 16
+    limit         = 4
+
+sound cyberfall:vending_hum
+    clips         = "vending_loop"
+    bus           = sound:ambient
+    volume        = 51
+    volume_spread = 1.5
+    pitch_spread  = 0.6
+    near          = 0.8
+    reach         = 22
+    limit         = 4
+
+sound cyberfall:tube_buzz
+    clips         = "tube_loop"
+    bus           = sound:ambient
+    volume        = 42
+    volume_spread = 2
+    pitch_spread  = 0.3
+    near          = 0.6
+    reach         = 14
+    limit         = 4
+
+sound cyberfall:neon_buzz
+    clips         = "neon_loop"
+    bus           = sound:ambient
+    volume        = 50
+    volume_spread = 2
+    pitch_spread  = 0.3
+    near          = 0.7
+    reach         = 22
+    limit         = 5
+
+sound cyberfall:server_hum
+    clips         = "server_loop"
+    bus           = sound:ambient
+    volume        = 54
+    volume_spread = 1.5
+    pitch_spread  = 0.8
+    near          = 0.8
+    reach         = 24
+    limit         = 4
+
+sound cyberfall:computer_hum
+    clips         = "computer_loop"
+    bus           = sound:ambient
+    volume        = 43
+    volume_spread = 1.5
+    pitch_spread  = 1
+    near          = 0.5
+    reach         = 12
+    limit         = 4
+
+sound cyberfall:transformer_hum
+    clips         = "transformer_loop"
+    bus           = sound:ambient
+    volume        = 50
+    volume_spread = 1.5
+    pitch_spread  = 0.2
+    near          = 1.2
+    reach         = 30
+    limit         = 3
+
+sound cyberfall:cooler_hum
+    clips         = "cooler_loop"
+    bus           = sound:ambient
+    volume        = 56
+    volume_spread = 1.5
+    pitch_spread  = 0.8
+    near          = 1
+    reach         = 40
+    limit         = 4
+
+sound cyberfall:fan_air
+    clips         = "fan_loop"
+    bus           = sound:ambient
+    volume        = 46
+    volume_spread = 1
+    pitch_spread  = 0.8
+    near          = 0.8
+    reach         = 14
+    limit         = 3
+
+sound cyberfall:signal_cabinet
+    clips         = "cabinet_loop"
+    bus           = sound:ambient
+    volume        = 49
+    volume_spread = 1
+    pitch_spread  = 0.3
+    near          = 0.7
+    reach         = 18
+    limit         = 3
+
+sound cyberfall:kiosk_calls
+    clips         = "kiosk_loop"
+    bus           = sound:ambient
+    volume        = 54
+    volume_spread = 1
+    pitch_spread  = 0.6
+    near          = 0.7
+    reach         = 26
+    limit         = 4
+
+sound cyberfall:pump_hum
+    clips         = "pump_loop"
+    bus           = sound:ambient
+    volume        = 50
+    volume_spread = 1
+    pitch_spread  = 0.4
+    near          = 0.8
+    reach         = 20
+    limit         = 4
+
+sound cyberfall:home_stereo
+    clips         = "radio_night_drive_loop"
+    bus           = sound:effects
+    volume        = 57
+    volume_spread = 1
+    pitch_spread  = 0
+    near          = 0.7
+    reach         = 30
+    limit         = 2
+
+sound cyberfall:small_radio
+    clips         = "radio_wired_cumbia_loop"
+    bus           = sound:effects
+    volume        = 54
+    volume_spread = 1
+    pitch_spread  = 0
+    near          = 0.5
+    reach         = 26
+    limit         = 2
+
+sound cyberfall:old_radio
+    clips         = "radio_dry_lake_loop"
+    bus           = sound:effects
+    volume        = 54
+    volume_spread = 1
+    pitch_spread  = 0
+    near          = 0.5
+    reach         = 26
+    limit         = 2
+
+sound cyberfall:bar_night_drive
+    clips         = "music_night_drive_loop"
+    bus           = sound:effects
+    volume        = 72
+    volume_spread = 0
+    pitch_spread  = 0
+    near          = 1.5
+    reach         = 55
+    limit         = 2
+
+sound cyberfall:bar_wired_cumbia
+    clips         = "music_wired_cumbia_loop"
+    bus           = sound:effects
+    volume        = 72
+    volume_spread = 0
+    pitch_spread  = 0
+    near          = 1.5
+    reach         = 55
+    limit         = 2
+
+sound cyberfall:bar_dry_lake
+    clips         = "music_dry_lake_loop"
+    bus           = sound:effects
+    volume        = 71
+    volume_spread = 0
+    pitch_spread  = 0
+    near          = 1.5
+    reach         = 55
+    limit         = 2
+
+prototype cyberfall:bar_stereo_night
+    copy_of = cyberfall:nineties_stereo
+
+prototype cyberfall:bar_stereo_cumbia
+    copy_of = cyberfall:nineties_stereo
+
+prototype cyberfall:bar_stereo_lake
+    copy_of = cyberfall:nineties_stereo
+
+sound_of_thing cyberfall:nineties_fridge_sound
+    prototype = cyberfall:nineties_fridge
+    sound     = cyberfall:fridge_hum
+    y         = 0.4
+
+sound_of_thing cyberfall:motel_fridge_sound
+    prototype = cyberfall:motel_fridge
+    sound     = cyberfall:fridge_hum
+    y         = 0.4
+
+sound_of_thing cyberfall:wells_cooler_sound
+    prototype = cyberfall:wells_cooler
+    sound     = cyberfall:fridge_hum
+    y         = 0.5
+
+sound_of_thing cyberfall:vending_1_sound
+    prototype = cyberfall:vending_1
+    sound     = cyberfall:vending_hum
+    y         = 0.5
+
+sound_of_thing cyberfall:vending_2_sound
+    prototype = cyberfall:vending_2
+    sound     = cyberfall:vending_hum
+    y         = 0.5
+
+sound_of_thing cyberfall:vending_4_sound
+    prototype = cyberfall:vending_4
+    sound     = cyberfall:vending_hum
+    y         = 0.5
+
+sound_of_thing cyberfall:snack_machine_sound
+    prototype = cyberfall:snack_machine
+    sound     = cyberfall:vending_hum
+    y         = 0.5
+
+sound_of_thing cyberfall:cold_drink_machine_sound
+    prototype = cyberfall:cold_drink_machine
+    sound     = cyberfall:vending_hum
+    y         = 0.5
+
+sound_of_thing cyberfall:ceiling_tube_1_sound
+    prototype = cyberfall:ceiling_tube_1
+    sound     = cyberfall:tube_buzz
+    y         = 0
+
+sound_of_thing cyberfall:neon_bollard_sound
+    prototype = cyberfall:neon_bollard
+    sound     = cyberfall:neon_buzz
+    y         = 0.6
+
+sound_of_thing cyberfall:neon_spur_sign_sound
+    prototype = cyberfall:neon_spur_sign
+    sound     = cyberfall:neon_buzz
+    y         = 0.4
+
+sound_of_thing cyberfall:server_rack_sound
+    prototype = cyberfall:server_rack
+    sound     = cyberfall:server_hum
+    y         = 1.1
+
+sound_of_thing cyberfall:small_computer_sound
+    prototype = cyberfall:small_computer
+    sound     = cyberfall:computer_hum
+    y         = 0.2
+
+sound_of_thing cyberfall:tower_computer_sound
+    prototype = cyberfall:tower_computer
+    sound     = cyberfall:computer_hum
+    y         = 0.3
+
+sound_of_thing cyberfall:terminal_1_sound
+    prototype = cyberfall:terminal_1
+    sound     = cyberfall:computer_hum
+    y         = 0.3
+
+sound_of_thing cyberfall:terminal_2_sound
+    prototype = cyberfall:terminal_2
+    sound     = cyberfall:computer_hum
+    y         = 0.3
+
+sound_of_thing cyberfall:cream_terminal_sound
+    prototype = cyberfall:cream_terminal
+    sound     = cyberfall:computer_hum
+    y         = 0.3
+
+sound_of_thing cyberfall:teal_terminal_sound
+    prototype = cyberfall:teal_terminal
+    sound     = cyberfall:computer_hum
+    y         = 0.3
+
+sound_of_thing cyberfall:computer_1_sound
+    prototype = cyberfall:computer_1
+    sound     = cyberfall:computer_hum
+    y         = 0.2
+
+sound_of_thing cyberfall:computer_2_sound
+    prototype = cyberfall:computer_2
+    sound     = cyberfall:computer_hum
+    y         = 0.2
+
+sound_of_thing cyberfall:power_pole_sound
+    prototype = cyberfall:power_pole
+    sound     = cyberfall:transformer_hum
+    y         = 8
+
+sound_of_thing cyberfall:ranch_fan_sound
+    prototype = cyberfall:ranch_fan
+    sound     = cyberfall:fan_air
+    y         = 0
+
+sound_of_thing cyberfall:traffic_cabinet_sound
+    prototype = cyberfall:traffic_cabinet
+    sound     = cyberfall:signal_cabinet
+    y         = 0.8
+
+sound_of_thing cyberfall:street_kiosk_sound
+    prototype = cyberfall:street_kiosk
+    sound     = cyberfall:kiosk_calls
+    y         = 1.3
+
+sound_of_thing cyberfall:kiosk_1_sound
+    prototype = cyberfall:kiosk_1
+    sound     = cyberfall:kiosk_calls
+    y         = 1.3
+
+sound_of_thing cyberfall:kiosk_2_sound
+    prototype = cyberfall:kiosk_2
+    sound     = cyberfall:kiosk_calls
+    y         = 1.3
+
+sound_of_thing cyberfall:kiosk_4_sound
+    prototype = cyberfall:kiosk_4
+    sound     = cyberfall:kiosk_calls
+    y         = 1.3
+
+sound_of_thing cyberfall:station_pump_sound
+    prototype = cyberfall:station_pump
+    sound     = cyberfall:pump_hum
+    y         = 1
+
+sound_of_thing cyberfall:wells_pump_sound
+    prototype = cyberfall:wells_pump
+    sound     = cyberfall:pump_hum
+    y         = 1
+
+sound_of_thing cyberfall:comets_pump_sound
+    prototype = cyberfall:comets_pump
+    sound     = cyberfall:pump_hum
+    y         = 1
+
+sound_of_thing cyberfall:nineties_stereo_sound
+    prototype = cyberfall:nineties_stereo
+    sound     = cyberfall:home_stereo
+    y         = 0.15
+
+sound_of_thing cyberfall:radio_1_sound
+    prototype = cyberfall:radio_1
+    sound     = cyberfall:small_radio
+    y         = 0.1
+
+sound_of_thing cyberfall:radio_2_sound
+    prototype = cyberfall:radio_2
+    sound     = cyberfall:old_radio
+    y         = 0.1
+
+sound_of_thing cyberfall:bar_stereo_night_sound
+    prototype = cyberfall:bar_stereo_night
+    sound     = cyberfall:bar_night_drive
+    y         = 0.15
+
+sound_of_thing cyberfall:bar_stereo_cumbia_sound
+    prototype = cyberfall:bar_stereo_cumbia
+    sound     = cyberfall:bar_wired_cumbia
+    y         = 0.15
+
+sound_of_thing cyberfall:bar_stereo_lake_sound
+    prototype = cyberfall:bar_stereo_lake
+    sound     = cyberfall:bar_dry_lake
+    y         = 0.15
+
+ambience cyberfall:oasis_day_traffic
+    sound     = cyberfall:city_traffic
+    scene     = cyberfall:oasis_city
+    every     = 10
+    chance    = 0.8
+    from_hour = 6
+    to_hour   = 23
+    nearest   = 90
+    farthest  = 240
+    height    = 3
+    most_rain = 100
+    most_wind = 100
+
+ambience cyberfall:oasis_night_traffic
+    sound     = cyberfall:city_traffic
+    scene     = cyberfall:oasis_city
+    every     = 22
+    chance    = 0.7
+    from_hour = 23
+    to_hour   = 6
+    nearest   = 100
+    farthest  = 260
+    height    = 3
+    most_rain = 100
+    most_wind = 100

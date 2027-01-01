@@ -431,6 +431,26 @@ void Chip(float x, float y, float width, float height, float shown = 1)
     Ui::Outline(x, y, width, height, u * 3, Hair(), Ui::Faded(copper, shown));
 }
 
+void Bracket(float x, float y, float width, float height)
+{
+    float u     = Unit();
+    float cut   = u * 4;
+    float side  = height * 0.22;
+    float thick = Math::Maximum(1, u * 0.9);
+    Ui::Claim(x, y, width, height);
+    Ui::Cut(x, y, width, height, cut, 0x0d0a09b0);
+    for (int end = 0; end < 2; end++)
+    {
+        float edge = end == 0 ? y : y + height;
+        float way  = end == 0 ? 1 : -1;
+        Ui::Line(x + cut,         edge,             x + width - cut, edge,                    thick, amber);
+        Ui::Line(x + cut,         edge,             x,               edge + way * cut,        thick, amber);
+        Ui::Line(x + width - cut, edge,             x + width,       edge + way * cut,        thick, amber);
+        Ui::Line(x,               edge + way * cut, x,               edge + way * (cut + side), thick, amber);
+        Ui::Line(x + width,       edge + way * cut, x + width,       edge + way * (cut + side), thick, amber);
+    }
+}
+
 void Popup(float x, float y, float width, float height)
 {
     Veil(0.35);

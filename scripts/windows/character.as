@@ -377,7 +377,7 @@ string Signed(double value, uint decimals)
 
 string EffectOf(Content::Influence influence, double above)
 {
-    return influence.skill.exists ? Signed(influence.each * above, 0) : influence.gives == "bonus:health" ? Signed(influence.each * above, 0) + " HP" : Signed(influence.each * above * 100, 0) + "%";
+    return influence.skill.exists ? Signed(influence.each * above, 0) : influence.gives == "bonus:health" ? Signed(influence.each * above, 0) + " HP" : influence.gives == "bonus:stamina" ? Signed(influence.each * above, 0) + " ST" : Signed(influence.each * above * 100, 0) + "%";
 }
 
 void DrawEffects(Content::Attribute attribute, float x, float y, float width, float bottom)

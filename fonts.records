@@ -66,6 +66,13 @@ font cyberfall:till_text
     glow       = 0.35
     glow_share = 0.8
 
+font cyberfall:gauge_words
+    face       = "Silkscreen"
+    share      = 0.032
+    grid       = 8
+    glow       = 0.15
+    glow_share = 0.3
+
 font cyberfall:number_big
     face        = "DSEG7 Classic"
     share       = 0.04

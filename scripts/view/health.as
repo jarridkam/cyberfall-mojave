@@ -3,6 +3,9 @@
 const float edge_seconds  = 0.6;
 const float wedge_seconds = 1;
 const float faint_share   = 0.25;
+const float worn_share    = 0.6;
+const int   ticks         = 24;
+const uint  healthy       = 0x7fd04fff;
 
 const Content::CombatRules rules = "base:combat";
 
@@ -59,23 +62,51 @@ double ShareLeft()
     return 1 - player.health.lost / (player.health.most + player.health.bonus);
 }
 
-void DrawHealth()
+uint ColourOfHealth(float share)
 {
-    float  u      = Unit();
-    float  share  = Math::Clamped(ShareLeft(), 0, 1);
-    uint   tint   = share < faint_share ? danger : lime;
-    float  x      = Ui::width * 0.022;
-    float  width  = Math::Minimum(Ui::width * 0.21, Ui::height * 0.4);
-    float  height = Ui::height * 0.055;
-    float  y      = Ui::height * 0.965 - height;
-    Chip(x, y, width, height);
-    Icon("health", x + u * 5, y + height * 0.5 - u * 5, u * 10, share < faint_share ? danger : amber);
-    Ui::font = "cyberfall:font_page";
-    Ui::Text(x + u * 18, y + (height - Ui::line_height) * 0.5, "HP", cream);
-    Ui::font = "cyberfall:number_small";
-    float  digits = Ui::TextWidth("888");
-    Digits(x + width - u * 8, y + (height - Ui::line_height) * 0.5, Padded(int64(Math::Round((player.health.most + player.health.bonus) * share)), 3), tint, true);
-    Bar(x + u * 31, y + height * 0.5 - u * 3, width - u * 45 - digits, u * 6, share, tint);
+    return share < faint_share ? danger : share < worn_share ? amber : healthy;
+}
+
+void Ticks(float x, float y, float width, float height, float share, uint colour)
+{
+    float step = width / ticks;
+    float lit  = share * ticks;
+    for (int index = 0; index < ticks; index++)
+    {
+        float left = Math::Floor(x + index * step);
+        float wide = Math::Maximum(2, Math::Floor(step * 0.62));
+        Ui::Rectangle(left, y, wide, height, Ui::Faded(amber, 0.07));
+        if (lit > index)
+        {
+            Ui::Rectangle(left, y, wide, height, Ui::Faded(colour, Math::Clamped(lit - index, 0.25, 1)));
+        }
+    }
+}
+
+void Gauge(float x, float y, float width, float words, string name, float share, uint colour)
+{
+    Ui::Text(x, y, name, amber);
+    Ticks(x + words, y + Ui::line_height * 0.18, width - words, Ui::line_height * 0.64, share, colour);
+}
+
+void DrawGauges()
+{
+    float u      = Unit();
+    bool  tires  = Player::most_stamina > 0;
+    float share  = Math::Clamped(ShareLeft(), 0, 1);
+    Ui::font = "cyberfall:gauge_words";
+    float words  = Ui::TextWidth("HP") + u * 6;
+    float width  = Math::Minimum(Ui::width * 0.25, Ui::height * 0.46);
+    float row    = Ui::line_height * 1.15;
+    float height = u * 9 + row * (tires ? 2 : 1);
+    float x      = Ui::width * 0.022;
+    float y      = Ui::height * 0.965 - height;
+    Bracket(x, y, width, height);
+    Gauge(x + u * 7, y + u * 5, width - u * 14, words, "HP", share, ColourOfHealth(share));
+    if (tires)
+    {
+        Gauge(x + u * 7, y + u * 5 + row, width - u * 14, words, "ST", float(Player::stamina / Player::most_stamina), Player::is_winded ? Ui::Faded(amber, 0.45) : amber);
+    }
 }
 
 void DrawDeath()
@@ -114,6 +145,6 @@ void OnUpdate(float seconds)
     }
     if (!IsBusy())
     {
-        DrawHealth();
+        DrawGauges();
     }
 }

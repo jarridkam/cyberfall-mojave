@@ -78,6 +78,10 @@ attribute cyberfall:endurance "Endurance"
         gives = bonus:health
         each  = 0.6
 
+    influence breath
+        gives = bonus:stamina
+        each  = 1
+
 attribute cyberfall:personality "Personality"
     about = "People like you, tell you more and ask for less."
     order = 6
@@ -234,6 +238,8 @@ patch base:fist_handling
 patch base:player
     health
         most = 84
+
+    stamina
 
     lockpicking
         skill = cyberfall:security

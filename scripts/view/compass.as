@@ -10,7 +10,7 @@ const float worth_known   = 200;
 const float worth_unknown = 70;
 
 const uint sand  = 0xe8deccff;
-const uint north = 0x71f184ff;
+const uint north = 0xebb96eff;
 
 bool IsFollowed(Map::Mark mark)
 {
@@ -123,8 +123,8 @@ void DrawCompass()
     float     width   = StripWidth();
     float     nearest = aim;
     Map::Mark aimed;
-    Chip((Ui::width - width) * 0.5 - 30, top, width + 60, StripTall());
-    Ui::Rectangle(Ui::width * 0.5 - 1, top + StripTall() - 5, 2, 8, lime);
+    Bracket((Ui::width - width) * 0.5 - 30, top, width + 60, StripTall());
+    Ui::Rectangle(Ui::width * 0.5 - 1, top + StripTall() - 5, 2, 8, amber);
     DrawDirections(top);
     foreach (Map::Mark mark : Map::around)
     {
@@ -144,7 +144,7 @@ void DrawCompass()
     {
         string caption = Fitted(CaptionOf(aimed).upper, ThirdWide() - 24);
         Ui::Claim((Ui::width - Ui::TextWidth(caption)) * 0.5, top + StripTall() + 6, Ui::TextWidth(caption), Ui::line_height);
-        Ui::Centered(Ui::width * 0.5, top + StripTall() + 6, caption, IsFollowed(aimed) ? lime : sand);
+        Ui::Centered(Ui::width * 0.5, top + StripTall() + 6, caption, IsFollowed(aimed) ? amber : sand);
     }
 }
 

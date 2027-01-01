@@ -228,6 +228,18 @@ uint ColourOf(string words)
     return words.Contains("failed") || words.Contains("Failed") || words.Contains("Wanted") || words.Contains("broke") || words.Contains("Needs") ? danger : words.StartsWith("+") || words.Contains("ompleted") || words.StartsWith("Done") || words.Contains("is now") ? lime : cream;
 }
 
+float Bullet(float x, float y, uint colour, float shown)
+{
+    float size = Math::Floor(Ui::line_height * 0.5);
+    float top  = Math::Floor(y + (Ui::line_height - size) * 0.5);
+    float core = Math::Floor(size * 0.3);
+    float rim  = Math::Maximum(1, Math::Floor(size * 0.14));
+    Ui::Rectangle(x - 1, top - 1, size + 2, size + 2, Ui::Faded(0x000000ff, shown * 0.6));
+    Ui::Outline(x, top, size, size, 0, rim, Ui::Faded(colour, shown));
+    Ui::Rectangle(x + core, top + core, size - core * 2, size - core * 2, Ui::Faded(colour, shown));
+    return size + Unit() * 4;
+}
+
 void DrawNotices()
 {
     float u    = Unit();
@@ -240,12 +252,13 @@ void DrawNotices()
         string words = Ui::Notice(index);
         float  shown = Math::Clamped(Ui::NoticeSeconds(index) / 0.5, 0, 1);
         float  room  = busy ? ThirdWide() - u * 12 : Math::Minimum(ThirdWide(), x + Ui::RoomRight(x, y, Ui::line_height)) - u * 6 - x;
-        float  wide  = Math::Minimum(Ui::TextWidth(words), room);
+        float  mark  = Math::Floor(Ui::line_height * 0.5) + u * 4;
+        float  wide  = Math::Minimum(Ui::TextWidth(words), room - mark) + mark;
         float  left  = busy ? (Ui::width - wide) * 0.5 : x;
         float  row   = busy ? Ui::height * 0.004 : y;
-        float  tall  = Plain(left, row, room, words, ColourOf(words), shown);
+        float  tall  = Plain(left + Bullet(left, row, ColourOf(words) == cream ? amber : ColourOf(words), shown), row, room - mark, words, ColourOf(words), shown);
         Ui::Claim(left, row, wide, tall);
-        y += tall + u * 2;
+        y += tall + u * 3;
     }
 }
 

@@ -406,9 +406,26 @@ bool IsBusy()
     return Input::is_paused || Input::menu_open || Inventory::is_open || Dialogue::is_active || Message::is_open || Computer::is_open || Lift::is_open || Law::is_open || Implant::is_open || player.is_down;
 }
 
+float ThirdWide()
+{
+    return Ui::width / 3;
+}
+
+float Plain(float x, float y, float width, string words, uint colour, float shown = 1)
+{
+    uint  dark  = Ui::Faded(0x000000ff, shown * 0.6);
+    float reach = Math::Maximum(1, Unit() * 0.6);
+    Ui::Wrapped(x - reach, y,         width, words, dark);
+    Ui::Wrapped(x + reach, y,         width, words, dark);
+    Ui::Wrapped(x,         y - reach, width, words, dark);
+    Ui::Wrapped(x,         y + reach, width, words, dark);
+    return Ui::Wrapped(x, y, width, words, Ui::Faded(colour, shown));
+}
+
 void Chip(float x, float y, float width, float height, float shown = 1)
 {
     float u = Unit();
+    Ui::Claim(x, y, width, height);
     Ui::Cut(x, y, width, height, u * 3, Ui::Faded(0x0d0a09e0, shown));
     Ui::Outline(x, y, width, height, u * 3, u * 1.1, Ui::Faded(copper_dark, shown));
     Ui::Outline(x, y, width, height, u * 3, Hair(), Ui::Faded(copper, shown));

@@ -110,16 +110,30 @@ void OnLocationEntered(Content::Location location)
     }
 }
 
+void ChooseAnnouncementFont(string words)
+{
+    Ui::font = "cyberfall:place_name";
+    if (Ui::TextWidth(words) > ThirdWide() * 1.6)
+    {
+        Ui::font = "cyberfall:heading_big";
+    }
+    if (Ui::TextWidth(words) > ThirdWide() * 1.6)
+    {
+        Ui::font = "cyberfall:heading";
+    }
+}
+
 void DrawAnnouncement()
 {
     float  shown  = Math::Minimum(Math::Minimum(announced_for / 0.6, (announcement - announced_for) / 1.2), 1);
     float  u      = Unit();
     float  middle = Ui::width * 0.5;
     float  top    = Ui::height * 0.2;
-    Ui::font = "cyberfall:place_name";
     string words = announced.name.upper;
+    ChooseAnnouncementFont(words);
     float  half  = Ui::TextWidth(words) * 0.5 + u * 30;
     float  line  = top + Ui::line_height + u * 6;
+    Ui::Claim(middle - half + u * 24, top, half * 2 - u * 48, Ui::line_height);
     Ui::Rounded(middle - half, top - u * 16, half * 2, Ui::line_height + u * 32, 40, 40, Ui::Faded(0x00000068, shown));
     Ui::Text(middle - Ui::TextWidth(words) * 0.5, top, words, Ui::Faded(rose, shown));
     Ui::Rectangle(middle - half * shown, line, half * shown - u * 10, 1.5, Ui::Faded(copper, shown * 0.8));
@@ -145,7 +159,8 @@ void DrawPrompt()
     float u    = Unit();
     uint  tint = last_target.is_private ? danger : lime;
     Ui::font = "cyberfall:font_mid";
-    float wide = Ui::TextWidth(last_target.name);
+    string name = Fitted(last_target.name, ThirdWide() - u * 24);
+    float wide = Ui::TextWidth(name);
     for (uint index = 0; index < Offer::count; index++)
     {
         wide = Math::Maximum(wide, Ui::TextWidth((Ui::Key(Offer::Action(index)) + " ").upper + Offer::Text(index)));
@@ -156,7 +171,7 @@ void DrawPrompt()
     float y    = Ui::height * 0.66;
     Chip(x - u * 9, y, wide + u * 18, tall);
     y += u * 4;
-    Ui::Text((Ui::width - Ui::TextWidth(last_target.name)) * 0.5, y, last_target.name, last_target.is_private ? danger : rose);
+    Ui::Text((Ui::width - Ui::TextWidth(name)) * 0.5, y, name, last_target.is_private ? danger : rose);
     for (uint index = 0; index < Offer::count; index++)
     {
         y += step;
@@ -199,6 +214,7 @@ void DrawFollowed()
     float  size  = Ui::line_height * 0.95;
     float  said  = words == "" ? 0 : Ui::WrappedHeight(width - size - u * 17, words) + u * 2;
     Ui::font = "cyberfall:font_page";
+    y = Ui::NextBelow(x, y, width, said + Ui::line_height + u * 9);
     Chip(x, y, width, said + Ui::line_height + u * 9);
     Tick(x + u * 6, y + u * 5, size, amber, false, false);
     Ui::Text(x + size + u * 11, y + u * 4, Fitted(Quest::Title(Quest::followed).upper, width - size - u * 17), rose);
@@ -218,16 +234,17 @@ void DrawNotices()
     float y    = Ui::height * 0.03;
     bool  busy = IsBusy();
     Ui::font = "cyberfall:font_page";
-    float tall = Ui::line_height + u * 5;
+    float x = busy ? ThirdWide() + u * 6 : Ui::width * 0.022;
     for (uint index = busy && Ui::notice_count > 1 ? Ui::notice_count - 1 : 0; index < Ui::notice_count; index++)
     {
-        string words = Fitted(Ui::Notice(index), Ui::width * 0.4);
+        string words = Ui::Notice(index);
         float  shown = Math::Clamped(Ui::NoticeSeconds(index) / 0.5, 0, 1);
-        float  wide  = Ui::TextWidth(words) + u * 12;
-        float  x     = busy ? (Ui::width - wide) * 0.5 : Ui::width * 0.022;
+        float  room  = busy ? ThirdWide() - u * 12 : Math::Minimum(ThirdWide(), x + Ui::RoomRight(x, y, Ui::line_height)) - u * 6 - x;
+        float  wide  = Math::Minimum(Ui::TextWidth(words), room);
+        float  left  = busy ? (Ui::width - wide) * 0.5 : x;
         float  row   = busy ? Ui::height * 0.004 : y;
-        Chip(x, row, wide, tall, shown);
-        Ui::Text(x + u * 6, row + u * 2.5, words, Ui::Faded(ColourOf(words), shown));
+        float  tall  = Plain(left, row, room, words, ColourOf(words), shown);
+        Ui::Claim(left, row, wide, tall);
         y += tall + u * 2;
     }
 }

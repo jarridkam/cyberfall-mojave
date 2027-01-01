@@ -65,7 +65,9 @@ void DrawMarks()
     }
     if (victim_left > 0 && victim.health.exists)
     {
-        Ui::Centered(x, y + 62, victim.name.upper, cream);
+        string name = Fitted(victim.name.upper, ThirdWide() - 24);
+        Ui::Claim(x - Math::Maximum(Ui::TextWidth(name) * 0.5, 70), y + 62, Math::Maximum(Ui::TextWidth(name), 140), Ui::line_height + 7);
+        Ui::Centered(x, y + 62, name, cream);
         Ui::Rectangle(x - 70, y + 66 + Ui::line_height, 140, 3, track);
         Ui::Rectangle(x - 70, y + 66 + Ui::line_height, 140 * Math::Maximum(1 - victim.health.lost / (victim.health.most + victim.health.bonus), 0), 3, danger);
     }

@@ -7,12 +7,8 @@ float driven_for = 0;
 void DrawHint(float place, Content::Action action, string words)
 {
     string line = (Ui::Key(action) + " " + words).upper;
+    Ui::Claim(Ui::width * 0.98 - Ui::TextWidth(line), place, Ui::TextWidth(line), Ui::line_height);
     Ui::Shadowed(Ui::width * 0.98 - Ui::TextWidth(line), place, line, Ui::Faded(cream, Math::Clamped(hint_seconds - driven_for, 0, 1)));
-}
-
-string SpeedShown()
-{
-    return "" + int(Math::Absolute(Player::vehicle_speed) * (Content::VehicleRules("base:vehicles").miles ? 2.237 : 3.6) + 0.5);
 }
 
 void DrawFuel(float left, float top, float width, float height)
@@ -58,5 +54,5 @@ void OnUpdate(float seconds)
         DrawHint(Ui::height * 0.965 - Ui::height * 0.075 - Ui::line_height * 1.2, "base:leave_vehicle", "Get out");
     }
     Ui::font = "cyberfall:number_big";
-    Digits(edge, y + (height - Ui::line_height) * 0.5, Padded(Text::Whole(SpeedShown()), 3), amber);
+    Digits(edge, y + (height - Ui::line_height) * 0.5, Padded(Player::shown_speed, 3), amber);
 }

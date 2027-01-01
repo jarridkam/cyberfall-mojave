@@ -29,7 +29,7 @@ float StripTall()
 
 float StripWidth()
 {
-    return Math::Clamped(Ui::height * 0.56, 300, Ui::width * 0.4);
+    return Math::Clamped(Ui::height * 0.56, 200, ThirdWide() - 84);
 }
 
 float ShareOf(float turn)
@@ -142,7 +142,9 @@ void DrawCompass()
     }
     if (nearest < aim)
     {
-        Ui::Centered(Ui::width * 0.5, top + StripTall() + 6, CaptionOf(aimed).upper, IsFollowed(aimed) ? lime : sand);
+        string caption = Fitted(CaptionOf(aimed).upper, ThirdWide() - 24);
+        Ui::Claim((Ui::width - Ui::TextWidth(caption)) * 0.5, top + StripTall() + 6, Ui::TextWidth(caption), Ui::line_height);
+        Ui::Centered(Ui::width * 0.5, top + StripTall() + 6, caption, IsFollowed(aimed) ? lime : sand);
     }
 }
 

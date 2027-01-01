@@ -98,4 +98,5 @@ record cyberfall:van_steering prototype
     green     = 1
     blue      = 1
     collision = "none"
+        # gauge speed most 160 shown ruler on body ink 0.170 1.000 0.400 at 0.506 1.090 1.200 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.420 0.060
         # gauge route most 0 shown route on body ink 0.170 1.000 0.400 at 0.000 0.938 1.221 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.232 0.120

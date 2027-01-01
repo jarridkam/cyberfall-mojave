@@ -1,0 +1,1109 @@
+patch cyberfall:black_blade
+    vehicle
+        vehicle_gauge gauge_1
+            reads    = "speed"
+            shown    = "road"
+            most     = 160
+            on_wheel = false
+            x        = 0.3810
+            y        = 0.7870
+            z        = 0.9890
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.3500
+            height   = 0.1320
+            red      = 1.000
+            green    = 0.110
+            blue     = 0.060
+
+        vehicle_gauge gauge_2
+            reads    = "clock"
+            shown    = "digits"
+            most     = 24
+            on_wheel = false
+            x        = -0.6250
+            y        = 0.8250
+            z        = 1.0170
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.1310
+            height   = 0.0450
+            red      = 1.000
+            green    = 0.110
+            blue     = 0.060
+
+        vehicle_gauge gauge_3
+            reads    = "clock"
+            shown    = "digits"
+            most     = 24
+            on_wheel = true
+            x        = 0.0000
+            y        = -0.0320
+            z        = -0.0180
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.0900
+            height   = 0.0460
+            red      = 1.000
+            green    = 0.110
+            blue     = 0.060
+
+patch cyberfall:bubble_wedge
+    vehicle
+        vehicle_gauge gauge_1
+            reads    = "speed"
+            shown    = "strip"
+            most     = 160
+            on_wheel = false
+            x        = 0.3690
+            y        = 0.6900
+            z        = 0.3140
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.3120
+            height   = 0.0600
+            red      = 0.170
+            green    = 1.000
+            blue     = 0.400
+
+patch cyberfall:buggy
+    vehicle
+        vehicle_gauge gauge_1
+            reads    = "speed"
+            shown    = "strip"
+            most     = 160
+            on_wheel = false
+            x        = 0.4380
+            y        = 0.8400
+            z        = 0.4830
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.3750
+            height   = 0.0600
+            red      = 0.640
+            green    = 0.560
+            blue     = 0.400
+
+patch cyberfall:chrome_wedge
+    vehicle
+        vehicle_gauge gauge_1
+            reads    = "revs"
+            shown    = "power"
+            most     = 80
+            on_wheel = false
+            x        = 0.2050
+            y        = 0.7700
+            z        = 0.5110
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.2460
+            height   = 0.1190
+            red      = 0.120
+            green    = 0.620
+            blue     = 1.000
+
+        vehicle_gauge gauge_2
+            reads    = "speed"
+            shown    = "road"
+            most     = 160
+            on_wheel = false
+            x        = 0.6140
+            y        = 0.7700
+            z        = 0.5110
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.2460
+            height   = 0.1190
+            red      = 0.120
+            green    = 0.620
+            blue     = 1.000
+
+        vehicle_gauge gauge_3
+            reads    = "clock"
+            shown    = "digits"
+            most     = 24
+            on_wheel = true
+            x        = 0.0000
+            y        = -0.0220
+            z        = -0.0270
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.1050
+            height   = 0.0330
+            red      = 0.120
+            green    = 0.620
+            blue     = 1.000
+
+patch cyberfall:city_car
+    vehicle
+        vehicle_gauge gauge_1
+            reads    = "revs"
+            shown    = "dial"
+            most     = 80
+            on_wheel = false
+            x        = 0.3080
+            y        = 0.8300
+            z        = 0.2340
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.1000
+            height   = 0.1000
+            red      = 1.000
+            green    = 0.460
+            blue     = 0.070
+            screen   = base:gauge_disc
+
+        vehicle_gauge gauge_2
+            reads    = "speed"
+            shown    = "dial"
+            most     = 160
+            on_wheel = false
+            x        = 0.4250
+            y        = 0.8300
+            z        = 0.2340
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.1000
+            height   = 0.1000
+            red      = 1.000
+            green    = 0.460
+            blue     = 0.070
+            screen   = base:gauge_disc
+
+        vehicle_gauge gauge_3
+            reads    = "clock"
+            shown    = "digits"
+            most     = 24
+            on_wheel = false
+            x        = 0.0000
+            y        = 0.8350
+            z        = 0.2290
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.1950
+            height   = 0.0280
+            red      = 1.000
+            green    = 0.460
+            blue     = 0.070
+
+        vehicle_gauge gauge_4
+            reads    = "speed"
+            shown    = "digits"
+            most     = 160
+            on_wheel = true
+            x        = -0.0210
+            y        = -0.0220
+            z        = -0.0290
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.1350
+            height   = 0.0500
+            red      = 1.000
+            green    = 0.460
+            blue     = 0.070
+
+patch cyberfall:coyote_coupe
+    vehicle
+        vehicle_gauge gauge_1
+            reads    = "speed"
+            shown    = "fan"
+            most     = 160
+            on_wheel = false
+            x        = 0.4520
+            y        = 0.8030
+            z        = 0.3980
+            turn     = 12.01
+            tilt     = 0.00
+            width    = 0.5540
+            height   = 0.1320
+            red      = 1.000
+            green    = 0.110
+            blue     = 0.060
+
+        vehicle_gauge gauge_2
+            reads    = "revs"
+            shown    = "power"
+            most     = 80
+            on_wheel = false
+            x        = -0.3450
+            y        = 0.8030
+            z        = 0.4210
+            turn     = -12.01
+            tilt     = 0.00
+            width    = 0.3350
+            height   = 0.1320
+            red      = 1.000
+            green    = 0.110
+            blue     = 0.060
+
+        vehicle_gauge gauge_3
+            reads    = "fuel"
+            shown    = "levels"
+            most     = 100
+            on_wheel = false
+            x        = -0.6300
+            y        = 0.8400
+            z        = 0.3600
+            turn     = -12.01
+            tilt     = 0.00
+            width    = 0.1730
+            height   = 0.0580
+            red      = 1.000
+            green    = 0.110
+            blue     = 0.060
+
+        vehicle_gauge gauge_4
+            reads    = "heat"
+            shown    = "levels"
+            most     = 260
+            on_wheel = false
+            x        = -0.6300
+            y        = 0.7650
+            z        = 0.3600
+            turn     = -12.01
+            tilt     = 0.00
+            width    = 0.1730
+            height   = 0.0580
+            red      = 1.000
+            green    = 0.110
+            blue     = 0.060
+
+        vehicle_gauge gauge_5
+            reads    = "clock"
+            shown    = "digits"
+            most     = 24
+            on_wheel = true
+            x        = 0.0000
+            y        = -0.0320
+            z        = -0.0180
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.0900
+            height   = 0.0460
+            red      = 1.000
+            green    = 0.110
+            blue     = 0.060
+
+patch cyberfall:desert_cabrio
+    vehicle
+        vehicle_gauge gauge_1
+            reads    = "revs"
+            shown    = "dial"
+            most     = 80
+            on_wheel = false
+            x        = 0.4420
+            y        = 0.7800
+            z        = 0.4590
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.1000
+            height   = 0.1000
+            red      = 1.000
+            green    = 0.460
+            blue     = 0.070
+            screen   = base:gauge_disc
+
+        vehicle_gauge gauge_2
+            reads    = "speed"
+            shown    = "dial"
+            most     = 160
+            on_wheel = false
+            x        = 0.5590
+            y        = 0.7800
+            z        = 0.4590
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.1000
+            height   = 0.1000
+            red      = 1.000
+            green    = 0.460
+            blue     = 0.070
+            screen   = base:gauge_disc
+
+        vehicle_gauge gauge_3
+            reads    = "clock"
+            shown    = "digits"
+            most     = 24
+            on_wheel = false
+            x        = 0.0000
+            y        = 0.7850
+            z        = 0.4540
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.2320
+            height   = 0.0280
+            red      = 1.000
+            green    = 0.460
+            blue     = 0.070
+
+patch cyberfall:desert_muscle
+    vehicle
+        vehicle_gauge gauge_1
+            reads    = "speed"
+            shown    = "strip"
+            most     = 160
+            on_wheel = false
+            x        = 0.5190
+            y        = 0.8850
+            z        = 0.4130
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.4200
+            height   = 0.0600
+            red      = 0.170
+            green    = 1.000
+            blue     = 0.400
+
+patch cyberfall:dune_buggy
+    vehicle
+        vehicle_gauge gauge_1
+            reads    = "speed"
+            shown    = "digits"
+            most     = 160
+            on_wheel = false
+            x        = -0.1570
+            y        = 1.0290
+            z        = 0.6670
+            turn     = -12.01
+            tilt     = 0.00
+            width    = 0.1140
+            height   = 0.0380
+            red      = 0.080
+            green    = 0.900
+            blue     = 0.780
+
+patch cyberfall:green_racer
+    vehicle
+        vehicle_gauge gauge_1
+            reads    = "speed"
+            shown    = "strip"
+            most     = 160
+            on_wheel = false
+            x        = 0.5070
+            y        = 0.7100
+            z        = 0.5900
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.4200
+            height   = 0.0600
+            red      = 0.170
+            green    = 1.000
+            blue     = 0.400
+
+patch cyberfall:hauler
+    vehicle
+        vehicle_gauge gauge_1
+            reads    = "speed"
+            shown    = "strip"
+            most     = 160
+            on_wheel = false
+            x        = 0.6090
+            y        = 1.4100
+            z        = 2.3680
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.4200
+            height   = 0.0600
+            red      = 0.640
+            green    = 0.560
+            blue     = 0.400
+
+patch cyberfall:lowrider
+    vehicle
+        vehicle_gauge gauge_1
+            reads    = "revs"
+            shown    = "dial"
+            most     = 80
+            on_wheel = false
+            x        = 0.4400
+            y        = 0.7350
+            z        = 0.6570
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.1070
+            height   = 0.1070
+            red      = 0.640
+            green    = 0.560
+            blue     = 0.400
+            screen   = base:gauge_disc
+
+        vehicle_gauge gauge_2
+            reads    = "speed"
+            shown    = "dial"
+            most     = 160
+            on_wheel = false
+            x        = 0.5650
+            y        = 0.7350
+            z        = 0.6570
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.1070
+            height   = 0.1070
+            red      = 0.640
+            green    = 0.560
+            blue     = 0.400
+            screen   = base:gauge_disc
+
+        vehicle_gauge gauge_3
+            reads    = "fuel"
+            shown    = "dial"
+            most     = 100
+            on_wheel = false
+            x        = 0.6890
+            y        = 0.7350
+            z        = 0.6570
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.1070
+            height   = 0.1070
+            red      = 0.640
+            green    = 0.560
+            blue     = 0.400
+            screen   = base:gauge_disc
+
+patch cyberfall:mesa_wagon
+    vehicle
+        vehicle_gauge gauge_1
+            reads    = "speed"
+            shown    = "digits"
+            most     = 160
+            on_wheel = false
+            x        = -0.1850
+            y        = 0.9490
+            z        = 0.7800
+            turn     = -12.01
+            tilt     = 0.00
+            width    = 0.1140
+            height   = 0.0380
+            red      = 0.080
+            green    = 0.900
+            blue     = 0.780
+
+patch cyberfall:mint_lowrider
+    vehicle
+        vehicle_gauge gauge_1
+            reads    = "speed"
+            shown    = "strip"
+            most     = 160
+            on_wheel = false
+            x        = 0.5510
+            y        = 0.7900
+            z        = 0.6450
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.4200
+            height   = 0.0600
+            red      = 0.170
+            green    = 1.000
+            blue     = 0.400
+
+patch cyberfall:night_cab
+    vehicle
+        vehicle_gauge gauge_1
+            reads    = "revs"
+            shown    = "power"
+            most     = 80
+            on_wheel = false
+            x        = 0.1780
+            y        = 0.8600
+            z        = 0.6470
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.2140
+            height   = 0.1180
+            red      = 1.000
+            green    = 0.460
+            blue     = 0.070
+
+        vehicle_gauge gauge_2
+            reads    = "speed"
+            shown    = "road"
+            most     = 160
+            on_wheel = false
+            x        = 0.5350
+            y        = 0.8600
+            z        = 0.6470
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.2140
+            height   = 0.1180
+            red      = 1.000
+            green    = 0.460
+            blue     = 0.070
+
+patch cyberfall:open_motor_muscle
+    vehicle
+        vehicle_gauge gauge_1
+            reads    = "speed"
+            shown    = "strip"
+            most     = 160
+            on_wheel = false
+            x        = 0.5090
+            y        = 0.7000
+            z        = 0.4750
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.4200
+            height   = 0.0600
+            red      = 0.170
+            green    = 1.000
+            blue     = 0.400
+
+patch cyberfall:patrol_car
+    vehicle
+        vehicle_gauge gauge_1
+            reads    = "speed"
+            shown    = "road"
+            most     = 160
+            on_wheel = false
+            x        = 0.3750
+            y        = 0.8770
+            z        = 0.5690
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.3450
+            height   = 0.1320
+            red      = 0.170
+            green    = 1.000
+            blue     = 0.400
+
+        vehicle_gauge gauge_2
+            reads    = "clock"
+            shown    = "digits"
+            most     = 24
+            on_wheel = false
+            x        = -0.6140
+            y        = 0.9150
+            z        = 0.5970
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.1290
+            height   = 0.0450
+            red      = 0.170
+            green    = 1.000
+            blue     = 0.400
+
+        vehicle_gauge gauge_3
+            reads    = "clock"
+            shown    = "digits"
+            most     = 24
+            on_wheel = true
+            x        = 0.0000
+            y        = -0.0230
+            z        = -0.0270
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.1140
+            height   = 0.0340
+            red      = 0.170
+            green    = 1.000
+            blue     = 0.400
+
+patch cyberfall:pickup
+    vehicle
+        vehicle_gauge gauge_1
+            reads    = "revs"
+            shown    = "dial"
+            most     = 80
+            on_wheel = false
+            x        = 0.4000
+            y        = 1.0060
+            z        = 0.7720
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.1070
+            height   = 0.1070
+            red      = 0.640
+            green    = 0.560
+            blue     = 0.400
+            screen   = base:gauge_disc
+
+        vehicle_gauge gauge_2
+            reads    = "speed"
+            shown    = "dial"
+            most     = 160
+            on_wheel = false
+            x        = 0.5250
+            y        = 1.0060
+            z        = 0.7720
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.1070
+            height   = 0.1070
+            red      = 0.640
+            green    = 0.560
+            blue     = 0.400
+            screen   = base:gauge_disc
+
+        vehicle_gauge gauge_3
+            reads    = "fuel"
+            shown    = "dial"
+            most     = 100
+            on_wheel = false
+            x        = 0.6490
+            y        = 1.0060
+            z        = 0.7720
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.1070
+            height   = 0.1070
+            red      = 0.640
+            green    = 0.560
+            blue     = 0.400
+            screen   = base:gauge_disc
+
+patch cyberfall:rancho_pickup
+    vehicle
+        vehicle_gauge gauge_1
+            reads    = "revs"
+            shown    = "dial"
+            most     = 80
+            on_wheel = false
+            x        = 0.4450
+            y        = 1.0900
+            z        = 0.7190
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.1000
+            height   = 0.1000
+            red      = 1.000
+            green    = 0.460
+            blue     = 0.070
+            screen   = base:gauge_disc
+
+        vehicle_gauge gauge_2
+            reads    = "speed"
+            shown    = "dial"
+            most     = 160
+            on_wheel = false
+            x        = 0.5620
+            y        = 1.0900
+            z        = 0.7190
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.1000
+            height   = 0.1000
+            red      = 1.000
+            green    = 0.460
+            blue     = 0.070
+            screen   = base:gauge_disc
+
+        vehicle_gauge gauge_3
+            reads    = "clock"
+            shown    = "digits"
+            most     = 24
+            on_wheel = false
+            x        = 0.0000
+            y        = 1.0950
+            z        = 0.7140
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.2320
+            height   = 0.0280
+            red      = 1.000
+            green    = 0.460
+            blue     = 0.070
+
+patch cyberfall:rusty_hatchback
+    vehicle
+        vehicle_gauge gauge_1
+            reads    = "speed"
+            shown    = "strip"
+            most     = 160
+            on_wheel = false
+            x        = 0.4390
+            y        = 0.8200
+            z        = 0.3450
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.3750
+            height   = 0.0600
+            red      = 0.170
+            green    = 1.000
+            blue     = 0.400
+
+patch cyberfall:six_wheel_saloon
+    vehicle
+        vehicle_gauge gauge_1
+            reads    = "revs"
+            shown    = "power"
+            most     = 80
+            on_wheel = false
+            x        = 0.2050
+            y        = 0.8750
+            z        = -0.1330
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.3340
+            height   = 0.0970
+            red      = 0.080
+            green    = 0.900
+            blue     = 0.780
+
+        vehicle_gauge gauge_2
+            reads    = "speed"
+            shown    = "digits"
+            most     = 160
+            on_wheel = false
+            x        = 0.5550
+            y        = 0.8920
+            z        = -0.1330
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.3040
+            height   = 0.0570
+            red      = 0.080
+            green    = 0.900
+            blue     = 0.780
+
+        vehicle_gauge gauge_3
+            reads    = "fuel"
+            shown    = "levels"
+            most     = 100
+            on_wheel = false
+            x        = 0.6940
+            y        = 0.8350
+            z        = -0.1330
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.1440
+            height   = 0.0260
+            red      = 0.080
+            green    = 0.900
+            blue     = 0.780
+
+        vehicle_gauge gauge_4
+            reads    = "heat"
+            shown    = "levels"
+            most     = 260
+            on_wheel = false
+            x        = 0.5340
+            y        = 0.8350
+            z        = -0.1330
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.1440
+            height   = 0.0260
+            red      = 0.080
+            green    = 0.900
+            blue     = 0.780
+
+        vehicle_gauge gauge_5
+            reads    = "clock"
+            shown    = "digits"
+            most     = 24
+            on_wheel = true
+            x        = 0.0000
+            y        = -0.0230
+            z        = -0.0270
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.1140
+            height   = 0.0340
+            red      = 0.080
+            green    = 0.900
+            blue     = 0.780
+
+patch cyberfall:sundown_lowrider
+    vehicle
+        vehicle_gauge gauge_1
+            reads    = "revs"
+            shown    = "power"
+            most     = 80
+            on_wheel = false
+            x        = 0.2120
+            y        = 0.8150
+            z        = 0.6940
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.3450
+            height   = 0.0970
+            red      = 1.000
+            green    = 0.460
+            blue     = 0.070
+
+        vehicle_gauge gauge_2
+            reads    = "speed"
+            shown    = "digits"
+            most     = 160
+            on_wheel = false
+            x        = 0.5730
+            y        = 0.8320
+            z        = 0.6940
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.3140
+            height   = 0.0570
+            red      = 1.000
+            green    = 0.460
+            blue     = 0.070
+
+        vehicle_gauge gauge_3
+            reads    = "fuel"
+            shown    = "levels"
+            most     = 100
+            on_wheel = false
+            x        = 0.7170
+            y        = 0.7750
+            z        = 0.6940
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.1490
+            height   = 0.0260
+            red      = 1.000
+            green    = 0.460
+            blue     = 0.070
+
+        vehicle_gauge gauge_4
+            reads    = "heat"
+            shown    = "levels"
+            most     = 260
+            on_wheel = false
+            x        = 0.5510
+            y        = 0.7750
+            z        = 0.6940
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.1490
+            height   = 0.0260
+            red      = 1.000
+            green    = 0.460
+            blue     = 0.070
+
+patch cyberfall:taxi
+    vehicle
+        vehicle_gauge gauge_1
+            reads    = "revs"
+            shown    = "power"
+            most     = 80
+            on_wheel = false
+            x        = 0.1750
+            y        = 0.8390
+            z        = 0.6890
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.2860
+            height   = 0.0920
+            red      = 1.000
+            green    = 0.460
+            blue     = 0.070
+
+        vehicle_gauge gauge_2
+            reads    = "speed"
+            shown    = "digits"
+            most     = 160
+            on_wheel = false
+            x        = 0.4750
+            y        = 0.8550
+            z        = 0.6890
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.2600
+            height   = 0.0550
+            red      = 1.000
+            green    = 0.460
+            blue     = 0.070
+
+        vehicle_gauge gauge_3
+            reads    = "fuel"
+            shown    = "levels"
+            most     = 100
+            on_wheel = false
+            x        = 0.5930
+            y        = 0.8020
+            z        = 0.6890
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.1230
+            height   = 0.0250
+            red      = 1.000
+            green    = 0.460
+            blue     = 0.070
+
+        vehicle_gauge gauge_4
+            reads    = "heat"
+            shown    = "levels"
+            most     = 260
+            on_wheel = false
+            x        = 0.4570
+            y        = 0.8020
+            z        = 0.6890
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.1230
+            height   = 0.0250
+            red      = 1.000
+            green    = 0.460
+            blue     = 0.070
+
+patch cyberfall:teal_hatchback
+    vehicle
+        vehicle_gauge gauge_1
+            reads    = "speed"
+            shown    = "strip"
+            most     = 160
+            on_wheel = false
+            x        = 0.4390
+            y        = 0.8200
+            z        = 0.3450
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.3750
+            height   = 0.0600
+            red      = 0.170
+            green    = 1.000
+            blue     = 0.400
+
+patch cyberfall:van
+    vehicle
+        vehicle_gauge gauge_1
+            reads    = "speed"
+            shown    = "strip"
+            most     = 160
+            on_wheel = false
+            x        = 0.5060
+            y        = 1.0900
+            z        = 1.2000
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.4200
+            height   = 0.0600
+            red      = 0.170
+            green    = 1.000
+            blue     = 0.400
+
+patch cyberfall:water_van
+    vehicle
+        vehicle_gauge gauge_1
+            reads    = "speed"
+            shown    = "strip"
+            most     = 160
+            on_wheel = false
+            x        = 0.5060
+            y        = 1.0900
+            z        = 1.2000
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.4200
+            height   = 0.0600
+            red      = 0.170
+            green    = 1.000
+            blue     = 0.400
+
+patch cyberfall:wedge
+    vehicle
+        vehicle_gauge gauge_1
+            reads    = "speed"
+            shown    = "fan"
+            most     = 160
+            on_wheel = false
+            x        = 0.4660
+            y        = 0.7820
+            z        = 0.4850
+            turn     = 14.01
+            tilt     = 0.00
+            width    = 0.5750
+            height   = 0.1270
+            red      = 0.080
+            green    = 0.900
+            blue     = 0.780
+
+        vehicle_gauge gauge_2
+            reads    = "revs"
+            shown    = "power"
+            most     = 80
+            on_wheel = false
+            x        = -0.3560
+            y        = 0.7820
+            z        = 0.5120
+            turn     = -14.01
+            tilt     = 0.00
+            width    = 0.3470
+            height   = 0.1270
+            red      = 0.080
+            green    = 0.900
+            blue     = 0.780
+
+        vehicle_gauge gauge_3
+            reads    = "fuel"
+            shown    = "levels"
+            most     = 100
+            on_wheel = false
+            x        = -0.6490
+            y        = 0.8180
+            z        = 0.4390
+            turn     = -14.01
+            tilt     = 0.00
+            width    = 0.1800
+            height   = 0.0560
+            red      = 0.080
+            green    = 0.900
+            blue     = 0.780
+
+        vehicle_gauge gauge_4
+            reads    = "heat"
+            shown    = "levels"
+            most     = 260
+            on_wheel = false
+            x        = -0.6490
+            y        = 0.7450
+            z        = 0.4390
+            turn     = -14.01
+            tilt     = 0.00
+            width    = 0.1800
+            height   = 0.0560
+            red      = 0.080
+            green    = 0.900
+            blue     = 0.780
+
+patch cyberfall:work_pickup
+    vehicle
+        vehicle_gauge gauge_1
+            reads    = "revs"
+            shown    = "dial"
+            most     = 80
+            on_wheel = false
+            x        = 0.4450
+            y        = 1.0900
+            z        = 0.7190
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.1000
+            height   = 0.1000
+            red      = 1.000
+            green    = 0.460
+            blue     = 0.070
+            screen   = base:gauge_disc
+
+        vehicle_gauge gauge_2
+            reads    = "speed"
+            shown    = "dial"
+            most     = 160
+            on_wheel = false
+            x        = 0.5620
+            y        = 1.0900
+            z        = 0.7190
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.1000
+            height   = 0.1000
+            red      = 1.000
+            green    = 0.460
+            blue     = 0.070
+            screen   = base:gauge_disc
+
+        vehicle_gauge gauge_3
+            reads    = "clock"
+            shown    = "digits"
+            most     = 24
+            on_wheel = false
+            x        = 0.0000
+            y        = 1.0950
+            z        = 0.7140
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.2320
+            height   = 0.0280
+            red      = 1.000
+            green    = 0.460
+            blue     = 0.070

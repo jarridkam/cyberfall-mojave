@@ -132,4 +132,7 @@ record cyberfall:pickup_steering prototype
     green     = 1
     blue      = 1
     collision = "none"
+        # gauge revs most 80 shown speedo on body ink 0.640 0.560 0.400 at 0.400 1.006 0.772 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.107 0.107
+        # gauge speed most 160 shown speedo on body ink 0.640 0.560 0.400 at 0.525 1.006 0.772 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.107 0.107
+        # gauge fuel most 100 shown speedo on body ink 0.640 0.560 0.400 at 0.649 1.006 0.772 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.107 0.107
         # gauge route most 0 shown route on body ink 0.170 1.000 0.400 at 0.000 0.872 0.780 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.232 0.120

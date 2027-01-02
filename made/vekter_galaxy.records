@@ -1,0 +1,116 @@
+# Made by the workbench from vekter_galaxy. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:vekter_galaxy prototype
+    name      = "Vekter Galaxy"
+    mesh      = "vekter_galaxy"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "box"
+
+    container
+
+    lamp light
+        offset_x      = 0.009
+        offset_y      = 1.0962
+        offset_z      = 0.0133
+        red           = 1
+        green         = 0.585
+        blue          = 0.258
+        candela       = 2
+        source_radius = 0.004
+        flicker       = 0
+        casts         = true
+        flame         = false
+
+    vehicle
+        handling       = base:small_car
+        body           = cyberfall:vekter_galaxy_body
+        steering_wheel = cyberfall:vekter_galaxy_steering
+        eye_x          = 0.3550
+        eye_y          = 1.0800
+        eye_z          = -0.0411
+        steering_x     = 0.3550
+        steering_y     = 0.6658
+        steering_z     = 0.4389
+        steering_tilt  = 24.000
+        # front lamp at 0.579 0.482 2.242
+        # front lamp at -0.579 0.482 2.242
+        # back lamp at 0.383 0.582 -2.061
+        # back lamp at -0.383 0.582 -2.061
+        vehicle_wheel
+            wheel  = cyberfall:vekter_galaxy_wheel
+            x      = 0.8471
+            y      = 0.3400
+            z      = 1.5077
+            radius = 0.3400
+            width  = 0.2400
+            steers = true
+            driven = false
+            left   = true
+        vehicle_wheel
+            wheel  = cyberfall:vekter_galaxy_wheel
+            x      = -0.8471
+            y      = 0.3400
+            z      = 1.5077
+            radius = 0.3400
+            width  = 0.2400
+            steers = true
+            driven = false
+            left   = false
+        vehicle_wheel
+            wheel  = cyberfall:vekter_galaxy_wheel
+            x      = 0.8481
+            y      = 0.3400
+            z      = -1.5123
+            radius = 0.3400
+            width  = 0.2400
+            steers = false
+            driven = true
+            left   = true
+        vehicle_wheel
+            wheel  = cyberfall:vekter_galaxy_wheel
+            x      = -0.8481
+            y      = 0.3400
+            z      = -1.5123
+            radius = 0.3400
+            width  = 0.2400
+            steers = false
+            driven = true
+            left   = false
+
+record cyberfall:vekter_galaxy_body prototype
+    name      = "Vekter Galaxy Body"
+    mesh      = "vekter_galaxy_body"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+record cyberfall:vekter_galaxy_wheel prototype
+    name      = "Vekter Galaxy Wheel"
+    mesh      = "vekter_galaxy_wheel"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+record cyberfall:vekter_galaxy_steering prototype
+    name      = "Vekter Galaxy Steering Wheel"
+    mesh      = "vekter_galaxy_steering"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+        # gauge speed most 160 shown digits on body ink 0.170 1.000 0.400 at 0.337 0.784 0.700 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.061 0.041
+        # gauge fuel most 100 shown levels on body ink 1.000 0.460 0.070 at 0.220 0.788 0.700 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.087 0.015
+        # gauge route most 0 shown route on body ink 0.080 0.900 0.780 at 0.107 0.780 0.700 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.097 0.045

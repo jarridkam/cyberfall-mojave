@@ -37,6 +37,10 @@ record cyberfall:kronbrecht_k600 prototype
         steering_y     = 0.8221
         steering_z     = 0.3059
         steering_tilt  = 24.000
+        # front lamp at 0.473 0.630 2.594
+        # front lamp at -0.473 0.630 2.594
+        # back lamp at 0.590 0.771 -2.568
+        # back lamp at -0.590 0.771 -2.568
         vehicle_wheel
             wheel  = cyberfall:kronbrecht_k600_wheel
             x      = 0.8324

@@ -1,4 +1,4 @@
-# Fudan, Kronbrecht and Vance: how each model drives, its tank and its lock.
+# Fudan, Kronbrecht, Vance and Vekter: how each model drives, its tank and its lock.
 
 vehicle_handling cyberfall:kronbrecht_saloon
     name       = "Executive Saloon"
@@ -73,3 +73,69 @@ patch cyberfall:kronbrecht_gt800
 
     alarm
         armed = false
+
+patch cyberfall:vance_comet
+    vehicle
+        handling = base:small_car
+
+    lock
+        locked = false
+
+    alarm
+        armed = false
+
+patch cyberfall:vance_fairway
+    vehicle
+        handling = base:saloon
+
+    lock
+        locked = false
+
+    alarm
+        armed = false
+
+patch cyberfall:vance_companion
+    vehicle
+        handling = base:van
+
+    lock
+        locked = false
+
+    alarm
+        armed = false
+
+patch cyberfall:vekter_phantom
+    vehicle
+        handling = base:sports_car
+
+    lock
+        locked = true
+        level  = 65
+
+    alarm
+        armed = true
+        level = 65
+
+patch cyberfall:vekter_galaxy
+    vehicle
+        handling = cyberfall:kronbrecht_saloon
+
+    lock
+        locked = true
+        level  = 65
+
+    alarm
+        armed = true
+        level = 65
+
+patch cyberfall:vekter_tektrek
+    vehicle
+        handling = cyberfall:pickup_handling
+
+    lock
+        locked = true
+        level  = 65
+
+    alarm
+        armed = true
+        level = 65

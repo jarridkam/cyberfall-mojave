@@ -1,7 +1,7 @@
 # Made by the workbench from kronbrecht_gt800. Changes here are lost: write a patch in a file of your own.
 
 record cyberfall:kronbrecht_gt800 prototype
-    name      = "Kronbrecht Gt800"
+    name      = "Kronbrecht GT800"
     mesh      = "kronbrecht_gt800"
     surface   = base:metal
     layer     = 0
@@ -37,6 +37,10 @@ record cyberfall:kronbrecht_gt800 prototype
         steering_y     = 0.6508
         steering_z     = 0.1634
         steering_tilt  = 24.000
+        # front lamp at 0.448 0.520 1.736
+        # front lamp at -0.448 0.520 1.736
+        # back lamp at 0.609 0.728 -1.744
+        # back lamp at -0.609 0.728 -1.744
         vehicle_wheel
             wheel  = cyberfall:kronbrecht_gt800_wheel
             x      = 0.7264
@@ -79,7 +83,7 @@ record cyberfall:kronbrecht_gt800 prototype
             left   = false
 
 record cyberfall:kronbrecht_gt800_body prototype
-    name      = "Kronbrecht Gt800 Body"
+    name      = "Kronbrecht GT800 Body"
     mesh      = "kronbrecht_gt800_body"
     layer     = 0
     scatter   = 0
@@ -89,7 +93,7 @@ record cyberfall:kronbrecht_gt800_body prototype
     collision = "none"
 
 record cyberfall:kronbrecht_gt800_wheel prototype
-    name      = "Kronbrecht Gt800 Wheel"
+    name      = "Kronbrecht GT800 Wheel"
     mesh      = "kronbrecht_gt800_wheel"
     layer     = 0
     scatter   = 0
@@ -99,7 +103,7 @@ record cyberfall:kronbrecht_gt800_wheel prototype
     collision = "none"
 
 record cyberfall:kronbrecht_gt800_wheel_2 prototype
-    name      = "Kronbrecht Gt800 Wheel 2"
+    name      = "Kronbrecht GT800 Wheel 2"
     mesh      = "kronbrecht_gt800_wheel_2"
     layer     = 0
     scatter   = 0
@@ -109,7 +113,7 @@ record cyberfall:kronbrecht_gt800_wheel_2 prototype
     collision = "none"
 
 record cyberfall:kronbrecht_gt800_steering prototype
-    name      = "Kronbrecht Gt800 Steering Wheel"
+    name      = "Kronbrecht GT800 Steering Wheel"
     mesh      = "kronbrecht_gt800_steering"
     layer     = 0
     scatter   = 0

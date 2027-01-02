@@ -1,0 +1,128 @@
+# Made by the workbench from vance_fairway. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:vance_fairway prototype
+    name      = "Vance Fairway"
+    mesh      = "vance_fairway"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "box"
+
+    container
+
+    lamp light
+        offset_x      = 0
+        offset_y      = 1.4826
+        offset_z      = -0.5017
+        red           = 1
+        green         = 0.747
+        blue          = 0.438
+        candela       = 2
+        source_radius = 0.004
+        flicker       = 0
+        casts         = true
+        flame         = false
+
+    lamp light_2
+        offset_x      = 0
+        offset_y      = 1.4673
+        offset_z      = -0.2193
+        red           = 1
+        green         = 0.603
+        blue          = 0.262
+        candela       = 2
+        source_radius = 0.004
+        flicker       = 0
+        casts         = true
+        flame         = false
+
+    vehicle
+        handling       = base:small_car
+        body           = cyberfall:vance_fairway_body
+        steering_wheel = cyberfall:vance_fairway_steering
+        eye_x          = 0.3023
+        eye_y          = 1.1892
+        eye_z          = -0.3773
+        steering_x     = 0.3023
+        steering_y     = 0.8563
+        steering_z     = 0.1034
+        steering_tilt  = 24.000
+        # front lamp at 0.607 0.732 1.572
+        # front lamp at -0.607 0.732 1.572
+        # back lamp at 0.685 0.710 -1.645
+        # back lamp at -0.685 0.710 -1.645
+        vehicle_wheel
+            wheel  = cyberfall:vance_fairway_wheel
+            x      = 0.7347
+            y      = 0.3100
+            z      = 1.1427
+            radius = 0.3100
+            width  = 0.1800
+            steers = true
+            driven = false
+            left   = true
+        vehicle_wheel
+            wheel  = cyberfall:vance_fairway_wheel
+            x      = -0.7347
+            y      = 0.3100
+            z      = 1.1427
+            radius = 0.3100
+            width  = 0.1800
+            steers = true
+            driven = false
+            left   = false
+        vehicle_wheel
+            wheel  = cyberfall:vance_fairway_wheel
+            x      = 0.7515
+            y      = 0.3100
+            z      = -1.1373
+            radius = 0.3100
+            width  = 0.1800
+            steers = false
+            driven = true
+            left   = true
+        vehicle_wheel
+            wheel  = cyberfall:vance_fairway_wheel
+            x      = -0.7515
+            y      = 0.3100
+            z      = -1.1373
+            radius = 0.3100
+            width  = 0.1800
+            steers = false
+            driven = true
+            left   = false
+
+record cyberfall:vance_fairway_body prototype
+    name      = "Vance Fairway Body"
+    mesh      = "vance_fairway_body"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+record cyberfall:vance_fairway_wheel prototype
+    name      = "Vance Fairway Wheel"
+    mesh      = "vance_fairway_wheel"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+record cyberfall:vance_fairway_steering prototype
+    name      = "Vance Fairway Steering Wheel"
+    mesh      = "vance_fairway_steering"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+        # gauge speed most 160 shown digits on body ink 0.620 1.000 0.240 at 0.337 1.001 0.336 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.157 0.067
+        # gauge fuel most 100 shown digits on body ink 0.620 1.000 0.240 at 0.079 1.001 0.332 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.063 0.030

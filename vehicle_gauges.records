@@ -73,7 +73,7 @@ patch cyberfall:bram_frontiersman
             on_wheel = false
             x        = 0.4390
             y        = 1.1440
-            z        = 1.2150
+            z        = 1.2960
             turn     = 0.00
             tilt     = 0.00
             width    = 0.1220
@@ -90,7 +90,7 @@ patch cyberfall:bram_frontiersman
             on_wheel = false
             x        = 0.2570
             y        = 1.1130
-            z        = 1.2150
+            z        = 1.2960
             turn     = 0.00
             tilt     = 0.00
             width    = 0.1460
@@ -106,7 +106,7 @@ patch cyberfall:bram_frontiersman
             on_wheel = false
             x        = 0.0500
             y        = 1.0740
-            z        = 1.2150
+            z        = 1.2960
             turn     = 0.00
             tilt     = 0.00
             width    = 0.1100
@@ -1994,6 +1994,210 @@ patch cyberfall:van
             red      = 0.170
             green    = 1.000
             blue     = 0.400
+
+patch cyberfall:vance_comet
+    vehicle
+        vehicle_gauge gauge_1
+            reads    = "speed"
+            shown    = "digits"
+            most     = 160
+            on_wheel = false
+            x        = 0.3260
+            y        = 0.9770
+            z        = -0.0740
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.1230
+            height   = 0.0680
+            red      = 0.200
+            green    = 1.000
+            blue     = 0.560
+
+        vehicle_gauge gauge_2
+            reads    = "fuel"
+            shown    = "levels"
+            most     = 100
+            on_wheel = false
+            x        = 0.0760
+            y        = 0.9870
+            z        = -0.0740
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.1400
+            height   = 0.0520
+            red      = 0.200
+            green    = 1.000
+            blue     = 0.560
+
+patch cyberfall:vance_companion
+    vehicle
+        vehicle_gauge gauge_1
+            reads    = "speed"
+            shown    = "digits"
+            most     = 160
+            on_wheel = false
+            x        = 0.3540
+            y        = 1.1430
+            z        = 1.1530
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.1930
+            height   = 0.0730
+            red      = 1.000
+            green    = 0.460
+            blue     = 0.070
+
+        vehicle_gauge gauge_2
+            reads    = "fuel"
+            shown    = "levels"
+            most     = 100
+            on_wheel = false
+            x        = -0.0260
+            y        = 1.1510
+            z        = 1.1600
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.1440
+            height   = 0.0610
+            red      = 1.000
+            green    = 0.460
+            blue     = 0.070
+
+patch cyberfall:vance_fairway
+    vehicle
+        vehicle_gauge gauge_1
+            reads    = "speed"
+            shown    = "digits"
+            most     = 160
+            on_wheel = false
+            x        = 0.3370
+            y        = 1.0010
+            z        = 0.3360
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.1570
+            height   = 0.0670
+            red      = 0.620
+            green    = 1.000
+            blue     = 0.240
+
+        vehicle_gauge gauge_2
+            reads    = "fuel"
+            shown    = "digits"
+            most     = 100
+            on_wheel = false
+            x        = 0.0790
+            y        = 1.0010
+            z        = 0.3320
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.0630
+            height   = 0.0300
+            red      = 0.620
+            green    = 1.000
+            blue     = 0.240
+
+patch cyberfall:vekter_galaxy
+    vehicle
+        vehicle_gauge gauge_1
+            reads    = "speed"
+            shown    = "digits"
+            most     = 160
+            on_wheel = false
+            x        = 0.3370
+            y        = 0.7840
+            z        = 0.7000
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.0610
+            height   = 0.0410
+            red      = 0.170
+            green    = 1.000
+            blue     = 0.400
+
+        vehicle_gauge gauge_2
+            reads    = "fuel"
+            shown    = "levels"
+            most     = 100
+            on_wheel = false
+            x        = 0.2200
+            y        = 0.7880
+            z        = 0.7000
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.0870
+            height   = 0.0150
+            red      = 1.000
+            green    = 0.460
+            blue     = 0.070
+
+patch cyberfall:vekter_phantom
+    vehicle
+        vehicle_gauge gauge_1
+            reads    = "fuel"
+            shown    = "levels"
+            most     = 100
+            on_wheel = false
+            x        = 0.3120
+            y        = 0.6420
+            z        = 0.4160
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.0760
+            height   = 0.0150
+            red      = 1.000
+            green    = 0.460
+            blue     = 0.070
+
+        vehicle_gauge gauge_2
+            reads    = "speed"
+            shown    = "digits"
+            most     = 300
+            on_wheel = false
+            x        = 0.1900
+            y        = 0.6520
+            z        = 0.4160
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.0760
+            height   = 0.0560
+            red      = 1.000
+            green    = 0.460
+            blue     = 0.070
+
+patch cyberfall:vekter_tektrek
+    vehicle
+        vehicle_gauge gauge_1
+            reads    = "fuel"
+            shown    = "levels"
+            most     = 100
+            on_wheel = false
+            x        = 0.4770
+            y        = 1.1050
+            z        = 0.8490
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.0820
+            height   = 0.0260
+            red      = 0.660
+            green    = 0.940
+            blue     = 0.160
+
+        vehicle_gauge gauge_2
+            reads    = "speed"
+            shown    = "digits"
+            most     = 160
+            on_wheel = false
+            x        = 0.3710
+            y        = 1.1040
+            z        = 0.8490
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.0650
+            height   = 0.0350
+            red      = 0.660
+            green    = 0.940
+            blue     = 0.160
 
 patch cyberfall:water_van
     vehicle

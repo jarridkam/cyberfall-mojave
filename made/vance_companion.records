@@ -1,0 +1,128 @@
+# Made by the workbench from vance_companion. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:vance_companion prototype
+    name      = "Vance Companion"
+    mesh      = "vance_companion"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "box"
+
+    container
+
+    lamp light
+        offset_x      = 0
+        offset_y      = 1.7626
+        offset_z      = -0.2568
+        red           = 1
+        green         = 0.747
+        blue          = 0.438
+        candela       = 2
+        source_radius = 0.004
+        flicker       = 0
+        casts         = true
+        flame         = false
+
+    lamp light_2
+        offset_x      = 0
+        offset_y      = 1.755
+        offset_z      = 0.6584
+        red           = 1
+        green         = 0.747
+        blue          = 0.438
+        candela       = 2
+        source_radius = 0.004
+        flicker       = 0
+        casts         = true
+        flame         = false
+
+    vehicle
+        handling       = base:small_car
+        body           = cyberfall:vance_companion_body
+        steering_wheel = cyberfall:vance_companion_steering
+        eye_x          = 0.3536
+        eye_y          = 1.3192
+        eye_z          = 0.4465
+        steering_x     = 0.3536
+        steering_y     = 0.9963
+        steering_z     = 0.9272
+        steering_tilt  = 24.000
+        # front lamp at 0.545 0.819 1.803
+        # front lamp at -0.545 0.819 1.803
+        # back lamp at 0.692 0.890 -1.782
+        # back lamp at -0.692 0.890 -1.782
+        vehicle_wheel
+            wheel  = cyberfall:vance_companion_wheel
+            x      = 0.7660
+            y      = 0.3300
+            z      = 1.2627
+            radius = 0.3300
+            width  = 0.1800
+            steers = true
+            driven = false
+            left   = true
+        vehicle_wheel
+            wheel  = cyberfall:vance_companion_wheel
+            x      = -0.7660
+            y      = 0.3300
+            z      = 1.2627
+            radius = 0.3300
+            width  = 0.1800
+            steers = true
+            driven = false
+            left   = false
+        vehicle_wheel
+            wheel  = cyberfall:vance_companion_wheel
+            x      = 0.7509
+            y      = 0.3300
+            z      = -1.1373
+            radius = 0.3300
+            width  = 0.1800
+            steers = false
+            driven = true
+            left   = true
+        vehicle_wheel
+            wheel  = cyberfall:vance_companion_wheel
+            x      = -0.7509
+            y      = 0.3300
+            z      = -1.1373
+            radius = 0.3300
+            width  = 0.1800
+            steers = false
+            driven = true
+            left   = false
+
+record cyberfall:vance_companion_body prototype
+    name      = "Vance Companion Body"
+    mesh      = "vance_companion_body"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+record cyberfall:vance_companion_wheel prototype
+    name      = "Vance Companion Wheel"
+    mesh      = "vance_companion_wheel"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+record cyberfall:vance_companion_steering prototype
+    name      = "Vance Companion Steering Wheel"
+    mesh      = "vance_companion_steering"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+        # gauge speed most 160 shown digits on body ink 1.000 0.460 0.070 at 0.354 1.143 1.153 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.193 0.073
+        # gauge fuel most 100 shown levels on body ink 1.000 0.460 0.070 at -0.026 1.151 1.160 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.144 0.061

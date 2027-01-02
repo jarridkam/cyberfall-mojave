@@ -1,0 +1,114 @@
+# Made by the workbench from vekter_tektrek. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:vekter_tektrek prototype
+    name      = "Vekter Tektrek"
+    mesh      = "vekter_tektrek"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "box"
+
+    container
+
+    lamp light
+        offset_x      = 0
+        offset_y      = 1.4723
+        offset_z      = 0.2301
+        red           = 1
+        green         = 0.585
+        blue          = 0.258
+        candela       = 2
+        source_radius = 0.004
+        flicker       = 0
+        casts         = true
+        flame         = false
+
+    vehicle
+        handling       = base:sports_car
+        body           = cyberfall:vekter_tektrek_body
+        steering_wheel = cyberfall:vekter_tektrek_steering
+        eye_x          = 0.3750
+        eye_y          = 1.2633
+        eye_z          = 0.1077
+        steering_x     = 0.3750
+        steering_y     = 0.9505
+        steering_z     = 0.5880
+        steering_tilt  = 24.000
+        # front lamp at 0.885 0.851 2.520
+        # front lamp at -0.885 0.851 2.520
+        # back lamp at 0.824 1.002 -2.498
+        # back lamp at -0.824 1.002 -2.498
+        vehicle_wheel
+            wheel  = cyberfall:vekter_tektrek_wheel
+            x      = 0.8744
+            y      = 0.3941
+            z      = 1.6077
+            radius = 0.3970
+            width  = 0.2689
+            steers = true
+            driven = false
+            left   = true
+        vehicle_wheel
+            wheel  = cyberfall:vekter_tektrek_wheel
+            x      = -0.8744
+            y      = 0.3941
+            z      = 1.6077
+            radius = 0.3970
+            width  = 0.2689
+            steers = true
+            driven = false
+            left   = false
+        vehicle_wheel
+            wheel  = cyberfall:vekter_tektrek_wheel
+            x      = 0.8721
+            y      = 0.3941
+            z      = -1.7923
+            radius = 0.3970
+            width  = 0.2689
+            steers = false
+            driven = true
+            left   = true
+        vehicle_wheel
+            wheel  = cyberfall:vekter_tektrek_wheel
+            x      = -0.8721
+            y      = 0.3941
+            z      = -1.7923
+            radius = 0.3970
+            width  = 0.2689
+            steers = false
+            driven = true
+            left   = false
+
+record cyberfall:vekter_tektrek_body prototype
+    name      = "Vekter Tektrek Body"
+    mesh      = "vekter_tektrek_body"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+record cyberfall:vekter_tektrek_wheel prototype
+    name      = "Vekter Tektrek Wheel"
+    mesh      = "vekter_tektrek_wheel"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+record cyberfall:vekter_tektrek_steering prototype
+    name      = "Vekter Tektrek Steering Wheel"
+    mesh      = "vekter_tektrek_steering"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+        # gauge fuel most 100 shown levels on body ink 0.660 0.940 0.160 at 0.477 1.105 0.849 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.082 0.026
+        # gauge speed most 160 shown digits on body ink 0.660 0.940 0.160 at 0.371 1.104 0.849 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.065 0.035

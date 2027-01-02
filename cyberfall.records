@@ -3,4 +3,4 @@ record cyberfall:project project
     start        = cyberfall:oasis_city
     title        = "cyberfall:oasis_city/title"
     texture_size = 512
-    written_by_tools = "flora/flora goods goods_holders goods_piles goods_shops motors_audio street_floor tram_loop vehicle_gauges vehicle_lights new_town/titan new_town/town_plants oasis/beds_to_rent oasis/highway oasis/lowtown_goods oasis/lowtown_places oasis/oasis_city oasis/oasis_roads oasis/safe_house oasis/street_lowtown oasis/tram_loop oasis/under_service oasis/wells_*"
+    written_by_tools = "flora/flora goods goods_holders goods_piles goods_shops motors_audio street_floor tram_loop vehicle_gauges vehicle_lights new_town/titan new_town/town_plants oasis/beds_to_rent oasis/highway oasis/lowtown_goods oasis/lowtown_places oasis/oasis_city oasis/oasis_roads oasis/safe_house oasis/shaped_houses oasis/street_lowtown oasis/tram_loop oasis/under_service oasis/wells_*"

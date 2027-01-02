@@ -1,0 +1,136 @@
+// Mirror glass with a real simple room behind each window: lamps in its ceiling, walls, floor, desks, shelves and blinds, all lit by those lamps.
+slider light  = 1 from 0 to 4
+slider empty  = 0.4 from 0 to 1
+slider shared = 0.5 from 0 to 1
+slider blinds = 0.3 from 0 to 1
+slider sill   = 0.35 from 0 to 1.5
+slider above  = 0.3 from 0 to 1.5
+slider tilt   = 0.004 from 0 to 0.05
+
+const float module      = 1.8;
+const float panel_apart = 2.4;
+
+float Between(float value, float from, float to, float soft) { return smoothstep(from - soft, from + soft, value) * smoothstep(to + soft, to - soft, value); }
+
+vec4 Furniture(vec2 at, float seed, float soft)
+{
+    float cell   = floor(at.x / module);
+    vec2  from   = vec2(at.x - cell * module, at.y);
+    float pick   = random(vec2(cell + 7.0, seed));
+    float desk   = Between(from.x, 0.12, 1.62, soft) * Between(from.y, 0.66, 0.74, soft) + (Between(from.x, 0.16, 0.22, soft) + Between(from.x, 1.52, 1.58, soft)) * step(from.y, 0.7);
+    float screen = Between(from.x, 0.5, 1.12, soft) * Between(from.y, 0.88, 1.26, soft);
+    float chair  = Between(from.x, 0.66, 1.1, soft) * Between(from.y, 0.45, 1.0, soft) * (1.0 - screen);
+    float shelf  = Between(from.x, 0.2, 1.3, soft) * smoothstep(1.9 + soft, 1.9 - soft, from.y);
+    float pot    = smoothstep(soft, -soft, abs(from.x - 0.72) - 0.13 - 0.1 * from.y) * smoothstep(0.42 + soft, 0.42 - soft, from.y);
+    vec2  grown  = from - vec2(0.72, 0.42);
+    float angle  = atan(grown.x, max(grown.y, 1e-3));
+    float blade  = abs(fract(angle * 2.9 + 0.5) - 0.5) / 2.9 * length(grown);
+    float tall   = 0.95 + 0.25 * sin(floor(angle * 2.9 + 0.5) * 2.4 + seed);
+    float leaves = smoothstep(soft, -soft, blade - 0.055 * sin(3.14159 * clamp(length(grown) / tall, 0.0, 1.0)) - 0.004) * step(length(grown), tall) * step(0.0, grown.y);
+    if (pick < 0.55)
+    {
+        return vec4(mix(mix(vec3(0.20, 0.17, 0.15), vec3(0.05, 0.05, 0.06), clamp(chair, 0.0, 1.0)), vec3(0.03), screen), clamp(desk + screen + chair, 0.0, 1.0));
+    }
+    if (pick < 0.72)
+    {
+        float row    = floor(from.y / 0.38);
+        float high   = from.y - row * 0.38;
+        float volume = floor(from.x / 0.05);
+        float book   = random(vec2(volume, row + seed));
+        float stands = smoothstep(0.24 + 0.09 * book + soft, 0.24 + 0.09 * book - soft, high) * step(0.18, random(vec2(floor(from.x / 0.23), row + seed * 3.0)));
+        vec3  spine  = mix(mix(vec3(0.36, 0.30, 0.24), vec3(0.14, 0.17, 0.22), step(0.45, book)), vec3(0.34, 0.14, 0.11), step(0.85, book));
+        vec3  filled = mix(vec3(0.10, 0.08, 0.07), spine, stands);
+        vec3  plain  = vec3(0.20, 0.16, 0.14);
+        return vec4(mix(mix(vec3(0.24, 0.18, 0.13), filled, smoothstep(0.035 - soft, 0.035 + soft, high)), plain, smoothstep(0.02, 0.05, soft)), shelf);
+    }
+    if (pick < 0.84)
+    {
+        return vec4(mix(vec3(0.05, 0.085, 0.04) * (0.7 + 0.6 * length(grown)), vec3(0.26, 0.21, 0.17), pot), clamp(pot + leaves, 0.0, 1.0));
+    }
+    return vec4(0.0);
+}
+
+void surface(spot here, inout look shown)
+{
+    vec3  place  = -here.toward_eye * here.distance;
+    vec3  by_x   = dFdx(place);
+    vec3  by_y   = dFdy(place);
+    vec2  at_x   = dFdx(here.at);
+    vec2  at_y   = dFdy(here.at);
+    float turned = at_x.x * at_y.y - at_y.x * at_x.y;
+    turned       = abs(turned) < 1e-12 ? 1e-12 : turned;
+    vec3  across = (by_x * at_y.y - by_y * at_x.y) / turned;
+    vec3  upward = (by_y * at_x.x - by_x * at_y.x) / turned;
+    vec2  size   = clamp(vec2(length(across), length(upward)) * 0.988, vec2(0.5), vec2(12.0));
+    vec2  pane   = floor(here.at);
+    vec2  share  = clamp((fract(here.at) - 0.5) / 0.988 + 0.5, 0.0, 1.0);
+    vec3  middle = here.world - across * (share.x - 0.5) * 0.988 - upward * (share.y - 0.5) * 0.988;
+
+    vec2  storey = vec2(floor(middle.y / 3.5 + 0.37), floor(dot(middle, here.normal) / 7.0 + 0.37) * 3.0 + floor(here.normal.x * 2.0 + 0.5) * 11.0);
+    float tenant = random(storey + 3.1);
+    float tone   = random(storey + 9.7);
+    float opened = step(tenant, shared);
+    float chance = mix(random(pane + 1.7), random(storey + 17.3), opened);
+    float is_on  = step(empty, chance);
+
+    float wide   = size.x + 0.2;
+    float high   = size.y + sill + above;
+    vec2  from   = share * size + vec2(0.1, sill);
+    vec3  into   = vec3(dot(-here.toward_eye, normalize(across)), dot(-here.toward_eye, normalize(upward)), max(dot(here.toward_eye, here.normal), 0.03));
+    into.xy      = mix(vec2(1e-4), into.xy, step(vec2(1e-4), abs(into.xy)));
+    float deep   = mix(4.2 + 1.6 * random(pane + 5.0), 9.5, opened);
+    float side   = opened > 0.5 ? 1000.0 : ((into.x > 0.0 ? wide : 0.0) - from.x) / into.x;
+    float level  = ((into.y > 0.0 ? high : 0.0) - from.y) / into.y;
+    float back   = deep / into.z;
+    float far    = min(min(side, level), back);
+    vec3  met    = vec3(from, 0.0) + into * far;
+    float fine   = here.distance * 0.0012;
+    float near   = smoothstep(170.0, 50.0, here.distance);
+
+    float panels = opened > 0.5 ? wide / max(floor(wide / 2.7 + 0.5), 1.0) : wide;
+    vec2  lamp   = vec2(mod(met.x, panels) - panels * 0.5, mod(met.z, panel_apart) - panel_apart * 0.5);
+    float row    = opened > 0.5 ? 1.0 : step(met.z, panel_apart * 2.0);
+    float night  = step(0.72, random(pane + 91.0));
+    float strip  = Between(lamp.x, -0.62, 0.62, fine + 0.01) * Between(lamp.y, -0.17, 0.17, fine + 0.01) * row;
+    float spread = 1.0 / (1.0 + 0.22 * dot(lamp, lamp));
+    float drop   = high - met.y;
+    float wash   = mix(1.0, 0.55, smoothstep(0.3, 2.6, drop)) * mix(0.35, 1.0, smoothstep(0.0, 0.35, drop));
+    float corner = opened > 0.5 ? 1.0 : mix(0.55, 1.0, smoothstep(0.0, 0.5, min(met.x, wide - met.x)));
+
+    vec3  wall   = mix(vec3(0.56, 0.50, 0.43), mix(vec3(0.42, 0.45, 0.46), vec3(0.50, 0.33, 0.24), step(0.72, random(pane + 31.0))), step(0.55, random(pane + 21.0)));
+    wall         = mix(wall, vec3(0.50, 0.47, 0.43), opened);
+    float hung   = Between(met.x, wide * 0.5 - 0.7, wide * 0.5 + 0.7, fine + 0.01) * Between(met.y, 1.25, 2.1, fine + 0.01) * step(0.5, random(pane + 41.0)) * (1.0 - opened);
+    float gate   = Between(mod(met.x, 5.4), 0.5, 1.4, fine + 0.01) * step(met.y, 2.1) * opened;
+    vec3  seen   = vec3(0.0);
+    if (far == level)
+    {
+        float tile = mix(1.0, 0.86 + 0.14 * step(0.03, fract(met.x / 0.6)) * step(0.03, fract(met.z / 0.6)), near);
+        seen = into.y > 0.0 ? vec3(0.20) * tile * (0.7 + 0.5 * spread) + vec3(2.4 * mix(0.06, 1.0, is_on)) * strip : vec3(0.17, 0.15, 0.14) * (0.55 + 0.75 * spread);
+    }
+    else
+    {
+        seen = mix(mix(wall, wall * vec3(0.35, 0.42, 0.5) + vec3(0.03), hung), wall * 0.35, gate) * wash * corner * (far == side ? 0.55 + 0.4 * spread : 0.85);
+    }
+    for (int plane = 0; plane < 3; ++plane)
+    {
+        float depth = opened > 0.5 ? 7.2 - 2.4 * float(plane) : deep - 0.5 - 1.5 * float(plane);
+        float reach = depth / into.z;
+        vec2  stood = from + into.xy * reach;
+        if (reach < far && stood.y < 2.0 && (opened > 0.5 || plane != 1))
+        {
+            vec4 thing = Furniture(stood, dot(storey, vec2(1.0, 3.0)) + float(plane) * 5.0 + (1.0 - opened) * dot(pane, vec2(1.0, 7.0)), fine + 0.008);
+            seen = mix(seen, thing.rgb * (0.55 + 0.5 * smoothstep(0.0, 1.2, stood.y)), thing.a * near);
+        }
+    }
+    vec3  warmth = tone < 0.5 ? vec3(1.0, 0.74, 0.47) : tone < 0.88 ? vec3(1.0, 0.90, 0.74) : vec3(0.82, 0.93, 1.0);
+    float level_of_light = mix(mix(0.0012, 0.02, night), mix(0.32, 1.0, random(storey + 61.0)) * (0.85 + 0.3 * random(pane + 61.0)), is_on);
+
+    float low    = high * (1.0 - 0.75 * random(pane + 33.0) * step(1.0 - blinds, random(pane + 47.0)));
+    float shut   = smoothstep(low - 0.02 - fine, low + 0.02 + fine, from.y);
+    float slat   = mix(0.8, 0.55 + 0.45 * smoothstep(0.1, 0.35, abs(fract(from.y / 0.08) - 0.5)), smoothstep(30.0, 10.0, here.distance));
+    seen         = mix(seen, vec3(0.20, 0.18, 0.16) * slat, shut * (1.0 - opened));
+
+    shown.glow   = seen * warmth * level_of_light * light * mix(20.0, 11.0, smoothstep(60.0, 260.0, here.distance)) * (0.45 + 0.55 * clamp(into.z * 1.5, 0.0, 1.0));
+    shown.color *= mix(0.42, 1.15, pow(1.0 - clamp(into.z, 0.0, 1.0), 2.0));
+    shown.normal = normalize(shown.normal + (vec3(random(pane + 71.0), random(pane + 73.0), random(pane + 79.0)) - 0.5) * tilt);
+}

@@ -1,0 +1,18 @@
+// Polished alloy: fine brushing that follows the building, thin joints between the sheets, no rust.
+slider sheet   = 3.5 from 0.5 to 12
+slider brushed = 0.5 from 0 to 1
+
+void surface(spot here, inout look shown)
+{
+    vec3  along  = normalize(cross(vec3(0.0, 1.0, 0.0), here.normal) + vec3(1e-5, 0.0, 0.0));
+    vec2  at     = vec2(dot(here.world, along) + dot(here.normal.xz, vec2(0.37, 0.71)), here.world.y);
+    float near   = smoothstep(60.0, 12.0, here.distance);
+    vec4  grain  = mottle(vec2(at.x * 1.9, at.y * 0.045));
+    float own    = random(floor(at / vec2(sheet * 0.5, sheet)) + 5.0);
+    vec2  edge   = abs(fract(at / vec2(sheet * 0.5, sheet)) - 0.5) * vec2(sheet * 0.5, sheet);
+    float joint  = near * max(smoothstep(0.012, 0.004, sheet * 0.25 - edge.x), smoothstep(0.012, 0.004, sheet * 0.5 - edge.y));
+
+    shown.color     = shown.color * (0.93 + 0.1 * own) * (1.0 - 0.1 * near * brushed * (grain.x - 0.5)) * (1.0 - 0.75 * joint);
+    shown.roughness = clamp(shown.roughness + brushed * 0.1 * grain.y + 0.06 * own, 0.05, 1.0);
+    shown.metalness = 1.0;
+}

@@ -580,82 +580,82 @@ mass cyberfall:core_quarter
         fills_gaps = true
         floor      = cyberfall:slab_ground
     lot low_terracotta
-        kind        = cyberfall:barrio_terracotta
+        kind        = cyberfall:smoke_glass
         weight      = 2.2
         lowest      = 11
         highest     = 25
         works       = cyberfall:metal_block
     lot low_terracotta_shop
         kind        = cyberfall:barrio_terracotta
-        weight      = 1.4
+        weight      = 0.35
         lowest      = 14
         highest     = 25
         front       = cyberfall:street_shops
         works       = cyberfall:metal_block
     lot low_yellow
-        kind        = cyberfall:barrio_yellow
-        weight      = 1.6
+        kind        = cyberfall:sand_glass
+        weight      = 2
         lowest      = 11
         highest     = 22
         works       = cyberfall:metal_block
     lot low_crimson_shop
-        kind        = cyberfall:barrio_crimson
-        weight      = 1.8
+        kind        = cyberfall:bronze_glass
+        weight      = 1.1
         lowest      = 14
         highest     = 28
         front       = cyberfall:street_shops
         works       = cyberfall:metal_block
     lot low_sand_shop
         kind        = cyberfall:barrio_sand
-        weight      = 1.6
+        weight      = 0.3
         lowest      = 11
         highest     = 25
         front       = cyberfall:street_shops
         works       = cyberfall:metal_block
     lot low_rust
-        kind        = cyberfall:barrio_rust
-        weight      = 1.2
+        kind        = cyberfall:sage_glass
+        weight      = 1.5
         lowest      = 14
         highest     = 28
         works       = cyberfall:metal_block
     lot mid_clay
-        kind        = cyberfall:clay_plate
-        weight      = 1.4
+        kind        = cyberfall:copper_glass
+        weight      = 0.6
         lowest      = 28
         highest     = 46
         front       = cyberfall:street_shops
         works       = cyberfall:metal_block
     lot mid_red
-        kind        = cyberfall:red_plate
-        weight      = 1.2
+        kind        = cyberfall:sand_glass
+        weight      = 1.5
         lowest      = 32
         highest     = 56
         front       = cyberfall:street_shops
         works       = cyberfall:metal_block
     lot mid_teal
-        kind        = cyberfall:teal_plate
-        weight      = 0.7
+        kind        = cyberfall:sage_glass
+        weight      = 1.2
         lowest      = 28
         highest     = 52
         front       = cyberfall:street_shops
         works       = cyberfall:metal_block
     lot mid_yellow
-        kind        = cyberfall:yellow_plate
-        weight      = 1.0
+        kind        = cyberfall:smoke_glass
+        weight      = 0.8
         lowest      = 35
         highest     = 60
         front       = cyberfall:street_shops
         works       = cyberfall:metal_block
     lot mid_desert
-        kind        = cyberfall:desert_plate
-        weight      = 1.2
+        kind        = cyberfall:bronze_glass
+        weight      = 0.9
         lowest      = 28
         highest     = 49
         front       = cyberfall:street_shops
         works       = cyberfall:metal_block
     lot tall_dark
-        kind        = cyberfall:dark_tower
-        weight      = 1.2
+        kind        = cyberfall:smoke_glass
+        weight      = 1.5
         lowest      = 70
         highest     = 130
         podium      = 18
@@ -664,14 +664,14 @@ mass cyberfall:core_quarter
         front       = cyberfall:street_shops
         works       = cyberfall:metal_block
     lot tall_black
-        kind        = cyberfall:black_plate
-        weight      = 1.4
+        kind        = cyberfall:sand_glass
+        weight      = 1.2
         lowest      = 60
         highest     = 115
         front       = cyberfall:street_shops
         works       = cyberfall:metal_block
     lot tall_gold
-        kind        = cyberfall:gold_tower
+        kind        = cyberfall:bronze_glass
         weight      = 0.6
         lowest      = 63
         highest     = 110

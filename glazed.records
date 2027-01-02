@@ -1,0 +1,252 @@
+part glazed
+    frame   : finish  = cyberfall:alloy_silver
+    second  : finish  = cyberfall:alloy_gunmetal
+    line    : finish
+    rooms   : finish  = cyberfall:rooms_smoke
+    storey  : number  = 3.5 m
+    bay     : number  = 5.4 m
+    pattern : integer = 0
+    belts   : integer = 6
+    solid   : number  = 0.08
+
+finish cyberfall:alloy_chrome
+    red       = 1.0
+    green     = 0.97
+    blue      = 0.93
+    roughness = 0.08
+    metalness = 1
+    shader    = "polished"
+    settings  = "sheet 3.5 brushed 0.1"
+    surface   = base:metal
+    paint     = true
+
+finish cyberfall:alloy_silver
+    red       = 0.84
+    green     = 0.82
+    blue      = 0.78
+    roughness = 0.2
+    metalness = 1
+    shader    = "polished"
+    settings  = "sheet 3.5 brushed 0.5"
+    surface   = base:metal
+    paint     = true
+
+finish cyberfall:alloy_gold
+    red       = 1.1
+    green     = 0.7
+    blue      = 0.3
+    roughness = 0.16
+    metalness = 1
+    shader    = "polished"
+    settings  = "sheet 3.5 brushed 0.5"
+    surface   = base:metal
+    paint     = true
+
+finish cyberfall:alloy_bronze
+    red       = 0.66
+    green     = 0.45
+    blue      = 0.28
+    roughness = 0.2
+    metalness = 1
+    shader    = "polished"
+    settings  = "sheet 3.5 brushed 0.5"
+    surface   = base:metal
+    paint     = true
+
+finish cyberfall:alloy_rose_gold
+    red       = 1.0
+    green     = 0.68
+    blue      = 0.53
+    roughness = 0.16
+    metalness = 1
+    shader    = "polished"
+    settings  = "sheet 3.5 brushed 0.5"
+    surface   = base:metal
+    paint     = true
+
+finish cyberfall:alloy_gunmetal
+    red       = 0.34
+    green     = 0.34
+    blue      = 0.34
+    roughness = 0.18
+    metalness = 1
+    shader    = "polished"
+    settings  = "sheet 3.5 brushed 0.5"
+    surface   = base:metal
+    paint     = true
+
+finish cyberfall:glaze_bronze
+    red       = 0.46
+    green     = 0.45
+    blue      = 0.44
+    roughness = 0.27
+    metalness = 1
+    surface   = base:stone
+
+finish cyberfall:glaze_smoke
+    red       = 0.36
+    green     = 0.38
+    blue      = 0.41
+    roughness = 0.27
+    metalness = 1
+    surface   = base:stone
+
+finish cyberfall:glaze_copper
+    red       = 0.5
+    green     = 0.45
+    blue      = 0.42
+    roughness = 0.27
+    metalness = 1
+    surface   = base:stone
+
+finish cyberfall:glaze_sage
+    red       = 0.4
+    green     = 0.47
+    blue      = 0.47
+    roughness = 0.27
+    metalness = 1
+    surface   = base:stone
+
+finish cyberfall:glaze_sand
+    red       = 0.64
+    green     = 0.68
+    blue      = 0.72
+    roughness = 0.27
+    metalness = 1
+    surface   = base:stone
+
+finish cyberfall:rooms_bronze
+    red       = 0.46
+    green     = 0.45
+    blue      = 0.44
+    roughness = 0.27
+    metalness = 1
+    glow      = 0.2
+    shader    = "lit_rooms"
+    settings  = "light 0.7 empty 0.58 shared 0.5 blinds 0.3 sill 0.35 above 0.3"
+    surface   = base:stone
+
+finish cyberfall:rooms_smoke
+    red       = 0.36
+    green     = 0.38
+    blue      = 0.41
+    roughness = 0.27
+    metalness = 1
+    glow      = 0.2
+    shader    = "lit_rooms"
+    settings  = "light 0.7 empty 0.65 shared 0.65 blinds 0.2 sill 0.35 above 0.3"
+    surface   = base:stone
+
+finish cyberfall:rooms_copper
+    red       = 0.5
+    green     = 0.45
+    blue      = 0.42
+    roughness = 0.27
+    metalness = 1
+    glow      = 0.2
+    shader    = "lit_rooms"
+    settings  = "light 0.7 empty 0.55 shared 0.45 blinds 0.35 sill 0.8 above 0.3"
+    surface   = base:stone
+
+finish cyberfall:rooms_sage
+    red       = 0.4
+    green     = 0.47
+    blue      = 0.47
+    roughness = 0.27
+    metalness = 1
+    glow      = 0.2
+    shader    = "lit_rooms"
+    settings  = "light 0.7 empty 0.70 shared 0.35 blinds 0.4 sill 0.35 above 0.3"
+    surface   = base:stone
+
+finish cyberfall:rooms_sand
+    red       = 0.64
+    green     = 0.68
+    blue      = 0.72
+    roughness = 0.27
+    metalness = 1
+    glow      = 0.2
+    shader    = "lit_rooms"
+    settings  = "light 0.7 empty 0.60 shared 0.6 blinds 0.25 sill 0.35 above 0.3"
+    surface   = base:stone
+
+mass cyberfall:bronze_glass
+    name  = "Bronze Glass"
+    group = "Glass"
+    walls = cyberfall:glaze_bronze
+    roof  = cyberfall:alloy_gunmetal
+    under = cyberfall:alloy_gunmetal
+    inner = cyberfall:glaze_bronze
+    surround = cyberfall:bolted_plate
+    glazed
+        rooms   = cyberfall:rooms_bronze
+        frame   = cyberfall:alloy_gold
+        second  = cyberfall:alloy_gunmetal
+        line    = cyberfall:line_amber
+        pattern = 0
+        belts   = 6
+        solid   = 0.08
+
+mass cyberfall:smoke_glass
+    name  = "Smoke Glass"
+    group = "Glass"
+    walls = cyberfall:glaze_smoke
+    roof  = cyberfall:alloy_gunmetal
+    under = cyberfall:alloy_gunmetal
+    inner = cyberfall:glaze_smoke
+    surround = cyberfall:bolted_plate
+    glazed
+        rooms   = cyberfall:rooms_smoke
+        frame   = cyberfall:alloy_chrome
+        second  = cyberfall:alloy_silver
+        pattern = 2
+        belts   = 9
+        solid   = 0.05
+
+mass cyberfall:copper_glass
+    name  = "Copper Glass"
+    group = "Glass"
+    walls = cyberfall:glaze_copper
+    roof  = cyberfall:alloy_gunmetal
+    under = cyberfall:alloy_gunmetal
+    inner = cyberfall:glaze_copper
+    surround = cyberfall:bolted_plate
+    glazed
+        rooms   = cyberfall:rooms_copper
+        frame   = cyberfall:alloy_bronze
+        second  = cyberfall:alloy_silver
+        pattern = 1
+        belts   = 5
+        solid   = 0.08
+
+mass cyberfall:sage_glass
+    name  = "Sage Glass"
+    group = "Glass"
+    walls = cyberfall:glaze_sage
+    roof  = cyberfall:alloy_gunmetal
+    under = cyberfall:alloy_gunmetal
+    inner = cyberfall:glaze_sage
+    surround = cyberfall:bolted_plate
+    glazed
+        rooms   = cyberfall:rooms_sage
+        frame   = cyberfall:alloy_silver
+        second  = cyberfall:alloy_gunmetal
+        pattern = 0
+        belts   = 7
+        solid   = 0.08
+
+mass cyberfall:sand_glass
+    name  = "Silver Glass"
+    group = "Glass"
+    walls = cyberfall:glaze_sand
+    roof  = cyberfall:alloy_gunmetal
+    under = cyberfall:alloy_gunmetal
+    inner = cyberfall:glaze_sand
+    surround = cyberfall:bolted_plate
+    glazed
+        rooms   = cyberfall:rooms_sand
+        frame   = cyberfall:alloy_chrome
+        second  = cyberfall:alloy_gold
+        pattern = 2
+        belts   = 8
+        solid   = 0.05

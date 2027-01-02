@@ -400,15 +400,15 @@ inside cyberfall:oasis_city/diner_door anew
         cyberfall:cantina_bar_stool stool_7 at 6.030 -3.280 yaw 180
         cyberfall:cantina_bar_stool stool_8 at 6.910 -3.280 yaw 180
         marker counter at 2.600 -5.020 yaw 180
-        cyberfall:wells_coffee at 6.700 -4.200 yaw 180 above 1.180
-        cyberfall:basket_of_bread bread at 5.300 -4.150 yaw 10 above 1.180
-        cyberfall:napkins napkins_1 at 1.300 -4.000 yaw 20 above 1.180
-        cyberfall:ketchup ketchup_1 at 1.550 -4.050 yaw 0 above 1.180
-        cyberfall:shaker shaker_1 at 1.680 -3.950 yaw 0 above 1.180
-        cyberfall:mug_cream mug_1 at 2.400 -3.950 yaw 70 above 1.180
-        cyberfall:plate plate_1 at 3.500 -4.000 yaw 0 above 1.180
-        cyberfall:mug_red mug_2 at 6.250 -4.100 yaw 200 above 1.180
-        cyberfall:mug_cream mug_3 at 6.300 -4.300 yaw 10 above 1.180
+        cyberfall:wells_coffee at 6.700 -4.200 yaw 180 above 1.070
+        cyberfall:basket_of_bread bread at 5.325 -4.150 yaw 10 above 1.070
+        cyberfall:napkins napkins_1 at 1.300 -4.000 yaw 20 above 1.070
+        cyberfall:ketchup ketchup_1 at 1.550 -4.050 yaw 0 above 1.070
+        cyberfall:shaker shaker_1 at 1.680 -3.950 yaw 0 above 1.070
+        cyberfall:mug_cream mug_1 at 2.400 -3.950 yaw 70 above 1.070
+        cyberfall:plate plate_1 at 3.500 -4.000 yaw 0 above 1.070
+        cyberfall:mug_red mug_2 at 6.250 -4.100 yaw 200 above 1.070
+        cyberfall:mug_cream mug_3 at 6.300 -4.300 yaw 10 above 1.070
         cyberfall:cantina_booth booth_1 at -9.300 -1.050 yaw 90
         cyberfall:cantina_booth booth_2 at -7.300 -1.050 yaw 270
         cyberfall:laid_table table_1 at -8.300 -1.050 yaw 90
@@ -712,12 +712,12 @@ inside cyberfall:oasis_city/bar_door anew
         cyberfall:shelf_of_bottles shelf_1 at -4.100 -7.340 yaw 0
         cyberfall:shelf_of_drinks shelf_2 at -2.800 -7.340 yaw 0
         cyberfall:staff_lockers safe at -1.200 -7.300 yaw 0 lock.level 40 lock.locked true
-        cyberfall:mug_red mug_1 at -2.500 -4.900 yaw 30 above 1.180
-        cyberfall:beer beer_1 at -3.800 -4.800 yaw 0 above 1.180
-        cyberfall:beer beer_2 at -4.600 -4.900 yaw 0 above 1.180
-        cyberfall:bowl bowl_1 at -3.100 -4.800 yaw 0 above 1.180
-        cyberfall:whiskey whiskey_1 at -2.200 -5.100 yaw 0 above 1.180
-        cyberfall:bar_stereo_lake music at -4.900 -5.150 yaw 0 above 1.180
+        cyberfall:mug_red mug_1 at -2.500 -4.900 yaw 30 above 1.070
+        cyberfall:beer beer_1 at -3.800 -4.800 yaw 0 above 1.070
+        cyberfall:beer beer_2 at -4.600 -4.900 yaw 0 above 1.070
+        cyberfall:bowl bowl_1 at -3.100 -4.800 yaw 0 above 1.070
+        cyberfall:whiskey whiskey_1 at -2.200 -5.100 yaw 0 above 1.070
+        cyberfall:bar_stereo_lake music at -4.420 -5.150 yaw 0 above 1.070
         cyberfall:cantina_booth booth_1 at 9.800 -1.900 yaw 270
         cyberfall:diner_table_1 at 8.800 -1.900 yaw 90
         cyberfall:cantina_booth booth_2 at 7.800 -1.900 yaw 90

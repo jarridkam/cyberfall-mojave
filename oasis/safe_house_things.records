@@ -1,0 +1,38 @@
+prototype cyberfall:plane_fuselage
+    name          = "Plane Wreck"
+    group         = "Scale House"
+    mesh          = "plane_fuselage"
+    surface       = base:metal
+    layer         = 0
+    scatter       = 0
+    collision     = "mesh"
+    draw_distance = 3
+
+prototype cyberfall:plane_fin
+    name          = "Tail Fin"
+    group         = "Scale House"
+    mesh          = "plane_fin"
+    surface       = base:metal
+    layer         = 0
+    scatter       = 0
+    collision     = "box"
+    draw_distance = 3
+
+prototype cyberfall:plane_engine
+    name      = "Plane Engine"
+    group     = "Scale House"
+    mesh      = "plane_engine"
+    surface   = base:metal
+    layer     = 1
+    scatter   = 0
+    collision = "box"
+
+prototype cyberfall:wing_roof
+    name          = "Roof from a Wing"
+    group         = "Scale House"
+    mesh          = "wing_roof"
+    surface       = base:metal
+    layer         = 0
+    scatter       = 0
+    collision     = "mesh"
+    draw_distance = 3

@@ -1,0 +1,196 @@
+# Written by tools/oasis_city/safe_house/place.py
+
+mass cyberfall:scale_house
+    name  = "Scale House"
+    group = "Scale House"
+    walls = cyberfall:wall_cream
+    roof  = cyberfall:raw_concrete
+    under = cyberfall:wall_cream
+    inner = cyberfall:wall_cream
+    roadside
+        ground = 0.150
+        walls_beside = cyberfall:wall_cream
+        trim = cyberfall:dark_trim
+        wood = cyberfall:wells_beam
+        pipe = cyberfall:sheet_rust
+        step = cyberfall:raw_concrete
+        glass = cyberfall:wells_window
+        light = cyberfall:line_amber
+        foot = cyberfall:raw_concrete
+        foot_height = 0.9
+    wall_piece piece_0
+        order = 0
+        wall = 18.0
+        kind = "flat"
+        at = 0
+        up = 3.5
+        width = 18.0
+        height = 0.55
+        depth = 0.2
+        finish = cyberfall:wall_terracotta
+    wall_piece piece_1
+        order = 1
+        wall = 12.9609
+        kind = "flat"
+        at = 0
+        up = 3.5
+        width = 12.961
+        height = 0.55
+        depth = 0.2
+        finish = cyberfall:wall_terracotta
+    wall_piece piece_2
+        order = 2
+        wall = 17.983
+        kind = "flat"
+        at = 0
+        up = 3.5
+        width = 17.983
+        height = 0.55
+        depth = 0.2
+        finish = cyberfall:wall_terracotta
+    wall_piece piece_3
+        order = 3
+        wall = 13.0
+        kind = "flat"
+        at = 0
+        up = 3.5
+        width = 13.0
+        height = 0.55
+        depth = 0.2
+        finish = cyberfall:wall_terracotta
+    wall_piece piece_4
+        order = 4
+        wall = 18.0
+        kind = "words"
+        at = 0.5
+        up = 3.58
+        width = 5.0
+        height = 0.38
+        depth = 0.2
+        words = "COUNTY SCALES"
+        finish = cyberfall:wall_cream
+    wall_piece piece_5
+        order = 5
+        wall = 18.0
+        kind = "gate"
+        at = 13.4
+        up = 0.02
+        width = 3.4
+        height = 2.75
+        finish = cyberfall:sheet_shutter
+    wall_piece piece_6
+        order = 6
+        wall = 18.0
+        kind = "barred"
+        at = 0.8
+        up = 1.0
+        width = 3.2
+        height = 1.6
+    wall_piece piece_7
+        order = 7
+        wall = 18.0
+        kind = "flat"
+        at = 9.2
+        up = 0.9
+        width = 2.4
+        height = 1.7
+        depth = 0.06
+        finish = cyberfall:sheet_plywood
+    wall_piece piece_8
+        order = 8
+        wall = 13.0
+        kind = "barred"
+        at = 8.8
+        up = 1.7
+        width = 1.8
+        height = 1.0
+    wall_piece piece_9
+        order = 9
+        wall = 13.0
+        kind = "flat"
+        at = 2.2
+        up = 1.1
+        width = 1.8
+        height = 1.3
+        depth = 0.06
+        finish = cyberfall:sheet_plywood
+    wall_piece piece_10
+        order = 10
+        wall = 13.0
+        kind = "meter"
+        at = 5.6
+        up = 1.1
+        width = 0.5
+        height = 0.75
+    wall_piece piece_11
+        order = 11
+        wall = 12.9609
+        kind = "barred"
+        at = 3.0
+        up = 1.9
+        width = 2.4
+        height = 0.9
+    wall_piece piece_12
+        order = 12
+        wall = 12.9609
+        kind = "window"
+        at = 9.3
+        up = 1.1
+        width = 1.6
+        height = 1.3
+    wall_piece piece_13
+        order = 13
+        wall = 12.9609
+        kind = "vent"
+        at = 7.3
+        up = 2.4
+        width = 0.9
+        height = 0.5
+    wall_piece piece_14
+        order = 14
+        wall = 17.983
+        kind = "door"
+        at = 4.403
+        up = 0.02
+        width = 1.16
+        height = 2.13
+        thing = cyberfall:plain_lamp
+    wall_piece piece_15
+        order = 15
+        wall = 17.983
+        kind = "flat"
+        at = 15.383
+        up = 1.2
+        width = 1.7
+        height = 1.2
+        depth = 0.06
+        finish = cyberfall:sheet_plywood
+
+mass cyberfall:scale_lot
+    name  = "Scale House Lot"
+    group = "Scale House"
+    walls = cyberfall:raw_concrete
+    roof  = cyberfall:county_asphalt
+    under = cyberfall:raw_concrete
+    inner = cyberfall:raw_concrete
+
+mass cyberfall:scale_deck
+    name  = "Truck Scale"
+    group = "Scale House"
+    walls = cyberfall:raw_concrete
+    roof  = cyberfall:sheet_rust
+    under = cyberfall:raw_concrete
+    inner = cyberfall:raw_concrete
+
+mass cyberfall:scale_rim
+    name  = "Scale Edge"
+    group = "Scale House"
+    walls = cyberfall:raw_concrete
+    roof  = cyberfall:scale_hazard
+    under = cyberfall:raw_concrete
+    inner = cyberfall:raw_concrete
+
+finish cyberfall:scale_hazard
+    texture   = "worn_hazard"
+    tiling    = 1
+    surface   = base:metal

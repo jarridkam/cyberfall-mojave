@@ -1,0 +1,147 @@
+scene cyberfall:oasis_city
+    cyberfall:scale_house scale_house_walls around 4191.000 1873.000 4173.000 1873.000 4173.017 1885.961 4191.000 1886.000 from -0.450 to 4.500
+    cyberfall:scale_lot scale_front around 4146.000 1842.000 4216.000 1842.000 4216.000 1873.400 4146.000 1873.400 from -0.400 to 0.090
+    cyberfall:scale_deck scale_plate around 4170.000 1850.200 4192.000 1850.200 4192.000 1853.800 4170.000 1853.800 from -0.400 to 0.125
+    cyberfall:scale_rim scale_edge_1 around 4169.600 1849.700 4192.400 1849.700 4192.400 1850.200 4169.600 1850.200 from -0.400 to 0.140
+    cyberfall:scale_rim scale_edge_2 around 4169.600 1853.800 4192.400 1853.800 4192.400 1854.300 4169.600 1854.300 from -0.400 to 0.140
+    cyberfall:entrance scale_house_door at 4185.000 1873.000 above 0.120 yaw 180
+    flatten safe_yard through 4164 1879 4200 1879 radius 32 fade 18 height 48.52
+    cyberfall:safe_house safe_house_ground around 4150 1845 4214 1845 4214 1908 4150 1908
+    cyberfall:looted_hauler looted_hauler at 4205.500 1852.500 above 0.075 yaw 96 vehicle.fuel 0
+    cyberfall:crate_old at 4199.400 1856.400 above 0.090 yaw 20
+    cyberfall:crate_old at 4200.600 1857.600 above 0.088 yaw 71
+    cyberfall:carton_deep at 4201.200 1855.800 above 0.087 yaw 130
+    cyberfall:carton_low at 4198.300 1858.200 above 0.091 yaw 40
+    cyberfall:low_bench bench_front at 4180.800 1871.900 above 0.090 yaw 180
+    marker scale_post at 4188.500 1868.500 above 0.090 yaw 0
+    cyberfall:wells_sign_light at 4188.000 1871.700 above 3.400 yaw 180
+    cyberfall:wing_roof wing_roof at 4196.200 1893.500 above 0.000 yaw 8
+    base:fire_barrel yard_fire at 4195.900 1896.600 above 0.000 yaw 0
+    cyberfall:ranch_chair yard_chair_1 at 4194.000 1896.200 above 0.000 yaw 80
+    cyberfall:ranch_chair yard_chair_2 at 4197.800 1897.000 above 0.000 yaw 262
+    cyberfall:ranch_chair yard_chair_3 at 4196.300 1894.700 above 0.000 yaw 5
+    cyberfall:plane_fuselage plane_body at 4166.400 1896.600 above -0.050 yaw 12
+    cyberfall:plane_fin plane_fin at 4176.000 1902.400 above -0.050 yaw 130
+    cyberfall:plane_engine engine_2 at 4182.400 1894.200 above 0.000 yaw 34
+    cyberfall:wells_workbench yard_bench at 4196.900 1891.200 above 0.000 yaw 188
+    cyberfall:wells_oil_rack at 4188.600 1893.400 above 0.000 yaw 75
+    cyberfall:blue_crate at 4193.000 1891.300 above 0.000 yaw 12
+    cyberfall:red_crate at 4199.200 1891.600 above 0.000 yaw 80
+    cyberfall:road_barricade at 4160.500 1846.400 above -0.001 yaw 12
+    cyberfall:road_barricade at 4163.400 1847.600 above 0.064 yaw 30
+    cyberfall:road_barricade at 4200.500 1846.000 above 0.086 yaw 352
+    cyberfall:wells_wreck_1 at 4186.000 1902.000 above 0.000 yaw 100
+    cyberfall:wells_wreck_2 at 4206.500 1879.500 above 0.000 yaw 12
+    cyberfall:wells_tire_stack at 4189.600 1888.200 above 0.000 yaw 40
+    cyberfall:wells_propane at 4176.500 1887.900 above 0.000 yaw 180
+    cyberfall:wells_dumpster at 4171.200 1888.600 above 0.000 yaw 180
+    cyberfall:wells_fence at 4160.500 1906.200 above 0.000 yaw 0
+    cyberfall:wells_fence at 4163.520 1906.200 above 0.000 yaw 0
+    cyberfall:wells_fence at 4166.540 1906.200 above 0.000 yaw 0
+    cyberfall:wells_fence at 4169.560 1906.200 above 0.000 yaw 0
+    cyberfall:wells_fence at 4172.580 1906.200 above 0.000 yaw 0
+    cyberfall:wells_fence at 4175.600 1906.200 above 0.000 yaw 0
+    cyberfall:wells_fence at 4178.620 1906.200 above 0.000 yaw 0
+    cyberfall:wells_fence at 4181.640 1906.200 above 0.000 yaw 0
+    cyberfall:wells_fence at 4184.660 1906.200 above 0.000 yaw 0
+    cyberfall:wells_fence at 4187.680 1906.200 above 0.000 yaw 0
+    cyberfall:wells_fence at 4193.720 1906.200 above 0.000 yaw 0
+    cyberfall:wells_fence at 4196.740 1906.200 above 0.000 yaw 0
+    cyberfall:wells_fence at 4199.760 1906.200 above 0.000 yaw 0
+    cyberfall:wells_fence at 4202.780 1906.200 above 0.000 yaw 0
+    cyberfall:wells_fence at 4159.000 1886.600 above 0.000 yaw 90
+    cyberfall:wells_fence at 4159.000 1895.660 above 0.000 yaw 90
+    cyberfall:wells_fence at 4159.000 1898.680 above 0.000 yaw 90
+    cyberfall:wells_fence at 4159.000 1901.700 above 0.000 yaw 90
+    cyberfall:wells_fence at 4159.000 1904.720 above 0.000 yaw 90
+    cyberfall:wells_fence at 4204.400 1886.600 above 0.000 yaw 90
+    cyberfall:wells_fence at 4204.400 1889.620 above 0.000 yaw 90
+    cyberfall:wells_fence at 4204.400 1892.640 above 0.000 yaw 90
+    cyberfall:wells_fence at 4204.400 1895.660 above 0.000 yaw 90
+    cyberfall:wells_fence at 4204.400 1898.680 above 0.000 yaw 90
+    cyberfall:wells_fence at 4204.400 1901.700 above 0.000 yaw 90
+    cyberfall:wells_fence at 4204.400 1904.720 above 0.000 yaw 90
+    cyberfall:wells_solar_rack at 4180.000 1879.000 above 4.500 yaw 180
+    cyberfall:wells_dish at 4187.000 1877.000 above 4.500 yaw 150
+    cyberfall:wells_cooler at 4186.000 1882.000 above 4.500 yaw 180
+    cyberfall:sentinel_keeper sentinel_keeper at 4187.200 1877.350 above 0.180 yaw 180 posted.by cyberfall:safe_house/sentinels day.routine cyberfall:sentinel_counter day.home cyberfall:oasis_city/scale_house_door/bed_1 day.work cyberfall:oasis_city/scale_house_door/counter_side day.leisure cyberfall:oasis_city/scale_house_door/chair_hall trade.stock cyberfall:sentinel_goods trade.store cyberfall:oasis_city/scale_house_door/safe trade.money 380
+    cyberfall:sentinel_smith sentinel_smith at 4174.800 1875.200 above 0.180 yaw 270 posted.by cyberfall:safe_house/sentinels day.routine cyberfall:sentinel_bench day.home cyberfall:oasis_city/scale_house_door/bed_2 day.work cyberfall:oasis_city/scale_house_door/bench_side day.leisure cyberfall:oasis_city/yard_chair_1
+    cyberfall:sentinel_guard sentinel_guard at 4188.500 1868.500 above 0.090 yaw 180 posted.by cyberfall:safe_house/sentinels day.routine cyberfall:sentinel_watch day.home cyberfall:oasis_city/scale_house_door/bed_3 day.work cyberfall:oasis_city/scale_post day.leisure cyberfall:oasis_city/yard_chair_2
+    cyberfall:sentinel_lookout sentinel_lookout at 4197.500 1889.500 above 0.000 yaw 180 posted.by cyberfall:safe_house/sentinels day.routine cyberfall:sentinel_night day.home cyberfall:oasis_city/scale_house_door/bed_4 day.work cyberfall:oasis_city/scale_post day.leisure cyberfall:oasis_city/yard_chair_3
+    cyberfall:militia_captain militia_captain at 4187.200 1875.000 above 0.180 yaw 180 posted.by cyberfall:safe_house/militia
+    cyberfall:militia_radio militia_radio at 4178.400 1883.100 above 0.180 yaw 0 posted.by cyberfall:safe_house/militia
+    cyberfall:militia_rifle militia_rifle at 4186.500 1867.000 above 0.090 yaw 180 posted.by cyberfall:safe_house/militia
+    cyberfall:militia_yard militia_yard at 4190.500 1891.000 above 0.000 yaw 200 posted.by cyberfall:safe_house/militia
+    cyberfall:scavenger_knife scavenger_knife at 4194.500 1864.000 above 0.090 yaw 150 posted.by cyberfall:safe_house/scavengers
+    cyberfall:scavenger_gun scavenger_gun at 4183.500 1876.200 above 0.180 yaw 180 posted.by cyberfall:safe_house/scavengers
+    cyberfall:scavenger_old scavenger_old at 4197.400 1895.400 above 0.000 yaw 300 posted.by cyberfall:safe_house/scavengers
+
+inside cyberfall:oasis_city/scale_house_door anew
+    storey ground level 0.06 height 3.2 floor cyberfall:room_concrete walls cyberfall:wells_plaster_sand ceiling cyberfall:room_dark_ceiling
+        room hall -5.700 -5.600 6.300 -5.600 6.300 -0.300 -5.700 -0.300
+        room store -5.700 -12.700 2.000 -12.700 2.000 -5.750 -5.700 -5.750 floor cyberfall:room_concrete walls cyberfall:room_concrete
+        room sleeping 2.150 -12.700 11.700 -12.700 11.700 -7.850 2.150 -7.850
+        room bay_room 6.450 -7.700 11.700 -7.700 11.700 -0.300 6.450 -0.300 walls cyberfall:room_concrete
+        room wash 2.150 -7.700 6.300 -7.700 6.300 -5.750 2.150 -5.750 floor cyberfall:room_floor_tiles walls cyberfall:room_stucco
+        opening bay at 9.100 -0.100 width 3.4 height 2.75 outside 1
+        opening store_way at -4.400 -5.675 width 1.16 height 2.13
+        opening bay_way at 6.375 -2.600 width 1.3 height 2.3
+        opening sleeping_way at 10.200 -7.775 width 1.16 height 2.13
+        opening wash_way at 4.200 -7.775 width 1.16 height 2.13
+        opening store_back_way at 2.075 -8.900 width 1.16 height 2.13
+        opening yard at 7.000 -12.890 width 1.16 height 2.13 outside 1
+        opening loose_window at -0.600 -12.890 width 1.05 height 1.15 rise 1.25 outside 1
+        cyberfall:back_door street_door at -0.555 -0.110 yaw 0 scale 1.04
+        cyberfall:back_door store_way_leaf at -4.977 -5.675 yaw 0 lock.locked true lock.level 45
+        cyberfall:building_door sleeping_way_leaf at 9.623 -7.775 yaw 0
+        cyberfall:building_door wash_way_leaf at 3.623 -7.775 yaw 0
+        cyberfall:building_door store_back_way_leaf at 2.075 -8.323 yaw 90
+        cyberfall:back_door yard_leaf at 7.577 -12.890 yaw 180 lock.locked true lock.level 30
+        cyberfall:bar_counter_1 counter at -2.200 -3.300 yaw 0
+        marker counter_side at -2.200 -4.350 yaw 180
+        cyberfall:sentinel_computer computer at -1.300 -3.300 yaw 180 above 1.070 posted.by cyberfall:safe_house/sentinels computer.look cyberfall:screen_service computer.files cyberfall:sentinel_files computer.level 35 computer.locked true computer.opens cyberfall:oasis_city/scale_house_door/store_way_leaf
+        cyberfall:goods_case_pistols_1 case_1 at 3.300 -5.200 yaw 0
+        cyberfall:goods_shelf_cars_1 shelf_1 at -5.460 -2.600 yaw 90
+        cyberfall:carton_of_parts parts_1 at 5.800 -0.750 yaw 12
+        cyberfall:ranch_chair chair_hall at 5.700 -4.900 yaw 270
+        cyberfall:plane_engine engine at 9.100 -5.550 yaw 90
+        cyberfall:wells_workbench bench at 11.250 -2.200 yaw 270
+        marker bench_side at 10.200 -2.200 yaw 90
+        cyberfall:carton_of_soda soda at -1.200 -9.700 yaw 8
+        cyberfall:carton_of_parts parts_2 at -1.800 -9.300 yaw 75
+        cyberfall:crate_of_melons melons at -1.900 -10.100 yaw 354
+        cyberfall:holder_lockers safe at -5.420 -9.600 yaw 90 posted.at cyberfall:safe_house container.contents cyberfall:safe_house_till lock.locked true lock.level 50
+        cyberfall:holder_ammo_box spoils_1 at 1.000 -6.300 yaw 8 posted.at cyberfall:safe_house container.contents cyberfall:safe_house_spoils
+        cyberfall:holder_ammo_box spoils_2 at -0.100 -6.250 yaw 354 posted.at cyberfall:safe_house container.contents cyberfall:safe_house_spoils
+        cyberfall:goods_rack_guns_1 rack_1 at -5.400 -7.600 yaw 90
+        cyberfall:goods_rack_parts_2 rack_2 at -3.200 -12.350 yaw 0
+        cyberfall:goods_rack_tech_1 rack_3 at -1.900 -6.150 yaw 180
+        cyberfall:crate_of_beer beer at 1.500 -12.300 yaw 0
+        cyberfall:carton_of_tins tins at 1.400 -11.600 yaw 14
+        cyberfall:ranch_bed bed_1 at 3.300 -11.500 yaw 0
+        cyberfall:ranch_bed bed_2 at 5.000 -11.500 yaw 0
+        cyberfall:ranch_bed bed_3 at 9.200 -11.500 yaw 0
+        cyberfall:ranch_bed bed_4 at 10.900 -11.500 yaw 0
+        cyberfall:steel_locker_1 locker_1 at 11.400 -8.600 yaw 270
+        cyberfall:ranch_table table at 6.600 -9.000 yaw 0
+        cyberfall:ranch_chair chair_1 at 7.900 -9.000 yaw 270
+        cyberfall:motel_toilet at 5.800 -6.200 yaw 180
+        cyberfall:motel_basin at 2.650 -6.100 yaw 180
+        cyberfall:holder_radio radio at 6.600 -9.000 yaw 20 above 0.760 posted.by cyberfall:safe_house/militia
+        cyberfall:holder_ammo_box militia_box at 8.000 -8.250 yaw 0 posted.by cyberfall:safe_house/militia container.contents cyberfall:militia_box
+        cyberfall:holder_ammo_box scavenger_box at 1.400 -7.400 yaw 80 posted.by cyberfall:safe_house/scavengers container.contents cyberfall:scavenger_box
+        cyberfall:plain_lamp at -2.600 -2.600 yaw 0 above 3.070
+        cyberfall:plain_lamp at 3.600 -2.600 yaw 0 above 3.070
+        cyberfall:plain_lamp at -2.400 -8.200 yaw 0 above 3.070
+        cyberfall:plain_lamp at 0.000 -11.000 yaw 0 above 3.070
+        cyberfall:plain_lamp at 9.100 -3.400 yaw 0 above 3.070
+        cyberfall:plain_lamp at 4.500 -9.800 yaw 0 above 3.070
+        cyberfall:plain_lamp at 9.600 -9.800 yaw 0 above 3.070
+        cyberfall:plain_lamp at 4.200 -6.700 yaw 0 above 3.070
+        cyberfall:goods_case bare_case_1 at 3.300 -5.200 yaw 0
+        cyberfall:bare_shop_shelves bare_shelf_1 at -5.460 -2.600 yaw 90
+        cyberfall:bare_store_rack bare_rack_1 at -5.400 -7.600 yaw 90
+        cyberfall:bare_store_rack bare_rack_2 at -3.200 -12.350 yaw 0
+        cyberfall:bare_store_rack bare_rack_3 at -1.900 -6.150 yaw 180
+        cyberfall:safe_house_back at -2.000 -9.000
+        cyberfall:safe_house_back sleeping_part at 7.000 -10.500

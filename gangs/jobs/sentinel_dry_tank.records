@@ -1,0 +1,47 @@
+quest cyberfall:sentinel_dry_tank "The Smith's Fire"
+    job             = true
+    copies          = 1
+    pay             = 55
+    pay_most        = 80
+    again           = 40
+    stays           = 48
+    hours           = 48
+    late            = "add_standing cyberfall:sentinels -3; fail_quest"
+    journal_start   = "The Sentinels at the Scale House need 3 gallons of gasoline for their smith."
+    journal_success = "The smith has a fire again."
+    journal_failure = "The Sentinels' smith got the gasoline somewhere else."
+
+    role giver
+        among = "cyberfall:oasis_city/sentinel_smith"
+
+    objective bring "Bring 3 gallons of gasoline to the smith at the Scale House"
+        target = "giver"
+
+    trigger accepted
+        effect = "start; give base:fuel_can 1"
+
+    trigger refused
+        effect = "withdraw"
+
+    trigger handed_over
+        condition = "carried_fuel >= 11.4"
+        effect    = "send base:pour_out to base:player 11; add_standing cyberfall:sentinels 8; add_liking giver 8; complete bring; succeed"
+
+    topic offer
+        role      = giver
+        text      = "[Cold in here. | Do you need something?]"
+        condition = "quest cyberfall:sentinel_dry_tank is unstarted"
+        line "No fuel, no fire, no blades. Three gallons. I do not care whose. [pay] credits."
+            choice "Three gallons. Give me a can."
+                trigger = accepted
+                line "Trucks carry the most. They also shoot the most."
+            choice "Not now."
+                trigger = refused
+                line "Then close the door."
+
+    topic back
+        role      = giver
+        text      = "Three gallons, as you wanted."
+        condition = "quest cyberfall:sentinel_dry_tank is active and carried_fuel >= 11.4"
+        trigger   = handed_over
+        line "[That burns. | Smells right.] [pay], as we said."

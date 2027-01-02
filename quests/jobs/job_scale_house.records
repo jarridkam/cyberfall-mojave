@@ -1,0 +1,57 @@
+quest cyberfall:job_scale_house "Clear the Scale House"
+    job             = true
+    copies          = 1
+    pay             = 160
+    pay_most        = 220
+    again           = 72
+    stays           = 72
+    hours           = 96
+    late            = "add_liking giver -6; fail_quest"
+    journal_start   = "Scavengers sit in the old Scale House on the highway and shoot at whoever stops."
+    journal_success = "Nobody is left at the Scale House."
+    journal_failure = "The road to Coyote Wells is no safer than before."
+
+    role giver
+        among     = "cyberfall:oasis_city/wells_pump_keeper cyberfall:oasis_city/wells_mechanic"
+        condition = "occupied_by cyberfall:safe_house/scavengers"
+
+    objective clear "Clear the Scale House"
+        target = cyberfall:safe_house
+        done   = "open tell"
+
+    objective tell "Tell [giver] that the road is clear"
+        waits  = true
+        target = "giver"
+
+    trigger accepted
+        effect = "start"
+
+    trigger refused
+        effect = "withdraw"
+
+    trigger emptied
+        when   = "cleared cyberfall:safe_house"
+        effect = "complete clear"
+
+    trigger told
+        effect = "add_standing cyberfall:wells_people 10; add_liking giver 15; complete tell; succeed"
+
+    topic offer
+        role      = giver
+        text      = "[Quiet on the road? | You keep looking at the highway.]"
+        condition = "quest cyberfall:job_scale_house is unstarted"
+        line "Three people sit in the old Scale House and shoot at cars. No cars, no customers. [pay] credits when they are gone."
+            choice "I will drive out there."
+                trigger = accepted
+                line "Park far off. They like tyres."
+            choice "Not my road."
+                trigger = refused
+                line "It is the only one there is."
+
+    topic done
+        role       = giver
+        text       = "The Scale House is empty."
+        importance = 10
+        condition  = "objective tell is open"
+        trigger    = told
+        line "For now. Somebody always moves in. [pay], and thank you."

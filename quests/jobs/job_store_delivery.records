@@ -1,0 +1,94 @@
+quest cyberfall:job_store_delivery "A Box for the Store"
+    job             = true
+    copies          = 1
+    pay             = 75
+    pay_most        = 110
+    again           = 72
+    stays           = 60
+    hours           = 72
+    late            = "add_liking giver -6; fail_quest"
+    journal_start   = "A truck with goods for the store in Coyote Wells was stopped at the Scale House on the highway."
+    journal_success = "The store in Coyote Wells has its box."
+    journal_failure = "The box never reached Coyote Wells."
+
+    role giver
+        among = "cyberfall:oasis_city/wells_storekeeper"
+
+    role holder
+        among = "cyberfall:oasis_city/sentinel_keeper"
+
+    role shelf
+        kind  = "thing"
+        among = "cyberfall:oasis_city/scale_house_door/spoils_1 cyberfall:oasis_city/scale_house_door/spoils_2"
+
+    role box
+        kind    = "item"
+        among   = "cyberfall:wells_delivery"
+        held_by = "shelf"
+
+    objective get "Get the box out of the Scale House"
+        target = "shelf"
+        done   = "open bring"
+
+    objective bring "Bring the box to the store in Coyote Wells"
+        waits  = true
+        target = "giver"
+
+    trigger accepted
+        effect = "start"
+
+    trigger refused
+        effect = "withdraw"
+
+    trigger has_it
+        when   = "carrying box"
+        effect = "complete get"
+
+    trigger bought
+        condition = "money >= 45"
+        effect    = "take base:coin 45; give box"
+
+    trigger talked_out
+        effect = "give box; add_standing cyberfall:sentinels 2"
+
+    trigger delivered
+        condition = "carrying box"
+        effect    = "take box; add_liking giver 15; complete bring; succeed"
+
+    topic offer
+        role      = giver
+        text      = "[Your shelves look thin. | Is something missing?]"
+        condition = "quest cyberfall:job_store_delivery is unstarted"
+        line "A truck is missing. They stop them at the old Scale House, toward the city, and my box was on it. Paid for. [pay] credits if it gets here."
+            choice "I will get your box."
+                trigger = accepted
+                line "They do sell things. Or so I hear. I would rather not pay for it twice."
+            choice "Write it off."
+                trigger = refused
+                line "I have been writing things off for forty years."
+
+    topic ask_back
+        role       = holder
+        text       = "You have a box that belongs in Coyote Wells."
+        importance = 10
+        condition  = "objective get is open"
+        line "We have many boxes. That one is forty-five credits."
+            choice buy "Here, forty-five."
+                condition = "money >= 45"
+                trigger   = bought
+                line "Pleasure. Tell the store we deliver, too. For a little extra."
+            choice talk "[Streetwise 35] That store feeds everybody you sell to."
+                check   = "skill cyberfall:streetwise >= 35"
+                trigger = talked_out
+                line "True enough. Nobody buys blades on an empty stomach. Take it."
+                fail line "Then they can pay. Forty-five."
+            choice later "Keep it for now."
+                then = topics
+
+    topic back
+        role       = giver
+        text       = "Your box."
+        importance = 10
+        condition  = "objective bring is open and carrying box"
+        trigger    = delivered
+        line "[Not even opened. | Still taped.] Here is your [pay]."

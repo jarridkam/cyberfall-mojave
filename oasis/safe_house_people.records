@@ -1,0 +1,578 @@
+faction cyberfall:sentinels "Switchgrass Sentinels"
+    about    = "They live in an old plane hangar somewhere in the desert, stop convoys on the road and sell what was on them."
+    attack   = 20
+    killing  = 45
+    theft    = 0.4
+
+    relation police
+        toward  = cyberfall:police
+        feeling = -40
+
+    relation militia
+        toward  = cyberfall:marauder_militia
+        feeling = -20
+
+faction cyberfall:marauder_militia "Marauder Militia"
+    about   = "They live under the sand, carry nothing a company could trace, and trust nobody who stops."
+    attack  = 15
+    killing = 30
+
+faction cyberfall:road_scavengers "Scavengers"
+    about   = "Whoever is left on the road and hungry enough."
+    hidden  = true
+    attack  = 0
+    killing = 0
+
+location cyberfall:safe_house "Scale House"
+    kind        = base:landmark
+    by          = "on the highway to Coyote Wells,"
+    stays_empty = 3
+    beyond      = 180
+
+    occupier sentinels
+        faction = cyberfall:sentinels
+        name    = "Switchgrass Sentinels"
+        weight  = 3
+        first   = true
+
+    occupier militia
+        faction    = cyberfall:marauder_militia
+        name       = "Marauder Militia"
+        weight     = 2
+        off_limits = true
+
+    occupier scavengers
+        faction = cyberfall:road_scavengers
+        name    = "Scavengers"
+        weight  = 2
+
+location cyberfall:safe_house_back "Scale House, Back Rooms"
+    kind       = cyberfall:offices
+    within     = cyberfall:safe_house
+    off_limits = true
+    hidden     = true
+
+routine cyberfall:sentinel_counter
+    name    = "Sentinel at the Counter"
+    minutes = 15
+
+    task counter
+        hour  = 7
+        place = "work"
+
+    task rest
+        hour  = 21
+        place = "leisure"
+
+    task sleep
+        hour  = 23
+        place = "home"
+
+routine cyberfall:sentinel_bench
+    name    = "Sentinel at the Bench"
+    minutes = 15
+
+    task bench
+        hour  = 8
+        place = "work"
+
+    task fire
+        hour  = 19.5
+        place = "leisure"
+
+    task sleep
+        hour  = 23.5
+        place = "home"
+
+routine cyberfall:sentinel_watch
+    name    = "Sentinel, Day Watch"
+    minutes = 10
+
+    task watch
+        hour  = 6
+        place = "work"
+
+    task fire
+        hour  = 20
+        place = "leisure"
+
+    task sleep
+        hour  = 23
+        place = "home"
+
+routine cyberfall:sentinel_night
+    name    = "Sentinel, Night Watch"
+    minutes = 10
+
+    task watch
+        hour  = 20
+        place = "work"
+
+    task sleep
+        hour  = 6
+        place = "home"
+
+    task fire
+        hour  = 15
+        place = "leisure"
+
+character cyberfall:sentinel
+    name       = "Sentinel"
+    look       = human_looks:driver
+    animations = human_sets:woman
+
+    day
+
+    posted
+
+    talk
+        job   = "lookout"
+        names = cyberfall:women
+
+    health
+        most = 85
+
+    hands
+        bare = base:fists
+
+    temper
+        nerve   = 0.15
+        honest  = false
+        faction = cyberfall:sentinels
+
+    container
+        contents = cyberfall:sentinel_pockets
+
+character cyberfall:sentinel_keeper
+    copy_of    = cyberfall:sentinel
+    name       = "Sentinels' Trader"
+    look       = human_looks:bomber_shades
+    animations = human_sets:man
+
+    talk
+        job   = "trader"
+        names = cyberfall:men
+
+    health
+        most   = 110
+        armour = 2
+
+    container
+        contents = cyberfall:sentinel_keeper_pockets
+
+    trade
+        fence = true
+
+character cyberfall:sentinel_smith
+    copy_of    = cyberfall:sentinel
+    name       = "Sentinels' Smith"
+    look       = human_looks:jumpsuit_mechanic
+
+    talk
+        job = "smith"
+
+    temper
+        nerve = 0.35
+
+character cyberfall:sentinel_guard
+    copy_of = cyberfall:sentinel
+
+character cyberfall:sentinel_lookout
+    copy_of    = cyberfall:sentinel
+    look       = human_looks:gang_binoculars
+    animations = human_sets:man
+
+    talk
+        names = cyberfall:men
+
+character cyberfall:militia_rifle
+    name       = "Militia Soldier"
+    look       = human_looks:buffalo_plaid_man
+    animations = human_sets:man
+
+    posted
+
+    talk
+        job        = "soldier"
+        names      = cyberfall:men
+        small_talk = false
+
+    health
+        most = 90
+
+    hands
+        bare = base:fists
+
+    temper
+        nerve   = 0.05
+        honest  = false
+        faction = cyberfall:marauder_militia
+
+    container
+        contents = cyberfall:militia_pockets
+
+character cyberfall:militia_yard
+    copy_of = cyberfall:militia_rifle
+    look    = human_looks:plaid_old_timer
+
+character cyberfall:militia_radio
+    copy_of = cyberfall:militia_rifle
+    name    = "Militia Radio Operator"
+    look    = human_looks:operator
+
+character cyberfall:militia_captain
+    copy_of = cyberfall:militia_rifle
+    name    = "Militia Captain"
+    look    = human_looks:rancher
+
+    health
+        most = 120
+
+character cyberfall:scavenger_knife
+    name       = "Scavenger"
+    look       = human_looks:scavenger
+    animations = human_sets:woman
+
+    posted
+
+    talk
+        names      = cyberfall:women
+        small_talk = false
+
+    health
+        most = 60
+
+    hands
+        bare = base:fists
+
+    temper
+        hostile = true
+        nerve   = 0.3
+        honest  = false
+        faction = cyberfall:road_scavengers
+
+    container
+        contents = cyberfall:scavenger_knife_pockets
+
+character cyberfall:scavenger_gun
+    copy_of    = cyberfall:scavenger_knife
+    look       = human_looks:raider
+    animations = human_sets:man
+
+    talk
+        names = cyberfall:men
+
+    container
+        contents = cyberfall:scavenger_gun_pockets
+
+character cyberfall:scavenger_old
+    copy_of    = cyberfall:scavenger_knife
+    look       = human_looks:bum_cardigan
+    animations = human_sets:man
+
+    talk
+        names = cyberfall:men
+
+record cyberfall:holder_ammo_box prototype
+    copy_of = cyberfall:ammo_box
+
+    posted
+
+record cyberfall:holder_lockers prototype
+    copy_of = cyberfall:staff_lockers
+
+    posted
+
+record cyberfall:holder_radio prototype
+    copy_of = cyberfall:olive_radio
+
+    posted
+
+record cyberfall:sentinel_computer prototype
+    copy_of = cyberfall:small_computer
+
+    posted
+
+record cyberfall:spar_blade prototype
+    copy_of = cyberfall:agave_machete
+    name    = "Wing Spar Blade"
+
+    item
+        value = 130
+
+    weapon
+        damage = 36
+
+record cyberfall:hangar_pistol prototype
+    copy_of = cyberfall:mesa_snub
+    name    = "Hangar Pistol"
+
+    item
+        value = 190
+
+record cyberfall:wells_delivery prototype
+    name      = "Store Delivery"
+    mesh      = "carton_deep"
+    surface   = base:wood
+    layer     = 1
+    scatter   = 0
+    collision = "box"
+
+    item
+        value  = 55
+        weight = 6
+
+record cyberfall:looted_hauler prototype
+    copy_of = cyberfall:hauler
+
+    container
+        contents = cyberfall:looted_truck
+
+loot_list cyberfall:sentinel_pockets
+    loot blade
+        item = cyberfall:spar_blade
+
+    loot money
+        item       = base:coin
+        count      = 8
+        count_most = 25
+
+loot_list cyberfall:sentinel_keeper_pockets
+    loot gun
+        item = cyberfall:hangar_pistol
+
+    loot rounds
+        item  = cyberfall:pistol_ammo
+        count = 24
+
+    loot money
+        item  = base:coin
+        count = 30
+
+loot_list cyberfall:sentinel_goods
+    name = "Off the Road"
+
+    loot blade
+        item       = cyberfall:spar_blade
+        count      = 1
+        count_most = 2
+
+    loot pistol
+        item   = cyberfall:hangar_pistol
+        chance = 0.8
+
+    loot rounds
+        item       = cyberfall:pistol_ammo
+        count      = 24
+        count_most = 72
+
+    loot parts
+        item       = base:spare_parts
+        count      = 4
+        count_most = 9
+
+    loot cells
+        item       = cyberfall:cell
+        count      = 2
+        count_most = 5
+
+    loot battery
+        item   = cyberfall:car_battery
+        chance = 0.7
+
+    loot can
+        item = base:fuel_can
+
+    loot bandage
+        item       = base:bandage
+        count      = 2
+        count_most = 4
+
+    loot coffee
+        item       = cyberfall:tin_coffee
+        count      = 2
+        count_most = 6
+
+loot_list cyberfall:safe_house_till
+    name = "Till"
+
+    loot money
+        item       = base:coin
+        count      = 90
+        count_most = 160
+
+    loot parts
+        item  = base:spare_parts
+        count = 3
+
+loot_list cyberfall:safe_house_spoils
+    name = "Off a Truck"
+
+    loot tins
+        item       = cyberfall:tin_peaches
+        count      = 2
+        count_most = 5
+        chance     = 0.6
+
+    loot cells
+        item       = cyberfall:cell
+        count      = 2
+        count_most = 4
+        chance     = 0.6
+
+    loot rounds
+        item       = cyberfall:pistol_ammo
+        count      = 12
+        count_most = 36
+        chance     = 0.7
+
+    loot parts
+        item       = base:spare_parts
+        count      = 1
+        count_most = 3
+        chance     = 0.7
+
+    loot bandage
+        item   = base:bandage
+        chance = 0.5
+
+loot_list cyberfall:militia_pockets
+    loot gun
+        item = cyberfall:slab_pistol
+
+    loot rounds
+        item  = cyberfall:pistol_ammo
+        count = 18
+
+loot_list cyberfall:militia_box
+    name = "Militia Stores"
+
+    loot rounds
+        item       = cyberfall:pistol_ammo
+        count      = 40
+        count_most = 80
+
+    loot bandage
+        item  = base:bandage
+        count = 4
+
+    loot magnum
+        item   = cyberfall:saguaro_magnum
+        chance = 0.5
+
+loot_list cyberfall:scavenger_knife_pockets
+    loot knife
+        item = cyberfall:cartridge_knife
+
+    loot money
+        item       = base:coin
+        count      = 1
+        count_most = 9
+
+loot_list cyberfall:scavenger_gun_pockets
+    loot gun
+        item = cyberfall:slab_pistol
+
+    loot rounds
+        item       = cyberfall:pistol_ammo
+        count      = 6
+        count_most = 12
+
+loot_list cyberfall:scavenger_box
+    name = "Picked Up"
+
+    loot letters
+        item = cyberfall:old_letters
+
+    loot parts
+        item       = base:spare_parts
+        count      = 2
+        count_most = 4
+
+    loot money
+        item       = base:coin
+        count      = 15
+        count_most = 60
+
+    loot battery
+        item   = cyberfall:car_battery
+        chance = 0.5
+
+loot_list cyberfall:looted_truck
+    name = "Left Behind"
+
+    loot rope
+        item = cyberfall:rope
+
+    loot carton
+        item  = cyberfall:crackers
+        count = 2
+
+file_list cyberfall:sentinel_files
+    name = "Scale House"
+
+    file trucks
+        title = "Trucks"
+        text  = "The scale still works. A truck that weighs more than its papers say is worth stopping."
+        order = 1
+
+    file prices
+        title = "Prices"
+        text  = "Parts by weight. Food by the box. Blades from the hangar are never under a hundred, they take a day each."
+        order = 2
+
+    file door
+        title = "Store"
+        text  = "The store opens from here. The loose window does not. Somebody fix the window."
+        order = 3
+
+people cyberfall:sentinel_people "Switchgrass Sentinels"
+    faction = cyberfall:sentinels
+    within  = cyberfall:townsfolk
+    polite  = 1
+    blunt   = 0
+
+    topic hello
+        kind = greeting
+        line "[visits > 0 ? Still alive. Good. : You stopped. Most do not.] [Buying or selling? | Keep your hands where I can see them.]"
+
+    topic hello_angry
+        kind       = greeting
+        importance = 3
+        condition  = liking <= -20
+        line "The road is that way."
+
+    topic work "What is this place?"
+        importance = 6
+        subject    = "work"
+        line "The county used to weigh trucks here. Now we do. [What is on them stays, and the driver goes home. | They pay less tax with us.]"
+
+    topic goods "Where does all this come from?"
+        importance = 5
+        subject    = "goods"
+        line "[Off the road. Some of it out of the sky. | Companies lose things all the time.] The blades are ours. We melt down old planes and make something useful."
+
+    topic home "Do you live here?"
+        importance = 4
+        subject    = "home"
+        line "[Some nights. | When it is my turn.] Home is a hangar, and that is all you get."
+
+    topic back "What is in the back?"
+        importance = 3
+        subject    = "back"
+        line "Beds, boxes and the reason you stay in front."
+
+people cyberfall:militia_people "Marauder Militia"
+    faction = cyberfall:marauder_militia
+
+    topic hello
+        kind = greeting
+        line "[Who sent you? | Is that thing in your pocket switched on?] You have seen nothing here. Go."
+
+people cyberfall:scavenger_people "Scavengers"
+    faction = cyberfall:road_scavengers
+
+    topic hello
+        kind = greeting
+        line "This is ours now."
+

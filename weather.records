@@ -34,5 +34,16 @@ forecast cyberfall:new_town_rain
     hours   = 3
 
 patch base:sky_look
+    dusk        = 0.80
+    dusk_clouds = 3.4
+    glow_red    = 1
+    glow_green  = 0.40
+    glow_blue   = 0.17
+    band_red    = 1
+    band_green  = 0.50
+    band_blue   = 0.66
+    high_red    = 0.58
+    high_green  = 0.53
+    high_blue   = 1
     moon_size = 6.5
     sun_size  = 2.2

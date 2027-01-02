@@ -66,5 +66,4 @@ void surface(spot here, inout look shown)
     shown.color     *= 1.0 - 0.28 * beside;
     shown.color      = mix(shown.color, dust, film);
     shown.color      = mix(shown.color, mix(shown.color * 0.16, dust * 0.55, clamp(lies * 1.6, 0.0, 0.8)), crack);
-    shown.roughness  = mix(shown.roughness, 1.0, max(film, crack));
 }

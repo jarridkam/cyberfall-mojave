@@ -467,32 +467,6 @@ finish cyberfall:county_yellow
     surface   = base:stone
     paint     = true
 
-finish cyberfall:county_tar_1
-    texture   = "tar_seal_1"
-    tiling    = 1
-    cutout    = 0.5
-    roughness = 0.55
-    surface   = base:stone
-    paint     = true
-
-finish cyberfall:county_tar_2
-    texture   = "tar_seal_2"
-    tiling    = 1
-    cutout    = 0.5
-    roughness = 0.55
-    surface   = base:stone
-    paint     = true
-
-finish cyberfall:county_patch
-    texture   = "road_asphalt_worn"
-    normal    = "road_asphalt_worn_normal"
-    tiling    = 4
-    red       = 0.4
-    green     = 0.36
-    blue      = 0.34
-    surface   = base:stone
-    paint     = true
-
 finish cyberfall:county_rumble
     texture   = "rumble"
     tiling    = 1
@@ -578,60 +552,12 @@ curve cyberfall:county_highway
         line_width = 0.15
         dash       = 3
         gap        = 9
-        mark
-            finish = cyberfall:county_tar_1
-            length = 3.4
-            width  = 3.5
-            every  = 17.0
-            start  = 7.0
-            side   = 0
-            chance = 0.65
-        mark
-            finish = cyberfall:county_tar_2
-            length = 3.4
-            width  = 3.5
-            every  = 31.0
-            start  = 15.0
-            side   = 0
-            chance = 0.6
-        mark
-            finish = cyberfall:county_patch
-            length = 4.6
-            width  = 2.5
-            every  = 97
-            start  = 30
-            side   = 0.3
-            chance = 0.7
     lane left_inner "Car Lane"
         width      = 3.7
         finish     = cyberfall:county_asphalt
         oncoming   = true
         line       = cyberfall:county_yellow
         line_width = 0.15
-        mark
-            finish = cyberfall:county_tar_1
-            length = 3.4
-            width  = 3.5
-            every  = 19.3
-            start  = 10.7
-            side   = 0
-            chance = 0.65
-        mark
-            finish = cyberfall:county_tar_2
-            length = 3.4
-            width  = 3.5
-            every  = 34.1
-            start  = 20.3
-            side   = 0
-            chance = 0.6
-        mark
-            finish = cyberfall:county_patch
-            length = 5.3
-            width  = 2.5
-            every  = 114
-            start  = 51
-            side   = 0.3
-            chance = 0.7
     lane median "Paved Median"
         width      = 1.8
         finish     = cyberfall:county_asphalt
@@ -651,59 +577,11 @@ curve cyberfall:county_highway
         line_width = 0.15
         dash       = 3
         gap        = 9
-        mark
-            finish = cyberfall:county_tar_1
-            length = 3.4
-            width  = 3.5
-            every  = 21.6
-            start  = 14.4
-            side   = 0
-            chance = 0.65
-        mark
-            finish = cyberfall:county_tar_2
-            length = 3.4
-            width  = 3.5
-            every  = 37.2
-            start  = 25.6
-            side   = 0
-            chance = 0.6
-        mark
-            finish = cyberfall:county_patch
-            length = 6.0
-            width  = 2.5
-            every  = 131
-            start  = 72
-            side   = 0.3
-            chance = 0.7
     lane right_outer "Car Lane"
         width      = 3.7
         finish     = cyberfall:county_asphalt
         line       = cyberfall:county_white
         line_width = 0.15
-        mark
-            finish = cyberfall:county_tar_1
-            length = 3.4
-            width  = 3.5
-            every  = 23.9
-            start  = 18.1
-            side   = 0
-            chance = 0.65
-        mark
-            finish = cyberfall:county_tar_2
-            length = 3.4
-            width  = 3.5
-            every  = 40.3
-            start  = 30.9
-            side   = 0
-            chance = 0.6
-        mark
-            finish = cyberfall:county_patch
-            length = 6.699999999999999
-            width  = 2.5
-            every  = 148
-            start  = 93
-            side   = 0.3
-            chance = 0.7
     lane right_shoulder "Shoulder"
         width      = 3
         finish     = cyberfall:county_shoulder

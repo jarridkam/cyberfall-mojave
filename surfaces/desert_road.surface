@@ -1,0 +1,70 @@
+// A road or pavement that has aged in the desert: single cracks that wander and end, crazed spots where the ground gave way, and thin sand the wind left in streaks and in the cracks.
+slider cracks = 0.4 from 0 to 1
+slider crazed = 0.25 from 0 to 1
+slider sand   = 0.3 from 0 to 1
+
+vec2 split(vec2 at)
+{
+    vec2  cell   = floor(at);
+    vec2  inside = at - cell;
+    vec4  first  = vec4(0.0, 0.0, 9.0, 0.0);
+    vec4  second = vec4(0.0, 0.0, 9.0, 0.0);
+    for (int index = 0; index < 9; ++index)
+    {
+        vec2  other  = vec2(index % 3 - 1, index / 3 - 1);
+        vec2  chance = scattered(cell + other);
+        vec2  off    = other + chance * 0.8 + 0.1 - inside;
+        vec4  found  = vec4(off, dot(off, off), chance.x + chance.y);
+        bool  is_new = found.z < first.z;
+        second       = is_new ? first : found.z < second.z ? found : second;
+        first        = is_new ? found : first;
+    }
+    return vec2((second.z - first.z) * 0.5 / max(length(second.xy - first.xy), 1e-3), fract((first.w + second.w) * 7.31));
+}
+
+float drawn(float away, float width, float pixel)
+{
+    float shown = max(width, pixel);
+    return clamp((shown - away) / pixel + 0.5, 0.0, 1.0) * width / shown;
+}
+
+void surface(spot here, inout look shown)
+{
+    vec2  at     = here.world.xz;
+    float pixel  = max(length(fwidth(at)) * 0.5, 1e-4);
+    float level  = smoothstep(0.5, 0.9, here.normal.y);
+    vec4  broad  = mottle(at * 0.0173);
+    vec4  middle = mottle(at * 0.113);
+    vec4  small  = mottle(at * 1.87);
+    vec4  streak = mottle(vec2(dot(at, vec2(0.83, 0.56)) * 0.021, dot(at, vec2(-0.56, 0.83)) * 0.118) + middle.zw * 0.02);
+    vec2  bent   = at + (broad.zw - 0.5) * 3.4 + (middle.xy - 0.5) * 0.75;
+    float close  = smoothstep(0.07, 0.035, pixel) * level;
+    float there  = cracks > 0.0 ? smoothstep(0.84 - 0.74 * cracks, 1.0 - 0.74 * cracks, broad.y) * close : 0.0;
+    float weak   = crazed * smoothstep(0.7, 0.86, broad.x) * smoothstep(0.035, 0.015, pixel) * level;
+    float crack  = 0.0;
+    float beside = 0.0;
+
+    if (there > 0.0)
+    {
+        vec2  edge  = split(bent / 5.5);
+        float shows = edge.y < 0.4 + 0.5 * cracks ? there : 0.0;
+        crack       = drawn(edge.x * 5.5, mix(0.0015, 0.0075, broad.y) * shows, pixel);
+        beside      = shows * exp(-edge.x * 154.0);
+    }
+    if (weak > 0.0)
+    {
+        crack = max(crack, drawn(split((at + (middle.xy - 0.5) * 0.3 + (small.xy - 0.5) * 0.045) / 0.34).x * 0.34, 0.0032 * clamp(weak * 2.5, 0.0, 1.0), pixel) * clamp(weak * 3.0, 0.0, 1.0));
+    }
+
+    float grain  = min(dot(shown.color, vec3(0.3, 0.6, 0.1)), 0.3);
+    float lies   = sand * level * smoothstep(0.48, 0.86, broad.x * 0.25 + streak.y * 0.6 + middle.z * 0.15);
+    float coarse = smoothstep(0.03, 0.009, pixel);
+    float grains = mix(0.5, small.z * 0.45 + small.w * 0.25 + 0.15, coarse);
+    float film   = clamp(mix(lies, smoothstep(0.34, -0.06, grains - lies * 1.15 + grain * 0.35), 0.8 * coarse), 0.0, 0.92);
+    vec3  dust   = vec3(0.52, 0.29, 0.15) * (0.8 + 0.4 * grains);
+
+    shown.color     *= 1.0 - 0.28 * beside;
+    shown.color      = mix(shown.color, dust, film);
+    shown.color      = mix(shown.color, mix(shown.color * 0.16, dust * 0.55, clamp(lies * 1.6, 0.0, 0.8)), crack);
+    shown.roughness  = mix(shown.roughness, 1.0, max(film, crack));
+}

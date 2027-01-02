@@ -14,6 +14,7 @@ curve cyberfall:oasis_boulevard
         paint          = cyberfall:street_pink
         kerb           = cyberfall:kerb_purple
         concrete       = cyberfall:raw_concrete
+        edging         = cyberfall:street_edging
         crossing       = cyberfall:street_orange
         crossing_bar   = cyberfall:dark_panel
         crossing_lamp  = cyberfall:crossing_lamp_1
@@ -109,6 +110,7 @@ curve cyberfall:oasis_avenue
         paint          = cyberfall:street_pink
         kerb           = cyberfall:kerb_purple
         concrete       = cyberfall:raw_concrete
+        edging         = cyberfall:street_edging
         crossing       = cyberfall:street_orange
         crossing_bar   = cyberfall:dark_panel
         crossing_lamp  = cyberfall:crossing_lamp_2
@@ -199,6 +201,7 @@ curve cyberfall:oasis_collector
         paint          = cyberfall:street_pink
         kerb           = cyberfall:kerb_purple
         concrete       = cyberfall:raw_concrete
+        edging         = cyberfall:street_edging
         crossing       = cyberfall:street_orange
         crossing_bar   = cyberfall:dark_panel
         crossing_lamp  = cyberfall:crossing_lamp_1
@@ -262,6 +265,7 @@ curve cyberfall:oasis_alley
         paint          = cyberfall:street_pink
         kerb           = cyberfall:kerb_purple
         concrete       = cyberfall:raw_concrete
+        edging         = cyberfall:street_edging
         crossing       = cyberfall:street_orange
         crossing_bar   = cyberfall:dark_panel
         crossing_lamp  = cyberfall:crossing_lamp_1

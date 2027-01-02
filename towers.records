@@ -231,9 +231,7 @@ front cyberfall:street_shops
     depth  = 1.7
     ground_floor
         bay      = 5.8
-        lobby    = 1.1
         flats    = 0.5
-        stairs   = 0.6
         garage   = 0.8
         dock     = 0.7
         workshop = 0.9

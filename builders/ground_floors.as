@@ -3,11 +3,6 @@ Content::Finish Chosen(Content::Finish first, Content::Finish second, Content::F
     return chance < 0.34 || !second.exists ? first : chance < 0.67 || !third.exists ? second : third;
 }
 
-Content::Finish DoorOf(Part::GroundFloor given, BuildingWall here, int seed)
-{
-    return here.Chance(seed) < 0.5 ? Chosen(given.door_1, given.door_2, given.door_3, here.Chance(70)) : Chosen(given.door_4, given.door_2, given.door_1, here.Chance(71));
-}
-
 Content::Finish GateOf(Part::GroundFloor given, BuildingWall here)
 {
     return Chosen(given.gate_1, given.gate_2, given.gate_3, here.Chance(72));
@@ -110,95 +105,11 @@ void AddCooler(Part::GroundFloor given, BuildingWall here, float along, float up
     here.Box(given.rubber, along + 0.56, up + 0.06, 0.1, 0.3, 0.015, here.depth + 0.4);
 }
 
-void AddBells(Part::GroundFloor given, BuildingWall here, float along, float up, int seed)
-{
-    here.Box(given.steel, along, up, 0.3, 0.52, 0.035, here.depth);
-    here.Box(given.dark, along + 0.04, up + 0.4, 0.22, 0.08, 0.008, here.depth + 0.035);
-    for (int row = 0; row < 5; ++row)
-    {
-        for (int column = 0; column < 2; ++column)
-        {
-            here.Box(given.label, along + 0.035 + column * 0.125, up + 0.045 + row * 0.066, 0.066, 0.026, 0.006, here.depth + 0.035);
-            here.Box(here.Chance(seed + row * 2 + column) < 0.18 ? given.light : given.dark, along + 0.108 + column * 0.125, up + 0.046 + row * 0.066, 0.024, 0.024, 0.014, here.depth + 0.035);
-        }
-    }
-}
-
-void AddMailBoxes(Part::GroundFloor given, BuildingWall here, float along, bool faces_left, int rows)
-{
-    here.Box(given.trim, faces_left ? along - 0.1 : along, 0.78, 0.1, rows * 0.2 + 0.06, here.depth - 0.5, 0.3);
-    int columns = Math::Maximum(1, int((here.depth - 0.54) / 0.27));
-    for (int row = 0; row < rows; ++row)
-    {
-        for (int column = 0; column < columns; ++column)
-        {
-            here.Box(given.steel, faces_left ? along - 0.115 : along + 0.1, 0.82 + row * 0.2, 0.015, 0.17, 0.24, 0.33 + column * 0.27);
-            here.Box(given.dark, faces_left ? along - 0.12 : along + 0.11, 0.94 + row * 0.2, 0.01, 0.02, 0.15, 0.375 + column * 0.27);
-        }
-    }
-}
-
-void AddLeaf(Part::GroundFloor given, BuildingWall here, Content::Finish paint, Content::Finish glass, float along, float width, float height, float ahead, bool is_left)
-{
-    here.Box(paint, along, 0.02, width, height - 0.02, 0.05, ahead);
-    here.Box(given.steel, along + 0.02, 0.04, width - 0.04, 0.24, 0.008, ahead + 0.05);
-    if (glass.exists)
-    {
-        here.Box(given.trim, along + width * 0.5 - 0.2, 1.05, 0.4, 0.82, 0.018, ahead + 0.05);
-        here.Picture(glass, along + width * 0.5 - 0.16, 1.09, 0.32, 0.74, ahead + 0.072);
-    }
-    else
-    {
-        here.Box(paint, along + 0.14, 0.42, width - 0.28, 0.58, 0.014, ahead + 0.05);
-        here.Box(paint, along + 0.14, 1.16, width - 0.28, 0.72, 0.014, ahead + 0.05);
-    }
-    here.Box(given.steel, is_left ? along + width - 0.1 : along + 0.04, 0.9, 0.06, 0.24, 0.012, ahead + 0.05);
-    here.Box(given.steel, is_left ? along + width - 0.17 : along + 0.05, 1.01, 0.12, 0.025, 0.05, ahead + 0.062);
-}
-
 void AddFrame(Part::GroundFloor given, BuildingWall here, float along, float width, float height, float ahead)
 {
     here.Box(given.trim, along - 0.08, 0, 0.08, height + 0.08, 0.12, ahead);
     here.Box(given.trim, along + width, 0, 0.08, height + 0.08, 0.12, ahead);
     here.Box(given.trim, along, height, width, 0.08, 0.12, ahead);
-}
-
-void AddLobby(Part::GroundFloor given, BuildingWall here, float from, float width, int seed)
-{
-    float wide = Math::Minimum(width - 1.1, 2.5 + here.Chance(seed) * 0.9);
-    float left = from + 0.35 + (width - wide - 0.85) * here.Chance(seed + 1);
-    float high = Math::Minimum(2.85, here.height - 0.35);
-    bool  is_left = here.Chance(seed + 2) < 0.5;
-    float door = 1.05;
-    float gate = is_left ? left + 0.14 : left + wide - 0.14 - door;
-    float side = is_left ? gate + door + 0.16 : left + 0.16;
-    AddRecess(given, here, from, width, left, wide, high);
-    here.Box(given.floor, left, 0, wide, 0.03, here.depth);
-    here.Box(given.rubber, gate - 0.05, 0.03, door + 0.1, 0.015, 0.75, 0.25);
-    here.Box(FootOf(given, here), left, 0, wide, 1.0, 0.04);
-    here.Box(given.trim, left, 1.0, wide, 0.04, 0.05);
-    here.Box(given.concrete, left, 1.04, wide, high - 1.04, 0.03);
-    AddFrame(given, here, gate, door, 2.14, 0.03);
-    here.Box(given.trim, gate - 0.08, high - 0.06, door + 0.16, 0.06, 0.12, 0.03);
-    here.Picture(given.hall, gate, 2.22, door, high - 2.28, 0.1);
-    AddLeaf(given, here, DoorOf(given, here, seed + 3), given.hall, gate, door, 2.14, 0.05, is_left);
-    float pane = wide - door - 0.62;
-    if (pane > 0.5)
-    {
-        here.Picture(given.hall, side, 0.32, pane, high - 0.42, 0.09);
-        here.Box(given.trim, side - 0.05, 0.26, pane + 0.1, 0.07, 0.13, 0.03);
-        here.Box(given.trim, side - 0.05, high - 0.12, pane + 0.1, 0.07, 0.13, 0.03);
-        here.Box(given.trim, side - 0.05, 0.26, 0.06, high - 0.32, 0.13, 0.03);
-        here.Box(given.trim, side + pane - 0.01, 0.26, 0.06, high - 0.32, 0.13, 0.03);
-        here.Box(given.trim, side, 1.1, pane, 0.05, 0.11, 0.03);
-    }
-    AddMailBoxes(given, here, is_left ? left + wide : left, is_left, 4);
-    AddBells(given, here, is_left ? left - 0.33 : left + wide + 0.05, 1.2, seed + 10);
-    here.Box(given.light, left + wide * 0.5 - 0.45, high - 0.05, 0.9, 0.05, 0.16, here.depth * 0.5);
-    here.Place(given.lamp, left + wide * 0.5, high - 0.28, here.depth * 0.62);
-    here.Box(given.dark, left - 0.16, high, wide + 0.32, 0.3, 0.46, here.depth - 0.04);
-    here.Box(given.trim, left - 0.18, high + 0.27, wide + 0.36, 0.06, 0.49, here.depth - 0.04);
-    here.Write(given.numbers, "" + (int(here.Chance(5) * 88 + 11) * 100 + seed / 100 % 20 * 4 + 12), left + wide * 0.5 - 0.32, high + 0.05, 0.18, here.depth + 0.42, 0.02, "cyberfall:sign_plain");
 }
 
 void AddFlats(Part::GroundFloor given, BuildingWall here, float from, float width, int seed)
@@ -234,45 +145,6 @@ void AddFlats(Part::GroundFloor given, BuildingWall here, float from, float widt
         {
             AddLamp(given, here, from + step, 2.35, here.depth + 0.07);
         }
-    }
-}
-
-void AddStairs(Part::GroundFloor given, BuildingWall here, float from, float width, int seed)
-{
-    float wide = 1.45;
-    float left = from + 0.5 + (width - wide - 1.5) * here.Chance(seed);
-    float high = Math::Minimum(2.6, here.height - 0.4);
-    AddRecess(given, here, from, width, left, wide, high);
-    here.Box(given.concrete, left, 0, wide, high, 0.03);
-    int steps = int((here.depth - 0.4) / 0.24);
-    for (int step = 0; step < steps; ++step)
-    {
-        here.Box(given.concrete, left, 0, wide, 0.18 * (step + 1), here.depth - 0.4 - step * 0.24);
-        here.Box(given.hazard, left, 0.18 * (step + 1), wide, 0.006, 0.05, here.depth - 0.45 - step * 0.24);
-    }
-    here.Box(given.light, left + wide * 0.5 - 0.3, high - 0.06, 0.6, 0.06, 0.14, 0.5);
-    here.Place(given.lamp, left + wide * 0.5, high - 0.35, here.depth * 0.6);
-    for (int bar = 0; bar <= 10; ++bar)
-    {
-        here.Box(given.dark, left + 0.03 + bar * (wide - 0.085) / 10, 0.05, 0.025, high - 0.1, 0.025, here.depth - 0.14);
-    }
-    for (int rail = 0; rail < 4; ++rail)
-    {
-        here.Box(given.dark, left, 0.05 + rail * (high - 0.15) / 3, wide, 0.05, 0.05, here.depth - 0.155);
-    }
-    here.Box(given.steel, left + wide - 0.24, 0.95, 0.16, 0.24, 0.07, here.depth - 0.16);
-    here.Box(given.trim, left - 0.09, 0, 0.09, high + 0.09, 0.05, here.depth);
-    here.Box(given.trim, left + wide, 0, 0.09, high + 0.09, 0.05, here.depth);
-    here.Box(given.trim, left - 0.09, high, wide + 0.18, 0.09, 0.05, here.depth);
-    bool  is_right = left + wide + 0.9 < from + width;
-    float beside   = is_right ? left + wide + 0.24 : left - 0.64;
-    AddBells(given, here, beside, 1.2, seed + 10);
-    AddConduit(given, here, beside + 0.15, 1.72, here.height, here.depth);
-    float rest = is_right ? left + wide + 0.9 : from;
-    if (is_right && from + width - rest > 1.1)
-    {
-        here.Picture(given.grille, rest + 0.1, 1.5, 0.8, 0.8, here.depth + 0.03);
-        here.Box(given.trim, rest + 0.06, 1.46, 0.88, 0.88, 0.025, here.depth);
     }
 }
 
@@ -348,22 +220,13 @@ void AddDock(Part::GroundFloor given, BuildingWall here, float from, float width
 
 void AddWorkshop(Part::GroundFloor given, BuildingWall here, float from, float width, int seed)
 {
-    bool  is_left = here.Chance(seed) < 0.5;
-    float door = 1.05;
-    float high = Math::Minimum(3.0, here.height - 0.45);
-    float half = door + 0.7;
-    float gate = is_left ? from + 0.35 : from + width - 0.35 - door;
-    float left = is_left ? from + half + 0.1 : from + 0.35;
-    float wide = width - half - 0.45;
-    AddWallAround(given, here, is_left ? from : from + width - half, half, gate, door, 0, 2.16);
-    AddFrame(given, here, gate, door, 2.08, here.depth - 0.3);
-    AddLeaf(given, here, DoorOf(given, here, seed + 1), here.Chance(seed + 2) < 0.5 ? given.wired : Content::Finish(), gate, door, 2.08, here.depth - 0.28, is_left);
-    here.Box(given.concrete, gate - 0.1, 0, door + 0.2, 0.06, 0.45, here.depth - 0.25);
-    AddLamp(given, here, gate + door * 0.5, 2.42, here.depth);
-    AddWallAround(given, here, is_left ? from + half : from, width - half, left, wide, 1.0, high);
+    float high    = Math::Minimum(3.0, here.height - 0.45);
+    float left    = from + 0.45;
+    float wide    = width - 0.9;
     float face    = here.depth - 0.16;
     int   columns = Math::Maximum(2, int(Math::Round(wide / 0.62)));
     int   rows    = Math::Maximum(2, int(Math::Round((high - 1.0) / 0.5)));
+    AddWallAround(given, here, from, width, left, wide, 1.0, high);
     here.Picture(given.wired, left, 1.0, wide, high - 1.0, face);
     for (int column = 0; column <= columns; ++column)
     {
@@ -376,9 +239,10 @@ void AddWorkshop(Part::GroundFloor given, BuildingWall here, float from, float w
     }
     here.Box(given.concrete, left - 0.06, 0.92, wide + 0.12, 0.08, 0.26, here.depth - 0.16);
     here.Box(given.steel, left - 0.06, high, wide + 0.12, 0.14, 0.05, here.depth);
+    AddLamp(given, here, left + wide * 0.5, high + 0.2, here.depth);
     if (here.Chance(seed + 3) < 0.6)
     {
-        float duct = is_left ? left + wide - 0.62 : left + 0.2;
+        float duct = here.Chance(seed) < 0.5 ? left + wide - 0.62 : left + 0.2;
         here.Box(given.steel, duct, high - 0.45, 0.42, here.height - high + 0.45, 0.4, here.depth);
         here.Box(given.trim, duct - 0.03, high - 0.02, 0.48, 0.05, 0.44, here.depth);
         here.Box(given.dark, duct + 0.05, high - 0.4, 0.32, 0.3, 0.02, here.depth + 0.4);
@@ -387,19 +251,17 @@ void AddWorkshop(Part::GroundFloor given, BuildingWall here, float from, float w
 
 void AddUtility(Part::GroundFloor given, BuildingWall here, float from, float width, int seed)
 {
-    float wide = 1.7;
+    float wide    = 1.7;
+    float low     = 0.85;
+    float tall    = 1.3;
     bool  is_left = here.Chance(seed) < 0.5;
-    float left = is_left ? from + 0.35 : from + width - 0.35 - wide;
-    AddWallAround(given, here, from, width, left, wide, 0, 2.3);
-    AddFrame(given, here, left, wide, 2.22, here.depth - 0.22);
-    for (int leaf = 0; leaf < 2; ++leaf)
-    {
-        float at = left + leaf * wide * 0.5;
-        here.Box(given.trim, at + 0.01, 0.03, wide * 0.5 - 0.02, 2.18, 0.05, here.depth - 0.24);
-        here.Box(given.louvre, at + 0.09, 1.2, wide * 0.5 - 0.18, 0.9, 0.012, here.depth - 0.19);
-        here.Box(given.louvre, at + 0.09, 0.14, wide * 0.5 - 0.18, 0.9, 0.012, here.depth - 0.19);
-        here.Box(given.steel, leaf == 0 ? at + wide * 0.5 - 0.07 : at + 0.03, 1.06, 0.04, 0.1, 0.05, here.depth - 0.19);
-    }
+    float left    = is_left ? from + 0.35 : from + width - 0.35 - wide;
+    AddWallAround(given, here, from, width, left, wide, low, low + tall);
+    here.Box(given.trim, left - 0.07, low - 0.07, wide + 0.14, 0.07, 0.12, here.depth - 0.1);
+    here.Box(given.trim, left - 0.07, low + tall, wide + 0.14, 0.07, 0.12, here.depth - 0.1);
+    here.Box(given.trim, left - 0.07, low, 0.07, tall, 0.12, here.depth - 0.1);
+    here.Box(given.trim, left + wide, low, 0.07, tall, 0.12, here.depth - 0.1);
+    here.Picture(given.louvre, left, low, wide, tall, here.depth - 0.12);
     AddLamp(given, here, left + wide * 0.5, 2.5, here.depth);
     float beside = is_left ? left + wide + 0.35 : from + 0.3;
     float room   = width - wide - 1.0;
@@ -493,24 +355,25 @@ void AddPlain(Part::GroundFloor given, BuildingWall here, float from, float widt
     here.Box(given.steel, from + 0.2, 0.15, 0.11, here.height - 0.15, 0.11, here.depth + 0.07);
 }
 
+const int first_kind = 3;
+const int last_kind  = 10;
+
 bool IsRecess(int kind)
 {
-    return kind == 0 || kind == 2 || kind == 3 || kind == 4 || kind == 8;
+    return kind == 3 || kind == 4 || kind == 8;
 }
 
 float ShareOf(Part::GroundFloor given, int kind, float width, float height)
 {
     switch (kind)
     {
-        case 0:  return width >= 2.75 ? given.lobby    : 0;
-        case 1:  return width >= 2   ? given.flats    : 0;
-        case 2:  return width >= 3.2 ? given.stairs   : 0;
         case 3:  return width >= 3.8 ? given.garage   : 0;
         case 4:  return width >= 5   && height > 3.3 ? given.dock : 0;
         case 5:  return width >= 4.4 ? given.workshop : 0;
         case 6:  return width >= 3   ? given.utility  : 0;
         case 7:  return width >= 4.6 && height > 3 ? given.mural : 0;
         case 8:  return width >= 3   ? given.machines : 0;
+        case 9:  return width >= 2   ? given.flats    : 0;
     }
     return given.plain + 0.001;
 }
@@ -518,12 +381,12 @@ float ShareOf(Part::GroundFloor given, int kind, float width, float height)
 int KindFor(Part::GroundFloor given, BuildingWall here, int seed, float width, float inner, int last, int before)
 {
     float whole = 0;
-    for (int kind = 0; kind < 10; ++kind)
+    for (int kind = first_kind; kind <= last_kind; ++kind)
     {
         whole += kind == last || kind == before ? 0 : ShareOf(given, kind, IsRecess(kind) ? inner : width, here.height);
     }
     float chosen = here.Chance(seed) * whole;
-    for (int kind = 0; kind < 10; ++kind)
+    for (int kind = first_kind; kind <= last_kind; ++kind)
     {
         chosen -= kind == last || kind == before ? 0 : ShareOf(given, kind, IsRecess(kind) ? inner : width, here.height);
         if (chosen <= 0 && kind != last && kind != before)
@@ -531,22 +394,20 @@ int KindFor(Part::GroundFloor given, BuildingWall here, int seed, float width, f
             return kind;
         }
     }
-    return 9;
+    return last_kind;
 }
 
 void AddBay(Part::GroundFloor given, BuildingWall here, int kind, float from, float width, int seed)
 {
     switch (kind)
     {
-        case 0:  AddLobby(given, here, from, width, seed);    break;
-        case 1:  AddFlats(given, here, from, width, seed);    break;
-        case 2:  AddStairs(given, here, from, width, seed);   break;
         case 3:  AddGarage(given, here, from, width, seed);   break;
         case 4:  AddDock(given, here, from, width, seed);     break;
         case 5:  AddWorkshop(given, here, from, width, seed); break;
         case 6:  AddUtility(given, here, from, width, seed);  break;
         case 7:  AddMural(given, here, from, width, seed);    break;
         case 8:  AddMachines(given, here, from, width, seed); break;
+        case 9:  AddFlats(given, here, from, width, seed);    break;
         default: AddPlain(given, here, from, width, seed);    break;
     }
 }
@@ -559,7 +420,6 @@ float EdgeOf(Part::GroundFloor given, BuildingWall here, int bay, int count)
 void BuildGroundFloor(Part::GroundFloor given, BuildingWall here)
 {
     int count  = Math::Maximum(1, int(Math::Round(here.width / Math::Maximum(given.bay, 3))));
-    int lobby  = count > 2 ? 1 + int(here.Chance(901) * (count - 2)) : int(here.Chance(901) * count);
     int last   = -1;
     int before = -1;
     for (int bay = 0; bay < count; ++bay)
@@ -569,7 +429,7 @@ void BuildGroundFloor(Part::GroundFloor given, BuildingWall here)
         float start = bay == 0 && here.corner_left > 0 ? here.corner_left + 0.35 : 0;
         float end   = bay == count - 1 && here.corner_right > 0 ? here.corner_right + 0.35 : 0;
         float inner = width - start - end;
-        int   kind  = bay == lobby && given.lobby > 0 && inner >= 2.75 && last != 0 ? 0 : KindFor(given, here, 1000 + bay * 100, width, inner, last, bay + 1 == lobby ? 0 : before);
+        int   kind  = KindFor(given, here, 1000 + bay * 100, width, inner, last, before);
         if (IsRecess(kind))
         {
             AddWall(given, here, from, start, 0, here.height);

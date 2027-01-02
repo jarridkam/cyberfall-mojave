@@ -50,7 +50,7 @@ quick_starts cyberfall:quick_starts "Quick Start"
     scene       = cyberfall:oasis_city
     vehicle_x   = 1898
     vehicle_z   = 2280.3
-    vehicle_yaw = 180
+    vehicle_yaw = 0
 
     quick_start gunfighter "Gunfighter"
         about   = "Shoots straight and keeps the guns working. Strong in the open, bad with locks and computers."

@@ -165,14 +165,17 @@ void AddCrossBeam(Part::Undercity given, Strand path, float at, float low, float
     path.Beam(given.stone, path.Level(at, -path.broad * 0.5, low + height * 0.5), path.Level(at, path.broad * 0.5, low + height * 0.5), width, height, Vector3(0, 1, 0), cut);
 }
 
+const float crossing_room = 5.4;
+
 void BuildUndercity(Part::Undercity given, Strand path)
 {
     float top  = path.tall;
     float half = path.broad * 0.5;
     float kerb = half - given.inset;
     float lamp = Math::Minimum(top - 2.2, given.lamp_up);
-    int   bays = Math::Maximum(1, int(Math::Round(path.length / Math::Maximum(given.every, 4))));
-    float bay  = path.length / bays;
+    int   bays = Math::Maximum(1, int(Math::Round((path.length - crossing_room * 2) / Math::Maximum(given.every, 4))));
+    float first = Math::Minimum(crossing_room, path.length * 0.5);
+    float bay   = (path.length - first * 2) / bays;
     path.Box(given.soffit, 0, path.length, 0, top - 1.06, half * 2, 0.12);
     for (float side = -1; side < 2; side += 2)
     {
@@ -181,25 +184,30 @@ void BuildUndercity(Part::Undercity given, Strand path)
     }
     for (int number = 0; number <= bays; ++number)
     {
-        float at = Math::Minimum(Math::Maximum(number * bay, 0.6), path.length - 0.6);
+        float at = first + number * bay;
         AddCrossBeam(given, path, at, top - 1.8, 0.8, 0.76, 0.1);
-        if (given.column > 0 && kerb > 2)
+        if (given.column > 0 && kerb > 2 && path.length > crossing_room * 2)
         {
             AddColumn(given, path, at, kerb, number * 2 + 1);
             AddColumn(given, path, at, -kerb, number * 2 + 2);
         }
-        if (number == bays)
+        if (number == bays || bay < 1)
         {
             break;
         }
         for (int rib = 1; rib < 4; ++rib)
         {
-            AddCrossBeam(given, path, number * bay + bay * rib / 4, top - 1.42, 0.3, 0.38, 0.05);
+            AddCrossBeam(given, path, at + bay * rib / 4, top - 1.42, 0.3, 0.38, 0.05);
         }
-        AddLamp(given, path, number * bay + bay * 0.25, number % 2 == 0 ? kerb * 0.37 : kerb * -0.37, lamp);
-        AddLamp(given, path, number * bay + bay * 0.75, number % 2 == 0 ? kerb * -0.37 : kerb * 0.37, lamp);
-        AddSkylight(given, path, number * bay + bay * 0.375, number % 2 == 0 ? half - 1.35 : 1.35 - half);
-        AddSkylight(given, path, number * bay + bay * 0.625, number % 2 == 0 ? half - 1.35 : 1.35 - half);
+        AddLamp(given, path, at + bay * 0.25, number % 2 == 0 ? kerb * 0.37 : kerb * -0.37, lamp);
+        AddLamp(given, path, at + bay * 0.75, number % 2 == 0 ? kerb * -0.37 : kerb * 0.37, lamp);
+        AddSkylight(given, path, at + bay * 0.375, number % 2 == 0 ? half - 1.35 : 1.35 - half);
+        AddSkylight(given, path, at + bay * 0.625, number % 2 == 0 ? half - 1.35 : 1.35 - half);
+    }
+    for (float edge = 0.6; edge < path.length; edge += Math::Maximum(path.length - 1.2, 1))
+    {
+        AddCrossBeam(given, path, edge, top - 1.8, 0.8, 0.76, 0.1);
+        AddLamp(given, path, edge < first ? first * 0.5 : path.length - first * 0.5, edge < first ? kerb * 0.37 : kerb * -0.37, lamp);
     }
     AddPipe(given, path, given.pipe, half - 0.5, top - 2.9, 0.46, 6);
     AddPipe(given, path, given.other_pipe, half - 0.98, top - 2.8, 0.28, 6);

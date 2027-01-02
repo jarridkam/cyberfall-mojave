@@ -1,6 +1,6 @@
 scene cyberfall:oasis_city
     flatten service_ground through 1904 2225.8 1984 2225.8 radius 2.7 fade 2.4 height 29 clear 0
-    cyberfall:entrance garage_service_door at 1979.5 2228.3 above 0.38 yaw 0
+    cyberfall:entrance garage_service_door at 1979.5 2228.3 above 0.34 yaw 0
     cyberfall:no_trespassing sign_service_door along 1980.3 2228.31 1.55 wall 0 1980.92 2228.31 1.55
     cyberfall:no_entry_clinic sign_clinic_door along 1912.55 2276.01 1.5 wall 0 1913.17 2276.01 1.5 surround none margin 1.6
     cyberfall:service_passage service_area around 1908 2225.9 1981 2225.9 1981 2228.2 1908 2228.2 low -1 high 3.6

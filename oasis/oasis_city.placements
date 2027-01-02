@@ -83,34 +83,24 @@ scene cyberfall:oasis_city
     cyberfall:rusty_hatchback parked_60 at 2013.67 2041.68 above 0.13 yaw 275.45
     cyberfall:desert_muscle parked_61 at 2167.12 2035.12 above 0.13 yaw 271.62
     cyberfall:plaza_bench street_thing_1 at 1868.23 2084.8 above 0.28 yaw 13.83
-    cyberfall:mesa_news_box street_thing_4 at 1948.41 2071.46 above 0.28 yaw 5.19
     cyberfall:pink_phone street_thing_5 at 2017.03 2065.22 above 0.28 yaw 5.19
-    cyberfall:mesa_news_box street_thing_6 at 2025.33 2064.47 above 0.28 yaw 5.19
-    cyberfall:kiosk street_thing_7 at 2065.27 2061.85 above 0.28 yaw 1.67
-    cyberfall:bronze_bin street_thing_8 at 2135.19 2059.81 above 0.28 yaw 181.67
     cyberfall:pink_phone street_thing_9 at 2182.72 2058.42 above 0.28 yaw 1.67
     cyberfall:bronze_bin street_thing_10 at 2190.99 2058.64 above 0.28 yaw 177.36
     cyberfall:mesa_news_box street_thing_11 at 1868.5 2057.24 above 0.28 yaw 193.83
     cyberfall:bronze_bin street_thing_12 at 1904.06 2048.68 above 0.28 yaw 5.19
     cyberfall:green_bin street_thing_13 at 1912.34 2047.93 above 0.28 yaw 5.19
-    cyberfall:plaza_bench street_thing_14 at 1972.4 2042.47 above 0.28 yaw 185.19
     cyberfall:hooded_phone street_thing_15 at 2019.2 2038.21 above 0.28 yaw 185.19
-    cyberfall:green_bin street_thing_16 at 2112.9 2033.75 above 0.28 yaw 1.67
-    cyberfall:street_kiosk street_thing_17 at 2123.14 2033.45 above 0.28 yaw 181.67
     cyberfall:plaza_bench street_thing_18 at 2188.66 2031.8 above 0.28 yaw 177.36
     cyberfall:kiosk street_thing_19 at 2015.36 1908.11 above 0.28 yaw 284.04
     cyberfall:bronze_bin street_thing_20 at 2019.19 1923.45 above 0.28 yaw 104.04
     cyberfall:hooded_phone street_thing_21 at 2023.03 1938.81 above 0.28 yaw 284.04
-    cyberfall:kiosk street_thing_22 at 2024.42 1947.53 above 0.28 yaw 276.27
     cyberfall:correo_box street_thing_23 at 2028.73 1986.8 above 0.28 yaw 276.27
     cyberfall:hooded_phone street_thing_24 at 2030.26 2000.71 above 0.28 yaw 276.27
     cyberfall:green_bin street_thing_26 at 2032.32 2019.44 above 0.28 yaw 96.27
-    cyberfall:plaza_bench street_thing_27 at 2033.23 2027.78 above 0.28 yaw 276.27
     cyberfall:street_kiosk street_thing_28 at 2033.52 2081.04 above 0.28 yaw 266.22
     cyberfall:bronze_bin street_thing_29 at 2032.58 2095.25 above 0.28 yaw 86.22
     cyberfall:hooded_phone street_thing_30 at 2031.75 2107.91 above 0.28 yaw 266.22
     cyberfall:green_bin street_thing_31 at 2031.31 2114.6 above 0.28 yaw 86.22
-    cyberfall:snack_machine street_thing_32 at 2030.58 2125.64 above 0.28 yaw 266.22
     cyberfall:barrel_of_bougainvillea street_thing_34 at 2021.08 2173.01 above 0.28 yaw 345.96
     cyberfall:barrel_of_bougainvillea street_thing_35 at 2035.19 1902.07 above 0.28 yaw 14.04
     cyberfall:correo_box street_thing_36 at 2038.66 1915.97 above 0.28 yaw 104.04
@@ -120,29 +110,23 @@ scene cyberfall:oasis_city
     cyberfall:kiosk street_thing_40 at 2050.55 1995.82 above 0.28 yaw 96.27
     cyberfall:street_kiosk street_thing_41 at 2051.65 2005.86 above 0.28 yaw 96.27
     cyberfall:street_kiosk street_thing_42 at 2053.35 2021.34 above 0.28 yaw 96.27
-    cyberfall:pink_phone street_thing_43 at 2054.86 2072.1 above 0.28 yaw 86.22
     cyberfall:hooded_phone street_thing_44 at 2054.43 2078.62 above 0.28 yaw 86.22
     cyberfall:correo_box street_thing_45 at 2053.97 2085.61 above 0.28 yaw 86.22
     cyberfall:bronze_bin street_thing_46 at 2053.42 2093.82 above 0.28 yaw 266.22
     cyberfall:kiosk street_thing_47 at 2052.77 2103.66 above 0.28 yaw 86.22
     cyberfall:bronze_bin street_thing_48 at 2052.2 2112.31 above 0.28 yaw 266.22
-    cyberfall:barrel_of_bougainvillea street_thing_49 at 2051.18 2127.82 above 0.28 yaw 356.22
-    cyberfall:bronze_bin street_thing_50 at 2045.49 2160.71 above 0.28 yaw 255.96
     cyberfall:plaza_bench street_thing_51 at 2041.95 2174.88 above 0.28 yaw 75.96
     cyberfall:pink_phone street_thing_52 at 2039.62 2184.18 above 0.28 yaw 75.96
     cyberfall:green_bin street_thing_53 at 1874.96 1986.21 above 0.28 yaw 189.29
     cyberfall:vending_4 street_thing_54 at 1882.99 1984.89 above 0.28 yaw 9.29
     cyberfall:road_works street_thing_55 at 1897.42 1982.53 above 0.28 yaw 99.29
     cyberfall:correo_box street_thing_57 at 1924.08 1978.17 above 0.28 yaw 9.29
-    cyberfall:road_works street_thing_58 at 1939.18 1975.7 above 0.28 yaw 99.29
     cyberfall:bronze_bin street_thing_59 at 1970.66 1972.97 above 0.28 yaw 182.46
     cyberfall:bronze_bin street_thing_61 at 1998.18 1971.78 above 0.28 yaw 182.46
-    cyberfall:barrel_of_bougainvillea street_thing_62 at 2016.61 1970.99 above 0.28 yaw 92.46
     cyberfall:desert_post_box street_thing_63 at 2068.37 1968.76 above 0.28 yaw 2.46
     cyberfall:correo_box street_thing_64 at 2079.84 1968.27 above 0.28 yaw 2.46
     cyberfall:hooded_phone street_thing_65 at 2097.48 1967.51 above 0.28 yaw 2.46
     cyberfall:snack_machine street_thing_66 at 2106.09 1967.14 above 0.28 yaw 2.46
-    cyberfall:plaza_bench street_thing_67 at 2146.58 1967.19 above 0.28 yaw 353
     cyberfall:street_kiosk street_thing_68 at 2165.16 1969.48 above 0.28 yaw 353
     cyberfall:street_kiosk street_thing_69 at 2173.08 1970.45 above 0.28 yaw 353
     cyberfall:plaza_bench street_thing_71 at 2200.78 1973.85 above 0.28 yaw 353
@@ -153,7 +137,6 @@ scene cyberfall:oasis_city
     cyberfall:hooded_phone street_thing_76 at 1904.71 1969.48 above 0.28 yaw 189.29
     cyberfall:plaza_bench street_thing_77 at 1922.57 1966.56 above 0.28 yaw 189.29
     cyberfall:street_kiosk street_thing_78 at 1929.7 1965.39 above 0.28 yaw 189.29
-    cyberfall:correo_box street_thing_79 at 1965.53 1961.48 above 0.28 yaw 182.46
     cyberfall:desert_post_box street_thing_80 at 1983.69 1960.7 above 0.28 yaw 182.46
     cyberfall:pink_phone street_thing_81 at 1997.5 1960.1 above 0.28 yaw 182.46
     cyberfall:bronze_bin street_thing_82 at 2010.61 1959.54 above 0.28 yaw 2.46
@@ -191,11 +174,9 @@ scene cyberfall:oasis_city
     cyberfall:barrel_of_bougainvillea street_thing_117 at 1926.15 2147.32 above 0.28 yaw 98.43
     cyberfall:bronze_bin street_thing_118 at 1940.71 2145.17 above 0.28 yaw 8.43
     cyberfall:plaza_bench street_thing_119 at 1950.7 2143.69 above 0.28 yaw 188.43
-    cyberfall:street_kiosk street_thing_120 at 1959.15 2142.43 above 0.28 yaw 188.43
     cyberfall:correo_box street_thing_121 at 1995.63 2139.23 above 0.28 yaw 182.54
     cyberfall:hooded_phone street_thing_122 at 2011.42 2138.53 above 0.28 yaw 182.54
     cyberfall:barrel_of_bougainvillea street_thing_123 at 2063.85 2136.2 above 0.28 yaw 92.54
-    cyberfall:bronze_bin street_thing_126 at 2123.87 2135.13 above 0.28 yaw 355.91
     cyberfall:mesa_news_box street_thing_127 at 2133.37 2135.8 above 0.28 yaw 175.91
     cyberfall:barrel_of_bougainvillea street_thing_128 at 2146.93 2136.77 above 0.28 yaw 85.91
     cyberfall:plaza_bench street_thing_129 at 2158.39 2137.59 above 0.28 yaw 175.91

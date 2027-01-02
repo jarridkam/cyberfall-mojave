@@ -992,7 +992,8 @@ mass cyberfall:planter
     walls = cyberfall:raw_concrete
     roof  = cyberfall:raw_concrete
     under = cyberfall:raw_concrete
-    inner = cyberfall:street_gravel
+    inner = cyberfall:raw_concrete
+    bed   = cyberfall:street_gravel
 
 mass cyberfall:guide_pad
     name  = "Guiding Slab"
@@ -1163,6 +1164,7 @@ curve cyberfall:oasis_lane
         paint    = cyberfall:street_pink
         kerb     = cyberfall:kerb_purple
         concrete = cyberfall:raw_concrete
+        edging   = cyberfall:street_edging
         crossing = cyberfall:street_orange
         crossing_bar   = cyberfall:dark_panel
         crossing_lamp  = cyberfall:crossing_lamp_2

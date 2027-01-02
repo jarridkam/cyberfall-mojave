@@ -3,7 +3,6 @@ part adobe
     band         : finish
     trim         : finish    = cyberfall:dark_trim
     wood         : finish    = cyberfall:quarter_wood
-    door         : finish    = cyberfall:wall_teal
     shade        : finish    = cyberfall:sheet_rust
     cooler       : finish    = cyberfall:hull_bone
     glass        : finish    = cyberfall:plain_glass
@@ -16,7 +15,6 @@ part adobe
     lit          : number    = 0.4
     blank        : number    = 0.16
     shops        : number    = 0
-    stairs       : number    = 0.4
     coolers      : number    = 0.2
     buttresses   : number    = 0.4
 
@@ -174,7 +172,6 @@ mass cyberfall:old_terracotta
         walls_beside = cyberfall:adobe_clay
         band         = cyberfall:wall_teal
         shops        = 0
-        stairs       = 0.12
         buttresses   = 0.1
         coolers      = 0.45
         lit          = 0.5
@@ -191,7 +188,6 @@ mass cyberfall:old_crimson
         walls_beside = cyberfall:wall_crimson
         band         = cyberfall:wall_cream
         shops        = 0
-        stairs       = 0.12
         buttresses   = 0.1
         coolers      = 0.45
         lit          = 0.5
@@ -208,7 +204,6 @@ mass cyberfall:old_plum
         walls_beside = cyberfall:wall_plum
         band         = cyberfall:wall_yellow
         shops        = 0
-        stairs       = 0.12
         buttresses   = 0.1
         coolers      = 0.45
         lit          = 0.5
@@ -225,7 +220,6 @@ mass cyberfall:old_yellow
         walls_beside = cyberfall:adobe_sand
         band         = cyberfall:wall_crimson
         shops        = 0
-        stairs       = 0.12
         buttresses   = 0.1
         coolers      = 0.45
         lit          = 0.5
@@ -242,7 +236,6 @@ mass cyberfall:old_dark
         walls_beside = cyberfall:umber_panel
         band         = cyberfall:wall_terracotta
         shops        = 0
-        stairs       = 0.12
         buttresses   = 0.1
         coolers      = 0.45
         lit          = 0.5
@@ -561,9 +554,7 @@ front cyberfall:old_shops
     depth  = 1.6
     ground_floor
         bay      = 5.6
-        lobby    = 0.9
         flats    = 1.4
-        stairs   = 0.7
         garage   = 0.9
         dock     = 0.3
         workshop = 0.6
@@ -1378,9 +1369,7 @@ front cyberfall:gallery_shops
     depth  = 1.6
     ground_floor
         bay      = 5.2
-        lobby    = 0.8
         flats    = 2
-        stairs   = 0.5
         garage   = 0
         dock     = 0
         workshop = 0.5
@@ -1436,9 +1425,9 @@ scene cyberfall:oasis_city
     height_range        = 448
     scatter_ceiling     = 260
     scatter_slope       = 0.55
-    spawn_x             = 1920
-    spawn_z             = 2246.3
-    spawn_yaw           = 270
+    spawn_x             = 1901.4
+    spawn_z             = 2283.4
+    spawn_yaw           = 300
     hour                = 18.62
     day_minutes         = 48
     weather             = cyberfall:dusk_haze

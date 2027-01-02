@@ -11,7 +11,7 @@ scene cyberfall:oasis_city
     cyberfall:mesa_platform metro_south_street_platform through 2233.41 2152.62 up 10.46 2251.37 2153.91 up 10.46
     cyberfall:mesa_steps metro_south_street_steps through 2231.1 2156.27 up 0.15 2248.3 2157.5 up 10.46
     cyberfall:metro_board_1 metro_south_street_board at 2242.01 2152.94 above 12.92 yaw 265.91
-    cyberfall:low_bench metro_south_street_bench at 2237.5 2154.32 above 10.46 yaw 355.91
+    cyberfall:low_bench metro_south_street_bench at 2237.5 2154.32 above 10.58 yaw 355.91
     marker metro_south_street at 2244.4 2153.21 yaw 355.91
     cyberfall:metro_south_street metro_south_street_area at 2244.4 2153.21 radius 11 low 9.46
 

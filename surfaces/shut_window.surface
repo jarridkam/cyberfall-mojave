@@ -12,6 +12,8 @@ void surface(spot here, inout look shown)
     vec3  right  = normalize(cross(vec3(0.0, 1.0, 0.0), here.normal) + vec3(1e-5, 0.0, 0.0));
     float wide   = clamp(length(vec2(dot(dFdx(place), right), dot(dFdy(place), right))) / max(length(vec2(dFdx(here.at.x), dFdy(here.at.x))), 1e-7), 0.3, 12.0);
     float tall   = clamp(length(vec2(dFdx(place.y), dFdy(place.y))) / max(length(vec2(dFdx(here.at.y), dFdy(here.at.y))), 1e-7), 0.3, 8.0);
+    wide = max(floor(wide * 4.0 + 0.5) * 0.25, 0.3);
+    tall = max(floor(tall * 4.0 + 0.5) * 0.25, 0.3);
     vec2  own    = floor(here.at) + floor(here.normal.xz * 3.0 + 0.5) * 9.0;
     vec2  share  = fract(here.at);
     vec2  at     = vec2(share.x * wide, (1.0 - share.y) * tall);

@@ -155,12 +155,13 @@ void DrawPrompt()
         return;
     }
     float u    = Unit();
-    uint  tint = last_target.is_private ? danger : lime;
+    bool  theft = false;
     Ui::font = "cyberfall:font_mid";
     string name = Fitted(last_target.name, ThirdWide() - u * 24);
     float wide = Ui::TextWidth(name);
     for (uint index = 0; index < Offer::count; index++)
     {
+        theft = theft || Offer::IsTheft(index);
         wide = Math::Maximum(wide, Ui::TextWidth((Ui::Key(Offer::Action(index)) + " ").upper + Offer::Text(index)));
     }
     float step = Ui::line_height * 1.25;
@@ -169,14 +170,14 @@ void DrawPrompt()
     float y    = Ui::height * 0.66;
     Chip(x - u * 9, y, wide + u * 18, tall);
     y += u * 4;
-    Ui::Text((Ui::width - Ui::TextWidth(name)) * 0.5, y, name, last_target.is_private ? danger : rose);
+    Ui::Text((Ui::width - Ui::TextWidth(name)) * 0.5, y, name, theft ? danger : rose);
     for (uint index = 0; index < Offer::count; index++)
     {
         y += step;
         string key = (Ui::Key(Offer::Action(index)) + " ").upper;
         float  row = (Ui::width - Ui::TextWidth(key + Offer::Text(index))) * 0.5;
         Ui::Text(row, y, key, cream);
-        Ui::Text(row + Ui::TextWidth(key), y, Offer::Text(index), tint);
+        Ui::Text(row + Ui::TextWidth(key), y, Offer::Text(index), Offer::IsTheft(index) ? danger : lime);
     }
     if (Player::is_watched)
     {

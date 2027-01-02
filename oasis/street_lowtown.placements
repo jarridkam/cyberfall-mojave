@@ -1,15 +1,15 @@
 scene cyberfall:oasis_city
-cyberfall:under_street under_street through 1826 2252 up 0.01 1950 2252 up 0.01 2090 2252 up 0.01 2130 2252 up 0.01 2214 2249 up 0.01
-cyberfall:under_street under_west through 1826 2252 up 0.01 1826 2384 up 0.01
-cyberfall:under_street under_south through 1826 2384 up 0.01 1950 2384 up 0.01 2090 2384 up 0.01
-cyberfall:under_street under_east through 2090 2252 up 0.01 2090 2384 up 0.01
-cyberfall:under_street under_middle through 1950 2252 up 0.01 1950 2384 up 0.01 1950 2416 up 0.01 1946 2553 up 0.01
-cyberfall:under_main under_main through 1762 2326 up 0.01 1826 2322 up 0.01 1950 2314 up 0.01 2090 2322 up 0.01 2172 2332 up 0.01
-cyberfall:under_alley under_alley through 1904 2252 up 0.01 1904 2317 up 0.01
-cyberfall:oasis_collector deck_west through 1826 2167.9 up 0.01 1826 2210 up 0.01 1826 2230 up 11.01 1826 2252 up 11.01 1826 2346 up 11.01
+cyberfall:under_street under_street through 1826 2252 up 0.12 1950 2252 up 0.12 2090 2252 up 0.12 2130 2252 up 0.12 2214 2249 up 0.12
+cyberfall:under_street under_west through 1826 2252 up 0.12 1826 2384 up 0.12
+cyberfall:under_street under_south through 1826 2384 up 0.12 1950 2384 up 0.12 2090 2384 up 0.12
+cyberfall:under_street under_east through 2090 2252 up 0.12 2090 2384 up 0.12
+cyberfall:under_street under_middle through 1950 2252 up 0.12 1950 2384 up 0.12 1950 2416 up 0.12 1946 2553 up 0.12
+cyberfall:under_main under_main through 1762 2326 up 0.12 1826 2322 up 0.12 1950 2314 up 0.12 2090 2322 up 0.12 2172 2332 up 0.12
+cyberfall:under_alley under_alley through 1904 2252 up 0.12 1904 2317 up 0.12
+cyberfall:oasis_collector deck_west through 1826 2167.9 up 0.12 1826 2210 up 0.12 1826 2230 up 11.01 1826 2252 up 11.01 1826 2346 up 11.01
 cyberfall:oasis_collector low_deck_street through 1826 2252 up 11.01 2012 2252 up 11.01 2090 2252 up 11.01
 cyberfall:oasis_collector deck_south through 1826 2346 up 11.01 1920 2343 up 11.01 2011 2346 up 11.01 2090 2343 up 11.01
-cyberfall:oasis_collector deck_east through 2092 2140.8 up 0.01 2090 2206 up 0.01 2090 2230 up 11.01 2090 2252 up 11.01 2090 2343 up 11.01
+cyberfall:oasis_collector deck_east through 2092 2140.8 up 0.12 2090 2206 up 0.12 2090 2230 up 11.01 2090 2252 up 11.01 2090 2343 up 11.01
 cyberfall:lowtown_deck lowtown_deck around 1800 2228 2126 2228 2126 2390 2060 2404 1960 2410 1860 2404 1800 2390 from -1.1 to 0 level 40
 cut court_light around 1893.4 2276 1914.6 2276 1914.6 2292.6 1893.4 2292.6 from -1.2 to 0.5 level 40
 cut stairs_light around 1888.5 2236 1895.5 2236 1895.5 2243.45 1888.5 2243.45 from -1.2 to 0.5 level 40
@@ -19,7 +19,7 @@ cut square_stairs_light around 2031.1 2303 2052.4 2303 2052.4 2306.8 2031.1 2306
 cut main_light_west around 1848 2310.5 1880 2310.5 1880 2332.5 1848 2332.5 from -1.2 to 0.5 level 40
 cut main_light_east around 2054 2309.5 2078 2309.5 2078 2331.5 2054 2331.5 from -1.2 to 0.5 level 40
 cut middle_light around 1941.7 2280 1958.3 2280 1958.3 2298 1941.7 2298 from -1.2 to 0.5 level 40
-cyberfall:upper_yard terrace_edge around 1800 2206 2126 2206 2126 2228 1800 2228 from -11.6 to 0.12 level 40
+cyberfall:upper_yard terrace_edge around 1800 2194 2126 2194 2126 2228 1800 2228 from -11.6 to 0.27 level 40
 cyberfall:upper_yard terrace_wall_west around 1799.6 2180 1804.6 2180 1804.6 2305 1799.6 2305 from -12 to -1.1 level 40
 cyberfall:upper_yard terrace_wall_east around 2119.4 2200 2126.4 2200 2126.4 2305 2119.4 2305 from -12 to -1.1 level 40
 cyberfall:old_terracotta under_north_1_low around 1817.7 2228 1838 2228 1838 2243.7 1817.7 2243.7 from 0 to 9.9 level 29 front 2 cyberfall:lowtown_shops
@@ -126,7 +126,9 @@ cyberfall:gallery_stairs_upper square_stairs_flight_3 along 2037.1 2304.9 7.43 w
 cyberfall:lower_yard square_stairs_floor around 2030.6 2303 2056.2 2303 2056.2 2306.8 2030.6 2306.8 from -0.4 to 0.27 level 29
 cyberfall:kerb_guard guard_first_west_right_1 along 1836 2255.65 .15 wall none 1891 2255.65 .15
 cyberfall:kerb_guard guard_first_west_right_2 along 1917 2255.65 .15 wall none 1934.8 2255.65 .15
-cyberfall:kerb_guard guard_first_west_left_1 along 1836 2248.35 .15 wall none 1934.8 2248.35 .15
+cyberfall:kerb_guard guard_first_west_left_1 along 1836 2248.35 .15 wall none 1890.5 2248.35 .15
+cyberfall:kerb_guard guard_first_west_left_2 along 1896.5 2248.35 .15 wall none 1911.5 2248.35 .15
+cyberfall:kerb_guard guard_first_west_left_3 along 1917.5 2248.35 .15 wall none 1934.8 2248.35 .15
 cyberfall:kerb_guard guard_first_middle_right_1 along 1965.2 2255.65 .15 wall none 2074.8 2255.65 .15
 cyberfall:kerb_guard guard_first_middle_left_1 along 1965.2 2248.35 .15 wall none 1975.4 2248.35 .15
 cyberfall:kerb_guard guard_first_middle_left_2 along 1983.2 2248.35 .15 wall none 2074.8 2248.35 .15
@@ -134,13 +136,15 @@ cyberfall:kerb_guard guard_first_east_right_1 along 2105.2 2255.65 .15 wall none
 cyberfall:kerb_guard guard_first_east_left_1 along 2105.2 2248.35 .15 wall none 2129 2248.35 .15
 cyberfall:kerb_guard_gates guard_main_1_right_1 along 1786.34 2330.74 .15 wall none 1811.22 2329.19 .15
 cyberfall:kerb_guard_gates guard_main_1_left_1 along 1785.56 2318.27 .15 wall none 1810.44 2316.71 .15
-cyberfall:kerb_guard_gates guard_main_2_right_1 along 1841.57 2327.26 .15 wall none 1935.23 2321.22 .15
+cyberfall:kerb_guard_gates guard_main_2_right_1 along 1841.57 2327.26 .15 wall none 1891.27 2324.05 .15
+cyberfall:kerb_guard_gates guard_main_2_right_2 along 1897.26 2323.67 .15 wall none 1914.22 2322.57 .15
+cyberfall:kerb_guard_gates guard_main_2_right_3 along 1920.21 2322.19 .15 wall none 1935.23 2321.22 .15
 cyberfall:kerb_guard_gates guard_main_2_left_1 along 1840.77 2314.78 .15 wall none 1889.46 2311.64 .15
-cyberfall:kerb_guard_gates guard_main_2_left_2 along 1917.41 2309.84 .15 wall none 1934.43 2308.74 .15
+cyberfall:kerb_guard_gates guard_main_2_left_2 along 1920.4 2309.65 .15 wall none 1934.43 2308.74 .15
 cyberfall:kerb_guard_gates guard_main_3_right_1 along 1964.82 2321.11 .15 wall none 2074.47 2327.37 .15
 cyberfall:kerb_guard_gates guard_main_3_left_1 along 1965.53 2308.63 .15 wall none 2075.18 2314.89 .15
-cyberfall:kerb_guard_gates guard_main_4_right_1 along 2104.33 2330.04 .15 wall none 2147.42 2335.3 .15
-cyberfall:kerb_guard_gates guard_main_4_left_1 along 2105.84 2317.64 .15 wall none 2148.93 2322.89 .15
+cyberfall:kerb_guard_gates guard_main_4_right_1 along 2107.81 2330.47 .15 wall none 2147.42 2335.3 .15
+cyberfall:kerb_guard_gates guard_main_4_left_1 along 2109.32 2318.06 .15 wall none 2148.93 2322.89 .15
 cyberfall:kerb_guard guard_west_north_right_1 along 1822.35 2262 .15 wall none 1822.35 2303.9 .15
 cyberfall:kerb_guard guard_west_north_left_1 along 1829.65 2262 .15 wall none 1829.65 2303.9 .15
 cyberfall:kerb_guard guard_west_south_right_1 along 1822.35 2340.1 .15 wall none 1822.35 2374 .15
@@ -172,7 +176,7 @@ cyberfall:court_band cut_cap_east around 1957.6 2279 1959.1 2279 1959.1 2299 195
 cyberfall:wall_mural cut_mural_west along 1941.76 2295 5.3 wall 90 1941.76 2289.6 5.3 tall 3.4 shows cyberfall:wall_plum_copper_geometric
 cyberfall:wall_mural cut_mural_east along 1958.24 2289.6 5.3 wall 270 1958.24 2295 5.3 tall 3.4 shows cyberfall:mural_mesa
 cyberfall:pipe_bundle cut_pipes_west along 1941.74 2287.4 7.6 wall 90 1941.74 2282 7.6
-cyberfall:lower_yard court_floor around 1894 2276 1914 2276 1914 2292 1894 2292 from -0.4 to 0.16 level 29
+cyberfall:lower_yard court_floor around 1894 2275.6 1914 2275.6 1914 2292 1894 2292 from -0.4 to 0.27 level 29
 cyberfall:concrete_part court_west around 1893.4 2276 1894 2276 1894 2292 1893.4 2292 from -0.5 to 9.9 level 29
 cyberfall:concrete_part court_east around 1914 2276 1914.6 2276 1914.6 2292 1914 2292 from -0.5 to 9.9 level 29
 cyberfall:concrete_part court_south_west around 1893.4 2292 1899.7 2292 1899.7 2292.6 1893.4 2292.6 from -0.5 to 9.9 level 29
@@ -195,20 +199,21 @@ cyberfall:court_band court_band_west around 1893.6 2276 1894.12 2276 1894.12 229
 cyberfall:court_band court_band_east around 1913.88 2276 1914.4 2276 1914.4 2292 1913.88 2292 from 0.1 to 1.3 level 29
 cyberfall:court_band court_band_south_west around 1893.6 2291.88 1899.7 2291.88 1899.7 2292.4 1893.6 2292.4 from 0.1 to 1.3 level 29
 cyberfall:court_band court_band_south_east around 1908.3 2291.88 1914.4 2291.88 1914.4 2292.4 1908.3 2292.4 from 0.1 to 1.3 level 29
-cyberfall:oasis_lamp_low court_lamp_1 at 1895.6 2282.2 above 0.17 yaw 90
-cyberfall:oasis_lamp_low court_lamp_2 at 1912.4 2285.6 above 0.17 yaw 270
+cyberfall:oasis_lamp_low court_lamp_1 at 1895.6 2282.2 above 0.28 yaw 90
+cyberfall:oasis_lamp_low court_lamp_2 at 1912.4 2285.6 above 0.28 yaw 270
 cyberfall:pipe_bundle court_pipes_west along 1894.02 2276.1 7.6 wall 90 1894.02 2291.9 7.6
 cyberfall:wall_mural court_mural along 1913.94 2277.6 4.9 wall 270 1913.94 2287.4 4.9 tall 5.2 shows cyberfall:wall_desert_jackrabbit
-cyberfall:work_pickup court_car_1 at 1897.1 2287.4 above 0.17 yaw 4
-cyberfall:van court_car_2 at 1910.9 2280.6 above 0.17 yaw 182
+cyberfall:work_pickup court_car_1 at 1912.1 2283.2 above 0.28 yaw 182
+cyberfall:van court_car_2 at 1908.6 2280.2 above 0.28 yaw 182
 cyberfall:planter court_bed around 1909.4 2288 1913.2 2288 1913.2 2291.4 1909.4 2291.4 from 0 to 0.62 level 29
 cut court_soil around 1909.65 2288.25 1912.95 2288.25 1912.95 2291.15 1909.65 2291.15 from 0.5 to 1 level 29
 cyberfall:cottonwood court_tree at 1911.3 2289.7 above 0.6 yaw 40 scale 0.8
-cyberfall:bronze_bin court_thing_1 at 1895.2 2290.6 above 0.17 yaw 0
-cyberfall:bare_blue_crate court_thing_2 at 1896.1 2290.9 above 0.17 yaw 20
-cyberfall:goods_blue_crate_junk court_thing_2_goods at 1896.1 2290.9 above 0.17 yaw 20
-cyberfall:bare_red_crate court_thing_3 at 1896.7 2291 above 0.17 yaw 350
-cyberfall:nineties_fridge court_thing_4 at 1894.9 2277.5 above 0.17 yaw 90
+cyberfall:teal_hatchback player_car at 1898 2280.3 above 0.28 yaw 0 vehicle.owner player vehicle.fuel 30
+cyberfall:bronze_bin court_thing_1 at 1895.2 2290.6 above 0.38 yaw 0
+cyberfall:bare_blue_crate court_thing_2 at 1896.1 2290.9 above 0.38 yaw 20
+cyberfall:goods_blue_crate_junk court_thing_2_goods at 1896.1 2290.9 above 0.38 yaw 20
+cyberfall:bare_red_crate court_thing_3 at 1896.7 2291 above 0.38 yaw 350
+cyberfall:nineties_fridge court_thing_4 at 1894.9 2277.5 above 0.28 yaw 90
 cyberfall:hung_stairs sign_stairs_west along 1888.3 2244.9 3.9 wall none 1888.3 2247 3.9
 cyberfall:hung_stairs sign_stairs_tram along 1963.8 2244.9 3.9 wall none 1963.8 2247 3.9
 cyberfall:hung_yard sign_yard along 1899.6 2259.1 3.9 wall none 1899.6 2257 3.9
@@ -220,7 +225,7 @@ cyberfall:hooded_phone low_phone_1 at 1861.6 2244.32 above 0.28 yaw 0
 cyberfall:green_bin low_bin_1 at 1855.4 2247.4 above 0.28 yaw 0
 cyberfall:mesa_news_box low_news_1 at 1868.4 2247.5 above 0.28 yaw 180
 cyberfall:low_bench low_bench_1 at 1851.6 2247.5 above 0.28 yaw 180
-cyberfall:low_bench low_bench_2 at 1917 2247.5 above 0.28 yaw 180
+cyberfall:low_bench low_bench_2 at 1921.5 2247.5 above 0.28 yaw 180
 cyberfall:cold_drink_machine low_drinks_2 at 1931.5 2244.27 above 0.28 yaw 0
 cyberfall:pink_phone low_phone_2 at 1944.4 2244.32 above 0.28 yaw 0
 cyberfall:bronze_bin low_bin_2 at 1924.2 2247.4 above 0.28 yaw 0
@@ -231,7 +236,7 @@ cyberfall:green_bin low_bin_3 at 1867.6 2256.6 above 0.28 yaw 0
 cyberfall:low_bench low_bench_3 at 1853 2256.5 above 0.28 yaw 0
 cyberfall:mesa_news_box low_news_2 at 1880.5 2256.6 above 0.28 yaw 0
 cyberfall:low_bench low_bench_4 at 1927 2256.5 above 0.28 yaw 0
-cyberfall:bronze_bin low_bin_4 at 1916.6 2256.6 above 0.28 yaw 0
+cyberfall:bronze_bin low_bin_4 at 1919.2 2256.6 above 0.28 yaw 0
 cyberfall:staff_lockers low_lockers at 1920.2 2259.78 above 0.28 yaw 180
 cyberfall:bare_red_crate low_crate_1 at 1863.7 2259.68 above 0.28 yaw 170
 cyberfall:goods_red_crate_fruit low_crate_1_goods at 1863.7 2259.68 above 0.28 yaw 170
@@ -244,14 +249,14 @@ cyberfall:old_papers low_litter_2 at 1846 2258.4 above 0.28 yaw 60
 cyberfall:fallen_can low_litter_3 at 1883 2257.6 above 0.28 yaw 10
 cyberfall:old_papers low_litter_4 at 1935 2245.8 above 0.28 yaw 130
 cyberfall:street_litter low_litter_5 at 1910.9 2258.9 above 0.28 yaw 95
-cyberfall:desert_cabrio low_parked_1 at 1787.66 2319.74 above 0.13 yaw 272.66 vehicle.owner cyberfall:oasis_city/low_innkeeper lock.locked true lock.level 30 lock.key cyberfall:key_low_innkeeper
-cyberfall:six_wheel_saloon low_parked_2 at 1794.85 2319.29 above 0.13 yaw 272.51 vehicle.owner cyberfall:oasis_city/low_pawnbroker lock.locked true lock.level 30 lock.key cyberfall:key_low_pawnbroker
+cyberfall:six_wheel_saloon low_parked_1 at 1852.25 2324.97 above 0.13 yaw 95.05 vehicle.owner cyberfall:oasis_city/low_pawnbroker lock.locked true lock.level 30 lock.key cyberfall:key_low_pawnbroker
+cyberfall:work_pickup low_parked_2 at 1859.43 2324.5 above 0.13 yaw 94.74 vehicle.owner cyberfall:oasis_city/low_mechanic lock.locked true lock.level 30 lock.key cyberfall:key_low_mechanic
 cyberfall:coyote_coupe low_parked_3 at 1858.83 2315.22 above 0.13 yaw 272.71 vehicle.owner cyberfall:oasis_city/low_barkeep lock.locked true lock.level 30 lock.key cyberfall:key_low_barkeep
 cyberfall:mesa_wagon low_parked_4 at 1873.2 2314.3 above 0.13 yaw 272.54 vehicle.owner cyberfall:oasis_city/low_grocer lock.locked true lock.level 30 lock.key cyberfall:key_low_grocer
 cyberfall:desert_muscle low_parked_5 at 1880.39 2313.83 above 0.13 yaw 272.81 vehicle.owner cyberfall:oasis_city/low_gunsmith lock.locked true lock.level 30 lock.key cyberfall:key_low_gunsmith
 cyberfall:teal_hatchback low_parked_6 at 1888.17 2322.65 above 0.13 yaw 94.73 vehicle.owner cyberfall:oasis_city/low_cook lock.locked true lock.level 30 lock.key cyberfall:key_low_cook
 cyberfall:city_car low_parked_7 at 1924.1 2320.33 above 0.13 yaw 94.67 vehicle.owner cyberfall:oasis_city/low_doctor lock.locked true lock.level 30 lock.key cyberfall:key_low_doctor
-cyberfall:work_pickup low_parked_8 at 1982.88 2320.54 above 0.13 yaw 86.28 vehicle.owner cyberfall:oasis_city/low_mechanic lock.locked true lock.level 30 lock.key cyberfall:key_low_mechanic
+cyberfall:desert_cabrio low_parked_8 at 1982.88 2320.54 above 0.13 yaw 86.28 vehicle.owner cyberfall:oasis_city/low_innkeeper lock.locked true lock.level 30 lock.key cyberfall:key_low_innkeeper
 cyberfall:bubble_wedge low_parked_9 at 1997.26 2321.36 above 0.13 yaw 85.89 vehicle.owner cyberfall:oasis_city/market_plants lock.locked true lock.level 30 lock.key cyberfall:key_market_plants
 cyberfall:rusty_hatchback low_parked_10 at 1997.79 2312.07 above 0.13 yaw 267.54 vehicle.owner cyberfall:oasis_city/market_radios lock.locked true lock.level 30 lock.key cyberfall:key_market_radios
 cyberfall:rancho_pickup low_parked_11 at 2004.45 2321.77 above 0.13 yaw 85.39 vehicle.owner cyberfall:oasis_city/market_tacos lock.locked true lock.level 30 lock.key cyberfall:key_market_tacos
@@ -404,124 +409,124 @@ cyberfall:desert_willow market_bed_2_plant_1 at 1862 2211.7 above 0.43 yaw 62 sc
 cyberfall:parrys_agave market_bed_2_plant_2 at 1859.3 2211.5 above 0.43 yaw 156 scale 0.9
 cyberfall:soaptree_yucca market_bed_2_plant_3 at 1864.6 2211.9 above 0.43 yaw 258 scale 0.8
 cyberfall:parrys_agave market_bed_2_plant_4 at 1863.3 2211.2 above 0.43 yaw 354 scale 0.8
-cyberfall:plaza_bench market_bench_3 at 1860.4 2209.6 above 0.13 yaw 180
-cyberfall:plaza_bench market_bench_4 at 1863.6 2213.8 above 0.13 yaw 0
+cyberfall:plaza_bench market_bench_3 at 1860.4 2209.6 above 0.28 yaw 180
+cyberfall:plaza_bench market_bench_4 at 1863.6 2213.8 above 0.28 yaw 0
 cyberfall:planter market_bed_3 around 1918 2210.4 1926 2210.4 1926 2213 1918 2213 from 0 to 0.55 level 40
 cut market_bed_3_soil around 1918.25 2210.65 1925.75 2210.65 1925.75 2212.75 1918.25 2212.75 from 0.43 to 1 level 40
 cyberfall:cottonwood market_bed_3_plant_1 at 1922 2211.7 above 0.43 yaw 122 scale 0.75
 cyberfall:parrys_agave market_bed_3_plant_2 at 1919.3 2211.5 above 0.43 yaw 216 scale 0.9
 cyberfall:soaptree_yucca market_bed_3_plant_3 at 1924.6 2211.9 above 0.43 yaw 318 scale 0.8
 cyberfall:parrys_agave market_bed_3_plant_4 at 1923.3 2211.2 above 0.43 yaw 54 scale 0.8
-cyberfall:plaza_bench market_bench_5 at 1920.4 2209.6 above 0.13 yaw 180
-cyberfall:plaza_bench market_bench_6 at 1923.6 2213.8 above 0.13 yaw 0
+cyberfall:plaza_bench market_bench_5 at 1920.4 2209.6 above 0.28 yaw 180
+cyberfall:plaza_bench market_bench_6 at 1923.6 2213.8 above 0.28 yaw 0
 cyberfall:planter market_bed_4 around 1946 2210.4 1954 2210.4 1954 2213 1946 2213 from 0 to 0.55 level 40
 cut market_bed_4_soil around 1946.25 2210.65 1953.75 2210.65 1953.75 2212.75 1946.25 2212.75 from 0.43 to 1 level 40
 cyberfall:desert_willow market_bed_4_plant_1 at 1950 2211.7 above 0.43 yaw 150 scale 0.75
 cyberfall:parrys_agave market_bed_4_plant_2 at 1947.3 2211.5 above 0.43 yaw 244 scale 0.9
 cyberfall:soaptree_yucca market_bed_4_plant_3 at 1952.6 2211.9 above 0.43 yaw 346 scale 0.8
 cyberfall:parrys_agave market_bed_4_plant_4 at 1951.3 2211.2 above 0.43 yaw 82 scale 0.8
-cyberfall:plaza_bench market_bench_7 at 1948.4 2209.6 above 0.13 yaw 180
-cyberfall:plaza_bench market_bench_8 at 1951.6 2213.8 above 0.13 yaw 0
+cyberfall:plaza_bench market_bench_7 at 1948.4 2209.6 above 0.28 yaw 180
+cyberfall:plaza_bench market_bench_8 at 1951.6 2213.8 above 0.28 yaw 0
 cyberfall:planter market_bed_5 around 1970 2210.4 1978 2210.4 1978 2213 1970 2213 from 0 to 0.55 level 40
 cut market_bed_5_soil around 1970.25 2210.65 1977.75 2210.65 1977.75 2212.75 1970.25 2212.75 from 0.43 to 1 level 40
 cyberfall:cottonwood market_bed_5_plant_1 at 1974 2211.7 above 0.43 yaw 174 scale 0.75
 cyberfall:parrys_agave market_bed_5_plant_2 at 1971.3 2211.5 above 0.43 yaw 268 scale 0.9
 cyberfall:soaptree_yucca market_bed_5_plant_3 at 1976.6 2211.9 above 0.43 yaw 10 scale 0.8
 cyberfall:parrys_agave market_bed_5_plant_4 at 1975.3 2211.2 above 0.43 yaw 106 scale 0.8
-cyberfall:plaza_bench market_bench_9 at 1972.4 2209.6 above 0.13 yaw 180
-cyberfall:plaza_bench market_bench_10 at 1975.6 2213.8 above 0.13 yaw 0
-cyberfall:oasis_lamp_low market_lamp_2 at 1848 2209.4 above 0.13 yaw 0
-cyberfall:oasis_lamp_low market_lamp_3 at 1876 2209.4 above 0.13 yaw 0
-cyberfall:oasis_lamp_low market_lamp_4 at 1908 2209.4 above 0.13 yaw 0
-cyberfall:oasis_lamp_low market_lamp_5 at 1936 2209.4 above 0.13 yaw 0
-cyberfall:oasis_lamp_low market_lamp_6 at 1964 2209.4 above 0.13 yaw 0
-cyberfall:oasis_lamp_low market_lamp_7 at 1983 2209.4 above 0.13 yaw 0
-cyberfall:street_kiosk market_thing_1 at 1937 2218.4 above 0.13 yaw 180
-cyberfall:bare_store_rack market_thing_2 at 1850.6 2218.9 above 0.13 yaw 180
-cyberfall:goods_rack_stock_3 market_thing_2_goods at 1850.6 2218.9 above 0.13 yaw 180
-cyberfall:bare_store_rack market_thing_3 at 1879.7 2218.6 above 0.13 yaw 172
-cyberfall:goods_rack_kitchen_2 market_thing_3_goods at 1879.7 2218.6 above 0.13 yaw 172
-cyberfall:bare_store_rack market_thing_4 at 1911 2219 above 0.13 yaw 185
-cyberfall:goods_rack_odds_3 market_thing_4_goods at 1911 2219 above 0.13 yaw 185
-cyberfall:bare_red_crate market_thing_5 at 1845.8 2219 above 0.13 yaw 12
-cyberfall:goods_red_crate_fruit market_thing_5_goods at 1845.8 2219 above 0.13 yaw 12
-cyberfall:bare_blue_crate market_thing_6 at 1845.2 2218.9 above 0.13 yaw 351
-cyberfall:goods_blue_crate_potatoes market_thing_6_goods at 1845.2 2218.9 above 0.13 yaw 351
-cyberfall:bare_blue_crate market_thing_7 at 1874.6 2218.8 above 0.13 yaw 30
-cyberfall:goods_blue_crate_tins market_thing_7_goods at 1874.6 2218.8 above 0.13 yaw 30
-cyberfall:bare_red_crate market_thing_8 at 1905.9 2219 above 0.13 yaw 5
-cyberfall:goods_red_crate_fruit market_thing_8_goods at 1905.9 2219 above 0.13 yaw 5
-cyberfall:bare_blue_crate market_thing_9 at 1934.6 2219 above 0.13 yaw 340
-cyberfall:goods_blue_crate_soda market_thing_9_goods at 1934.6 2219 above 0.13 yaw 340
-cyberfall:green_bin market_thing_10 at 1853.2 2216.4 above 0.13 yaw 0
-cyberfall:bronze_bin market_thing_11 at 1882.6 2215.2 above 0.13 yaw 0
-cyberfall:green_bin market_thing_12 at 1914.4 2216 above 0.13 yaw 0
-cyberfall:bronze_bin market_thing_13 at 1941.8 2216.4 above 0.13 yaw 0
-cyberfall:cold_drink_machine market_thing_14 at 1870.4 2219 above 0.13 yaw 0
-cyberfall:snack_machine market_thing_15 at 1871.7 2219 above 0.13 yaw 0
-cyberfall:hooded_phone market_thing_16 at 1903.4 2219 above 0.13 yaw 0
-cyberfall:vending market_thing_17 at 1945.2 2219 above 0.13 yaw 0
-cyberfall:correo_box market_thing_18 at 1888.4 2210.4 above 0.13 yaw 180
-cyberfall:old_papers market_thing_19 at 1857 2217.8 above 0.13 yaw 50
-cyberfall:fallen_can market_thing_20 at 1899 2217 above 0.13 yaw 20
-cyberfall:street_litter market_thing_21 at 1929 2219 above 0.13 yaw 75
-cyberfall:traffic_cabinet market_thing_22 at 1837.4 2219 above 0.13 yaw 0
-cyberfall:van market_thing_23 at 1968 2219 above 0.13 yaw 86
-cyberfall:bare_red_crate market_thing_24 at 1964.7 2219 above 0.13 yaw 15
-cyberfall:goods_red_crate_potatoes market_thing_24_goods at 1964.7 2219 above 0.13 yaw 15
-cyberfall:bare_blue_crate market_thing_25 at 1964.2 2219 above 0.13 yaw 40
-cyberfall:goods_blue_crate_kitchen market_thing_25_goods at 1964.2 2219 above 0.13 yaw 40
-cyberfall:stall_radios market_stall_1 along 1838.6 2217.6 0.12000000000000001 wall none 1843 2217.6 0.12000000000000001
-cyberfall:stall_plants market_stall_2 along 1844 2217.6 0.12000000000000001 wall none 1847.6 2217.6 0.12000000000000001
-cyberfall:stall_snacks market_stall_3 along 1855 2217.6 0.12000000000000001 wall none 1858.6 2217.6 0.12000000000000001
-cyberfall:stall_machines market_stall_4 along 1868.4 2217.6 0.12000000000000001 wall none 1872.4 2217.6 0.12000000000000001
-cyberfall:stall_seats market_stall_5 along 1883.4 2217.6 0.12000000000000001 wall none 1887 2217.6 0.12000000000000001
-cyberfall:stall_machines market_stall_6 along 1898 2217.6 0.12000000000000001 wall none 1902.2 2217.6 0.12000000000000001
-cyberfall:stall_seats market_stall_7 along 1913.8 2217.6 0.12000000000000001 wall none 1918.2 2217.6 0.12000000000000001
-cyberfall:stall_machines market_stall_8 along 1919.4 2217.6 0.12000000000000001 wall none 1923.2 2217.6 0.12000000000000001
-cyberfall:stall_seats market_stall_9 along 1930 2217.6 0.12000000000000001 wall none 1933.6 2217.6 0.12000000000000001
-cyberfall:stall_machines market_stall_10 along 1942 2217.6 0.12000000000000001 wall none 1946 2217.6 0.12000000000000001
-cyberfall:stall_seats market_stall_11 along 1954 2217.6 0.12000000000000001 wall none 1958.6 2217.6 0.12000000000000001
-marker market_1_home at 1851.6 2216 above 0.13 yaw 20
+cyberfall:plaza_bench market_bench_9 at 1972.4 2209.6 above 0.28 yaw 180
+cyberfall:plaza_bench market_bench_10 at 1975.6 2213.8 above 0.28 yaw 0
+cyberfall:oasis_lamp_low market_lamp_2 at 1848 2209.4 above 0.28 yaw 0
+cyberfall:oasis_lamp_low market_lamp_3 at 1876 2209.4 above 0.28 yaw 0
+cyberfall:oasis_lamp_low market_lamp_4 at 1908 2209.4 above 0.28 yaw 0
+cyberfall:oasis_lamp_low market_lamp_5 at 1936 2209.4 above 0.28 yaw 0
+cyberfall:oasis_lamp_low market_lamp_6 at 1964 2209.4 above 0.28 yaw 0
+cyberfall:oasis_lamp_low market_lamp_7 at 1983 2209.4 above 0.28 yaw 0
+cyberfall:street_kiosk market_thing_1 at 1937 2218.4 above 0.28 yaw 180
+cyberfall:bare_store_rack market_thing_2 at 1850.6 2218.9 above 0.28 yaw 180
+cyberfall:goods_rack_stock_3 market_thing_2_goods at 1850.6 2218.9 above 0.28 yaw 180
+cyberfall:bare_store_rack market_thing_3 at 1879.7 2218.6 above 0.28 yaw 172
+cyberfall:goods_rack_kitchen_2 market_thing_3_goods at 1879.7 2218.6 above 0.28 yaw 172
+cyberfall:bare_store_rack market_thing_4 at 1911 2219 above 0.28 yaw 185
+cyberfall:goods_rack_odds_3 market_thing_4_goods at 1911 2219 above 0.28 yaw 185
+cyberfall:bare_red_crate market_thing_5 at 1845.8 2219 above 0.28 yaw 12
+cyberfall:goods_red_crate_fruit market_thing_5_goods at 1845.8 2219 above 0.28 yaw 12
+cyberfall:bare_blue_crate market_thing_6 at 1845.2 2218.9 above 0.28 yaw 351
+cyberfall:goods_blue_crate_potatoes market_thing_6_goods at 1845.2 2218.9 above 0.28 yaw 351
+cyberfall:bare_blue_crate market_thing_7 at 1874.6 2218.8 above 0.28 yaw 30
+cyberfall:goods_blue_crate_tins market_thing_7_goods at 1874.6 2218.8 above 0.28 yaw 30
+cyberfall:bare_red_crate market_thing_8 at 1905.9 2219 above 0.28 yaw 5
+cyberfall:goods_red_crate_fruit market_thing_8_goods at 1905.9 2219 above 0.28 yaw 5
+cyberfall:bare_blue_crate market_thing_9 at 1934.6 2219 above 0.28 yaw 340
+cyberfall:goods_blue_crate_soda market_thing_9_goods at 1934.6 2219 above 0.28 yaw 340
+cyberfall:green_bin market_thing_10 at 1853.2 2216.4 above 0.28 yaw 0
+cyberfall:bronze_bin market_thing_11 at 1882.6 2215.2 above 0.28 yaw 0
+cyberfall:green_bin market_thing_12 at 1914.4 2216 above 0.28 yaw 0
+cyberfall:bronze_bin market_thing_13 at 1941.8 2216.4 above 0.28 yaw 0
+cyberfall:cold_drink_machine market_thing_14 at 1870.4 2219 above 0.28 yaw 0
+cyberfall:snack_machine market_thing_15 at 1871.7 2219 above 0.28 yaw 0
+cyberfall:hooded_phone market_thing_16 at 1903.4 2219 above 0.28 yaw 0
+cyberfall:vending market_thing_17 at 1949.2 2219 above 0.28 yaw 0
+cyberfall:correo_box market_thing_18 at 1888.4 2210.4 above 0.28 yaw 180
+cyberfall:old_papers market_thing_19 at 1857 2217.8 above 0.28 yaw 50
+cyberfall:fallen_can market_thing_20 at 1899 2217 above 0.28 yaw 20
+cyberfall:street_litter market_thing_21 at 1929 2219 above 0.28 yaw 75
+cyberfall:traffic_cabinet market_thing_22 at 1837.4 2219 above 0.28 yaw 0
+cyberfall:van market_thing_23 at 1968 2219 above 0.28 yaw 86
+cyberfall:bare_red_crate market_thing_24 at 1964.7 2219 above 0.28 yaw 15
+cyberfall:goods_red_crate_potatoes market_thing_24_goods at 1964.7 2219 above 0.28 yaw 15
+cyberfall:bare_blue_crate market_thing_25 at 1964.2 2219 above 0.28 yaw 40
+cyberfall:goods_blue_crate_kitchen market_thing_25_goods at 1964.2 2219 above 0.28 yaw 40
+cyberfall:stall_radios market_stall_1 along 1838.6 2217.6 0.27 wall none 1843 2217.6 0.27
+cyberfall:stall_plants market_stall_2 along 1844 2217.6 0.27 wall none 1847.6 2217.6 0.27
+cyberfall:stall_snacks market_stall_3 along 1855 2217.6 0.27 wall none 1858.6 2217.6 0.27
+cyberfall:stall_machines market_stall_4 along 1868.4 2217.6 0.27 wall none 1872.4 2217.6 0.27
+cyberfall:stall_seats market_stall_5 along 1883.4 2217.6 0.27 wall none 1887 2217.6 0.27
+cyberfall:stall_machines market_stall_6 along 1898 2217.6 0.27 wall none 1902.2 2217.6 0.27
+cyberfall:stall_seats market_stall_7 along 1913.8 2217.6 0.27 wall none 1918.2 2217.6 0.27
+cyberfall:stall_machines market_stall_8 along 1919.4 2217.6 0.27 wall none 1923.2 2217.6 0.27
+cyberfall:stall_seats market_stall_9 along 1930 2217.6 0.27 wall none 1933.6 2217.6 0.27
+cyberfall:stall_machines market_stall_10 along 1942 2217.6 0.27 wall none 1946 2217.6 0.27
+cyberfall:stall_seats market_stall_11 along 1954 2217.6 0.27 wall none 1958.6 2217.6 0.27
+marker market_1_home at 1851.6 2216 above 0.28 yaw 20
 marker market_1_work at 1926.9 2245.6 above 0.28 yaw 0
-marker market_1_leisure at 1869.1 2214.9 above 0.13 yaw 250
+marker market_1_leisure at 1869.1 2214.9 above 0.28 yaw 250
 marker market_1_stroll at 1936.9 2258.2 above 0.28 yaw 0
-cyberfall:city_canner market_life_1 at 1847.6 2216.2 above 0.13 yaw 0 day.routine cyberfall:street_life day.home cyberfall:oasis_city/market_1_home day.work cyberfall:oasis_city/market_1_work day.leisure cyberfall:oasis_city/market_1_leisure day.stroll cyberfall:oasis_city/market_1_stroll
+cyberfall:city_canner market_life_1 at 1847.6 2216.2 above 0.28 yaw 0 day.routine cyberfall:street_life day.home cyberfall:oasis_city/market_1_home day.work cyberfall:oasis_city/market_1_work day.leisure cyberfall:oasis_city/market_1_leisure day.stroll cyberfall:oasis_city/market_1_stroll
 marker market_2_home at 1902 2245.5 above 0.28 yaw 77
-marker market_2_work at 1937.5 2216 above 0.13 yaw 0
+marker market_2_work at 1937.5 2216 above 0.28 yaw 0
 marker market_2_leisure at 1917 2258.4 above 0.28 yaw 77
-marker market_2_stroll at 1852.5 2216 above 0.13 yaw 20
-cyberfall:city_teacher market_life_2 at 1851.6 2216 above 0.13 yaw 20 day.routine cyberfall:street_life day.home cyberfall:oasis_city/market_2_home day.work cyberfall:oasis_city/market_2_work day.leisure cyberfall:oasis_city/market_2_leisure day.stroll cyberfall:oasis_city/market_2_stroll
-marker market_3_home at 1882 2212.5 above 0.13 yaw 140
+marker market_2_stroll at 1852.5 2216 above 0.28 yaw 20
+cyberfall:city_teacher market_life_2 at 1851.6 2216 above 0.28 yaw 20 day.routine cyberfall:street_life day.home cyberfall:oasis_city/market_2_home day.work cyberfall:oasis_city/market_2_work day.leisure cyberfall:oasis_city/market_2_leisure day.stroll cyberfall:oasis_city/market_2_stroll
+marker market_3_home at 1882 2212.5 above 0.28 yaw 140
 marker market_3_work at 1881.1 2258.5 above 0.28 yaw 154
-marker market_3_leisure at 1955.6 2217 above 0.13 yaw 300
+marker market_3_leisure at 1955.6 2217 above 0.28 yaw 300
 marker market_3_stroll at 1902.1 2245.5 above 0.28 yaw 154
-cyberfall:city_rocker market_life_3 at 1877.4 2215.8 above 0.13 yaw 350 day.routine cyberfall:street_life day.home cyberfall:oasis_city/market_3_home day.work cyberfall:oasis_city/market_3_work day.leisure cyberfall:oasis_city/market_3_leisure day.stroll cyberfall:oasis_city/market_3_stroll
+cyberfall:city_rocker market_life_3 at 1877.4 2215.8 above 0.28 yaw 350 day.routine cyberfall:street_life day.home cyberfall:oasis_city/market_3_home day.work cyberfall:oasis_city/market_3_work day.leisure cyberfall:oasis_city/market_3_leisure day.stroll cyberfall:oasis_city/market_3_stroll
 marker market_4_home at 1858.2 2258.6 above 0.28 yaw 231
-marker market_4_work at 1868.8 2214.9 above 0.13 yaw 250
+marker market_4_work at 1868.8 2214.9 above 0.28 yaw 250
 marker market_4_leisure at 1879.2 2245.8 above 0.28 yaw 231
-marker market_4_stroll at 1882.9 2212.5 above 0.13 yaw 140
-cyberfall:city_landlady market_life_4 at 1882 2212.5 above 0.13 yaw 140 day.routine cyberfall:street_life day.home cyberfall:oasis_city/market_4_home day.work cyberfall:oasis_city/market_4_work day.leisure cyberfall:oasis_city/market_4_leisure day.stroll cyberfall:oasis_city/market_4_stroll
-marker market_5_home at 1937.2 2216 above 0.13 yaw 0
+marker market_4_stroll at 1882.9 2212.5 above 0.28 yaw 140
+cyberfall:city_landlady market_life_4 at 1882 2212.5 above 0.28 yaw 140 day.routine cyberfall:street_life day.home cyberfall:oasis_city/market_4_home day.work cyberfall:oasis_city/market_4_work day.leisure cyberfall:oasis_city/market_4_leisure day.stroll cyberfall:oasis_city/market_4_stroll
+marker market_5_home at 1937.2 2216 above 0.28 yaw 0
 marker market_5_work at 1854.3 2246.1 above 0.28 yaw 308
-marker market_5_leisure at 1852.2 2216 above 0.13 yaw 20
+marker market_5_leisure at 1852.2 2216 above 0.28 yaw 20
 marker market_5_stroll at 1858.3 2258.6 above 0.28 yaw 308
-cyberfall:town_diver market_life_5 at 1908.2 2216.4 above 0.13 yaw 10 day.routine cyberfall:street_life day.home cyberfall:oasis_city/market_5_home day.work cyberfall:oasis_city/market_5_work day.leisure cyberfall:oasis_city/market_5_leisure day.stroll cyberfall:oasis_city/market_5_stroll
+cyberfall:town_diver market_life_5 at 1908.2 2216.4 above 0.28 yaw 10 day.routine cyberfall:street_life day.home cyberfall:oasis_city/market_5_home day.work cyberfall:oasis_city/market_5_work day.leisure cyberfall:oasis_city/market_5_leisure day.stroll cyberfall:oasis_city/market_5_stroll
 marker market_6_home at 1937.4 2258.2 above 0.28 yaw 25
-marker market_6_work at 1955.3 2217 above 0.13 yaw 300
+marker market_6_work at 1955.3 2217 above 0.28 yaw 300
 marker market_6_leisure at 1950.4 2245.4 above 0.28 yaw 25
-marker market_6_stroll at 1938.1 2216 above 0.13 yaw 0
-cyberfall:city_scrap_collector market_life_6 at 1937.2 2216 above 0.13 yaw 0 day.routine cyberfall:street_life day.home cyberfall:oasis_city/market_6_home day.work cyberfall:oasis_city/market_6_work day.leisure cyberfall:oasis_city/market_6_leisure day.stroll cyberfall:oasis_city/market_6_stroll
-marker market_7_home at 1868.5 2214.9 above 0.13 yaw 250
+marker market_6_stroll at 1938.1 2216 above 0.28 yaw 0
+cyberfall:city_scrap_collector market_life_6 at 1937.2 2216 above 0.28 yaw 0 day.routine cyberfall:street_life day.home cyberfall:oasis_city/market_6_home day.work cyberfall:oasis_city/market_6_work day.leisure cyberfall:oasis_city/market_6_leisure day.stroll cyberfall:oasis_city/market_6_stroll
+marker market_7_home at 1868.5 2214.9 above 0.28 yaw 250
 marker market_7_work at 1927.5 2245.6 above 0.28 yaw 102
-marker market_7_leisure at 1882.6 2212.5 above 0.13 yaw 140
+marker market_7_leisure at 1882.6 2212.5 above 0.28 yaw 140
 marker market_7_stroll at 1937.5 2258.2 above 0.28 yaw 102
-cyberfall:city_hauler market_life_7 at 1890.6 2217.5 above 0.13 yaw 200 day.routine cyberfall:street_life day.home cyberfall:oasis_city/market_7_home day.work cyberfall:oasis_city/market_7_work day.leisure cyberfall:oasis_city/market_7_leisure day.stroll cyberfall:oasis_city/market_7_stroll
+cyberfall:city_hauler market_life_7 at 1890.6 2217.5 above 0.28 yaw 200 day.routine cyberfall:street_life day.home cyberfall:oasis_city/market_7_home day.work cyberfall:oasis_city/market_7_work day.leisure cyberfall:oasis_city/market_7_leisure day.stroll cyberfall:oasis_city/market_7_stroll
 marker market_8_home at 1902.6 2245.5 above 0.28 yaw 179
-marker market_8_work at 1851.9 2216 above 0.13 yaw 20
+marker market_8_work at 1851.9 2216 above 0.28 yaw 20
 marker market_8_leisure at 1917.6 2258.4 above 0.28 yaw 179
-marker market_8_stroll at 1869.4 2214.9 above 0.13 yaw 250
-cyberfall:city_shop_boy market_life_8 at 1868.5 2214.9 above 0.13 yaw 250 day.routine cyberfall:street_life day.home cyberfall:oasis_city/market_8_home day.work cyberfall:oasis_city/market_8_work day.leisure cyberfall:oasis_city/market_8_leisure day.stroll cyberfall:oasis_city/market_8_stroll
+marker market_8_stroll at 1869.4 2214.9 above 0.28 yaw 250
+cyberfall:city_shop_boy market_life_8 at 1868.5 2214.9 above 0.28 yaw 250 day.routine cyberfall:street_life day.home cyberfall:oasis_city/market_8_home day.work cyberfall:oasis_city/market_8_work day.leisure cyberfall:oasis_city/market_8_leisure day.stroll cyberfall:oasis_city/market_8_stroll
 cyberfall:planter deck_bed_1 around 1866 2305 1876 2305 1876 2308 1866 2308 from 0 to 0.55 level 40
 cut deck_bed_1_soil around 1866.25 2305.25 1875.75 2305.25 1875.75 2307.75 1866.25 2307.75 from 0.43 to 1 level 40
 cyberfall:desert_willow deck_bed_1_plant_1 at 1868 2306.5 above 11.43 yaw 68 scale 0.85

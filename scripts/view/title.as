@@ -94,6 +94,7 @@ void GiveVehicle(Content::QuickStart start)
     {
         return;
     }
+    World::Find("cyberfall:oasis_city/player_car").Remove();
     Object car = World::Spawn(start.vehicle, Vector3(Builds().vehicle_x, World::FloorBelow(Vector3(Builds().vehicle_x, player.position.y + 1, Builds().vehicle_z)), Builds().vehicle_z), Builds().vehicle_yaw);
     if (!car.exists)
     {

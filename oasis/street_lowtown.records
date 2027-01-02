@@ -213,6 +213,7 @@ curve cyberfall:under_street
         paint        = cyberfall:street_pink
         kerb         = cyberfall:kerb_purple
         concrete     = cyberfall:raw_concrete
+        edging       = cyberfall:street_edging
         crossing     = cyberfall:street_orange
         crossing_bar = cyberfall:dark_panel
         lining       = cyberfall:raw_concrete
@@ -260,6 +261,7 @@ curve cyberfall:under_alley
         paint        = cyberfall:street_pink
         kerb         = cyberfall:kerb_purple
         concrete     = cyberfall:raw_concrete
+        edging       = cyberfall:street_edging
         crossing     = cyberfall:street_orange
         crossing_bar = cyberfall:dark_panel
         lining       = cyberfall:raw_concrete
@@ -588,9 +590,7 @@ front cyberfall:lowtown_shops
     depth  = 1.7
     ground_floor
         bay      = 5.6
-        lobby    = 0.8
         flats    = 1
-        stairs   = 0.8
         garage   = 0.8
         dock     = 0.5
         workshop = 1
@@ -605,9 +605,7 @@ front cyberfall:lowtown_shops_south
     depth  = 1.7
     ground_floor
         bay      = 5.4
-        lobby    = 0.9
         flats    = 1.2
-        stairs   = 0.9
         garage   = 0.6
         dock     = 0.6
         workshop = 0.8

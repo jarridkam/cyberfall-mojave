@@ -1,12 +1,10 @@
-# What a city block has at its foot where no shop is: lobbies, flats behind blinds, stairs, garages, docks, workshops. Sorts before the files that use it.
+# What a city block has at its foot where no shop is: flats behind blinds, garages, docks, workshops. Never a door: a door stands only where somebody can go in. Sorts before the files that use it.
 
 part ground_floor
     bay      : number = 5.6 m
     plinth   : number = 0.7 m
     heading "How Often"
-    lobby    : number = 1
     flats    : number = 1
-    stairs   : number = 1
     garage   : number = 1
     dock     : number = 0
     workshop : number = 0.5
@@ -24,20 +22,14 @@ part ground_floor
     grille   : finish       = cyberfall:foot_grille
     louvre   : finish       = cyberfall:foot_louvre
     label    : finish       = cyberfall:foot_label
-    numbers  : finish       = cyberfall:foot_label
     light    : finish       = cyberfall:lamp_warm
     shut     : finish       = cyberfall:shut_blinds
-    hall     : finish       = cyberfall:lit_hall
     wired    : finish       = cyberfall:wired_glass
     floor    : finish       = cyberfall:street_slabs
     heading "Chosen for Each House"
     foot_1   : finish       = cyberfall:foot_terracotta
     foot_2   : finish       = cyberfall:foot_stone
     foot_3   : finish       = cyberfall:foot_turquoise
-    door_1   : finish       = cyberfall:door_green
-    door_2   : finish       = cyberfall:door_red
-    door_3   : finish       = cyberfall:door_cream
-    door_4   : finish       = cyberfall:door_plum
     gate_1   : finish       = cyberfall:gate_steel
     gate_2   : finish       = cyberfall:gate_rust
     gate_3   : finish       = cyberfall:gate_green
@@ -300,3 +292,19 @@ prototype cyberfall:face_glow
     lamp tube
         candela = 26
         reach   = 4.5
+
+finish cyberfall:street_edging
+    texture   = "road_concrete"
+    normal    = "road_concrete_normal"
+    tiling    = 3
+    red       = 2
+    green     = 2
+    blue      = 2
+    surface   = base:stone
+
+finish cyberfall:milky_glass
+    red       = 0.9
+    green     = 0.92
+    blue      = 0.9
+    roughness = 0.5
+    clear     = 0.22

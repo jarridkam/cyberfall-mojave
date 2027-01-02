@@ -1967,6 +1967,54 @@ location cyberfall:place_low_flats "Number 214"
     within = cyberfall:lowtown
     owner  = cyberfall:oasis_city/low_landlady
 
+location cyberfall:low_gun_shop_private "Behind the Gun Shop"
+    kind           = cyberfall:offices
+    within         = cyberfall:place_low_gun_shop
+    owner          = cyberfall:oasis_city/low_gunsmith
+    hidden         = true
+    off_limits     = true
+    warned_seconds = 8
+
+location cyberfall:low_mercado_private "Behind the Mercado"
+    kind           = cyberfall:offices
+    within         = cyberfall:place_low_mercado
+    owner          = cyberfall:oasis_city/low_grocer
+    hidden         = true
+    off_limits     = true
+    warned_seconds = 8
+
+location cyberfall:low_cafe_private "Kitchen of El Sol"
+    kind           = cyberfall:offices
+    within         = cyberfall:place_low_cafe
+    owner          = cyberfall:oasis_city/low_cook
+    hidden         = true
+    off_limits     = true
+    warned_seconds = 8
+
+location cyberfall:low_clinic_private "Clinic Stores"
+    kind           = cyberfall:offices
+    within         = cyberfall:place_low_clinic
+    owner          = cyberfall:oasis_city/low_doctor
+    hidden         = true
+    off_limits     = true
+    warned_seconds = 8
+
+location cyberfall:low_repairs_private "Behind the Workshop"
+    kind           = cyberfall:offices
+    within         = cyberfall:place_low_repairs
+    owner          = cyberfall:oasis_city/low_mechanic
+    hidden         = true
+    off_limits     = true
+    warned_seconds = 8
+
+location cyberfall:low_pawnbroker_private "Behind the Pawn Shop"
+    kind           = cyberfall:offices
+    within         = cyberfall:place_low_pawnbroker
+    owner          = cyberfall:oasis_city/low_pawnbroker
+    hidden         = true
+    off_limits     = true
+    warned_seconds = 8
+
 location cyberfall:low_own_flat "Your Flat"
     kind   = cyberfall:homes
     within = cyberfall:place_low_flats

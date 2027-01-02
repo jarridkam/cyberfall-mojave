@@ -1,0 +1,61 @@
+scene cyberfall:oasis_city
+    flatten service_ground through 1904 2225.8 1984 2225.8 radius 2.7 fade 2.4 height 29 clear 0
+    cyberfall:entrance garage_service_door at 1979.5 2228.3 above 0.38 yaw 0
+    cyberfall:no_trespassing sign_service_door along 1980.3 2228.31 1.55 wall 0 1980.92 2228.31 1.55
+    cyberfall:no_entry_clinic sign_clinic_door along 1912.55 2276.01 1.5 wall 0 1913.17 2276.01 1.5 surround none margin 1.6
+    cyberfall:service_passage service_area around 1908 2225.9 1981 2225.9 1981 2228.2 1908 2228.2 low -1 high 3.6
+    cyberfall:service_passage service_area_2 around 1945.8 2228.2 1958.2 2228.2 1958.2 2233.4 1945.8 2233.4 low -1 high 3.6
+    patch plaza_life_1 day.routine cyberfall:service_day day.work cyberfall:oasis_city/garage_service_door/bench_spot day.stroll cyberfall:oasis_city/garage_service_door/far_spot
+
+inside cyberfall:oasis_city/garage_service_door anew
+    storey ground level 0.06 height 3.2 floor cyberfall:room_concrete walls cyberfall:garage_white ceiling cyberfall:garage_concrete
+        room passage_east -15.400 -2.250 1.300 -2.250 1.300 -0.300 -15.400 -0.300 look cyberfall:service_passage_look
+        room passage_middle -36.000 -2.250 -15.550 -2.250 -15.550 -0.300 -36.000 -0.300 look cyberfall:service_passage_look
+        room passage_west -71.200 -2.250 -36.150 -2.250 -36.150 -0.300 -71.200 -0.300 look cyberfall:service_doors_look
+        room plant -33.500 -0.150 -21.500 -0.150 -21.500 4.950 -33.500 4.950 look cyberfall:service_passage_look
+        cyberfall:building_door street_door at -0.577 -0.11 yaw 0
+        opening fire_door_1 at -15.475 -1.275 width 1.16 height 2.13
+        cyberfall:building_door fire_door_1_leaf at -15.475 -0.698 yaw 90
+        opening fire_door_2 at -36.075 -1.275 width 1.16 height 2.13
+        cyberfall:building_door fire_door_2_leaf at -36.075 -0.698 yaw 90
+        opening plant_way at -27.500 -0.225 width 1.16 height 2.13
+        cyberfall:building_door plant_way_leaf at -28.077 -0.225 yaw 0
+        opening cafe_back at -40.800 -0.300 width 1.16 height 2.13 outside 0.15
+        opening flats_back at -54.500 -0.300 width 1.16 height 2.13 outside 0.15
+        opening guns_back at -70.375 -0.300 width 1.16 height 2.13 outside 0.15
+        cyberfall:garage_tube at -1.500 -1.275 yaw 90 above 3.1
+        cyberfall:garage_tube at -8.500 -1.275 yaw 90 above 3.1
+        cyberfall:garage_tube at -19.000 -1.275 yaw 90 above 3.1
+        cyberfall:garage_tube at -26.000 -1.275 yaw 90 above 3.1
+        cyberfall:garage_tube at -32.500 -1.275 yaw 90 above 3.1
+        cyberfall:garage_tube at -39.500 -1.275 yaw 90 above 3.1
+        cyberfall:garage_tube at -46.500 -1.275 yaw 90 above 3.1
+        cyberfall:garage_tube at -54.500 -1.275 yaw 90 above 3.1
+        cyberfall:garage_tube at -62.000 -1.275 yaw 90 above 3.1
+        cyberfall:garage_tube at -69.000 -1.275 yaw 90 above 3.1
+        cyberfall:garage_tube at -30.500 2.400 yaw 90 above 3.1
+        cyberfall:garage_tube at -24.500 2.400 yaw 90 above 3.1
+        marker bench_spot at -30.100 3.600 yaw 0
+        marker far_spot at -66.000 -1.200 yaw 270
+        cyberfall:wells_workbench bench at -30.100 4.550 yaw 180
+        cyberfall:server_rack controls at -32.950 4.400 yaw 180
+        cyberfall:server_rack controls_2 at -32.950 3.500 yaw 90
+        cyberfall:bare_store_rack rack_1 at -27.600 4.680 yaw 180
+        cyberfall:goods_rack_parts_1 rack_1_goods at -27.600 4.680 yaw 180
+        cyberfall:bare_store_rack rack_2 at -26.750 4.680 yaw 180
+        cyberfall:goods_rack_linen_2 rack_2_goods at -26.750 4.680 yaw 180
+        cyberfall:bare_store_rack rack_3 at -25.900 4.680 yaw 180
+        cyberfall:goods_rack_parts_3 rack_3_goods at -25.900 4.680 yaw 180
+        cyberfall:bare_store_rack rack_4 at -25.050 4.680 yaw 180
+        cyberfall:goods_rack_odds_2 rack_4_goods at -25.050 4.680 yaw 180
+        cyberfall:staff_lockers locker at -21.800 1.200 yaw 270 lock.level 25 lock.locked true container.contents cyberfall:service_locker container.faction cyberfall:lowtown_people
+        cyberfall:motel_basin sink at -21.780 3.000 yaw 270
+        cyberfall:green_bin at -22.200 4.300 yaw 200
+        cyberfall:bronze_bin at 0.850 -1.900 yaw 90
+        cyberfall:carton_of_parts parts at -33.000 1.200 yaw 80
+        cyberfall:clerk_chair at -31.600 2.900 yaw 150
+        cyberfall:bare_blue_crate crate_1 at -44.000 -1.950 yaw 6
+        cyberfall:goods_blue_crate_kitchen crate_1_goods at -44.000 -1.950 yaw 6
+        cyberfall:bare_red_crate crate_2 at -44.550 -1.950 yaw 354
+        cyberfall:goods_red_crate_potatoes crate_2_goods at -44.550 -1.950 yaw 354
+        cyberfall:bronze_bin at -59.500 -1.950 yaw 0

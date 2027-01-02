@@ -1,0 +1,183 @@
+part door_sign
+    heading "Words"
+    title : text = "NO TRESPASSING"
+    text  : text = "STAFF ONLY"
+    note  : text = ""
+    font       : font
+    small_font : font
+    heading "Finishes"
+    plate : finish
+    band  : finish
+    ink   : finish
+    metal : finish
+
+part service_look
+    up     : number = 1.15 m
+    pipes_everywhere : boolean = false
+    heading "Names Over Doors"
+    door_1 : text
+    door_2 : text
+    door_3 : text
+    font   : font
+    heading "Finishes"
+    lower     : finish
+    line      : finish
+    plate     : finish
+    ink       : finish
+    pipe      : finish
+    warm_pipe : finish
+    metal     : finish
+
+finish cyberfall:door_sign_red
+    texture = "wall_painted"
+    normal  = "wall_painted_normal"
+    tiling  = 2.6
+    red     = 0.72
+    green   = 0.07
+    blue    = 0.05
+    surface = base:metal
+
+finish cyberfall:door_sign_ink
+    texture = "wall_painted"
+    normal  = "wall_painted_normal"
+    tiling  = 2.6
+    red     = 0.05
+    green   = 0.045
+    blue    = 0.04
+    surface = base:metal
+
+strand cyberfall:no_trespassing
+    name       = "Sign, No Trespassing"
+    group      = "Street"
+    thickness  = 0.02
+    gap        = 0
+    bend       = 0
+    into_walls = false
+    tall       = 0.42
+    door_sign
+        title      = "NO TRESPASSING"
+        text       = "STAFF ONLY"
+        note       = "TRESPASSERS ARE FINED"
+        font       = cyberfall:sign_tall
+        small_font = cyberfall:sign_square
+        plate      = cyberfall:garage_letters
+        band       = cyberfall:door_sign_red
+        ink        = cyberfall:door_sign_ink
+        metal      = cyberfall:dark_panel
+
+strand cyberfall:no_entry_clinic
+    name       = "Sign, Clinic Staff"
+    group      = "Street"
+    thickness  = 0.02
+    gap        = 0
+    bend       = 0
+    into_walls = false
+    tall       = 0.42
+    door_sign
+        title      = "NO TRESPASSING"
+        text       = "CLINIC STAFF ONLY"
+        note       = "TRESPASSERS ARE FINED"
+        font       = cyberfall:sign_tall
+        small_font = cyberfall:sign_square
+        plate      = cyberfall:garage_letters
+        band       = cyberfall:door_sign_red
+        ink        = cyberfall:door_sign_ink
+        metal      = cyberfall:dark_panel
+
+room_look cyberfall:service_passage_look
+    name    = "Service Passage"
+    group   = "Lowtown"
+    about   = "Painted concrete behind shops and flats, with pipes along the top of its walls"
+    floor   = cyberfall:room_concrete
+    walls   = cyberfall:garage_white
+    ceiling = cyberfall:garage_concrete
+    service_look
+        font      = cyberfall:sign_tall
+        lower     = cyberfall:garage_purple
+        line      = cyberfall:garage_letters
+        plate     = cyberfall:garage_letters
+        ink       = cyberfall:door_sign_ink
+        pipe      = cyberfall:garage_concrete
+        warm_pipe = cyberfall:pipe_copper
+        metal     = cyberfall:dark_panel
+
+room_look cyberfall:service_doors_look
+    name    = "Service Passage, Back Doors"
+    group   = "Lowtown"
+    about   = "Painted concrete behind shops and flats, with pipes along the top of its walls"
+    floor   = cyberfall:room_concrete
+    walls   = cyberfall:garage_white
+    ceiling = cyberfall:garage_concrete
+    service_look
+        door_1    = "EL SOL"
+        door_2    = "214"
+        door_3    = "GUNS"
+        font      = cyberfall:sign_tall
+        lower     = cyberfall:garage_purple
+        line      = cyberfall:garage_letters
+        plate     = cyberfall:garage_letters
+        ink       = cyberfall:door_sign_ink
+        pipe      = cyberfall:garage_concrete
+        warm_pipe = cyberfall:pipe_copper
+        metal     = cyberfall:dark_panel
+
+location cyberfall:service_passage "Service Passage"
+    kind           = cyberfall:offices
+    within         = cyberfall:lowtown
+    faction        = cyberfall:lowtown_people
+    hidden         = true
+    off_limits     = true
+    warned_seconds = 8
+
+loot_list cyberfall:service_locker
+    name = "Locker"
+
+    loot tape
+        item       = cyberfall:tape
+        count      = 1
+        count_most = 2
+
+    loot torch
+        item = cyberfall:torch
+
+    loot parts
+        item       = base:spare_parts
+        count      = 2
+        count_most = 4
+
+    loot coins
+        item       = base:coin
+        count      = 6
+        count_most = 18
+
+routine cyberfall:service_day
+    name    = "Cleans the Back Rooms"
+    minutes = 20
+
+    task night
+        hour  = 22
+        place = "home"
+
+    task morning
+        hour  = 7
+        place = "work"
+
+    task rounds
+        hour  = 10
+        place = "stroll"
+
+    task noon
+        hour  = 12
+        place = "leisure"
+
+    task afternoon
+        hour  = 13
+        place = "work"
+
+    task late
+        hour  = 16
+        place = "stroll"
+
+    task evening
+        hour  = 18
+        place = "leisure"

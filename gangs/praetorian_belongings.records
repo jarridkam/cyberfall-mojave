@@ -2,7 +2,7 @@
 
 prototype cyberfall:key_praetorian_chief
     copy_of = base:strongbox_key
-    name    = "Car Key, Chrome Wedge"
+    name    = "Car Key, Kronbrecht GT800"
 
 loot_list cyberfall:pockets_praetorian_chief
     name = "Pockets"
@@ -46,7 +46,7 @@ loot_list cyberfall:belongings_praetorian_chief
 
 prototype cyberfall:key_praetorian_desk
     copy_of = base:strongbox_key
-    name    = "Car Key, Teal Hatchback"
+    name    = "Car Key, Fudan Avela"
 
 loot_list cyberfall:pockets_praetorian_desk
     name = "Pockets"
@@ -87,7 +87,7 @@ loot_list cyberfall:belongings_praetorian_desk
 
 prototype cyberfall:key_praetorian_armorer
     copy_of = base:strongbox_key
-    name    = "Car Key, Fudan Outrider"
+    name    = "Car Key, Bram Frontiersman"
 
 loot_list cyberfall:pockets_praetorian_armorer
     name = "Pockets"
@@ -132,7 +132,7 @@ loot_list cyberfall:belongings_praetorian_armorer
 
 prototype cyberfall:key_praetorian_guard
     copy_of = base:strongbox_key
-    name    = "Car Key, Desert Muscle"
+    name    = "Car Key, Bram Sidewinder"
 
 loot_list cyberfall:pockets_praetorian_guard
     name = "Pockets"

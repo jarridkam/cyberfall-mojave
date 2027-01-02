@@ -91,10 +91,10 @@ scene cyberfall:street_corner
     cyberfall:fudan_avela car_rusty_hatchback at 964 1042.4 above 0.13 yaw 270
     cyberfall:fudan_crest car_night_cab at 946 1049 above 0.13 yaw 90
     cyberfall:fudan_avela car_teal_hatchback at 950 1042.4 above 0.13 yaw 270
-    cyberfall:van car_van at 1025.8 1006 above 0.13 yaw 180
+    cyberfall:vance_companion car_van at 1025.8 1006 above 0.13 yaw 180
     cyberfall:fudan_strider parked_mesa_wagon_1051 at 1029.2 1009 above 0.13 yaw 0
-    cyberfall:fudan_strider parked_work_pickup_1082 at 1060 1042.4 above 0.13 yaw 270
-    cyberfall:fudan_outrider parked_rancho_pickup_1000 at 978 1042.4 above 0.13 yaw 270
+    cyberfall:bram_frontiersman parked_work_pickup_1082 at 1060 1042.4 above 0.13 yaw 270
+    cyberfall:bram_frontiersman parked_rancho_pickup_1000 at 978 1042.4 above 0.13 yaw 270
     human:town_office_man town_office_man at 1016.4 1033.6 above 0.27 yaw 110
     human:scrunchie_girl scrunchie_girl at 1009 1038 above 0.27 yaw 260
     human:town_miner town_miner at 990 1039 above 0.27 yaw 100

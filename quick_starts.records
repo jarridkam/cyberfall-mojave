@@ -58,7 +58,7 @@ quick_starts cyberfall:quick_starts "Quick Start"
         points  = 5
         picks   = 1
         money   = 250
-        vehicle = cyberfall:desert_cabrio
+        vehicle = cyberfall:vance_comet
 
         start_value guns
             skill     = cyberfall:guns
@@ -232,7 +232,7 @@ quick_starts cyberfall:quick_starts "Quick Start"
         points  = 5
         picks   = 1
         money   = 200
-        vehicle = cyberfall:fudan_outrider
+        vehicle = cyberfall:bram_frontiersman
 
         start_value melee
             skill     = cyberfall:melee
@@ -301,7 +301,7 @@ quick_starts cyberfall:quick_starts "Quick Start"
         points  = 5
         picks   = 1
         money   = 1200
-        vehicle = cyberfall:sundown_lowrider
+        vehicle = cyberfall:vance_fairway
 
         start_value streetwise
             skill     = cyberfall:streetwise
@@ -455,7 +455,7 @@ quick_starts cyberfall:quick_starts "Quick Start"
         points  = 20
         picks   = 2
         money   = 10000
-        vehicle = cyberfall:fudan_strider
+        vehicle = cyberfall:bram_frontiersman
 
         start_value guns
             skill     = cyberfall:guns

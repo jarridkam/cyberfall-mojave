@@ -60,7 +60,7 @@ prototype cyberfall:key_police
 
 prototype cyberfall:key_keeper
     copy_of = base:strongbox_key
-    name    = "Car Key, Coyote Coupe"
+    name    = "Car Key, Vance Comet"
 
 loot_list cyberfall:pockets_keeper
     name = "Pockets"
@@ -157,7 +157,7 @@ loot_list cyberfall:belongings_gun_seller
 
 prototype cyberfall:key_grocer
     copy_of = base:strongbox_key
-    name    = "Car Key, Mesa Wagon"
+    name    = "Car Key, Fudan Strider"
 
 loot_list cyberfall:pockets_grocer
     name = "Pockets"
@@ -200,7 +200,7 @@ loot_list cyberfall:belongings_grocer
 
 prototype cyberfall:key_regular
     copy_of = base:strongbox_key
-    name    = "Car Key, Mint Lowrider"
+    name    = "Car Key, Vance Fairway"
 
 loot_list cyberfall:pockets_regular
     name = "Pockets"
@@ -240,7 +240,7 @@ loot_list cyberfall:belongings_regular
 
 prototype cyberfall:key_innkeeper
     copy_of = base:strongbox_key
-    name    = "Car Key, Fudan Strider"
+    name    = "Car Key, Bram Frontiersman"
 
 loot_list cyberfall:pockets_innkeeper
     name = "Pockets"
@@ -284,7 +284,7 @@ loot_list cyberfall:belongings_innkeeper
 
 prototype cyberfall:key_tinkerer
     copy_of = base:strongbox_key
-    name    = "Car Key, Van"
+    name    = "Car Key, Vance Companion"
 
 loot_list cyberfall:pockets_tinkerer
     name = "Pockets"
@@ -329,7 +329,7 @@ loot_list cyberfall:belongings_tinkerer
 
 prototype cyberfall:key_dreamer
     copy_of = base:strongbox_key
-    name    = "Car Key, Wedge"
+    name    = "Car Key, Kronbrecht GT800"
 
 loot_list cyberfall:pockets_dreamer
     name = "Pockets"
@@ -368,7 +368,7 @@ loot_list cyberfall:belongings_dreamer
 
 prototype cyberfall:key_clerk
     copy_of = base:strongbox_key
-    name    = "Car Key, Desert Cabrio"
+    name    = "Car Key, Vance Comet"
 
 loot_list cyberfall:pockets_clerk
     name = "Pockets"
@@ -407,7 +407,7 @@ loot_list cyberfall:belongings_clerk
 
 prototype cyberfall:key_guest_1
     copy_of = base:strongbox_key
-    name    = "Car Key, Fudan Outrider"
+    name    = "Car Key, Bram Frontiersman"
 
 loot_list cyberfall:pockets_guest_1
     name = "Pockets"
@@ -450,7 +450,7 @@ loot_list cyberfall:belongings_guest_1
 
 prototype cyberfall:key_guest_2
     copy_of = base:strongbox_key
-    name    = "Car Key, Night Cab"
+    name    = "Car Key, Fudan Crest"
 
 loot_list cyberfall:pockets_guest_2
     name = "Pockets"
@@ -493,7 +493,7 @@ loot_list cyberfall:belongings_guest_2
 
 prototype cyberfall:key_matt
     copy_of = base:strongbox_key
-    name    = "Car Key, Fudan Outrider"
+    name    = "Car Key, Bram Frontiersman"
 
 loot_list cyberfall:pockets_matt
     name = "Pockets"
@@ -538,7 +538,7 @@ loot_list cyberfall:belongings_matt
 
 prototype cyberfall:key_tailor_man
     copy_of = base:strongbox_key
-    name    = "Car Key, City Car"
+    name    = "Car Key, Fudan Avela"
 
 loot_list cyberfall:pockets_tailor_man
     name = "Pockets"
@@ -581,7 +581,7 @@ loot_list cyberfall:belongings_tailor_man
 
 prototype cyberfall:key_spur_keeper
     copy_of = base:strongbox_key
-    name    = "Car Key, Sundown Lowrider"
+    name    = "Car Key, Vance Fairway"
 
 loot_list cyberfall:pockets_spur_keeper
     name = "Pockets"
@@ -664,7 +664,7 @@ loot_list cyberfall:belongings_spur_player
 
 prototype cyberfall:key_cactus_keeper
     copy_of = base:strongbox_key
-    name    = "Car Key, Mesa Wagon"
+    name    = "Car Key, Fudan Strider"
 
 loot_list cyberfall:pockets_cactus_keeper
     name = "Pockets"
@@ -709,7 +709,7 @@ loot_list cyberfall:belongings_cactus_keeper
 
 prototype cyberfall:key_cactus_player
     copy_of = base:strongbox_key
-    name    = "Car Key, Desert Cabrio"
+    name    = "Car Key, Vance Comet"
 
 loot_list cyberfall:pockets_cactus_player
     name = "Pockets"
@@ -749,7 +749,7 @@ loot_list cyberfall:belongings_cactus_player
 
 prototype cyberfall:key_market_woman
     copy_of = base:strongbox_key
-    name    = "Car Key, Van"
+    name    = "Car Key, Vance Companion"
 
 loot_list cyberfall:pockets_market_woman
     name = "Pockets"
@@ -792,7 +792,7 @@ loot_list cyberfall:belongings_market_woman
 
 prototype cyberfall:key_pawn_man
     copy_of = base:strongbox_key
-    name    = "Car Key, Mint Lowrider"
+    name    = "Car Key, Vance Fairway"
 
 loot_list cyberfall:pockets_pawn_man
     name = "Pockets"
@@ -841,7 +841,7 @@ loot_list cyberfall:belongings_pawn_man
 
 prototype cyberfall:key_nurse_1
     copy_of = base:strongbox_key
-    name    = "Car Key, Mesa Wagon"
+    name    = "Car Key, Fudan Strider"
 
 loot_list cyberfall:pockets_nurse_1
     name = "Pockets"
@@ -881,7 +881,7 @@ loot_list cyberfall:belongings_nurse_1
 
 prototype cyberfall:key_mirador_clerk
     copy_of = base:strongbox_key
-    name    = "Car Key, Chrome Wedge"
+    name    = "Car Key, Kronbrecht GT800"
 
 loot_list cyberfall:pockets_mirador_clerk
     name = "Pockets"
@@ -920,7 +920,7 @@ loot_list cyberfall:belongings_mirador_clerk
 
 prototype cyberfall:key_titan_clerk
     copy_of = base:strongbox_key
-    name    = "Car Key, Coyote Coupe"
+    name    = "Car Key, Vance Comet"
 
 loot_list cyberfall:pockets_titan_clerk
     name = "Pockets"
@@ -960,7 +960,7 @@ loot_list cyberfall:belongings_titan_clerk
 
 prototype cyberfall:key_titan_doctor
     copy_of = base:strongbox_key
-    name    = "Car Key, Desert Cabrio"
+    name    = "Car Key, Vance Comet"
 
 loot_list cyberfall:pockets_titan_doctor
     name = "Pockets"
@@ -1003,7 +1003,7 @@ loot_list cyberfall:belongings_titan_doctor
 
 prototype cyberfall:key_mimir_clerk
     copy_of = base:strongbox_key
-    name    = "Car Key, Wedge"
+    name    = "Car Key, Kronbrecht GT800"
 
 loot_list cyberfall:pockets_mimir_clerk
     name = "Pockets"
@@ -1049,7 +1049,7 @@ loot_list cyberfall:belongings_mimir_clerk
 
 prototype cyberfall:key_lodger_1
     copy_of = base:strongbox_key
-    name    = "Car Key, Coyote Coupe"
+    name    = "Car Key, Vance Comet"
 
 loot_list cyberfall:pockets_lodger_1
     name = "Pockets"
@@ -1088,7 +1088,7 @@ loot_list cyberfall:belongings_lodger_1
 
 prototype cyberfall:key_lodger_2
     copy_of = base:strongbox_key
-    name    = "Car Key, City Car"
+    name    = "Car Key, Fudan Avela"
 
 loot_list cyberfall:pockets_lodger_2
     name = "Pockets"
@@ -1131,7 +1131,7 @@ loot_list cyberfall:belongings_lodger_2
 
 prototype cyberfall:key_tenant_1
     copy_of = base:strongbox_key
-    name    = "Car Key, Lowrider"
+    name    = "Car Key, Vance Fairway"
 
 loot_list cyberfall:pockets_tenant_1
     name = "Pockets"
@@ -1228,7 +1228,7 @@ loot_list cyberfall:belongings_tenant_2
 
 prototype cyberfall:key_tenant_3
     copy_of = base:strongbox_key
-    name    = "Car Key, Dune Buggy"
+    name    = "Car Key, Fudan Outrider"
 
 loot_list cyberfall:pockets_tenant_3
     name = "Pockets"
@@ -1271,7 +1271,7 @@ loot_list cyberfall:belongings_tenant_3
 
 prototype cyberfall:key_officer_1
     copy_of = base:strongbox_key
-    name    = "Car Key, Chrome Wedge"
+    name    = "Car Key, Kronbrecht GT800"
 
 loot_list cyberfall:pockets_officer_1
     name = "Pockets"
@@ -1327,7 +1327,7 @@ loot_list cyberfall:belongings_officer_1
 
 prototype cyberfall:key_officer_2
     copy_of = base:strongbox_key
-    name    = "Car Key, Lowrider"
+    name    = "Car Key, Vance Fairway"
 
 loot_list cyberfall:pockets_officer_2
     name = "Pockets"
@@ -1383,7 +1383,7 @@ loot_list cyberfall:belongings_officer_2
 
 prototype cyberfall:key_comet_boss
     copy_of = base:strongbox_key
-    name    = "Car Key, Sundown Lowrider"
+    name    = "Car Key, Vance Fairway"
 
 loot_list cyberfall:pockets_comet_boss
     name = "Pockets"
@@ -1432,7 +1432,7 @@ loot_list cyberfall:belongings_comet_boss
 
 prototype cyberfall:key_comet_buyer
     copy_of = base:strongbox_key
-    name    = "Car Key, Van"
+    name    = "Car Key, Vance Companion"
 
 loot_list cyberfall:pockets_comet_buyer
     name = "Pockets"
@@ -1476,7 +1476,7 @@ loot_list cyberfall:belongings_comet_buyer
 
 prototype cyberfall:key_comet_fighter
     copy_of = base:strongbox_key
-    name    = "Car Key, Dune Buggy"
+    name    = "Car Key, Fudan Outrider"
 
 loot_list cyberfall:pockets_comet_fighter
     name = "Pockets"
@@ -1525,7 +1525,7 @@ loot_list cyberfall:belongings_comet_fighter
 
 prototype cyberfall:key_comet_driver
     copy_of = base:strongbox_key
-    name    = "Car Key, Chrome Wedge"
+    name    = "Car Key, Kronbrecht GT800"
 
 loot_list cyberfall:pockets_comet_driver
     name = "Pockets"
@@ -1578,7 +1578,7 @@ loot_list cyberfall:belongings_comet_driver
 
 prototype cyberfall:key_pump_keeper
     copy_of = base:strongbox_key
-    name    = "Car Key, Fudan Strider"
+    name    = "Car Key, Bram Frontiersman"
 
 loot_list cyberfall:pockets_pump_keeper
     name = "Pockets"

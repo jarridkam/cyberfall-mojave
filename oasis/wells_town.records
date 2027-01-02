@@ -1731,7 +1731,7 @@ prototype cyberfall:wells_wreck_1
         parts  = 30
 
 prototype cyberfall:wells_wreck_2
-    copy_of = cyberfall:van
+    copy_of = cyberfall:vance_companion
     name    = "Wreck"
 
     fault
@@ -1825,7 +1825,7 @@ routine cyberfall:wells_night
 
 prototype cyberfall:key_wells_pump_keeper
     copy_of = base:strongbox_key
-    name    = "Car Key, Fudan Strider"
+    name    = "Car Key, Bram Frontiersman"
 
 loot_list cyberfall:pockets_wells_pump_keeper
     name = "Pockets"
@@ -1893,7 +1893,7 @@ character cyberfall:wells_pump_keeper
 
 prototype cyberfall:key_wells_mechanic
     copy_of = base:strongbox_key
-    name    = "Car Key, Coupe"
+    name    = "Car Key, Vance Comet"
 
 loot_list cyberfall:pockets_wells_mechanic
     name = "Pockets"
@@ -2033,7 +2033,7 @@ character cyberfall:wells_cook
 
 prototype cyberfall:key_wells_waitress
     copy_of = base:strongbox_key
-    name    = "Car Key, Cabrio"
+    name    = "Car Key, Vance Comet"
 
 loot_list cyberfall:pockets_wells_waitress
     name = "Pockets"
@@ -2102,7 +2102,7 @@ character cyberfall:wells_waitress
 
 prototype cyberfall:key_wells_clerk
     copy_of = base:strongbox_key
-    name    = "Car Key, Lowrider"
+    name    = "Car Key, Vance Fairway"
 
 loot_list cyberfall:pockets_wells_clerk
     name = "Pockets"
@@ -2173,7 +2173,7 @@ character cyberfall:wells_clerk
 
 prototype cyberfall:key_wells_storekeeper
     copy_of = base:strongbox_key
-    name    = "Car Key, Fudan Outrider"
+    name    = "Car Key, Bram Frontiersman"
 
 loot_list cyberfall:pockets_wells_storekeeper
     name = "Pockets"
@@ -2241,7 +2241,7 @@ character cyberfall:wells_storekeeper
 
 prototype cyberfall:key_wells_dealer
     copy_of = base:strongbox_key
-    name    = "Car Key, Muscle Car"
+    name    = "Car Key, Bram Sidewinder"
 
 loot_list cyberfall:pockets_wells_dealer
     name = "Pockets"
@@ -2379,7 +2379,7 @@ character cyberfall:wells_barkeep
 
 prototype cyberfall:key_wells_water_keeper
     copy_of = base:strongbox_key
-    name    = "Car Key, Water Van"
+    name    = "Car Key, Vance Companion"
 
 loot_list cyberfall:pockets_wells_water_keeper
     name = "Pockets"

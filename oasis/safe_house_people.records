@@ -323,7 +323,7 @@ record cyberfall:wells_delivery prototype
         weight = 6
 
 record cyberfall:looted_hauler prototype
-    copy_of = cyberfall:hauler
+    copy_of = cyberfall:bram_frontiersman
 
     container
         contents = cyberfall:looted_truck

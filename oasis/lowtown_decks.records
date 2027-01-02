@@ -487,7 +487,7 @@ location cyberfall:city_filling_station "Filling Station"
 
 prototype cyberfall:key_city_pump_keeper
     copy_of = base:strongbox_key
-    name    = "Car Key, Fudan Strider"
+    name    = "Car Key, Bram Frontiersman"
 
 loot_list cyberfall:pockets_city_pump_keeper
     name = "Pockets"

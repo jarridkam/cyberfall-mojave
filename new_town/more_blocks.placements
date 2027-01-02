@@ -119,7 +119,7 @@ cyberfall:fudan_strider residents_car_5 at 952.6 1061.4 yaw 92 above 0.271 vehic
 cyberfall:bare_blue_crate at 957.0 1053.4 yaw 12 above 0.217
 cyberfall:green_bin at 931.0 1053.6 yaw 0 above 0.258
 cyberfall:green_bin at 930.2 1053.6 yaw 0 above 0.265
-cyberfall:fudan_outrider matt_car at 932.0 1062.4 yaw 88 above 0.271 vehicle.owner cyberfall:new_town/matt lock.locked true lock.level 35 lock.key cyberfall:key_matt
+cyberfall:bram_frontiersman matt_car at 932.0 1062.4 yaw 88 above 0.271 vehicle.owner cyberfall:new_town/matt lock.locked true lock.level 35 lock.key cyberfall:key_matt
 cyberfall:ranch_road_lamp at 940.4 1063.0 yaw 0 above 0.27
 cyberfall:low_bench at 926.6 1053.4 yaw 0 above 0.278
 cyberfall:market_bag at 936.2 1053.6 yaw 20 above 0.217
@@ -154,11 +154,11 @@ cyberfall:tank_yard at 961.6 1080.0 yaw 0 above 0.216
 cyberfall:pump_yard at 970.6 1080.0 yaw 0 above 0.216
 cyberfall:boiler_yard at 952.4 1088.6 yaw 0 above 0.168
 cyberfall:cactus_works at 960.4 1088.6 yaw 0 above 0.168
-cyberfall:water_van saguaro_water_car_2 at 952.2 1097.4 yaw 91 above 0.202 vehicle.faction cyberfall:saguaro_water lock.locked true lock.level 60 alarm.armed true alarm.level 60 vehicle.fuel 60
-cyberfall:water_van saguaro_water_car_3 at 952.2 1101.4 yaw 89 above 0.215 vehicle.faction cyberfall:saguaro_water lock.locked true lock.level 60 alarm.armed true alarm.level 60 vehicle.fuel 60
+cyberfall:vance_companion saguaro_water_car_2 at 952.2 1097.4 yaw 91 above 0.202 vehicle.faction cyberfall:saguaro_water lock.locked true lock.level 60 alarm.armed true alarm.level 60 vehicle.fuel 60
+cyberfall:vance_companion saguaro_water_car_3 at 952.2 1101.4 yaw 89 above 0.215 vehicle.faction cyberfall:saguaro_water lock.locked true lock.level 60 alarm.armed true alarm.level 60 vehicle.fuel 60
 cyberfall:ranch_road_lamp at 966.0 1090.0 yaw 0 above 0.161
 cyberfall:ranch_road_lamp at 948.0 1104.8 yaw 0 above 0.216
-cyberfall:fudan_strider saguaro_water_car_4 at 969.6 1097.6 yaw 181 above 0.202 vehicle.faction cyberfall:saguaro_water lock.locked true lock.level 60 alarm.armed true alarm.level 60 vehicle.fuel 60
+cyberfall:bram_frontiersman saguaro_water_car_4 at 969.6 1097.6 yaw 181 above 0.202 vehicle.faction cyberfall:saguaro_water lock.locked true lock.level 60 alarm.armed true alarm.level 60 vehicle.fuel 60
 cyberfall:bare_blue_crate at 964.4 1086.2 yaw 4 above 0.188
 cyberfall:bare_blue_crate at 964.5 1086.8 yaw -9 above 0.188
 cyberfall:goods_blue_crate_potatoes goods_4 at 964.5 1086.8 yaw -9 above 0.188
@@ -208,16 +208,16 @@ cyberfall:green_bin at 1043.0 990.0 yaw 0 above 0.278
 cyberfall:green_bin at 1043.8 990.0 yaw 0 above 0.278
 cyberfall:bare_red_crate at 1047.4 990.2 yaw 12 above 0.265
 cyberfall:ranch_road_lamp at 1056.4 984.6 yaw 0 above 0.278
-cyberfall:van market_woman_car at 1050.0 983.2 yaw 91 above 0.278 vehicle.owner cyberfall:new_town/market_woman lock.locked true lock.level 30 lock.key cyberfall:key_market_woman
+cyberfall:vance_companion market_woman_car at 1050.0 983.2 yaw 91 above 0.278 vehicle.owner cyberfall:new_town/market_woman lock.locked true lock.level 30 lock.key cyberfall:key_market_woman
 cyberfall:green_bin at 1069.6 990.6 yaw 0 above 0.244
 cyberfall:bare_blue_crate at 1077.0 990.8 yaw 8 above 0.244
 cyberfall:goods_blue_crate_junk goods_5 at 1077.0 990.8 yaw 8 above 0.244
 cyberfall:ranch_road_lamp at 1081.6 984.6 yaw 0 above 0.278
-cyberfall:coyote_coupe lodger_1_car at 1070.6 983.4 yaw 89 above 0.278 vehicle.owner cyberfall:new_town/lodger_1 lock.locked true lock.level 15 lock.key cyberfall:key_lodger_1
+cyberfall:vance_comet lodger_1_car at 1070.6 983.4 yaw 89 above 0.278 vehicle.owner cyberfall:new_town/lodger_1 lock.locked true lock.level 15 lock.key cyberfall:key_lodger_1
 cyberfall:bare_blue_crate at 1086.0 995.0 yaw -8 above 0.21
 cyberfall:goods_blue_crate_soda goods_6 at 1086.0 995.0 yaw -8 above 0.21
 cyberfall:green_bin at 1084.6 994.8 yaw 0 above 0.217
-cyberfall:mint_lowrider pawn_man_car at 1090.0 984.4 yaw 92 above 0.278 vehicle.owner cyberfall:new_town/pawn_man lock.locked true lock.level 30 lock.key cyberfall:key_pawn_man
+cyberfall:vance_fairway pawn_man_car at 1090.0 984.4 yaw 92 above 0.278 vehicle.owner cyberfall:new_town/pawn_man lock.locked true lock.level 30 lock.key cyberfall:key_pawn_man
 cyberfall:green_bin at 1113.0 990.4 yaw 0 above 0.251
 cyberfall:green_bin at 1113.8 990.4 yaw 0 above 0.258
 cyberfall:fudan_strider nurse_1_car at 1119.4 984.0 yaw 268 above 0.278 vehicle.owner cyberfall:new_town/nurse_1 lock.locked true lock.level 15 lock.key cyberfall:key_nurse_1
@@ -234,8 +234,8 @@ cyberfall:boiler_yard at 1052.4 969.0 yaw 180 above 0.216
 cyberfall:pump_yard at 1060.0 969.8 yaw 180 above 0.216
 cyberfall:boiler_yard at 1043.4 958.0 yaw 90 above 0.216
 cyberfall:cactus_works at 1050.6 958.6 yaw 0 above 0.182
-cyberfall:fudan_strider solar_flare_car_1 at 1059.8 956.0 yaw 182 above 0.147 vehicle.faction cyberfall:solar_flare lock.locked true lock.level 60 alarm.armed true alarm.level 60 vehicle.fuel 70
-cyberfall:hauler solar_flare_car_2 at 1050.6 947.0 yaw 90 above 0.215 vehicle.faction cyberfall:solar_flare lock.locked true lock.level 60 alarm.armed true alarm.level 60 vehicle.fuel 70
+cyberfall:bram_frontiersman solar_flare_car_1 at 1059.8 956.0 yaw 182 above 0.147 vehicle.faction cyberfall:solar_flare lock.locked true lock.level 60 alarm.armed true alarm.level 60 vehicle.fuel 70
+cyberfall:bram_frontiersman solar_flare_car_2 at 1050.6 947.0 yaw 90 above 0.215 vehicle.faction cyberfall:solar_flare lock.locked true lock.level 60 alarm.armed true alarm.level 60 vehicle.fuel 70
 cyberfall:ranch_road_lamp at 1064.6 962.0 yaw 0 above 0.195
 cyberfall:ranch_road_lamp at 1040.0 944.6 yaw 0 above 0.216
 cyberfall:bare_blue_crate at 1055.2 960.8 yaw 14 above 0.182
@@ -246,12 +246,12 @@ cyberfall:tall_cone at 1066.4 970.0 yaw 0 above 0.216
 
 cyberfall:fudan_avela lodger_2_car at 1072.4 966.2 yaw 180 above 0.215 vehicle.owner cyberfall:new_town/lodger_2 lock.locked true lock.level 45 lock.key cyberfall:key_lodger_2
 cyberfall:fudan_outrider tenant_2_car at 1077.4 966.0 yaw 181 above 0.215 vehicle.owner cyberfall:new_town/tenant_2 lock.locked true lock.level 15 lock.key cyberfall:key_tenant_2
-cyberfall:desert_cabrio residents_car_6 at 1082.6 966.2 yaw 179 above 0.215 vehicle.faction cyberfall:residents lock.locked true lock.level 40
-cyberfall:lowrider tenant_1_car at 1092.8 966.0 yaw 180 above 0.215 vehicle.owner cyberfall:new_town/tenant_1 lock.locked true lock.level 35 lock.key cyberfall:key_tenant_1
+cyberfall:vance_comet residents_car_6 at 1082.6 966.2 yaw 179 above 0.215 vehicle.faction cyberfall:residents lock.locked true lock.level 40
+cyberfall:vance_fairway tenant_1_car at 1092.8 966.0 yaw 180 above 0.215 vehicle.owner cyberfall:new_town/tenant_1 lock.locked true lock.level 35 lock.key cyberfall:key_tenant_1
 cyberfall:kronbrecht_gt800 residents_car_7 at 1097.8 966.2 yaw 182 above 0.215 vehicle.faction cyberfall:residents lock.locked true lock.level 15
 cyberfall:fudan_outrider tenant_3_car at 1072.6 947.6 yaw 1 above 0.215 vehicle.owner cyberfall:new_town/tenant_3 lock.locked true lock.level 20 lock.key cyberfall:key_tenant_3
-cyberfall:sundown_lowrider residents_car_8 at 1082.4 947.8 yaw 0 above 0.215 vehicle.faction cyberfall:residents lock.locked true lock.level 20
-cyberfall:fudan_crest cab_drivers_car_2 at 1087.6 947.6 yaw 359 above 0.215 vehicle.faction cyberfall:cab_drivers lock.locked true lock.level 30
+cyberfall:vance_fairway residents_car_8 at 1082.4 947.8 yaw 0 above 0.215 vehicle.faction cyberfall:residents lock.locked true lock.level 20
+cyberfall:bram_regalia cab_drivers_car_2 at 1087.6 947.6 yaw 359 above 0.215 vehicle.faction cyberfall:cab_drivers lock.locked true lock.level 30
 cyberfall:ranch_road_lamp at 1069.0 957.0 yaw 0 above 0.15
 cyberfall:ranch_road_lamp at 1100.4 957.0 yaw 0 above 0.15
 cyberfall:plaza_lamp at 1085.0 957.0 yaw 0 above 0.15
@@ -288,8 +288,8 @@ cyberfall:ranch_chair at 975.3 1003.6 yaw 270 above 0.27
 cyberfall:taco_box at 958.1 1000.9 yaw 30 above 1.038
 cyberfall:soda_can at 957.8 1001.2 yaw 0 above 1.05
 cyberfall:coffee_cup at 968.9 1001.1 yaw 0 above 1.038
-cyberfall:van food_van_1 at 961.0 994.6 yaw 90 above 0.216 vehicle.faction cyberfall:slice_foods lock.locked true lock.level 35
-cyberfall:van food_van_2 at 971.4 994.6 yaw 90 above 0.216 vehicle.faction cyberfall:slice_foods lock.locked true lock.level 15
+cyberfall:vance_companion food_van_1 at 961.0 994.6 yaw 90 above 0.216 vehicle.faction cyberfall:slice_foods lock.locked true lock.level 35
+cyberfall:vance_companion food_van_2 at 971.4 994.6 yaw 90 above 0.216 vehicle.faction cyberfall:slice_foods lock.locked true lock.level 15
 cyberfall:street_kiosk at 979.6 996.0 yaw 270 above 0.203
 cyberfall:plaza_lamp at 953.6 1003.8 yaw 0 above 0.278
 cyberfall:plaza_lamp at 966.2 998.4 yaw 0 above 0.237
@@ -348,11 +348,11 @@ cyberfall:neon_bollard at 978 1010.4 yaw 0 above 0.27
 
 cyberfall:kronbrecht_gt800 mirador_clerk_car at 953.8 947.6 yaw 1 above 0.211 vehicle.owner cyberfall:new_town/mirador_clerk lock.locked true lock.level 20 lock.key cyberfall:key_mirador_clerk
 cyberfall:fudan_crest cab_drivers_car_5 at 958.8 947.6 yaw 0 above 0.211 vehicle.faction cyberfall:cab_drivers lock.locked true lock.level 15
-cyberfall:coyote_coupe titan_clerk_car at 963.8 947.6 yaw 359 above 0.211 vehicle.owner cyberfall:new_town/titan_clerk lock.locked true lock.level 15 lock.key cyberfall:key_titan_clerk
+cyberfall:vance_comet titan_clerk_car at 963.8 947.6 yaw 359 above 0.211 vehicle.owner cyberfall:new_town/titan_clerk lock.locked true lock.level 15 lock.key cyberfall:key_titan_clerk
 cyberfall:kronbrecht_gt800 mirador_car_1 at 973.8 947.6 yaw 0 above 0.211 vehicle.faction cyberfall:mirador_capital lock.locked true lock.level 75 alarm.armed true alarm.level 75 vehicle.fuel 45
 cyberfall:fudan_crest cab_drivers_car_6 at 953.8 966.2 yaw 180 above 0.211 vehicle.faction cyberfall:cab_drivers lock.locked true lock.level 10
 cyberfall:kronbrecht_gt800 titan_tech_car_1 at 963.8 966.2 yaw 181 above 0.211 vehicle.faction cyberfall:titan_tech lock.locked true lock.level 75 alarm.armed true alarm.level 75 vehicle.fuel 50
-cyberfall:desert_cabrio titan_doctor_car at 968.8 966.2 yaw 179 above 0.211 vehicle.owner cyberfall:new_town/titan_doctor lock.locked true lock.level 35 lock.key cyberfall:key_titan_doctor
+cyberfall:vance_comet titan_doctor_car at 968.8 966.2 yaw 179 above 0.211 vehicle.owner cyberfall:new_town/titan_doctor lock.locked true lock.level 35 lock.key cyberfall:key_titan_doctor
 cyberfall:ranch_road_lamp at 951.0 957.0 yaw 0 above 0.15
 cyberfall:ranch_road_lamp at 981.8 957.0 yaw 0 above 0.15
 cyberfall:plaza_lamp at 966.4 957.0 yaw 0 above 0.15
@@ -380,30 +380,30 @@ cyberfall:yellow_hydrant at 958.0 938.6 yaw 0 above 0.27
 cyberfall:hooded_phone at 986.0 938.9 yaw 0 above 0.27
 cyberfall:desert_post_box at 991.0 938.6 yaw 0 above 0.27
 
-cyberfall:fudan_crest cab_drivers_car_3 at 998.7 1032.35 yaw 90 above 0.118 vehicle.faction cyberfall:cab_drivers lock.locked true lock.level 40
-cyberfall:sundown_lowrider spur_keeper_car at 969.0 1032.35 yaw 91 above 0.118 vehicle.owner cyberfall:new_town/spur_keeper lock.locked true lock.level 35 lock.key cyberfall:key_spur_keeper
+cyberfall:bram_regalia cab_drivers_car_3 at 998.7 1032.35 yaw 90 above 0.118 vehicle.faction cyberfall:cab_drivers lock.locked true lock.level 40
+cyberfall:vance_fairway spur_keeper_car at 969.0 1032.35 yaw 91 above 0.118 vehicle.owner cyberfall:new_town/spur_keeper lock.locked true lock.level 35 lock.key cyberfall:key_spur_keeper
 cyberfall:fudan_avela tailor_man_car at 954.0 1032.3 yaw 89 above 0.118 vehicle.owner cyberfall:new_town/tailor_man lock.locked true lock.level 15 lock.key cyberfall:key_tailor_man
 cyberfall:fudan_outrider spur_player_car at 931.8 1032.35 yaw 90 above 0.118 vehicle.owner cyberfall:new_town/spur_player lock.locked true lock.level 20 lock.key cyberfall:key_spur_player
 cyberfall:fudan_crest police_car_5 at 1015.65 1051.0 yaw 180 above 0.118 vehicle.faction cyberfall:police lock.locked true lock.level 70 alarm.armed true alarm.level 70 vehicle.fuel 55 lock.key cyberfall:key_police
 cyberfall:fudan_strider cactus_keeper_car at 1015.6 1095.1 yaw 181 above 0.118 vehicle.owner cyberfall:new_town/cactus_keeper lock.locked true lock.level 15 lock.key cyberfall:key_cactus_keeper
 cyberfall:fudan_outrider comets_buggy at 1015.7 1088.8 yaw 180 above 0.118 vehicle.faction cyberfall:comets vehicle.from_rank 3 vehicle.fuel 30
 cyberfall:fudan_crest cab_drivers_car_7 at 1056.0 1015.65 yaw 270 above 0.118 vehicle.faction cyberfall:cab_drivers lock.locked true lock.level 30
-cyberfall:mint_lowrider wanted_car_1 at 1066.0 1015.6 yaw 271 above 0.118 vehicle.faction cyberfall:residents vehicle.fuel 5 lock.locked true lock.level 25
-cyberfall:desert_cabrio residents_car_9 at 1090.0 1015.65 yaw 269 above 0.118 vehicle.faction cyberfall:residents lock.locked true lock.level 25
-cyberfall:coyote_coupe wanted_car_2 at 1116.0 1015.65 yaw 270 above 0.118 vehicle.faction cyberfall:residents vehicle.fuel 5 lock.locked true lock.level 30
-cyberfall:lowrider residents_car_10 at 1032.35 993.4 yaw 0 above 0.118 vehicle.faction cyberfall:residents lock.locked true lock.level 15
+cyberfall:vance_fairway wanted_car_1 at 1066.0 1015.6 yaw 271 above 0.118 vehicle.faction cyberfall:residents vehicle.fuel 5 lock.locked true lock.level 25
+cyberfall:vance_comet residents_car_9 at 1090.0 1015.65 yaw 269 above 0.118 vehicle.faction cyberfall:residents lock.locked true lock.level 25
+cyberfall:vance_comet wanted_car_2 at 1116.0 1015.65 yaw 270 above 0.118 vehicle.faction cyberfall:residents vehicle.fuel 5 lock.locked true lock.level 30
+cyberfall:vance_fairway residents_car_10 at 1032.35 993.4 yaw 0 above 0.118 vehicle.faction cyberfall:residents lock.locked true lock.level 15
 cyberfall:fudan_avela residents_car_11 at 1032.35 957.0 yaw 1 above 0.118 vehicle.faction cyberfall:residents lock.locked true lock.level 30
 cyberfall:kronbrecht_gt800 wanted_car_3 at 992.0 1015.65 yaw 270 above 0.118 vehicle.faction cyberfall:residents vehicle.fuel 5 lock.locked true lock.level 35
-cyberfall:fudan_crest cab_drivers_car_4 at 974.2 1015.6 yaw 271 above 0.118 vehicle.faction cyberfall:cab_drivers lock.locked true lock.level 35
+cyberfall:bram_regalia cab_drivers_car_4 at 974.2 1015.6 yaw 271 above 0.118 vehicle.faction cyberfall:cab_drivers lock.locked true lock.level 35
 cyberfall:kronbrecht_gt800 mimir_clerk_car at 938.0 1015.65 yaw 270 above 0.118 vehicle.owner cyberfall:new_town/mimir_clerk lock.locked true lock.level 30 lock.key cyberfall:key_mimir_clerk
 cyberfall:fudan_crest cab_drivers_car_8 at 1015.65 993.0 yaw 180 above 0.118 vehicle.faction cyberfall:cab_drivers lock.locked true lock.level 30
-cyberfall:van titan_tech_car_2 at 1015.65 953.6 yaw 181 above 0.118 vehicle.faction cyberfall:titan_tech lock.locked true lock.level 75 alarm.armed true alarm.level 75 vehicle.fuel 50
-cyberfall:fudan_outrider residents_car_12 at 916.3 1088.9 yaw 0 above 0.118 vehicle.faction cyberfall:residents lock.locked true lock.level 10
-cyberfall:lowrider officer_2_car at 916.3 1000.0 yaw 1 above 0.118 vehicle.owner cyberfall:new_town/officer_2 lock.locked true lock.level 40 lock.key cyberfall:key_officer_2
+cyberfall:vance_companion titan_tech_car_2 at 1015.65 953.6 yaw 181 above 0.118 vehicle.faction cyberfall:titan_tech lock.locked true lock.level 75 alarm.armed true alarm.level 75 vehicle.fuel 50
+cyberfall:bram_frontiersman residents_car_12 at 916.3 1088.9 yaw 0 above 0.118 vehicle.faction cyberfall:residents lock.locked true lock.level 10
+cyberfall:vance_fairway officer_2_car at 916.3 1000.0 yaw 1 above 0.118 vehicle.owner cyberfall:new_town/officer_2 lock.locked true lock.level 40 lock.key cyberfall:key_officer_2
 cyberfall:fudan_outrider residents_car_13 at 980.0 936.3 yaw 90 above 0.118 vehicle.faction cyberfall:residents lock.locked true lock.level 30
-cyberfall:sundown_lowrider wanted_car_4 at 1064.0 936.3 yaw 91 above 0.118 vehicle.faction cyberfall:residents vehicle.fuel 5 lock.locked true lock.level 40
+cyberfall:vance_fairway wanted_car_4 at 1064.0 936.3 yaw 91 above 0.118 vehicle.faction cyberfall:residents vehicle.fuel 5 lock.locked true lock.level 40
 cyberfall:fudan_strider wanted_car_5 at 1115.0 936.3 yaw 89 above 0.118 vehicle.faction cyberfall:residents vehicle.fuel 5 lock.locked true lock.level 45
-cyberfall:van comet_buyer_car at 986.0 1111.7 yaw 270 above 0.118 vehicle.owner cyberfall:new_town/comet_buyer lock.locked true lock.level 15 lock.key cyberfall:key_comet_buyer
+cyberfall:vance_companion comet_buyer_car at 986.0 1111.7 yaw 270 above 0.118 vehicle.owner cyberfall:new_town/comet_buyer lock.locked true lock.level 15 lock.key cyberfall:key_comet_buyer
 
 cyberfall:new_water yard_area at 949 1091 radius 22
 cyberfall:new_power power_area at 1052 957 radius 16

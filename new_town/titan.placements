@@ -330,7 +330,7 @@ inside cyberfall:new_town/titan
 scene cyberfall:new_town
 
 cyberfall:window_cradle titan_cradle at 926.45 988.65 yaw 0 above 19.6
-cyberfall:van lodge_car at 932.1 1015.65 yaw 270 above 0.118 vehicle.faction cyberfall:lodge lock.locked true lock.level 60 lock.key cyberfall:key_lodge alarm.armed true alarm.level 60
+cyberfall:vance_companion lodge_car at 932.1 1015.65 yaw 270 above 0.118 vehicle.faction cyberfall:lodge lock.locked true lock.level 60 lock.key cyberfall:key_lodge alarm.armed true alarm.level 60
 patch titan_doctor temper.fights false
 patch titan_clerk temper.fights false
 cyberfall:lodge_guard lodge_guard_1 at 950.2 994 yaw 90 above 0.27 day.routine cyberfall:titan_watch_day day.home cyberfall:new_town/titan/bunk_1 day.work cyberfall:new_town/titan/watch_chair day.leisure cyberfall:new_town/titan/table_1 day.stroll cyberfall:new_town/titan/hall_post

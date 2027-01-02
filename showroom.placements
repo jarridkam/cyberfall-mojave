@@ -10,14 +10,14 @@ cyberfall:balcony_flats balcony_flats at 533.4 411.8 yaw 270
 cyberfall:skull_tower skull_tower at 537.3 440.4 yaw 270
 cyberfall:market_tower market_tower at 535.3 468.9 yaw 270
 
-cyberfall:fudan_crest taxi at 503.5 409 yaw 180
-cyberfall:van van at 503.5 420 yaw 180
-cyberfall:lowrider lowrider at 503.5 431 yaw 180
+cyberfall:bram_regalia taxi at 503.5 409 yaw 180
+cyberfall:vance_companion van at 503.5 420 yaw 180
+cyberfall:vance_fairway lowrider at 503.5 431 yaw 180
 cyberfall:fudan_avela city_car at 503.5 442 yaw 180
 cyberfall:fudan_outrider pickup at 520.5 409 yaw 0
 cyberfall:kronbrecht_gt800 wedge at 520.5 420 yaw 0
 cyberfall:fudan_outrider buggy at 520.5 431 yaw 0
-cyberfall:hauler hauler at 520.5 442 yaw 0
+cyberfall:bram_frontiersman hauler at 520.5 442 yaw 0
 
 cyberfall:vending vending at 498.2 421.5 yaw 90
 cyberfall:kiosk kiosk at 498.2 452.5 yaw 90

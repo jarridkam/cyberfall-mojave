@@ -21,7 +21,7 @@ cyberfall:neon_bollard at 1200.2 1046 above 0.15
 cyberfall:neon_bollard at 1217.8 1046 above 0.15
 cyberfall:plaza_lamp at 1231 1040 above 0.15
 cyberfall:tall_cone at 1188.5 1041.4 above 0.15
-cyberfall:fudan_strider pump_keeper_car at 1222.5 1061 yaw 180 above 0.2 vehicle.owner cyberfall:new_town/pump_keeper lock.locked true lock.level 25 lock.key cyberfall:key_pump_keeper
+cyberfall:bram_frontiersman pump_keeper_car at 1222.5 1061 yaw 180 above 0.2 vehicle.owner cyberfall:new_town/pump_keeper lock.locked true lock.level 25 lock.key cyberfall:key_pump_keeper
 cyberfall:terracotta_house station at 1209 1061 yaw 180 above 0.16
 
 cyberfall:town_pump_keeper pump_keeper at 1207 1053 yaw 180 above 0.16 day.routine cyberfall:worker day.home cyberfall:new_town/station/bed_1 day.work cyberfall:new_town/station/counter day.leisure cyberfall:new_town/station/sofa trade.stock cyberfall:station_goods trade.store cyberfall:new_town/station/safe trade.money 200

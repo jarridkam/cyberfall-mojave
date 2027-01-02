@@ -21,67 +21,67 @@ scene cyberfall:oasis_city
     cyberfall:walkway_suspended_line east_footbridge through 2090.57 2033.13 up 7 2091.43 2062.36 up 7
 
     cyberfall:core_quarter core around 1862 1860 2230 1846 2232 2190 1862 2208 from 0 to 190
-    cyberfall:desert_muscle parked_1 at 2017.7 1907.79 above 0.13 yaw 13.43
+    cyberfall:bram_sidewinder parked_1 at 2017.7 1907.79 above 0.13 yaw 13.43
     cyberfall:kronbrecht_k600 parked_2 at 2022.5 1927 above 0.13 yaw 15.23
     cyberfall:fudan_avela parked_3 at 2026.53 1945.25 above 0.13 yaw 5.73
-    cyberfall:desert_muscle parked_4 at 2030.93 1985.31 above 0.13 yaw 5.36
-    cyberfall:fudan_strider parked_5 at 2031.57 1991.17 above 0.13 yaw 6.42
+    cyberfall:bram_sidewinder parked_4 at 2030.93 1985.31 above 0.13 yaw 5.36
+    cyberfall:bram_frontiersman parked_5 at 2031.57 1991.17 above 0.13 yaw 6.42
     cyberfall:fudan_crest parked_6 at 2032.3 1997.73 above 0.13 yaw 7.29
-    cyberfall:desert_muscle parked_7 at 2035.83 2081.74 above 0.13 yaw 357.61
-    cyberfall:fudan_strider parked_8 at 2035.4 2088.33 above 0.13 yaw 357.33
+    cyberfall:bram_sidewinder parked_7 at 2035.83 2081.74 above 0.13 yaw 357.61
+    cyberfall:bram_frontiersman parked_8 at 2035.4 2088.33 above 0.13 yaw 357.33
     cyberfall:fudan_crest parked_9 at 2034.96 2094.91 above 0.13 yaw 356.51
-    cyberfall:lowrider parked_10 at 2034.09 2108.08 above 0.13 yaw 357.71
-    cyberfall:green_racer parked_11 at 2023.86 2171.57 above 0.13 yaw 347.2
+    cyberfall:vance_fairway parked_10 at 2034.09 2108.08 above 0.13 yaw 357.71
+    cyberfall:bram_sidewinder parked_11 at 2023.86 2171.57 above 0.13 yaw 347.2
     cyberfall:fudan_crest parked_12 at 2022.26 2177.98 above 0.13 yaw 344.77
-    cyberfall:mint_lowrider parked_13 at 2020.66 2184.38 above 0.13 yaw 346.57
+    cyberfall:vance_fairway parked_13 at 2020.66 2184.38 above 0.13 yaw 346.57
     cyberfall:fudan_strider parked_14 at 2034.82 1910.31 above 0.13 yaw 195.34
     cyberfall:fudan_outrider parked_15 at 2039.63 1929.52 above 0.13 yaw 194.57
-    cyberfall:sundown_lowrider parked_16 at 2047.48 1989.42 above 0.13 yaw 185.3
+    cyberfall:vance_fairway parked_16 at 2047.48 1989.42 above 0.13 yaw 185.3
     cyberfall:fudan_avela parked_17 at 2048.2 1995.98 above 0.13 yaw 185.95
-    cyberfall:van parked_18 at 2048.92 2002.54 above 0.13 yaw 186.93
+    cyberfall:vance_companion parked_18 at 2048.92 2002.54 above 0.13 yaw 186.93
     cyberfall:kronbrecht_k600 parked_19 at 2050.36 2015.66 above 0.13 yaw 186.4
     cyberfall:fudan_strider parked_20 at 2051.8 2082.8 above 0.13 yaw 175.06
-    cyberfall:fudan_outrider parked_21 at 2049.62 2115.73 above 0.13 yaw 176.2
+    cyberfall:bram_frontiersman parked_21 at 2049.62 2115.73 above 0.13 yaw 176.2
     cyberfall:kronbrecht_gt800 parked_22 at 2049.19 2122.31 above 0.13 yaw 176.4
     cyberfall:fudan_avela parked_23 at 2040.98 2169.05 above 0.13 yaw 165.39
-    cyberfall:desert_muscle parked_24 at 2037.78 2181.86 above 0.13 yaw 166.14
+    cyberfall:bram_sidewinder parked_24 at 2037.78 2181.86 above 0.13 yaw 166.14
     cyberfall:kronbrecht_k600 parked_25 at 1866.03 1985.34 above 0.13 yaw 98.44
     cyberfall:fudan_avela parked_26 at 1905.11 1978.94 above 0.13 yaw 99.61
-    cyberfall:desert_muscle parked_27 at 1918.14 1976.81 above 0.13 yaw 98.87
-    cyberfall:green_racer parked_28 at 1970.07 1970.69 above 0.13 yaw 91.27
+    cyberfall:bram_sidewinder parked_27 at 1918.14 1976.81 above 0.13 yaw 98.87
+    cyberfall:bram_sidewinder parked_28 at 1970.07 1970.69 above 0.13 yaw 91.27
     cyberfall:fudan_crest parked_29 at 1983.26 1970.12 above 0.13 yaw 92.02
-    cyberfall:sundown_lowrider parked_30 at 2009.63 1968.99 above 0.13 yaw 91.73
-    cyberfall:fudan_strider parked_31 at 2062.39 1966.72 above 0.13 yaw 91
-    cyberfall:van parked_32 at 2068.98 1966.44 above 0.13 yaw 93.38
-    cyberfall:sundown_lowrider parked_33 at 2075.57 1966.15 above 0.13 yaw 93.9
+    cyberfall:vance_fairway parked_30 at 2009.63 1968.99 above 0.13 yaw 91.73
+    cyberfall:bram_frontiersman parked_31 at 2062.39 1966.72 above 0.13 yaw 91
+    cyberfall:vance_companion parked_32 at 2068.98 1966.44 above 0.13 yaw 93.38
+    cyberfall:vance_fairway parked_33 at 2075.57 1966.15 above 0.13 yaw 93.9
     cyberfall:fudan_strider parked_34 at 2088.76 1965.59 above 0.13 yaw 91.4
-    cyberfall:van parked_35 at 2101.95 1965.02 above 0.13 yaw 92.89
-    cyberfall:coyote_coupe parked_36 at 2167.1 1967.4 above 0.13 yaw 82.84
+    cyberfall:vance_companion parked_35 at 2101.95 1965.02 above 0.13 yaw 92.89
+    cyberfall:vance_comet parked_36 at 2167.1 1967.4 above 0.13 yaw 82.84
     cyberfall:fudan_strider parked_37 at 2173.65 1968.2 above 0.13 yaw 82.09
-    cyberfall:fudan_outrider parked_38 at 2193.3 1970.61 above 0.13 yaw 81.79
+    cyberfall:bram_frontiersman parked_38 at 2193.3 1970.61 above 0.13 yaw 81.79
     cyberfall:kronbrecht_gt800 parked_39 at 2199.85 1971.42 above 0.13 yaw 84.28
     cyberfall:fudan_strider parked_40 at 2219.5 1973.83 above 0.13 yaw 84.47
     cyberfall:fudan_outrider parked_41 at 1866.04 2165.73 above 0.13 yaw 99.67
     cyberfall:kronbrecht_gt800 parked_42 at 1872.57 2164.76 above 0.13 yaw 97.12
     cyberfall:fudan_avela parked_43 at 1885.63 2162.83 above 0.13 yaw 98.02
-    cyberfall:lowrider parked_44 at 1911.74 2158.96 above 0.13 yaw 97.13
+    cyberfall:vance_fairway parked_44 at 1911.74 2158.96 above 0.13 yaw 97.13
     cyberfall:kronbrecht_k600 parked_45 at 1937.86 2155.09 above 0.13 yaw 98.61
     cyberfall:fudan_crest parked_46 at 1950.92 2153.16 above 0.13 yaw 98.01
-    cyberfall:desert_muscle parked_47 at 1996.46 2148.6 above 0.13 yaw 91.54
-    cyberfall:bubble_wedge parked_48 at 2063.8 2145.61 above 0.13 yaw 92.93
-    cyberfall:fudan_crest parked_49 at 2075.59 2145.08 above 0.13 yaw 91.12
-    cyberfall:mint_lowrider parked_50 at 2082.18 2144.79 above 0.13 yaw 91.21
-    cyberfall:green_racer parked_51 at 2134.48 2145.31 above 0.13 yaw 86.06
+    cyberfall:bram_sidewinder parked_47 at 1996.46 2148.6 above 0.13 yaw 91.54
+    cyberfall:vance_comet parked_48 at 2063.8 2145.61 above 0.13 yaw 92.93
+    cyberfall:bram_regalia parked_49 at 2075.59 2145.08 above 0.13 yaw 91.12
+    cyberfall:vance_fairway parked_50 at 2082.18 2144.79 above 0.13 yaw 91.21
+    cyberfall:bram_sidewinder parked_51 at 2134.48 2145.31 above 0.13 yaw 86.06
     cyberfall:fudan_crest parked_52 at 2154.23 2146.72 above 0.13 yaw 86.47
-    cyberfall:sundown_lowrider parked_53 at 2167.39 2147.66 above 0.13 yaw 85.2
-    cyberfall:green_racer parked_54 at 2193.73 2149.54 above 0.13 yaw 85.39
-    cyberfall:fudan_crest parked_55 at 2220.06 2151.42 above 0.13 yaw 87.34
-    cyberfall:coyote_coupe parked_56 at 1916.96 2071.36 above 0.13 yaw 94.27
+    cyberfall:vance_fairway parked_53 at 2167.39 2147.66 above 0.13 yaw 85.2
+    cyberfall:bram_sidewinder parked_54 at 2193.73 2149.54 above 0.13 yaw 85.39
+    cyberfall:bram_regalia parked_55 at 2220.06 2151.42 above 0.13 yaw 87.34
+    cyberfall:vance_comet parked_56 at 1916.96 2071.36 above 0.13 yaw 94.27
     cyberfall:fudan_strider parked_57 at 2015.55 2062.39 above 0.13 yaw 93.88
     cyberfall:fudan_outrider parked_58 at 2176.72 2055.65 above 0.13 yaw 92.29
     cyberfall:kronbrecht_k600 parked_59 at 1933 2049.01 above 0.13 yaw 273.92
     cyberfall:fudan_avela parked_60 at 2013.67 2041.68 above 0.13 yaw 275.45
-    cyberfall:desert_muscle parked_61 at 2167.12 2035.12 above 0.13 yaw 271.62
+    cyberfall:bram_sidewinder parked_61 at 2167.12 2035.12 above 0.13 yaw 271.62
     cyberfall:plaza_bench street_thing_1 at 1868.23 2084.8 above 0.28 yaw 13.83
     cyberfall:pink_phone street_thing_5 at 2017.03 2065.22 above 0.28 yaw 5.19
     cyberfall:pink_phone street_thing_9 at 2182.72 2058.42 above 0.28 yaw 1.67

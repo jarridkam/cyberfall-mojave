@@ -29,9 +29,9 @@ cyberfall:fudan_outrider garage_car_2 at 1974.05 2230.1 above 0.27 yaw 269.2 veh
 patch plaza_life_2 container.contents cyberfall:pockets_garage_2
 cyberfall:fudan_avela garage_car_3 at 1973.9 2235.4 above 0.27 yaw 90.8 vehicle.owner cyberfall:oasis_city/plaza_life_3 lock.locked true lock.level 25 lock.key cyberfall:key_garage_3
 patch plaza_life_3 container.contents cyberfall:pockets_garage_3
-cyberfall:van garage_car_4 at 1985 2230.1 above 0.27 yaw 90.6 vehicle.owner cyberfall:oasis_city/plaza_life_4 lock.locked true lock.level 30 lock.key cyberfall:key_garage_4
+cyberfall:vance_companion garage_car_4 at 1985 2230.1 above 0.27 yaw 90.6 vehicle.owner cyberfall:oasis_city/plaza_life_4 lock.locked true lock.level 30 lock.key cyberfall:key_garage_4
 patch plaza_life_4 container.contents cyberfall:pockets_garage_4
 cyberfall:fudan_strider garage_car_5 at 1985.05 2232.8 above 0.284 yaw 89.3 vehicle.owner cyberfall:oasis_city/plaza_life_5 lock.locked true lock.level 35 lock.key cyberfall:key_garage_5
 patch plaza_life_5 container.contents cyberfall:pockets_garage_5
-cyberfall:lowrider garage_car_6 at 1985 2238.2 above 0.27 yaw 271 vehicle.owner cyberfall:oasis_city/plaza_life_6 lock.locked true lock.level 25 lock.key cyberfall:key_garage_6
+cyberfall:vance_fairway garage_car_6 at 1985 2238.2 above 0.27 yaw 271 vehicle.owner cyberfall:oasis_city/plaza_life_6 lock.locked true lock.level 25 lock.key cyberfall:key_garage_6
 patch plaza_life_6 container.contents cyberfall:pockets_garage_6

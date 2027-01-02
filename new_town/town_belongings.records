@@ -108,7 +108,7 @@ loot_list cyberfall:belongings_keeper
 
 prototype cyberfall:key_gun_seller
     copy_of = base:strongbox_key
-    name    = "Car Key, Pickup"
+    name    = "Car Key, Fudan Outrider"
 
 loot_list cyberfall:pockets_gun_seller
     name = "Pockets"
@@ -240,7 +240,7 @@ loot_list cyberfall:belongings_regular
 
 prototype cyberfall:key_innkeeper
     copy_of = base:strongbox_key
-    name    = "Car Key, Work Pickup"
+    name    = "Car Key, Fudan Strider"
 
 loot_list cyberfall:pockets_innkeeper
     name = "Pockets"
@@ -407,7 +407,7 @@ loot_list cyberfall:belongings_clerk
 
 prototype cyberfall:key_guest_1
     copy_of = base:strongbox_key
-    name    = "Car Key, Rancho Pickup"
+    name    = "Car Key, Fudan Outrider"
 
 loot_list cyberfall:pockets_guest_1
     name = "Pockets"
@@ -493,7 +493,7 @@ loot_list cyberfall:belongings_guest_2
 
 prototype cyberfall:key_matt
     copy_of = base:strongbox_key
-    name    = "Car Key, Rancho Pickup"
+    name    = "Car Key, Fudan Outrider"
 
 loot_list cyberfall:pockets_matt
     name = "Pockets"
@@ -625,7 +625,7 @@ loot_list cyberfall:belongings_spur_keeper
 
 prototype cyberfall:key_spur_player
     copy_of = base:strongbox_key
-    name    = "Car Key, Pickup"
+    name    = "Car Key, Fudan Outrider"
 
 loot_list cyberfall:pockets_spur_player
     name = "Pockets"
@@ -1180,7 +1180,7 @@ loot_list cyberfall:belongings_tenant_1
 
 prototype cyberfall:key_tenant_2
     copy_of = base:strongbox_key
-    name    = "Car Key, Pickup"
+    name    = "Car Key, Fudan Outrider"
 
 loot_list cyberfall:pockets_tenant_2
     name = "Pockets"
@@ -1578,7 +1578,7 @@ loot_list cyberfall:belongings_comet_driver
 
 prototype cyberfall:key_pump_keeper
     copy_of = base:strongbox_key
-    name    = "Car Key, Work Pickup"
+    name    = "Car Key, Fudan Strider"
 
 loot_list cyberfall:pockets_pump_keeper
     name = "Pockets"

@@ -28,8 +28,8 @@ scene cyberfall:oasis_city
     cyberfall:road_barricade barricade_5 at 5865.31 1707.33 above 0.12 yaw 295.8
     cyberfall:road_barricade barricade_6 at 5867.6 1709.61 above 0.12 yaw 300.5
     cyberfall:road_barricade barricade_7 at 5868.31 1712.76 above 0.12 yaw 302.5
-    cyberfall:rancho_pickup stranded_pickup at 3902.82 1819.03 above 0.13 yaw 80.4
-    cyberfall:mesa_wagon stranded_wagon at 3202.93 1799.78 above 0.13 yaw 279.8
+    cyberfall:fudan_outrider stranded_pickup at 3902.82 1819.03 above 0.13 yaw 80.4
+    cyberfall:fudan_strider stranded_wagon at 3202.93 1799.78 above 0.13 yaw 279.8
     cyberfall:power_pole power_pole_1 at 2965.43 1872.93 above 0 yaw 118.8
     cyberfall:power_pole power_pole_2 at 3003.99 1851.72 above 0 yaw 118.8
     cyberfall:power_pole power_pole_3 at 3043.3 1830.45 above 0 yaw 117.7

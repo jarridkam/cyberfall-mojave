@@ -25,7 +25,7 @@ faction cyberfall:comets "Halley's Comets"
         second   = 20
 
     rank captain "Road Captain"
-        about    = "May take the buggy behind the bar."
+        about    = "May take the Outrider behind the bar."
         standing = 30
         best     = 45
         second   = 30
@@ -354,7 +354,7 @@ people cyberfall:comet_people "Halley's Comets"
         importance = 4
         subject    = "share"
         condition  = rank speaker >= 1
-        line "[rank speaker == 1 ? You can sell to our buyer now. As a Rider you get the store: a bunk, a shelf, and all of us when somebody jumps you. : [rank speaker == 2 ? The store is yours, and whoever hits you near us hits us. A Road Captain gets the buggy. : [rank speaker == 3 ? Take the buggy when you need it. The gun locker is for my right hand. : All we have. There is nothing above that but my chair.]]]"
+        line "[rank speaker == 1 ? You can sell to our buyer now. As a Rider you get the store: a bunk, a shelf, and all of us when somebody jumps you. : [rank speaker == 2 ? The store is yours, and whoever hits you near us hits us. A Road Captain gets the Outrider. : [rank speaker == 3 ? Take the Outrider when you need it. The gun locker is for my right hand. : All we have. There is nothing above that but my chair.]]]"
 
     topic warn "Who should I stay away from?"
         importance = 3

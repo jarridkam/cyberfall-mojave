@@ -191,12 +191,12 @@ cyberfall:oasis_lamp_low court_lamp_1 at 1895.6 2282.2 above 0.28 yaw 90
 cyberfall:oasis_lamp_low court_lamp_2 at 1912.4 2285.6 above 0.28 yaw 270
 cyberfall:pipe_bundle court_pipes_west along 1894.02 2276.1 7.6 wall 90 1894.02 2291.9 7.6
 cyberfall:wall_mural court_mural along 1913.94 2277.6 4.9 wall 270 1913.94 2287.4 4.9 tall 5.2 shows cyberfall:wall_desert_jackrabbit
-cyberfall:work_pickup court_car_1 at 1912.1 2283.2 above 0.28 yaw 182
+cyberfall:fudan_strider court_car_1 at 1912.1 2283.2 above 0.28 yaw 182
 cyberfall:van court_car_2 at 1908.6 2280.2 above 0.28 yaw 182
 cyberfall:planter court_bed around 1909.4 2288 1913.2 2288 1913.2 2291.4 1909.4 2291.4 from 0 to 0.62 level 29
 cut court_soil around 1909.65 2288.25 1912.95 2288.25 1912.95 2291.15 1909.65 2291.15 from 0.5 to 1 level 29
 cyberfall:cottonwood court_tree at 1911.3 2289.7 above 0.6 yaw 40 scale 0.8
-cyberfall:teal_hatchback player_car at 1898 2280.3 above 0.28 yaw 0 vehicle.owner player vehicle.fuel 30
+cyberfall:fudan_avela player_car at 1898 2280.3 above 0.28 yaw 0 vehicle.owner player vehicle.fuel 30
 cyberfall:bronze_bin court_thing_1 at 1895.2 2290.6 above 0.38 yaw 0
 cyberfall:bare_blue_crate court_thing_2 at 1896.1 2290.9 above 0.38 yaw 20
 cyberfall:goods_blue_crate_junk court_thing_2_goods at 1896.1 2290.9 above 0.38 yaw 20
@@ -237,49 +237,49 @@ cyberfall:old_papers low_litter_2 at 1846 2258.4 above 0.28 yaw 60
 cyberfall:fallen_can low_litter_3 at 1883 2257.6 above 0.28 yaw 10
 cyberfall:old_papers low_litter_4 at 1935 2245.8 above 0.28 yaw 130
 cyberfall:street_litter low_litter_5 at 1910.9 2258.9 above 0.28 yaw 95
-cyberfall:six_wheel_saloon low_parked_1 at 1852.25 2324.97 above 0.13 yaw 95.05 vehicle.owner cyberfall:oasis_city/low_pawnbroker lock.locked true lock.level 30 lock.key cyberfall:key_low_pawnbroker
-cyberfall:work_pickup low_parked_2 at 1859.43 2324.5 above 0.13 yaw 94.74 vehicle.owner cyberfall:oasis_city/low_mechanic lock.locked true lock.level 30 lock.key cyberfall:key_low_mechanic
+cyberfall:kronbrecht_k600 low_parked_1 at 1852.25 2324.97 above 0.13 yaw 95.05 vehicle.owner cyberfall:oasis_city/low_pawnbroker lock.locked true lock.level 30 lock.key cyberfall:key_low_pawnbroker
+cyberfall:fudan_strider low_parked_2 at 1859.43 2324.5 above 0.13 yaw 94.74 vehicle.owner cyberfall:oasis_city/low_mechanic lock.locked true lock.level 30 lock.key cyberfall:key_low_mechanic
 cyberfall:coyote_coupe low_parked_3 at 1858.83 2315.22 above 0.13 yaw 272.71 vehicle.owner cyberfall:oasis_city/low_barkeep lock.locked true lock.level 30 lock.key cyberfall:key_low_barkeep
-cyberfall:mesa_wagon low_parked_4 at 1873.2 2314.3 above 0.13 yaw 272.54 vehicle.owner cyberfall:oasis_city/low_grocer lock.locked true lock.level 30 lock.key cyberfall:key_low_grocer
+cyberfall:fudan_strider low_parked_4 at 1873.2 2314.3 above 0.13 yaw 272.54 vehicle.owner cyberfall:oasis_city/low_grocer lock.locked true lock.level 30 lock.key cyberfall:key_low_grocer
 cyberfall:desert_muscle low_parked_5 at 1880.39 2313.83 above 0.13 yaw 272.81 vehicle.owner cyberfall:oasis_city/low_gunsmith lock.locked true lock.level 30 lock.key cyberfall:key_low_gunsmith
-cyberfall:teal_hatchback low_parked_6 at 1888.17 2322.65 above 0.13 yaw 94.73 vehicle.owner cyberfall:oasis_city/low_cook lock.locked true lock.level 30 lock.key cyberfall:key_low_cook
-cyberfall:city_car low_parked_7 at 1924.1 2320.33 above 0.13 yaw 94.67 vehicle.owner cyberfall:oasis_city/low_doctor lock.locked true lock.level 30 lock.key cyberfall:key_low_doctor
+cyberfall:fudan_avela low_parked_6 at 1888.17 2322.65 above 0.13 yaw 94.73 vehicle.owner cyberfall:oasis_city/low_cook lock.locked true lock.level 30 lock.key cyberfall:key_low_cook
+cyberfall:fudan_avela low_parked_7 at 1924.1 2320.33 above 0.13 yaw 94.67 vehicle.owner cyberfall:oasis_city/low_doctor lock.locked true lock.level 30 lock.key cyberfall:key_low_doctor
 cyberfall:desert_cabrio low_parked_8 at 1982.88 2320.54 above 0.13 yaw 86.28 vehicle.owner cyberfall:oasis_city/low_innkeeper lock.locked true lock.level 30 lock.key cyberfall:key_low_innkeeper
 cyberfall:bubble_wedge low_parked_9 at 1997.26 2321.36 above 0.13 yaw 85.89 vehicle.owner cyberfall:oasis_city/market_plants lock.locked true lock.level 30 lock.key cyberfall:key_market_plants
-cyberfall:rusty_hatchback low_parked_10 at 1997.79 2312.07 above 0.13 yaw 267.54 vehicle.owner cyberfall:oasis_city/market_radios lock.locked true lock.level 30 lock.key cyberfall:key_market_radios
-cyberfall:rancho_pickup low_parked_11 at 2004.45 2321.77 above 0.13 yaw 85.39 vehicle.owner cyberfall:oasis_city/market_tacos lock.locked true lock.level 30 lock.key cyberfall:key_market_tacos
+cyberfall:fudan_avela low_parked_10 at 1997.79 2312.07 above 0.13 yaw 267.54 vehicle.owner cyberfall:oasis_city/market_radios lock.locked true lock.level 30 lock.key cyberfall:key_market_radios
+cyberfall:fudan_outrider low_parked_11 at 2004.45 2321.77 above 0.13 yaw 85.39 vehicle.owner cyberfall:oasis_city/market_tacos lock.locked true lock.level 30 lock.key cyberfall:key_market_tacos
 cyberfall:mint_lowrider low_parked_12 at 2018.82 2322.59 above 0.13 yaw 88.19 vehicle.owner cyberfall:oasis_city/low_landlady lock.locked true lock.level 30 lock.key cyberfall:key_low_landlady
-cyberfall:taxi low_parked_13 at 2026.54 2313.72 above 0.13 yaw 267.7
+cyberfall:fudan_crest low_parked_13 at 2026.54 2313.72 above 0.13 yaw 267.7
 cyberfall:lowrider low_parked_14 at 2033.73 2314.13 above 0.13 yaw 265.28
-cyberfall:rusty_hatchback low_parked_15 at 2040.39 2323.82 above 0.13 yaw 88
+cyberfall:fudan_avela low_parked_15 at 2040.39 2323.82 above 0.13 yaw 88
 cyberfall:sundown_lowrider low_parked_16 at 2048.11 2314.95 above 0.13 yaw 265.67
-cyberfall:rusty_hatchback low_parked_17 at 2062.48 2315.77 above 0.13 yaw 265.57
+cyberfall:fudan_avela low_parked_17 at 2062.48 2315.77 above 0.13 yaw 265.57
 cyberfall:mint_lowrider low_parked_18 at 2115.25 2329.76 above 0.13 yaw 81.86
-cyberfall:rusty_hatchback low_parked_19 at 2122.39 2330.63 above 0.13 yaw 83.86
-cyberfall:pickup low_parked_20 at 2123.52 2321.4 above 0.13 yaw 261.99
-cyberfall:city_car low_parked_21 at 2129.54 2331.51 above 0.13 yaw 83.56
-cyberfall:pickup low_parked_22 at 2144.96 2324.02 above 0.13 yaw 263.34
-cyberfall:city_car deck_parked_23 at 1864.4 2255.45 above 11.14 yaw 89.36
-cyberfall:pickup deck_parked_24 at 1878.8 2255.45 above 11.14 yaw 88.71
-cyberfall:work_pickup deck_parked_25 at 1886 2255.45 above 11.14 yaw 88.53
-cyberfall:teal_hatchback deck_parked_26 at 1900.4 2255.45 above 11.14 yaw 90.54
+cyberfall:fudan_avela low_parked_19 at 2122.39 2330.63 above 0.13 yaw 83.86
+cyberfall:fudan_outrider low_parked_20 at 2123.52 2321.4 above 0.13 yaw 261.99
+cyberfall:fudan_avela low_parked_21 at 2129.54 2331.51 above 0.13 yaw 83.56
+cyberfall:fudan_outrider low_parked_22 at 2144.96 2324.02 above 0.13 yaw 263.34
+cyberfall:fudan_avela deck_parked_23 at 1864.4 2255.45 above 11.14 yaw 89.36
+cyberfall:fudan_outrider deck_parked_24 at 1878.8 2255.45 above 11.14 yaw 88.71
+cyberfall:fudan_strider deck_parked_25 at 1886 2255.45 above 11.14 yaw 88.53
+cyberfall:fudan_avela deck_parked_26 at 1900.4 2255.45 above 11.14 yaw 90.54
 cyberfall:desert_muscle deck_parked_27 at 1914.8 2255.45 above 11.14 yaw 89.35
-cyberfall:taxi deck_parked_28 at 1943.6 2255.45 above 11.14 yaw 91.04
+cyberfall:fudan_crest deck_parked_28 at 1943.6 2255.45 above 11.14 yaw 91.04
 cyberfall:lowrider deck_parked_29 at 1950.8 2255.45 above 11.14 yaw 91.07
-cyberfall:city_car deck_parked_30 at 1958 2255.45 above 11.14 yaw 90.83
+cyberfall:fudan_avela deck_parked_30 at 1958 2255.45 above 11.14 yaw 90.83
 cyberfall:mint_lowrider deck_parked_31 at 2064.8 2255.45 above 11.14 yaw 89.64
-cyberfall:rusty_hatchback deck_parked_32 at 1871.69 2347.99 above 11.14 yaw 91.15
-cyberfall:rancho_pickup deck_parked_33 at 1878.88 2347.76 above 11.14 yaw 91.41
-cyberfall:city_car deck_parked_34 at 1893.28 2347.3 above 11.14 yaw 91.91
-cyberfall:pickup deck_parked_35 at 1948.27 2347.38 above 11.14 yaw 87.42
-cyberfall:rusty_hatchback deck_parked_36 at 1955.47 2347.62 above 11.14 yaw 86.79
-cyberfall:rancho_pickup deck_parked_37 at 2035.11 2348.54 above 11.14 yaw 92.62
-cyberfall:rusty_hatchback deck_parked_38 at 2049.5 2347.99 above 11.14 yaw 92.92
-cyberfall:pickup deck_parked_39 at 2056.7 2347.72 above 11.14 yaw 93.04
-cyberfall:city_car deck_parked_40 at 2003.72 2283.11 above 11.14 yaw 0.23
-cyberfall:taxi deck_parked_41 at 2019.62 2283.28 above 11.14 yaw 180.34
+cyberfall:fudan_avela deck_parked_32 at 1871.69 2347.99 above 11.14 yaw 91.15
+cyberfall:fudan_outrider deck_parked_33 at 1878.88 2347.76 above 11.14 yaw 91.41
+cyberfall:fudan_avela deck_parked_34 at 1893.28 2347.3 above 11.14 yaw 91.91
+cyberfall:fudan_outrider deck_parked_35 at 1948.27 2347.38 above 11.14 yaw 87.42
+cyberfall:fudan_avela deck_parked_36 at 1955.47 2347.62 above 11.14 yaw 86.79
+cyberfall:fudan_outrider deck_parked_37 at 2035.11 2348.54 above 11.14 yaw 92.62
+cyberfall:fudan_avela deck_parked_38 at 2049.5 2347.99 above 11.14 yaw 92.92
+cyberfall:fudan_outrider deck_parked_39 at 2056.7 2347.72 above 11.14 yaw 93.04
+cyberfall:fudan_avela deck_parked_40 at 2003.72 2283.11 above 11.14 yaw 0.23
+cyberfall:fudan_crest deck_parked_41 at 2019.62 2283.28 above 11.14 yaw 180.34
 cyberfall:desert_muscle deck_parked_42 at 2019.39 2304.88 above 11.14 yaw 179.43
-cyberfall:taxi deck_parked_43 at 2003.41 2311.91 above 11.14 yaw 358.5
+cyberfall:fudan_crest deck_parked_43 at 2003.41 2311.91 above 11.14 yaw 358.5
 cyberfall:mint_lowrider deck_parked_44 at 2019.23 2319.28 above 11.14 yaw 178.46
 marker low_1_home at 1841.7 2245.6 above 0.28 yaw 295
 marker low_1_work at 1924.78 2245.6 above 0.28 yaw 223
@@ -794,8 +794,8 @@ cyberfall:plaza_lamp at 1726 2054 above 0.15
 cyberfall:tall_cone at 1689.5 2053 above 0.15
 cyberfall:green_bin city_station_bin at 1695 2083 above 0.15 yaw 0
 cyberfall:hooded_phone city_station_phone at 1711.6 2084 above 0.15 yaw 180
-cyberfall:work_pickup city_pump_keeper_car at 1716.5 2090 yaw 180 above 0.2 vehicle.owner cyberfall:oasis_city/city_pump_keeper lock.locked true lock.level 25 lock.key cyberfall:key_city_pump_keeper
-cyberfall:taxi station_customer_1 at 1700 2056.4 yaw 90 above 0.16
+cyberfall:fudan_strider city_pump_keeper_car at 1716.5 2090 yaw 180 above 0.2 vehicle.owner cyberfall:oasis_city/city_pump_keeper lock.locked true lock.level 25 lock.key cyberfall:key_city_pump_keeper
+cyberfall:fudan_crest station_customer_1 at 1700 2056.4 yaw 90 above 0.16
 cyberfall:mint_lowrider station_customer_2 at 1723.5 2092 yaw 180 above 0.16
 cyberfall:terracotta_house city_station at 1703 2090 yaw 180 above 0.16
 cyberfall:city_pump_keeper city_pump_keeper at 1701 2082.6 yaw 180 above 0.16 day.routine cyberfall:worker day.home cyberfall:oasis_city/city_station/bed_1 day.work cyberfall:oasis_city/city_station/counter day.leisure cyberfall:oasis_city/city_station/sofa trade.stock cyberfall:station_goods trade.store cyberfall:oasis_city/city_station/safe trade.money 200

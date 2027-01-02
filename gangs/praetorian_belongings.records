@@ -87,7 +87,7 @@ loot_list cyberfall:belongings_praetorian_desk
 
 prototype cyberfall:key_praetorian_armorer
     copy_of = base:strongbox_key
-    name    = "Car Key, Rancho Pickup"
+    name    = "Car Key, Fudan Outrider"
 
 loot_list cyberfall:pockets_praetorian_armorer
     name = "Pockets"

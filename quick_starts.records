@@ -147,7 +147,7 @@ quick_starts cyberfall:quick_starts "Quick Start"
         points  = 5
         picks   = 1
         money   = 300
-        vehicle = cyberfall:city_car
+        vehicle = cyberfall:fudan_avela
 
         start_value stealth
             skill     = cyberfall:stealth
@@ -232,7 +232,7 @@ quick_starts cyberfall:quick_starts "Quick Start"
         points  = 5
         picks   = 1
         money   = 200
-        vehicle = cyberfall:buggy
+        vehicle = cyberfall:fudan_outrider
 
         start_value melee
             skill     = cyberfall:melee
@@ -370,7 +370,7 @@ quick_starts cyberfall:quick_starts "Quick Start"
         points  = 5
         picks   = 1
         money   = 300
-        vehicle = cyberfall:rancho_pickup
+        vehicle = cyberfall:fudan_outrider
 
         start_value repair
             skill     = cyberfall:repair
@@ -455,7 +455,7 @@ quick_starts cyberfall:quick_starts "Quick Start"
         points  = 20
         picks   = 2
         money   = 10000
-        vehicle = cyberfall:work_pickup
+        vehicle = cyberfall:fudan_strider
 
         start_value guns
             skill     = cyberfall:guns

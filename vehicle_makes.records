@@ -1,0 +1,75 @@
+# Fudan, Kronbrecht and Vance: how each model drives, its tank and its lock.
+
+vehicle_handling cyberfall:kronbrecht_saloon
+    name       = "Executive Saloon"
+    engine     = base:big_eight
+    horn       = sound:horn
+    mass       = 1850
+    bounce     = 1.6
+    pull       = 8
+    power      = 140
+    fastest    = 60
+    grip_front = 1.15
+    grip_back  = 1.25
+    tank       = 75
+    thirst     = 2.3
+
+patch cyberfall:fudan_avela
+    vehicle
+        handling = base:small_car
+
+    lock
+        locked = false
+
+    alarm
+        armed = false
+
+patch cyberfall:fudan_strider
+    vehicle
+        handling = base:saloon
+
+    lock
+        locked = false
+
+    alarm
+        armed = false
+
+patch cyberfall:fudan_outrider
+    vehicle
+        handling = cyberfall:pickup_handling
+
+    lock
+        locked = false
+
+    alarm
+        armed = false
+
+patch cyberfall:fudan_crest
+    vehicle
+        handling = base:saloon
+
+    lock
+        locked = false
+
+    alarm
+        armed = false
+
+patch cyberfall:kronbrecht_k600
+    vehicle
+        handling = cyberfall:kronbrecht_saloon
+
+    lock
+        locked = false
+
+    alarm
+        armed = false
+
+patch cyberfall:kronbrecht_gt800
+    vehicle
+        handling = base:sports_car
+
+    lock
+        locked = false
+
+    alarm
+        armed = false

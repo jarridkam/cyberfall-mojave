@@ -1722,7 +1722,7 @@ prototype cyberfall:wells_pump
         price = 4.756
 
 prototype cyberfall:wells_wreck_1
-    copy_of = cyberfall:rusty_hatchback
+    copy_of = cyberfall:fudan_avela
     name    = "Wreck"
 
     fault
@@ -1740,7 +1740,7 @@ prototype cyberfall:wells_wreck_2
         parts  = 30
 
 prototype cyberfall:wells_customer_car
-    copy_of = cyberfall:teal_hatchback
+    copy_of = cyberfall:fudan_avela
     name    = "Car in for Repair"
 
 routine cyberfall:wells_long
@@ -1825,7 +1825,7 @@ routine cyberfall:wells_night
 
 prototype cyberfall:key_wells_pump_keeper
     copy_of = base:strongbox_key
-    name    = "Car Key, Work Pickup"
+    name    = "Car Key, Fudan Strider"
 
 loot_list cyberfall:pockets_wells_pump_keeper
     name = "Pockets"
@@ -1967,7 +1967,7 @@ character cyberfall:wells_mechanic
 
 prototype cyberfall:key_wells_cook
     copy_of = base:strongbox_key
-    name    = "Car Key, Wagon"
+    name    = "Car Key, Fudan Strider"
 
 loot_list cyberfall:pockets_wells_cook
     name = "Pockets"
@@ -2173,7 +2173,7 @@ character cyberfall:wells_clerk
 
 prototype cyberfall:key_wells_storekeeper
     copy_of = base:strongbox_key
-    name    = "Car Key, Rancho Pickup"
+    name    = "Car Key, Fudan Outrider"
 
 loot_list cyberfall:pockets_wells_storekeeper
     name = "Pockets"
@@ -2310,7 +2310,7 @@ character cyberfall:wells_dealer
 
 prototype cyberfall:key_wells_barkeep
     copy_of = base:strongbox_key
-    name    = "Car Key, Pickup"
+    name    = "Car Key, Fudan Outrider"
 
 loot_list cyberfall:pockets_wells_barkeep
     name = "Pockets"

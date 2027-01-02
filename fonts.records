@@ -216,3 +216,8 @@ font cyberfall:ammo_number
     glow_share  = 0.9
     unlit       = "8"
     unlit_share = 0.13
+
+font cyberfall:car_name
+    face    = "Chakra Petch SemiBold"
+    share   = 0.06
+    spacing = 0.02

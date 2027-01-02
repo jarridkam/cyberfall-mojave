@@ -74,11 +74,11 @@ cyberfall:green_bin at 1083.4 1058.3 yaw 0 above 0.251
 cyberfall:green_bin at 1084.1 1058.3 yaw 0 above 0.251
 cyberfall:bare_blue_crate at 1090.4 1058.4 yaw 20 above 0.251
 cyberfall:ranch_road_lamp at 1093.6 1063.6 yaw 0 above 0.278
-cyberfall:work_pickup innkeeper_car at 1096.8 1061.4 yaw 176 above 0.271 vehicle.owner cyberfall:new_town/innkeeper lock.locked true lock.level 15 lock.key cyberfall:key_innkeeper
+cyberfall:fudan_strider innkeeper_car at 1096.8 1061.4 yaw 176 above 0.271 vehicle.owner cyberfall:new_town/innkeeper lock.locked true lock.level 15 lock.key cyberfall:key_innkeeper
 cyberfall:bare_red_crate at 1113.0 1058.3 yaw 6 above 0.251
 cyberfall:goods_red_crate_fruit goods_2 at 1113.0 1058.3 yaw 6 above 0.251
 cyberfall:ranch_road_lamp at 1120.6 1062.0 yaw 0 above 0.278
-cyberfall:mesa_wagon grocer_car at 1115.4 1063.4 yaw 92 above 0.278 vehicle.owner cyberfall:new_town/grocer lock.locked true lock.level 30 lock.key cyberfall:key_grocer
+cyberfall:fudan_strider grocer_car at 1115.4 1063.4 yaw 92 above 0.278 vehicle.owner cyberfall:new_town/grocer lock.locked true lock.level 30 lock.key cyberfall:key_grocer
 cyberfall:road_works at 1111.5 1073.3 yaw 90 above 0.119
 cyberfall:tall_cone at 1109.0 1071.4 yaw 0 above 0.119
 cyberfall:tall_cone at 1114.0 1071.4 yaw 0 above 0.119
@@ -109,22 +109,22 @@ cyberfall:ranch_road_lamp at 1102.6 1078.2 yaw 0 above 0.216
 cyberfall:plaza_lamp at 1124.8 1092.0 yaw 0 above 0.216
 cyberfall:desert_cabrio clerk_car at 1081.4 1083.6 yaw 182 above 0.215 vehicle.owner cyberfall:new_town/clerk lock.locked true lock.level 35 lock.key cyberfall:key_clerk
 cyberfall:coyote_coupe residents_car_1 at 1089.6 1083.4 yaw 179 above 0.215 vehicle.faction cyberfall:residents lock.locked true lock.level 25
-cyberfall:rancho_pickup guest_1_car at 1097.4 1083.8 yaw 181 above 0.215 vehicle.owner cyberfall:new_town/guest_1 lock.locked true lock.level 15 lock.key cyberfall:key_guest_1
+cyberfall:fudan_outrider guest_1_car at 1097.4 1083.8 yaw 181 above 0.215 vehicle.owner cyberfall:new_town/guest_1 lock.locked true lock.level 15 lock.key cyberfall:key_guest_1
 cyberfall:mint_lowrider residents_car_2 at 1121.6 1080.6 yaw 268 above 0.215 vehicle.faction cyberfall:residents lock.locked true lock.level 10
-cyberfall:night_cab guest_2_car at 1121.8 1084.6 yaw 272 above 0.215 vehicle.owner cyberfall:new_town/guest_2 lock.locked true lock.level 25 lock.key cyberfall:key_guest_2
+cyberfall:fudan_crest guest_2_car at 1121.8 1084.6 yaw 272 above 0.215 vehicle.owner cyberfall:new_town/guest_2 lock.locked true lock.level 25 lock.key cyberfall:key_guest_2
 cyberfall:sundown_lowrider comet_boss_car at 1108.8 1098.0 yaw 91 above 0.208 vehicle.owner cyberfall:new_town/comet_boss lock.locked true lock.level 35 lock.key cyberfall:key_comet_boss
-cyberfall:dune_buggy comet_fighter_car at 1108.4 1102.0 yaw 88 above 0.215 vehicle.owner cyberfall:new_town/comet_fighter lock.locked true lock.level 35 lock.key cyberfall:key_comet_fighter
-cyberfall:chrome_wedge comet_driver_car at 1121.4 1100.4 yaw 269 above 0.215 vehicle.owner cyberfall:new_town/comet_driver lock.locked true lock.level 35 lock.key cyberfall:key_comet_driver
+cyberfall:fudan_outrider comet_fighter_car at 1108.4 1102.0 yaw 88 above 0.215 vehicle.owner cyberfall:new_town/comet_fighter lock.locked true lock.level 35 lock.key cyberfall:key_comet_fighter
+cyberfall:kronbrecht_gt800 comet_driver_car at 1121.4 1100.4 yaw 269 above 0.215 vehicle.owner cyberfall:new_town/comet_driver lock.locked true lock.level 35 lock.key cyberfall:key_comet_driver
 
-cyberfall:taxi cab_drivers_car_1 at 1050.0 1032.35 yaw 90 above 0.118 vehicle.faction cyberfall:cab_drivers lock.locked true lock.level 20
-cyberfall:chrome_wedge residents_car_3 at 1068.0 1032.35 yaw 91 above 0.118 vehicle.faction cyberfall:residents lock.locked true lock.level 15
+cyberfall:fudan_crest cab_drivers_car_1 at 1050.0 1032.35 yaw 90 above 0.118 vehicle.faction cyberfall:cab_drivers lock.locked true lock.level 20
+cyberfall:kronbrecht_gt800 residents_car_3 at 1068.0 1032.35 yaw 91 above 0.118 vehicle.faction cyberfall:residents lock.locked true lock.level 15
 cyberfall:mint_lowrider regular_car at 1085.0 1032.4 yaw 89 above 0.118 vehicle.owner cyberfall:new_town/regular lock.locked true lock.level 40 lock.key cyberfall:key_regular
-cyberfall:patrol_car police_car_1 at 1096.0 1032.3 yaw 90 above 0.118 vehicle.faction cyberfall:police lock.locked true lock.level 70 alarm.armed true alarm.level 70 vehicle.fuel 55 lock.key cyberfall:key_police
+cyberfall:fudan_crest police_car_1 at 1096.0 1032.3 yaw 90 above 0.118 vehicle.faction cyberfall:police lock.locked true lock.level 70 alarm.armed true alarm.level 70 vehicle.fuel 55 lock.key cyberfall:key_police
 cyberfall:coyote_coupe keeper_car at 1032.35 1052.0 yaw 0 above 0.118 vehicle.owner cyberfall:new_town/keeper lock.locked true lock.level 25 lock.key cyberfall:key_keeper
-cyberfall:pickup gun_seller_car at 1058.5 1032.35 yaw 90 above 0.118 vehicle.owner cyberfall:new_town/gun_seller lock.locked true lock.level 20 lock.key cyberfall:key_gun_seller
+cyberfall:fudan_outrider gun_seller_car at 1058.5 1032.35 yaw 90 above 0.118 vehicle.owner cyberfall:new_town/gun_seller lock.locked true lock.level 20 lock.key cyberfall:key_gun_seller
 cyberfall:desert_cabrio cactus_player_car at 1032.3 1089.3 yaw 359 above 0.118 vehicle.owner cyberfall:new_town/cactus_player lock.locked true lock.level 15 lock.key cyberfall:key_cactus_player
 cyberfall:van tinkerer_car at 1032.35 1096.5 yaw 0 above 0.118 vehicle.owner cyberfall:new_town/tinkerer lock.locked true lock.level 15 lock.key cyberfall:key_tinkerer
-cyberfall:wedge dreamer_car at 1131.7 1090.0 yaw 180 above 0.118 vehicle.owner cyberfall:new_town/dreamer lock.locked true lock.level 45 lock.key cyberfall:key_dreamer
+cyberfall:kronbrecht_gt800 dreamer_car at 1131.7 1090.0 yaw 180 above 0.118 vehicle.owner cyberfall:new_town/dreamer lock.locked true lock.level 45 lock.key cyberfall:key_dreamer
 cyberfall:lowrider residents_car_4 at 1070.0 1111.7 yaw 270 above 0.118 vehicle.faction cyberfall:residents lock.locked true lock.level 10
 
 marker let_out at 1011.6 1040.3 yaw 90

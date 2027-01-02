@@ -1,0 +1,147 @@
+# Made by the workbench from bram_frontiersman. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:bram_frontiersman prototype
+    name      = "Bram Frontiersman"
+    mesh      = "bram_frontiersman"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "box"
+
+    container
+
+    lamp light
+        offset_x      = 0
+        offset_y      = 1.657
+        offset_z      = 0.736
+        red           = 1
+        green         = 0.747
+        blue          = 0.438
+        candela       = 2
+        source_radius = 0.004
+        flicker       = 0
+        casts         = true
+        flame         = false
+
+    vehicle
+        handling       = base:saloon
+        body           = cyberfall:bram_frontiersman_body
+        steering_wheel = cyberfall:bram_frontiersman_steering
+        eye_x          = 0.4038
+        eye_y          = 1.4544
+        eye_z          = 0.6396
+        steering_x     = 0.4038
+        steering_y     = 1.1810
+        steering_z     = 0.9507
+        steering_tilt  = 24.000
+        # front lamp at 0.610 0.994 2.718
+        # front lamp at -0.610 0.994 2.718
+        # back lamp at 0.876 1.023 -2.698
+        # back lamp at -0.876 1.023 -2.698
+        vehicle_wheel
+            wheel  = cyberfall:bram_frontiersman_wheel
+            x      = 0.7930
+            y      = 0.3944
+            z      = 2.0300
+            radius = 0.3986
+            width  = 0.2740
+            steers = true
+            driven = false
+            left   = true
+        vehicle_wheel
+            wheel  = cyberfall:bram_frontiersman_wheel_2
+            x      = -0.7930
+            y      = 0.3944
+            z      = 2.0300
+            radius = 0.3986
+            width  = 0.2740
+            steers = true
+            driven = false
+            left   = false
+        vehicle_wheel
+            wheel  = cyberfall:bram_frontiersman_wheel_3
+            x      = 0.8188
+            y      = 0.3944
+            z      = -1.4200
+            radius = 0.3986
+            width  = 0.2740
+            steers = false
+            driven = true
+            left   = true
+        vehicle_wheel
+            wheel  = cyberfall:bram_frontiersman_wheel_4
+            x      = -0.8188
+            y      = 0.3944
+            z      = -1.4200
+            radius = 0.3986
+            width  = 0.2740
+            steers = false
+            driven = true
+            left   = false
+
+record cyberfall:bram_frontiersman_body prototype
+    name      = "Bram Frontiersman Body"
+    mesh      = "bram_frontiersman_body"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+record cyberfall:bram_frontiersman_wheel prototype
+    name      = "Bram Frontiersman Wheel"
+    mesh      = "bram_frontiersman_wheel"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+record cyberfall:bram_frontiersman_wheel_2 prototype
+    name      = "Bram Frontiersman Wheel 2"
+    mesh      = "bram_frontiersman_wheel_2"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+record cyberfall:bram_frontiersman_wheel_3 prototype
+    name      = "Bram Frontiersman Wheel 3"
+    mesh      = "bram_frontiersman_wheel_3"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+record cyberfall:bram_frontiersman_wheel_4 prototype
+    name      = "Bram Frontiersman Wheel 4"
+    mesh      = "bram_frontiersman_wheel_4"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+record cyberfall:bram_frontiersman_steering prototype
+    name      = "Bram Frontiersman Steering Wheel"
+    mesh      = "bram_frontiersman_steering"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+        # gauge heat most 120 shown dial on body ink 1.000 0.460 0.070 at 0.439 1.144 1.215 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.122 0.074
+        # gauge speed most 300 shown digits on body ink 1.000 0.460 0.070 at 0.257 1.113 1.215 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.146 0.072
+        # gauge fuel most 100 shown levels on body ink 1.000 0.460 0.070 at 0.050 1.074 1.215 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.110 0.037
+        # gauge route most 0 shown route on body ink 1.000 0.460 0.070 at -0.304 1.055 1.192 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.234 0.106

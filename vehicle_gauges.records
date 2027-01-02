@@ -64,6 +64,157 @@ patch cyberfall:black_blade
             green    = 0.110
             blue     = 0.060
 
+patch cyberfall:bram_frontiersman
+    vehicle
+        vehicle_gauge gauge_1
+            reads    = "heat"
+            shown    = "dial"
+            most     = 120
+            on_wheel = false
+            x        = 0.4390
+            y        = 1.1440
+            z        = 1.2150
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.1220
+            height   = 0.0740
+            red      = 1.000
+            green    = 0.460
+            blue     = 0.070
+            screen   = base:gauge_disc
+
+        vehicle_gauge gauge_2
+            reads    = "speed"
+            shown    = "digits"
+            most     = 300
+            on_wheel = false
+            x        = 0.2570
+            y        = 1.1130
+            z        = 1.2150
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.1460
+            height   = 0.0720
+            red      = 1.000
+            green    = 0.460
+            blue     = 0.070
+
+        vehicle_gauge gauge_3
+            reads    = "fuel"
+            shown    = "levels"
+            most     = 100
+            on_wheel = false
+            x        = 0.0500
+            y        = 1.0740
+            z        = 1.2150
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.1100
+            height   = 0.0370
+            red      = 1.000
+            green    = 0.460
+            blue     = 0.070
+
+patch cyberfall:bram_regalia
+    vehicle
+        vehicle_gauge gauge_1
+            reads    = "speed"
+            shown    = "digits"
+            most     = 300
+            on_wheel = false
+            x        = 0.3610
+            y        = 0.8620
+            z        = 0.3300
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.1340
+            height   = 0.0660
+            red      = 0.600
+            green    = 0.950
+            blue     = 0.090
+
+        vehicle_gauge gauge_2
+            reads    = "fuel"
+            shown    = "levels"
+            most     = 100
+            on_wheel = false
+            x        = 0.0210
+            y        = 0.8470
+            z        = 0.3300
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.1990
+            height   = 0.0240
+            red      = 0.600
+            green    = 0.950
+            blue     = 0.090
+
+patch cyberfall:bram_sidewinder
+    vehicle
+        vehicle_gauge gauge_1
+            reads    = "revs"
+            shown    = "climb"
+            most     = 80
+            on_wheel = false
+            x        = 0.2600
+            y        = 0.7760
+            z        = 0.0500
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.1610
+            height   = 0.1410
+            red      = 1.000
+            green    = 0.110
+            blue     = 0.060
+
+        vehicle_gauge gauge_2
+            reads    = "speed"
+            shown    = "digits"
+            most     = 300
+            on_wheel = false
+            x        = 0.1110
+            y        = 0.7530
+            z        = 0.0500
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.1130
+            height   = 0.0690
+            red      = 1.000
+            green    = 0.820
+            blue     = 0.560
+
+        vehicle_gauge gauge_3
+            reads    = "fuel"
+            shown    = "levels"
+            most     = 100
+            on_wheel = false
+            x        = -0.1610
+            y        = 0.6990
+            z        = 0.0420
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.1250
+            height   = 0.0340
+            red      = 1.000
+            green    = 0.460
+            blue     = 0.070
+
+        vehicle_gauge gauge_4
+            reads    = "fuel"
+            shown    = "digits"
+            most     = 100
+            on_wheel = false
+            x        = -0.1570
+            y        = 0.7400
+            z        = 0.0420
+            turn     = 0.00
+            tilt     = 0.00
+            width    = 0.0680
+            height   = 0.0280
+            red      = 1.000
+            green    = 0.820
+            blue     = 0.560
+
 patch cyberfall:bubble_wedge
     vehicle
         vehicle_gauge gauge_1

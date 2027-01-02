@@ -1,0 +1,129 @@
+# Made by the workbench from bram_regalia. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:bram_regalia prototype
+    name      = "Bram Regalia"
+    mesh      = "bram_regalia"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "box"
+
+    container
+
+    lamp light
+        offset_x      = 0
+        offset_y      = 1.3426
+        offset_z      = -0.3701
+        red           = 1
+        green         = 0.747
+        blue          = 0.438
+        candela       = 2
+        source_radius = 0.004
+        flicker       = 0
+        casts         = true
+        flame         = false
+
+    lamp light_2
+        offset_x      = 0
+        offset_y      = 1.3273
+        offset_z      = 0.0683
+        red           = 1
+        green         = 0.603
+        blue          = 0.262
+        candela       = 2
+        source_radius = 0.004
+        flicker       = 0
+        casts         = true
+        flame         = false
+
+    vehicle
+        handling       = base:saloon
+        body           = cyberfall:bram_regalia_body
+        steering_wheel = cyberfall:bram_regalia_steering
+        eye_x          = 0.4121
+        eye_y          = 1.2100
+        eye_z          = -0.3800
+        steering_x     = 0.4121
+        steering_y     = 0.8871
+        steering_z     = 0.1007
+        steering_tilt  = 24.000
+        # front lamp at 0.553 0.699 2.471
+        # front lamp at -0.553 0.699 2.471
+        # back lamp at 0.730 0.732 -2.456
+        # back lamp at -0.730 0.732 -2.456
+        vehicle_wheel
+            wheel  = cyberfall:bram_regalia_wheel
+            x      = 0.8272
+            y      = 0.3300
+            z      = 1.5800
+            radius = 0.3300
+            width  = 0.2060
+            steers = true
+            driven = false
+            left   = true
+        vehicle_wheel
+            wheel  = cyberfall:bram_regalia_wheel
+            x      = -0.8272
+            y      = 0.3300
+            z      = 1.5800
+            radius = 0.3300
+            width  = 0.2060
+            steers = true
+            driven = false
+            left   = false
+        vehicle_wheel
+            wheel  = cyberfall:bram_regalia_wheel
+            x      = 0.8418
+            y      = 0.3300
+            z      = -1.5000
+            radius = 0.3300
+            width  = 0.2060
+            steers = false
+            driven = true
+            left   = true
+        vehicle_wheel
+            wheel  = cyberfall:bram_regalia_wheel
+            x      = -0.8418
+            y      = 0.3300
+            z      = -1.5000
+            radius = 0.3300
+            width  = 0.2060
+            steers = false
+            driven = true
+            left   = false
+
+record cyberfall:bram_regalia_body prototype
+    name      = "Bram Regalia Body"
+    mesh      = "bram_regalia_body"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+record cyberfall:bram_regalia_wheel prototype
+    name      = "Bram Regalia Wheel"
+    mesh      = "bram_regalia_wheel"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+record cyberfall:bram_regalia_steering prototype
+    name      = "Bram Regalia Steering Wheel"
+    mesh      = "bram_regalia_steering"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+        # gauge speed most 300 shown digits on body ink 0.600 0.950 0.090 at 0.361 0.862 0.330 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.134 0.066
+        # gauge fuel most 100 shown levels on body ink 0.600 0.950 0.090 at 0.021 0.847 0.330 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.199 0.024
+        # gauge route most 0 shown route on body ink 0.160 0.820 0.160 at -0.504 0.854 0.311 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.327 0.090

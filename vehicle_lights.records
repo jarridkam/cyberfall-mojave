@@ -23,6 +23,81 @@ patch cyberfall:black_blade
         offset_z = -2.255
         pair     = 0.948
 
+patch cyberfall:bram_frontiersman
+    lamp headlights
+        like     = base:low_beam
+        offset_y = 0.994
+        offset_z = 2.758
+        pair     = 1.220
+
+    lamp tail_lamps
+        like     = base:tail_lamp
+        offset_y = 1.023
+        offset_z = -2.738
+        pair     = 1.752
+
+    lamp brake_lamps
+        like     = base:brake_lamp
+        offset_y = 1.023
+        offset_z = -2.738
+        pair     = 1.752
+
+    lamp reversing_lamps
+        like     = base:reversing_lamp
+        offset_y = 0.923
+        offset_z = -2.738
+        pair     = 1.552
+
+patch cyberfall:bram_regalia
+    lamp headlights
+        like     = base:low_beam
+        offset_y = 0.699
+        offset_z = 2.511
+        pair     = 1.106
+
+    lamp tail_lamps
+        like     = base:tail_lamp
+        offset_y = 0.732
+        offset_z = -2.496
+        pair     = 1.460
+
+    lamp brake_lamps
+        like     = base:brake_lamp
+        offset_y = 0.732
+        offset_z = -2.496
+        pair     = 1.460
+
+    lamp reversing_lamps
+        like     = base:reversing_lamp
+        offset_y = 0.632
+        offset_z = -2.496
+        pair     = 1.260
+
+patch cyberfall:bram_sidewinder
+    lamp headlights
+        like     = base:low_beam
+        offset_y = 0.544
+        offset_z = 2.608
+        pair     = 1.078
+
+    lamp tail_lamps
+        like     = base:tail_lamp
+        offset_y = 0.737
+        offset_z = -2.109
+        pair     = 1.058
+
+    lamp brake_lamps
+        like     = base:brake_lamp
+        offset_y = 0.737
+        offset_z = -2.109
+        pair     = 1.058
+
+    lamp reversing_lamps
+        like     = base:reversing_lamp
+        offset_y = 0.637
+        offset_z = -2.109
+        pair     = 0.858
+
 patch cyberfall:bubble_wedge
     lamp headlights
         like     = base:low_beam

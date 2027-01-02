@@ -1,0 +1,77 @@
+# Bram: how each model drives, its tank and its lock.
+
+vehicle_handling cyberfall:bram_muscle
+    name          = "Old Muscle Coupe"
+    engine        = base:big_eight
+    horn          = sound:horn
+    mass          = 1600
+    center_height = 0.4
+    bounce        = 1.8
+    pull          = 9
+    power         = 150
+    fastest       = 56
+    grip_front    = 1.15
+    grip_back     = 1.16
+    tank          = 70
+    thirst        = 2.8
+
+vehicle_handling cyberfall:bram_family
+    name          = "Family Saloon"
+    engine        = base:big_eight
+    horn          = sound:horn
+    mass          = 1950
+    bounce        = 1.4
+    pull          = 6
+    power         = 95
+    fastest       = 46
+    tank          = 80
+    thirst        = 2.7
+
+vehicle_handling cyberfall:bram_heavy_pickup
+    name          = "Heavy Pickup"
+    engine        = base:big_eight
+    horn          = sound:truck_horn
+    mass          = 2600
+    center_height = 0.6
+    travel        = 0.3
+    pull          = 6
+    power         = 80
+    fastest       = 40
+    grip_front    = 0.95
+    grip_back     = 1.03
+    tank          = 95
+    thirst        = 3
+
+patch cyberfall:bram_sidewinder
+    vehicle
+        handling = cyberfall:bram_muscle
+
+    lock
+        locked = false
+
+    alarm
+        armed = false
+
+patch cyberfall:bram_regalia
+    vehicle
+        handling = cyberfall:bram_family
+
+    lock
+        locked = false
+
+    alarm
+        armed = false
+
+patch cyberfall:bram_frontiersman
+    vehicle
+        handling = cyberfall:bram_heavy_pickup
+
+    lock
+        locked = false
+
+    alarm
+        armed = false
+
+picture_size cyberfall:bram_pictures
+    pictures = "bram_*/colour"
+    size     = 2048

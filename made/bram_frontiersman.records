@@ -32,10 +32,10 @@ record cyberfall:bram_frontiersman prototype
         steering_wheel = cyberfall:bram_frontiersman_steering
         eye_x          = 0.4038
         eye_y          = 1.4544
-        eye_z          = 0.6396
+        eye_z          = 0.6296
         steering_x     = 0.4038
-        steering_y     = 1.1810
-        steering_z     = 0.9507
+        steering_y     = 1.1510
+        steering_z     = 1.1007
         steering_tilt  = 24.000
         # front lamp at 0.610 0.994 2.718
         # front lamp at -0.610 0.994 2.718
@@ -141,7 +141,7 @@ record cyberfall:bram_frontiersman_steering prototype
     green     = 1
     blue      = 1
     collision = "none"
-        # gauge heat most 120 shown dial on body ink 1.000 0.460 0.070 at 0.439 1.144 1.215 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.122 0.074
-        # gauge speed most 300 shown digits on body ink 1.000 0.460 0.070 at 0.257 1.113 1.215 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.146 0.072
-        # gauge fuel most 100 shown levels on body ink 1.000 0.460 0.070 at 0.050 1.074 1.215 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.110 0.037
-        # gauge route most 0 shown route on body ink 1.000 0.460 0.070 at -0.304 1.055 1.192 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.234 0.106
+        # gauge heat most 120 shown dial on body ink 1.000 0.460 0.070 at 0.439 1.144 1.296 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.122 0.074
+        # gauge speed most 300 shown digits on body ink 1.000 0.460 0.070 at 0.257 1.113 1.296 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.146 0.072
+        # gauge fuel most 100 shown levels on body ink 1.000 0.460 0.070 at 0.050 1.074 1.296 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.110 0.037
+        # gauge route most 0 shown route on body ink 1.000 0.460 0.070 at -0.304 1.055 1.273 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.234 0.106

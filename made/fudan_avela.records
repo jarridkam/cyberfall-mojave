@@ -1,0 +1,129 @@
+# Made by the workbench from fudan_avela. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:fudan_avela prototype
+    name      = "Fudan Avela"
+    mesh      = "fudan_avela"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "box"
+
+    container
+
+    lamp light
+        offset_x      = 0
+        offset_y      = 1.5626
+        offset_z      = -0.7197
+        red           = 1
+        green         = 0.747
+        blue          = 0.438
+        candela       = 2
+        source_radius = 0.004
+        flicker       = 0
+        casts         = true
+        flame         = false
+
+    lamp light_2
+        offset_x      = 0
+        offset_y      = 1.5473
+        offset_z      = -0.1738
+        red           = 1
+        green         = 0.603
+        blue          = 0.262
+        candela       = 2
+        source_radius = 0.004
+        flicker       = 0
+        casts         = true
+        flame         = false
+
+    vehicle
+        handling       = base:small_car
+        body           = cyberfall:fudan_avela_body
+        steering_wheel = cyberfall:fudan_avela_steering
+        eye_x          = 0.3292
+        eye_y          = 1.2192
+        eye_z          = -0.3923
+        steering_x     = 0.3292
+        steering_y     = 0.9563
+        steering_z     = 0.0884
+        steering_tilt  = 24.000
+        # front lamp at 0.463 0.760 1.824
+        # front lamp at -0.463 0.760 1.824
+        # back lamp at 0.483 0.903 -1.789
+        # back lamp at -0.483 0.903 -1.789
+        vehicle_wheel
+            wheel  = cyberfall:fudan_avela_wheel
+            x      = 0.6771
+            y      = 0.3150
+            z      = 1.2277
+            radius = 0.3150
+            width  = 0.1800
+            steers = true
+            driven = false
+            left   = true
+        vehicle_wheel
+            wheel  = cyberfall:fudan_avela_wheel
+            x      = -0.6771
+            y      = 0.3150
+            z      = 1.2277
+            radius = 0.3150
+            width  = 0.1800
+            steers = true
+            driven = false
+            left   = false
+        vehicle_wheel
+            wheel  = cyberfall:fudan_avela_wheel
+            x      = 0.6849
+            y      = 0.3150
+            z      = -1.1523
+            radius = 0.3150
+            width  = 0.1800
+            steers = false
+            driven = true
+            left   = true
+        vehicle_wheel
+            wheel  = cyberfall:fudan_avela_wheel
+            x      = -0.6849
+            y      = 0.3150
+            z      = -1.1523
+            radius = 0.3150
+            width  = 0.1800
+            steers = false
+            driven = true
+            left   = false
+
+record cyberfall:fudan_avela_body prototype
+    name      = "Fudan Avela Body"
+    mesh      = "fudan_avela_body"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+record cyberfall:fudan_avela_wheel prototype
+    name      = "Fudan Avela Wheel"
+    mesh      = "fudan_avela_wheel"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+record cyberfall:fudan_avela_steering prototype
+    name      = "Fudan Avela Steering Wheel"
+    mesh      = "fudan_avela_steering"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+        # gauge revs most 80 shown levels on body ink 0.080 0.900 0.780 at 0.433 1.009 0.303 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.132 0.066
+        # gauge speed most 160 shown digits on body ink 0.080 0.900 0.780 at 0.274 1.009 0.303 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.165 0.066
+        # gauge fuel most 100 shown levels on body ink 1.000 0.460 0.070 at 0.116 1.009 0.303 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.112 0.046

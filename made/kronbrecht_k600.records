@@ -1,0 +1,114 @@
+# Made by the workbench from kronbrecht_k600. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:kronbrecht_k600 prototype
+    name      = "Kronbrecht K600"
+    mesh      = "kronbrecht_k600"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "box"
+
+    container
+
+    lamp light
+        offset_x      = 0
+        offset_y      = 1.3173
+        offset_z      = 0.1285
+        red           = 1
+        green         = 0.603
+        blue          = 0.262
+        candela       = 2
+        source_radius = 0.004
+        flicker       = 0
+        casts         = true
+        flame         = false
+
+    vehicle
+        handling       = base:saloon
+        body           = cyberfall:kronbrecht_k600_body
+        steering_wheel = cyberfall:kronbrecht_k600_steering
+        eye_x          = 0.3591
+        eye_y          = 1.1400
+        eye_z          = -0.1748
+        steering_x     = 0.3591
+        steering_y     = 0.8221
+        steering_z     = 0.3059
+        steering_tilt  = 24.000
+        vehicle_wheel
+            wheel  = cyberfall:kronbrecht_k600_wheel
+            x      = 0.8324
+            y      = 0.3550
+            z      = 1.9752
+            radius = 0.3550
+            width  = 0.2200
+            steers = true
+            driven = false
+            left   = true
+        vehicle_wheel
+            wheel  = cyberfall:kronbrecht_k600_wheel
+            x      = -0.8324
+            y      = 0.3550
+            z      = 1.9752
+            radius = 0.3550
+            width  = 0.2200
+            steers = true
+            driven = false
+            left   = false
+        vehicle_wheel
+            wheel  = cyberfall:kronbrecht_k600_wheel
+            x      = 0.8560
+            y      = 0.3550
+            z      = -1.3248
+            radius = 0.3550
+            width  = 0.2200
+            steers = false
+            driven = true
+            left   = true
+        vehicle_wheel
+            wheel  = cyberfall:kronbrecht_k600_wheel
+            x      = -0.8560
+            y      = 0.3550
+            z      = -1.3248
+            radius = 0.3550
+            width  = 0.2200
+            steers = false
+            driven = true
+            left   = false
+
+record cyberfall:kronbrecht_k600_body prototype
+    name      = "Kronbrecht K600 Body"
+    mesh      = "kronbrecht_k600_body"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+record cyberfall:kronbrecht_k600_wheel prototype
+    name      = "Kronbrecht K600 Wheel"
+    mesh      = "kronbrecht_k600_wheel"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+record cyberfall:kronbrecht_k600_steering prototype
+    name      = "Kronbrecht K600 Steering Wheel"
+    mesh      = "kronbrecht_k600_steering"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+        # gauge fuel most 100 shown levels on body ink 1.000 0.460 0.070 at 0.575 0.972 0.592 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.074 0.042
+        # gauge speed most 200 shown digits on body ink 1.000 0.460 0.070 at 0.372 0.972 0.592 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.149 0.065
+        # gauge revs most 70 shown levels on body ink 1.000 0.460 0.070 at 0.072 0.971 0.592 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.234 0.023
+        # gauge heat most 120 shown levels on body ink 1.000 0.460 0.070 at -0.287 0.972 0.592 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.111 0.042
+        # gauge clock most 24 shown digits on body ink 1.000 0.460 0.070 at -0.549 0.985 0.592 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.111 0.034

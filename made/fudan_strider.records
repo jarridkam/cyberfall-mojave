@@ -1,0 +1,131 @@
+# Made by the workbench from fudan_strider. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:fudan_strider prototype
+    name      = "Fudan Strider"
+    mesh      = "fudan_strider"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "box"
+
+    container
+
+    lamp light
+        offset_x      = 0
+        offset_y      = 1.5584
+        offset_z      = -0.6931
+        red           = 1
+        green         = 0.747
+        blue          = 0.438
+        candela       = 2
+        source_radius = 0.004
+        flicker       = 0
+        casts         = true
+        flame         = false
+
+    lamp light_2
+        offset_x      = 0
+        offset_y      = 1.543
+        offset_z      = 0.0363
+        red           = 1
+        green         = 0.603
+        blue          = 0.262
+        candela       = 2
+        source_radius = 0.004
+        flicker       = 0
+        casts         = true
+        flame         = false
+
+    vehicle
+        handling       = base:saloon
+        body           = cyberfall:fudan_strider_body
+        steering_wheel = cyberfall:fudan_strider_steering
+        eye_x          = 0.3446
+        eye_y          = 1.2958
+        eye_z          = -0.2173
+        steering_x     = 0.3446
+        steering_y     = 1.0328
+        steering_z     = 0.2634
+        steering_tilt  = 24.000
+        # front lamp at 0.485 0.864 2.107
+        # front lamp at -0.485 0.864 2.107
+        # back lamp at 0.511 0.934 -2.071
+        # back lamp at -0.511 0.934 -2.071
+        vehicle_wheel
+            wheel  = cyberfall:fudan_strider_wheel
+            x      = 0.6652
+            y      = 0.3858
+            z      = 1.4027
+            radius = 0.3880
+            width  = 0.2309
+            steers = true
+            driven = false
+            left   = true
+        vehicle_wheel
+            wheel  = cyberfall:fudan_strider_wheel
+            x      = -0.6652
+            y      = 0.3858
+            z      = 1.4027
+            radius = 0.3880
+            width  = 0.2309
+            steers = true
+            driven = false
+            left   = false
+        vehicle_wheel
+            wheel  = cyberfall:fudan_strider_wheel
+            x      = 0.6799
+            y      = 0.3858
+            z      = -1.2172
+            radius = 0.3880
+            width  = 0.2309
+            steers = false
+            driven = true
+            left   = true
+        vehicle_wheel
+            wheel  = cyberfall:fudan_strider_wheel
+            x      = -0.6799
+            y      = 0.3858
+            z      = -1.2172
+            radius = 0.3880
+            width  = 0.2309
+            steers = false
+            driven = true
+            left   = false
+
+record cyberfall:fudan_strider_body prototype
+    name      = "Fudan Strider Body"
+    mesh      = "fudan_strider_body"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+record cyberfall:fudan_strider_wheel prototype
+    name      = "Fudan Strider Wheel"
+    mesh      = "fudan_strider_wheel"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+record cyberfall:fudan_strider_steering prototype
+    name      = "Fudan Strider Steering Wheel"
+    mesh      = "fudan_strider_steering"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+        # gauge revs most 80 shown climb on body ink 1.000 0.460 0.070 at 0.470 1.064 0.487 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.115 0.076
+        # gauge speed most 160 shown digits on body ink 1.000 0.460 0.070 at 0.332 1.074 0.487 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.147 0.057
+        # gauge fuel most 100 shown levels on body ink 1.000 0.460 0.070 at 0.332 1.030 0.487 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.147 0.018
+        # gauge heat most 260 shown levels on body ink 1.000 0.460 0.070 at 0.190 1.047 0.487 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.083 0.032
+        # gauge route most 0 shown route on body ink 1.000 0.460 0.070 at -0.032 1.050 0.464 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.153 0.106

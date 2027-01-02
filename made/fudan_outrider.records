@@ -1,0 +1,131 @@
+# Made by the workbench from fudan_outrider. Changes here are lost: write a patch in a file of your own.
+
+record cyberfall:fudan_outrider prototype
+    name      = "Fudan Outrider"
+    mesh      = "fudan_outrider"
+    surface   = base:metal
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "box"
+
+    container
+
+    lamp light
+        offset_x      = 0
+        offset_y      = 1.8616
+        offset_z      = -0.8432
+        red           = 1
+        green         = 0.747
+        blue          = 0.438
+        candela       = 2
+        source_radius = 0.004
+        flicker       = 0
+        casts         = true
+        flame         = false
+
+    lamp light_2
+        offset_x      = 0
+        offset_y      = 1.8462
+        offset_z      = 0.0819
+        red           = 1
+        green         = 0.603
+        blue          = 0.262
+        candela       = 2
+        source_radius = 0.004
+        flicker       = 0
+        casts         = true
+        flame         = false
+
+    vehicle
+        handling       = base:van
+        body           = cyberfall:fudan_outrider_body
+        steering_wheel = cyberfall:fudan_outrider_steering
+        eye_x          = 0.4000
+        eye_y          = 1.5366
+        eye_z          = -0.2823
+        steering_x     = 0.4000
+        steering_y     = 1.2737
+        steering_z     = 0.1984
+        steering_tilt  = 24.000
+        # front lamp at 0.590 1.080 2.334
+        # front lamp at -0.590 1.080 2.334
+        # back lamp at 0.597 1.147 -2.328
+        # back lamp at -0.597 1.147 -2.328
+        vehicle_wheel
+            wheel  = cyberfall:fudan_outrider_wheel
+            x      = 0.8132
+            y      = 0.4739
+            z      = 1.4977
+            radius = 0.4772
+            width  = 0.2879
+            steers = true
+            driven = false
+            left   = true
+        vehicle_wheel
+            wheel  = cyberfall:fudan_outrider_wheel
+            x      = -0.8132
+            y      = 0.4739
+            z      = 1.4977
+            radius = 0.4772
+            width  = 0.2879
+            steers = true
+            driven = false
+            left   = false
+        vehicle_wheel
+            wheel  = cyberfall:fudan_outrider_wheel
+            x      = 0.8210
+            y      = 0.4739
+            z      = -1.3023
+            radius = 0.4772
+            width  = 0.2879
+            steers = false
+            driven = true
+            left   = true
+        vehicle_wheel
+            wheel  = cyberfall:fudan_outrider_wheel
+            x      = -0.8210
+            y      = 0.4739
+            z      = -1.3023
+            radius = 0.4772
+            width  = 0.2879
+            steers = false
+            driven = true
+            left   = false
+
+record cyberfall:fudan_outrider_body prototype
+    name      = "Fudan Outrider Body"
+    mesh      = "fudan_outrider_body"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+record cyberfall:fudan_outrider_wheel prototype
+    name      = "Fudan Outrider Wheel"
+    mesh      = "fudan_outrider_wheel"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+
+record cyberfall:fudan_outrider_steering prototype
+    name      = "Fudan Outrider Steering Wheel"
+    mesh      = "fudan_outrider_steering"
+    layer     = 0
+    scatter   = 0
+    red       = 1
+    green     = 1
+    blue      = 1
+    collision = "none"
+        # gauge revs most 80 shown speedo on body ink 1.000 0.460 0.070 at 0.579 1.301 0.431 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.117 0.117
+        # gauge speed most 160 shown speedo on body ink 1.000 0.460 0.070 at 0.380 1.301 0.431 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.117 0.117
+        # gauge fuel most 100 shown speedo on body ink 1.000 0.460 0.070 at 0.232 1.324 0.431 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.062 0.062
+        # gauge heat most 260 shown speedo on body ink 1.000 0.460 0.070 at 0.232 1.270 0.431 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.047 0.047
+        # gauge route most 0 shown route on body ink 1.000 0.460 0.070 at -0.006 1.211 0.442 across -1.000 0.000 0.000 up 0.000 1.000 0.000 size 0.179 0.101
